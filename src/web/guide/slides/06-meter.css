@@ -1,0 +1,54 @@
+/* the meter's box holds the whole card and its marks, so the focus ring of step 0 goes round the card, not through it */
+[data-slide="06-meter"] .m6-fieldbox { position: absolute; left: 96px; top: 156px; right: 40px; bottom: 120px; }
+[data-slide="06-meter"] .m6-meter { position: relative; width: 664px; height: 630px; }
+[data-slide="06-meter"] .m6-card { position: absolute; left: 0; top: 0; width: 200px; height: 630px; border-radius: 14px; background: #0C0A0A; box-shadow: inset 0 0 0 2px rgba(243,231,222,.14); }
+[data-slide="06-meter"] .m6-card-k { position: absolute; left: 18px; top: 14px; font-size: 22px; font-weight: 600; color: #E8DDD4; }
+[data-slide="06-meter"] .m6-area { position: absolute; left: 44px; right: 44px; top: 56px; height: 540px; background: #1A0504; border-radius: 6px; overflow: hidden; }
+[data-slide="06-meter"] .m6-pos { position: absolute; left: 0; right: 0; top: 0; height: var(--zero); background: #E8DDD4; transform-origin: 50% 100%; transform: scaleY(0); transition: transform 600ms var(--e-out); display: block; }
+[data-slide="06-meter"] .m6-neg { position: absolute; left: 0; right: 0; top: var(--zero); bottom: 0; background: #C02E1E; transform-origin: 50% 0; transform: scaleY(0); transition: transform 600ms var(--e-out); display: block; }
+[data-slide="06-meter"] .m6-mark { position: absolute; left: 0; width: 700px; height: 0; }
+[data-slide="06-meter"] .m6-mark i { position: absolute; left: 20px; width: 220px; top: -2px; height: 4px; background: var(--c-field-ink); display: block; }
+[data-slide="06-meter"] .m6-mark > span { position: absolute; left: 260px; top: -20px; font-size: 28px; line-height: 1.2; white-space: nowrap; color: var(--c-field-ink); }
+[data-slide="06-meter"] .m6-mark b { font-family: var(--f-display); font-weight: 700; }
+[data-slide="06-meter"] .m6-mark.is-zero i { height: 2px; background: var(--c-field-ink-soft); }
+[data-slide="06-meter"] .m6-mark.is-zero span, [data-slide="06-meter"] .m6-mark.is-human span { color: var(--c-field-ink-soft); }
+[data-slide="06-meter"] .m6-mark { transform: translateY(56px); }
+[data-slide="06-meter"] .m6-out { margin-top: 26px; font-family: var(--f-display); font-weight: 640; font-size: 44px; line-height: 1.1; color: var(--c-field-ink); min-height: 50px; }
+[data-slide="06-meter"] .m6-odds { margin-top: 10px; font-size: var(--fs-s); color: var(--c-field-ink-soft); }
+[data-slide="06-meter"] .m6-odds[hidden] { visibility: hidden; display: block; }
+[data-slide="06-meter"] .lay-split > .work.m6-work { padding-top: 340px; }
+/* 28 px between the people: room for the focus ring around one of them */
+[data-slide="06-meter"] .m6-people { margin-top: 0; display: flex; flex-wrap: wrap; gap: 28px; }
+[data-slide="06-meter"] .m6-person { height: 56px; padding: 0 22px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--c-ink-soft); font-size: 26px; font-weight: 600; }
+[data-slide="06-meter"] .m6-person.is-on { background: var(--c-ink); color: var(--c-ground); box-shadow: none; }
+[data-slide="06-meter"] .m6-who { margin-top: 18px; font-size: var(--fs-s); color: var(--c-ink-soft); min-height: 34px; }
+[data-slide="06-meter"] .m6-list { margin-top: 4px; display: flex; flex-direction: column; }
+/* a fixed row height: the weight column is set in another face, whose baseline would add 1 px to each filled row */
+[data-slide="06-meter"] .m6-row { display: grid; grid-template-columns: 1fr 180px 110px; gap: 16px; align-items: baseline; box-sizing: border-box; height: 40px; padding: 3px 0; line-height: 32px; border-bottom: 2px solid var(--c-line); font-size: 25px; color: var(--c-ink-soft); }
+[data-slide="06-meter"] .m6-row.is-asked { color: var(--c-ink); }
+[data-slide="06-meter"] .m6-row[data-a="wrong"] .m6-a { color: #F08A7E; }
+[data-slide="06-meter"] .m6-w { text-align: right; font-variant-numeric: tabular-nums; }
+[data-slide="06-meter"] .m6-pills { margin-top: 18px; display: flex; gap: 12px; width: max-content; }
+[data-slide="06-meter"] .m6-pill { height: 60px; padding: 0 26px; border-radius: 12px; background: var(--c-surface); font-size: 26px; font-weight: 600; }
+[data-slide="06-meter"] .m6-pill:hover { box-shadow: inset 0 0 0 2px var(--c-ink); }
+[data-slide="06-meter"] .m6-pill.is-reset { background: transparent; box-shadow: inset 0 0 0 2px var(--c-line); color: var(--c-ink-soft); }
+[data-slide="06-meter"] .m6-pills.is-off .m6-pill:not(.is-reset) { opacity: .35; }
+[data-slide="06-meter"] .m6-rule { margin-top: 16px; font-size: 24px; line-height: 1.3; color: var(--c-ink-soft); max-width: 900px; }
+[data-slide="06-meter"] .m6-sim { margin-top: 8px; font-size: 24px; line-height: 1.3; color: var(--c-ink); max-width: 900px; }
+[data-slide="06-meter"] .m6-sim[hidden] { display: none; }
+[data-slide="06-meter"] .m6-rule[hidden] { display: none; }
+[data-slide="06-meter"] .m6-rule[hidden] + .m6-sim { margin-top: 16px; }   /* the friend's step: the note in the rule's place */
+html[data-mode="print"] [data-slide="06-meter"] .m6-pills { display: none; }
+[data-slide="06-meter"] .m6-model { display: block; font-size: 20px; font-style: normal; font-weight: 500; opacity: .75; }
+/* plain pass Sat 5 Dec: the table's head, the rule in three plain lines, the formula behind a tap */
+[data-slide="06-meter"] .m6-row.m6-head { height: 34px; line-height: 28px; font-size: 20px; font-weight: 600; letter-spacing: .02em; color: var(--c-ink-soft); }
+[data-slide="06-meter"] .m6-plain > span { display: block; }
+[data-slide="06-meter"] .m6-plain[hidden], [data-slide="06-meter"] .m6-formula[hidden] { display: none; }
+[data-slide="06-meter"] .m6-formula { display: block; }
+[data-slide="06-meter"] .m6-exact { margin-top: 8px; height: 40px; padding: 0 18px; border-radius: 999px; box-shadow: inset 0 0 0 2px var(--c-line); font-size: 20px; font-weight: 600; color: var(--c-ink-soft); }
+[data-slide="06-meter"] .m6-exact:hover { box-shadow: inset 0 0 0 2px var(--c-ink); color: var(--c-ink); }
+html[data-mode="print"] [data-slide="06-meter"] .m6-exact { display: none; }
+[data-slide="06-meter"] div.m6-rule { display: flex; align-items: flex-end; gap: 28px; }
+[data-slide="06-meter"] div.m6-rule[hidden] { display: none; }
+[data-slide="06-meter"] div.m6-rule .m6-formula { flex: 1; }
+[data-slide="06-meter"] div.m6-rule .m6-exact { margin-top: 0; flex: none; }

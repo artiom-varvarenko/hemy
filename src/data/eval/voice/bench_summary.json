@@ -1,0 +1,3229 @@
+{
+ "env": {
+  "date": "2026-12-04T18:29:44+0100",
+  "cpu_model": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics",
+  "python": "3.12.14",
+  "faster_whisper": "1.2.1",
+  "ctranslate2": "4.9.2",
+  "onnxruntime": "1.32.0",
+  "numpy": "2.5.5",
+  "threads": 8,
+  "compute_type": "int8",
+  "omp_wait_policy": "PASSIVE",
+  "model": "/home/user/models/hemy-voice/faster-whisper-large-v3-turbo",
+  "vad": "/home/user/models/hemy-voice/silero-vad-v6.3/silero_vad.onnx",
+  "loadavg_start": 22.11,
+  "clips_planned": 160,
+  "per_lang": 10,
+  "spc_n": 20,
+  "lengths": [
+   "1",
+   "2",
+   "3",
+   "5",
+   "full"
+  ],
+  "pad_audio_lengths": [],
+  "model_load_s": 6.65,
+  "rss_after_load_mib": 997.4,
+  "rss_after_warmup_mib": 1118.5,
+  "bench_wall_s": 4841.2,
+  "rss_end_mib": 925.5,
+  "rss_peak_mib": 1687.0,
+  "loadavg_end": 30.25,
+  "clips_done": 138
+ },
+ "summary": {
+  "lid": {
+   "FLEURS en_us": {
+    "1|feature": {
+     "n": 10,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.995
+    },
+    "2|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 7,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 1.0
+    },
+    "full|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 1.0
+    }
+   },
+   "FLEURS all 13 languages": {
+    "1|feature": {
+     "n": 119,
+     "open_ok": 104,
+     "closed_ok": 104,
+     "median_p_true": 0.996
+    },
+    "2|feature": {
+     "n": 119,
+     "open_ok": 118,
+     "closed_ok": 118,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 118,
+     "open_ok": 118,
+     "closed_ok": 118,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 106,
+     "open_ok": 106,
+     "closed_ok": 106,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 119,
+     "open_ok": 119,
+     "closed_ok": 119,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS de_de": {
+    "1|feature": {
+     "n": 10,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.992
+    },
+    "2|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 10,
+     "open_ok": 10,
+     "closed_ok": 10,
+     "median_p_true": 1.0
+    }
+   },
+   "FLEURS fr_fr": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS it_it": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.996
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS es_419": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 7,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS pt_br": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.995
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.955
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS ru_ru": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 1.0
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 1.0
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 3,
+     "closed_ok": 3,
+     "median_p_true": 0.278
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.985
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.992
+    },
+    "5|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.994
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.995
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.97
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.997
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.997
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "5|feature": {
+     "n": 7,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.998
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    }
+   },
+   "FLEURS ja_jp": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.997
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 7,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.948
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    },
+    "3|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.999
+    },
+    "5|feature": {
+     "n": 7,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.999
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.999
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|feature": {
+     "n": 9,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.405
+    },
+    "2|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.878
+    },
+    "3|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.932
+    },
+    "5|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.986
+    },
+    "full|feature": {
+     "n": 9,
+     "open_ok": 9,
+     "closed_ok": 9,
+     "median_p_true": 0.998
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|feature": {
+     "n": 17,
+     "open_ok": 14,
+     "closed_ok": 14,
+     "median_p_true": 0.44
+    },
+    "2|feature": {
+     "n": 17,
+     "open_ok": 17,
+     "closed_ok": 17,
+     "median_p_true": 0.943
+    },
+    "3|feature": {
+     "n": 17,
+     "open_ok": 17,
+     "closed_ok": 17,
+     "median_p_true": 0.972
+    },
+    "5|feature": {
+     "n": 17,
+     "open_ok": 17,
+     "closed_ok": 17,
+     "median_p_true": 0.988
+    },
+    "full|feature": {
+     "n": 17,
+     "open_ok": 17,
+     "closed_ok": 17,
+     "median_p_true": 0.997
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|feature": {
+     "n": 8,
+     "open_ok": 7,
+     "closed_ok": 7,
+     "median_p_true": 0.828
+    },
+    "2|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.972
+    },
+    "3|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.995
+    },
+    "5|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.995
+    },
+    "full|feature": {
+     "n": 8,
+     "open_ok": 8,
+     "closed_ok": 8,
+     "median_p_true": 0.997
+    }
+   },
+   "CSS French": {
+    "1|feature": {
+     "n": 2,
+     "open_ok": 2,
+     "closed_ok": 2,
+     "median_p_true": 0.974
+    },
+    "2|feature": {
+     "n": 2,
+     "open_ok": 2,
+     "closed_ok": 2,
+     "median_p_true": 0.678
+    },
+    "3|feature": {
+     "n": 2,
+     "open_ok": 2,
+     "closed_ok": 2,
+     "median_p_true": 0.995
+    },
+    "5|feature": {
+     "n": 2,
+     "open_ok": 2,
+     "closed_ok": 2,
+     "median_p_true": 0.996
+    },
+    "full|feature": {
+     "n": 2,
+     "open_ok": 2,
+     "closed_ok": 2,
+     "median_p_true": 0.999
+    }
+   }
+  },
+  "gate": {
+   "FLEURS en_us": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS all 13 languages": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 109,
+      "right": 101
+     },
+     "closed_0.5": {
+      "accepted": 113,
+      "right": 103
+     },
+     "0.7": {
+      "accepted": 101,
+      "right": 97
+     },
+     "closed_0.7": {
+      "accepted": 102,
+      "right": 98
+     },
+     "0.9": {
+      "accepted": 92,
+      "right": 91
+     },
+     "closed_0.9": {
+      "accepted": 93,
+      "right": 92
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 119,
+      "right": 118
+     },
+     "closed_0.5": {
+      "accepted": 119,
+      "right": 118
+     },
+     "0.7": {
+      "accepted": 119,
+      "right": 118
+     },
+     "closed_0.7": {
+      "accepted": 119,
+      "right": 118
+     },
+     "0.9": {
+      "accepted": 117,
+      "right": 117
+     },
+     "closed_0.9": {
+      "accepted": 117,
+      "right": 117
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 118,
+      "right": 118
+     },
+     "closed_0.5": {
+      "accepted": 118,
+      "right": 118
+     },
+     "0.7": {
+      "accepted": 118,
+      "right": 118
+     },
+     "closed_0.7": {
+      "accepted": 118,
+      "right": 118
+     },
+     "0.9": {
+      "accepted": 118,
+      "right": 118
+     },
+     "closed_0.9": {
+      "accepted": 118,
+      "right": 118
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 106,
+      "right": 106
+     },
+     "closed_0.5": {
+      "accepted": 106,
+      "right": 106
+     },
+     "0.7": {
+      "accepted": 106,
+      "right": 106
+     },
+     "closed_0.7": {
+      "accepted": 106,
+      "right": 106
+     },
+     "0.9": {
+      "accepted": 106,
+      "right": 106
+     },
+     "closed_0.9": {
+      "accepted": 106,
+      "right": 106
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 119,
+      "right": 119
+     },
+     "closed_0.5": {
+      "accepted": 119,
+      "right": 119
+     },
+     "0.7": {
+      "accepted": 119,
+      "right": 119
+     },
+     "closed_0.7": {
+      "accepted": 119,
+      "right": 119
+     },
+     "0.9": {
+      "accepted": 118,
+      "right": 118
+     },
+     "closed_0.9": {
+      "accepted": 118,
+      "right": 118
+     }
+    }
+   },
+   "FLEURS de_de": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS fr_fr": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS it_it": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 6,
+      "right": 6
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS es_419": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS pt_br": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 6,
+      "right": 6
+     },
+     "closed_0.9": {
+      "accepted": 6,
+      "right": 6
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS ru_ru": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 3
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 3
+     },
+     "0.7": {
+      "accepted": 5,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 5,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 3,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 3,
+      "right": 2
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS ja_jp": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 5,
+      "right": 5
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.9": {
+      "accepted": 1,
+      "right": 1
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 11,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 13,
+      "right": 13
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 13,
+      "right": 13
+     },
+     "closed_0.9": {
+      "accepted": 13,
+      "right": 13
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 16,
+      "right": 16
+     },
+     "closed_0.9": {
+      "accepted": 16,
+      "right": 16
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.5": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.9": {
+      "accepted": 17,
+      "right": 17
+     }
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 6,
+      "right": 5
+     },
+     "closed_0.5": {
+      "accepted": 6,
+      "right": 5
+     },
+     "0.7": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.7": {
+      "accepted": 5,
+      "right": 5
+     },
+     "0.9": {
+      "accepted": 4,
+      "right": 4
+     },
+     "closed_0.9": {
+      "accepted": 4,
+      "right": 4
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    }
+   },
+   "CSS French": {
+    "1|feature": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "2|feature": {
+     "0.5": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.5": {
+      "accepted": 1,
+      "right": 1
+     },
+     "0.7": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.7": {
+      "accepted": 1,
+      "right": 1
+     },
+     "0.9": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.9": {
+      "accepted": 1,
+      "right": 1
+     }
+    },
+    "3|feature": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "5|feature": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "full|feature": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    }
+   }
+  },
+  "confusions": {
+   "FLEURS en_us": {
+    "1|feature": {
+     "en->es": 1
+    }
+   },
+   "FLEURS all 13 languages": {
+    "1|feature": {
+     "uk->ru": 5,
+     "nl->de": 2,
+     "it->pl": 1,
+     "pt->ru": 1,
+     "uk->ro": 1,
+     "en->es": 1,
+     "tr->en": 1,
+     "de->fr": 1,
+     "ar->de": 1,
+     "zh->en": 1
+    },
+    "2|feature": {
+     "uk->ru": 1
+    }
+   },
+   "FLEURS de_de": {
+    "1|feature": {
+     "de->fr": 1
+    }
+   },
+   "FLEURS it_it": {
+    "1|feature": {
+     "it->pl": 1
+    }
+   },
+   "FLEURS pt_br": {
+    "1|feature": {
+     "pt->ru": 1
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|feature": {
+     "nl->de": 2
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|feature": {
+     "uk->ru": 5,
+     "uk->ro": 1
+    },
+    "2|feature": {
+     "uk->ru": 1
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|feature": {
+     "ar->de": 1
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|feature": {
+     "zh->en": 1
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|feature": {
+     "tr->en": 1
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|feature": {
+     "de->pt": 2
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|feature": {
+     "de->pt": 2,
+     "de->nl": 1
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|feature": {
+     "de->nl": 1
+    }
+   }
+  },
+  "latency": {
+   "VAD per clip (whole clip)": {
+    "n": 138,
+    "median": 54.6,
+    "p90": 149.0,
+    "min": 14.0,
+    "max": 886.1
+   },
+   "VAD per second of audio": {
+    "n": 138,
+    "median": 4.6,
+    "p90": 8.1,
+    "min": 2.3,
+    "max": 56.8
+   },
+   "language ID (feature pad): features+encoder+language step": {
+    "n": 676,
+    "median": 5711.5,
+    "p90": 12098.5,
+    "min": 2306.1,
+    "max": 73299.9
+   },
+   "encoder pass alone": {
+    "n": 676,
+    "median": 5613.5,
+    "p90": 11945.6,
+    "min": 2263.7,
+    "max": 70053.0
+   },
+   "language step alone (1 decoder step)": {
+    "n": 676,
+    "median": 82.2,
+    "p90": 174.4,
+    "min": 29.1,
+    "max": 5700.1
+   },
+   "transcript decode 3s|b1 (after the encoder)": {
+    "n": 32,
+    "median": 468.4,
+    "p90": 1068.0,
+    "min": 135.9,
+    "max": 1646.8
+   },
+   "one pass LID + transcript 3s|b1": {
+    "n": 32,
+    "median": 7690.3,
+    "p90": 13478.6,
+    "min": 2521.8,
+    "max": 14109.7
+   },
+   "transcript decode 3s|b5 (after the encoder)": {
+    "n": 32,
+    "median": 572.4,
+    "p90": 1430.5,
+    "min": 165.9,
+    "max": 1900.0
+   },
+   "one pass LID + transcript 3s|b5": {
+    "n": 32,
+    "median": 8061.0,
+    "p90": 15132.6,
+    "min": 2794.8,
+    "max": 15497.0
+   },
+   "transcript decode 5s|b1 (after the encoder)": {
+    "n": 28,
+    "median": 484.0,
+    "p90": 1159.7,
+    "min": 181.8,
+    "max": 2117.2
+   },
+   "one pass LID + transcript 5s|b1": {
+    "n": 28,
+    "median": 7096.2,
+    "p90": 12637.3,
+    "min": 2632.3,
+    "max": 16201.4
+   },
+   "transcript decode 5s|b5 (after the encoder)": {
+    "n": 28,
+    "median": 747.6,
+    "p90": 1877.2,
+    "min": 246.3,
+    "max": 2532.5
+   },
+   "one pass LID + transcript 5s|b5": {
+    "n": 28,
+    "median": 7703.8,
+    "p90": 14514.5,
+    "min": 2998.8,
+    "max": 17275.1
+   },
+   "whole-clip decode beam 5 (after the encoder)": {
+    "n": 52,
+    "median": 1141.4,
+    "p90": 2857.2,
+    "min": 233.0,
+    "max": 5699.3
+   }
+  },
+  "wer": {
+   "FLEURS en_us": {
+    "kind": "WER",
+    "rate": 0.047,
+    "clips": 10,
+    "ref_units": 211
+   },
+   "FLEURS de_de": {
+    "kind": "WER",
+    "rate": 0.035,
+    "clips": 9,
+    "ref_units": 201
+   },
+   "FLEURS fr_fr": {
+    "kind": "WER",
+    "rate": 0.125,
+    "clips": 9,
+    "ref_units": 248
+   },
+   "FLEURS it_it": {
+    "kind": "WER",
+    "rate": 0.02,
+    "clips": 9,
+    "ref_units": 201
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "kind": "WER",
+    "rate": 0.246,
+    "clips": 5,
+    "ref_units": 280
+   },
+   "CSS Swiss German (4 dialects)": {
+    "kind": "WER",
+    "rate": 0.252,
+    "clips": 8,
+    "ref_units": 357
+   },
+   "CSS French": {
+    "kind": "WER",
+    "rate": 0.121,
+    "clips": 2,
+    "ref_units": 99
+   }
+  },
+  "load": {
+   "n": 138,
+   "median": 19.2,
+   "p90": 29.3,
+   "min": 8.0,
+   "max": 49.3
+  }
+ }
+}

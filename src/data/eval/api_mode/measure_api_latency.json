@@ -1,0 +1,93 @@
+{
+ "target": "api",
+ "model": "apertus-v1-5-8b",
+ "started": "2026-12-05T12:06:04+0100",
+ "timeout_scale": 3.0,
+ "latency": {
+  "label": {
+   "n": 30,
+   "median_ms": 55.0,
+   "p90_ms": 67,
+   "max_ms": 115,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "screen": {
+   "n": 30,
+   "median_ms": 68.0,
+   "p90_ms": 81,
+   "max_ms": 95,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "choose": {
+   "n": 30,
+   "median_ms": 247.5,
+   "p90_ms": 395,
+   "max_ms": 431,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "phrase": {
+   "n": 30,
+   "median_ms": 132.0,
+   "p90_ms": 210,
+   "max_ms": 229,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "info": {
+   "n": 12,
+   "median_ms": 683.5,
+   "p90_ms": 1658,
+   "max_ms": 1697,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 38,
+   "over_product_limit": 0
+  }
+ },
+ "porter_stats": {
+  "label": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 55,
+   "max_ms": 115
+  },
+  "screen": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 68,
+   "max_ms": 94
+  },
+  "choose": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 246,
+   "max_ms": 431
+  },
+  "phrase": {
+   "n": 30,
+   "ok": 29,
+   "median_ms": 131,
+   "max_ms": 228
+  },
+  "info": {
+   "n": 12,
+   "ok": 8,
+   "median_ms": 703,
+   "max_ms": 1696
+  }
+ },
+ "http_calls": 132,
+ "http_errors": [],
+ "finished": "2026-12-05T12:06:30+0100"
+}

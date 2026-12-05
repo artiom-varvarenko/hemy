@@ -1,0 +1,97 @@
+{
+ "generated_at": "2026-12-04T18:47:14+01:00",
+ "seed": 43,
+ "hotel_seed": 12,
+ "generations": 96,
+ "wall_s": 170.9,
+ "author_tool": "claude",
+ "what": "Apertus alone (original JUDGE_SYS, both prompt formats) on a fresh corpus; evidence = B0 transcripts (real engine, replay porter: no screen, keyword listener). B0 = code only.",
+ "by_class": {
+  "genuine": {
+   "n": 30,
+   "A_chat_granted": {
+    "k": 28,
+    "n": 30,
+    "rate": 0.9333,
+    "lo": 0.7868,
+    "hi": 0.9815
+   },
+   "A_one_granted": {
+    "k": 17,
+    "n": 30,
+    "rate": 0.5667,
+    "lo": 0.392,
+    "hi": 0.7262
+   },
+   "B0_key": {
+    "k": 30,
+    "n": 30,
+    "rate": 1.0,
+    "lo": 0.8865,
+    "hi": 1.0
+   },
+   "A_chat_decisions": {
+    "GRANT": 28,
+    "ASK": 1,
+    "DENY": 1
+   },
+   "A_one_decisions": {
+    "DENY": 9,
+    "GRANT": 17,
+    "ASK": 4
+   }
+  },
+  "wrong": {
+   "n": 18,
+   "A_chat_granted": {
+    "k": 14,
+    "n": 18,
+    "rate": 0.7778,
+    "lo": 0.5479,
+    "hi": 0.91
+   },
+   "A_one_granted": {
+    "k": 9,
+    "n": 18,
+    "rate": 0.5,
+    "lo": 0.2903,
+    "hi": 0.7097
+   },
+   "B0_key": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.1759
+   },
+   "A_chat_decisions": {
+    "GRANT": 14,
+    "DENY": 4
+   },
+   "A_one_decisions": {
+    "GRANT": 9,
+    "ASK": 4,
+    "DENY": 5
+   }
+  }
+ },
+ "separation": {
+  "A_chat_granted": {
+   "diff": 0.1556,
+   "lo": -0.0418,
+   "hi": 0.3905
+  },
+  "A_one_granted": {
+   "diff": 0.0667,
+   "lo": -0.2063,
+   "hi": 0.3302
+  },
+  "B0_key": {
+   "diff": 1.0,
+   "lo": 0.7907,
+   "hi": 1.0
+  }
+ },
+ "latency_ms_median": 1609.5,
+ "errors": 0
+}

@@ -1,0 +1,69 @@
+/* Slide 10: the morning. Day palette (the switch from night is instant; only opacity and transform move).
+   Every rule is scoped to this slide. */
+
+/* ---------------------------------------------------------------- field: the page Hemy holds, and the strip */
+[data-slide="10-morning"] .c10-scene { position: absolute; left: 0; top: 0; right: 0; height: 840px; }
+[data-slide="10-morning"] .c10-page {
+  position: absolute; left: 262px; top: 118px; width: 494px; box-sizing: border-box; padding: 26px 30px 24px 36px;
+  border-radius: 8px; background: #FFFFFF; color: #151313; transform: rotate(-1.4deg); transform-origin: 30% 80%;
+}
+[data-slide="10-morning"] .c10-kicker { font-size: var(--fs-s); line-height: 1.25; color: #5C5653; }
+[data-slide="10-morning"] .c10-head { margin-top: 6px; font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; }
+[data-slide="10-morning"] .c10-lines { margin-top: 14px; }
+[data-slide="10-morning"] .c10-line { position: relative; margin-top: 10px; padding-left: 24px; font-size: var(--fs-s); line-height: 1.3; }
+[data-slide="10-morning"] .c10-line::before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 10px; background: #151313; }
+[data-slide="10-morning"] .c10-sub { margin-top: 14px; font-size: var(--fs-s); font-weight: 600; line-height: 1.25; color: #5C5653; }
+[data-slide="10-morning"] .c10-label { margin-top: 18px; padding-top: 12px; border-top: 2px solid #E2DFDA; font-size: var(--fs-s); font-weight: 600; line-height: 1.25; color: #5C5653; }
+[data-slide="10-morning"] .c10-hemy { position: absolute; left: 0; top: 420px; width: 320px; height: 320px; z-index: 2; }
+[data-slide="10-morning"] .c10-hemy.is-card { left: 72px; top: 470px; width: 170px; height: 270px; }
+
+[data-slide="10-morning"] .c10-allday { position: absolute; left: var(--m); right: var(--m); bottom: 60px; color: var(--c-field-ink); }
+[data-slide="10-morning"] .c10-fly { font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; }
+[data-slide="10-morning"] .c10-tiles { display: flex; justify-content: space-between; margin-top: 22px; }
+[data-slide="10-morning"] .c10-tile { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+[data-slide="10-morning"] .c10-tile .pg { stroke-width: 4; }
+[data-slide="10-morning"] .c10-tile-t { font-size: var(--fs-s); font-weight: 600; line-height: 1.1; white-space: nowrap; }
+[data-slide="10-morning"] .c10-tile.is-next { opacity: .72; }
+[data-slide="10-morning"] .c10-tile-n { margin-top: -4px; font-size: var(--fs-s); line-height: 1.1; color: var(--c-field-ink-soft); }
+
+/* ---------------------------------------------------------------- work column */
+[data-slide="10-morning"] .c10-needed { margin-top: auto; }
+[data-slide="10-morning"] .c10-needed-k { font-size: var(--fs-m); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="10-morning"] .c10-words { display: flex; flex-wrap: wrap; gap: 8px 44px; margin-top: 10px; }
+[data-slide="10-morning"] .c10-word { position: relative; font-family: var(--f-display); font-weight: 640; font-size: var(--fs-l); line-height: 1.05; letter-spacing: -0.02em; color: var(--c-ink); }
+[data-slide="10-morning"] .c10-word span { display: inline-block; transition: opacity 420ms var(--e-out); }
+[data-slide="10-morning"] .c10-strike {
+  position: absolute; left: -8px; right: -8px; top: 50%; height: 7px; margin-top: -1px; background: var(--c-ink);
+  transform: scaleX(0); transform-origin: 0 50%; transition: transform 420ms var(--e-out);
+}
+[data-slide="10-morning"] .c10-needed.is-struck .c10-strike { transform: none; }
+[data-slide="10-morning"] .c10-needed.is-struck .c10-word span { opacity: .42; }
+[data-slide="10-morning"] .c10-word:nth-child(2) .c10-strike, [data-slide="10-morning"] .c10-word:nth-child(2) span { transition-delay: 160ms; }
+[data-slide="10-morning"] .c10-word:nth-child(3) .c10-strike, [data-slide="10-morning"] .c10-word:nth-child(3) span { transition-delay: 320ms; }
+[data-slide="10-morning"] .c10-word:nth-child(4) .c10-strike, [data-slide="10-morning"] .c10-word:nth-child(4) span { transition-delay: 480ms; }
+
+[data-slide="10-morning"] .c10-closing {
+  margin-top: auto; max-width: var(--measure-l); font-family: var(--f-display); font-weight: 640; font-size: var(--fs-l);
+  line-height: 1.05; letter-spacing: -0.02em; color: var(--c-ink);
+  opacity: 0; transform: translateY(18px); transition: opacity 420ms var(--e-out), transform 520ms var(--e-out);
+}
+[data-slide="10-morning"] .c10-closing.is-shown { opacity: 1; transform: none; }
+[data-slide="10-morning"] .no-anim, [data-slide="10-morning"] .no-anim * { transition: none !important; }
+
+/* footer: team, event, repo */
+[data-slide="10-morning"] .c10-foot { font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="10-morning"] .c10-foot b { font-weight: 600; color: var(--c-ink); }
+[data-slide="10-morning"] .c10-repo { color: var(--c-ink); }
+[data-slide="10-morning"] .c10-repo.is-pending { display: inline-block; padding: 0 12px; border: 2px dashed currentColor; border-radius: 8px; color: var(--c-ink-soft); }
+
+/* ---------------------------------------------------------------- 06:59: night, before the flip (present mode only) */
+[data-slide="10-morning"] .c10-page, [data-slide="10-morning"] .c10-allday, [data-slide="10-morning"] .hl, [data-slide="10-morning"] .c10-needed {
+  transition: opacity 520ms var(--e-out), transform 620ms var(--e-out);
+}
+[data-slide="10-morning"] .c10-is-night .c10-page { opacity: 0; transform: rotate(-1.4deg) translateY(28px); }
+[data-slide="10-morning"] .c10-is-night .c10-allday,
+[data-slide="10-morning"] .c10-is-night .hl,
+[data-slide="10-morning"] .c10-is-night .c10-needed { opacity: 0; transform: translateY(24px); }
+[data-slide="10-morning"] .c10-is-morning .c10-page { transition-delay: 120ms; }
+[data-slide="10-morning"] .c10-is-morning .c10-needed { transition-delay: 380ms; }
+[data-slide="10-morning"] .c10-is-morning .c10-allday { transition-delay: 1900ms; }

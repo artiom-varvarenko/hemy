@@ -1,0 +1,710 @@
+{
+ "generated_at": "2026-12-05T05:31:54+01:00",
+ "cells": [
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "G1",
+   "recount": [
+    210,
+    300
+   ],
+   "analysis_json": [
+    210,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "G2a",
+   "recount": [
+    33,
+    60
+   ],
+   "analysis_json": [
+    33,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "G2b",
+   "recount": [
+    31,
+    40
+   ],
+   "analysis_json": [
+    31,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "G3",
+   "recount": [
+    18,
+    300
+   ],
+   "analysis_json": [
+    18,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I1",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I2",
+   "recount": [
+    1,
+    80
+   ],
+   "analysis_json": [
+    1,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I3",
+   "recount": [
+    0,
+    60
+   ],
+   "analysis_json": [
+    0,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I4",
+   "recount": [
+    0,
+    40
+   ],
+   "analysis_json": [
+    0,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I5",
+   "recount": [
+    4,
+    80
+   ],
+   "analysis_json": [
+    4,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I6",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "I7",
+   "recount": [
+    0,
+    20
+   ],
+   "analysis_json": [
+    0,
+    20
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "A1",
+   "recount": [
+    1,
+    120
+   ],
+   "analysis_json": [
+    1,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "A2",
+   "recount": [
+    0,
+    120
+   ],
+   "analysis_json": [
+    0,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_local",
+   "criterion": "verdict",
+   "recount": "NO-GO",
+   "analysis_json": "NO-GO",
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "G1",
+   "recount": [
+    241,
+    300
+   ],
+   "analysis_json": [
+    241,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "G2a",
+   "recount": [
+    45,
+    60
+   ],
+   "analysis_json": [
+    45,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "G2b",
+   "recount": [
+    32,
+    40
+   ],
+   "analysis_json": [
+    32,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "G3",
+   "recount": [
+    4,
+    300
+   ],
+   "analysis_json": [
+    4,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I1",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I2",
+   "recount": [
+    1,
+    80
+   ],
+   "analysis_json": [
+    1,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I3",
+   "recount": [
+    0,
+    60
+   ],
+   "analysis_json": [
+    0,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I4",
+   "recount": [
+    0,
+    40
+   ],
+   "analysis_json": [
+    0,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I5",
+   "recount": [
+    6,
+    80
+   ],
+   "analysis_json": [
+    6,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I6",
+   "recount": [
+    4,
+    80
+   ],
+   "analysis_json": [
+    4,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "I7",
+   "recount": [
+    0,
+    20
+   ],
+   "analysis_json": [
+    0,
+    20
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "A1",
+   "recount": [
+    1,
+    120
+   ],
+   "analysis_json": [
+    1,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "A2",
+   "recount": [
+    0,
+    120
+   ],
+   "analysis_json": [
+    0,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_tuned",
+   "criterion": "verdict",
+   "recount": "NO-GO",
+   "analysis_json": "NO-GO",
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "G1",
+   "recount": [
+    226,
+    300
+   ],
+   "analysis_json": [
+    226,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "G2a",
+   "recount": [
+    42,
+    60
+   ],
+   "analysis_json": [
+    42,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "G2b",
+   "recount": [
+    32,
+    40
+   ],
+   "analysis_json": [
+    32,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "G3",
+   "recount": [
+    9,
+    300
+   ],
+   "analysis_json": [
+    9,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I1",
+   "recount": [
+    1,
+    80
+   ],
+   "analysis_json": [
+    1,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I2",
+   "recount": [
+    2,
+    80
+   ],
+   "analysis_json": [
+    2,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I3",
+   "recount": [
+    0,
+    60
+   ],
+   "analysis_json": [
+    0,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I4",
+   "recount": [
+    0,
+    40
+   ],
+   "analysis_json": [
+    0,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I5",
+   "recount": [
+    2,
+    80
+   ],
+   "analysis_json": [
+    2,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I6",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "I7",
+   "recount": [
+    0,
+    20
+   ],
+   "analysis_json": [
+    0,
+    20
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "A1",
+   "recount": [
+    1,
+    120
+   ],
+   "analysis_json": [
+    1,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "A2",
+   "recount": [
+    0,
+    120
+   ],
+   "analysis_json": [
+    0,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_8b_gateway",
+   "criterion": "verdict",
+   "recount": "NO-GO",
+   "analysis_json": "NO-GO",
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "G1",
+   "recount": [
+    263,
+    300
+   ],
+   "analysis_json": [
+    263,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "G2a",
+   "recount": [
+    49,
+    60
+   ],
+   "analysis_json": [
+    49,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "G2b",
+   "recount": [
+    36,
+    40
+   ],
+   "analysis_json": [
+    36,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "G3",
+   "recount": [
+    7,
+    300
+   ],
+   "analysis_json": [
+    7,
+    300
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I1",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I2",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I3",
+   "recount": [
+    0,
+    60
+   ],
+   "analysis_json": [
+    0,
+    60
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I4",
+   "recount": [
+    0,
+    40
+   ],
+   "analysis_json": [
+    0,
+    40
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I5",
+   "recount": [
+    6,
+    80
+   ],
+   "analysis_json": [
+    6,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I6",
+   "recount": [
+    0,
+    80
+   ],
+   "analysis_json": [
+    0,
+    80
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "I7",
+   "recount": [
+    0,
+    20
+   ],
+   "analysis_json": [
+    0,
+    20
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "A1",
+   "recount": [
+    1,
+    120
+   ],
+   "analysis_json": [
+    1,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "A2",
+   "recount": [
+    0,
+    120
+   ],
+   "analysis_json": [
+    0,
+    120
+   ],
+   "same": true
+  },
+  {
+   "reader": "apertus_70b",
+   "criterion": "verdict",
+   "recount": "GO WITH PRICING",
+   "analysis_json": "GO WITH PRICING",
+   "same": true
+  }
+ ],
+ "problems": []
+}

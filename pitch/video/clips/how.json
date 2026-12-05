@@ -1,0 +1,139 @@
+{
+ "ok": true,
+ "clip": "how",
+ "marks": {
+  "s6-how": 0.556
+ },
+ "end": 15.458,
+ "notes": [],
+ "errors": [],
+ "shot_at": "2026-12-05T11:09:12.373Z",
+ "anim": [
+  {
+   "t": 0.05,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 0.96,
+   "on": [
+    "hm-state-listen",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 1.96,
+   "on": [
+    "hm-speaking",
+    "hm-state-think"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 2.72,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 3.04,
+   "on": [
+    "hm-state-think",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 3.96,
+   "on": [
+    "hm-state-think",
+    "hm-speaking",
+    "hm-play-point-right"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 5.76,
+   "on": [
+    "hm-state-think",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 8.16,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 8.36,
+   "on": [
+    "hm-state-think",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 8.46,
+   "on": [
+    "hm-speaking",
+    "hm-state-work"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 12.56,
+   "on": [
+    "hm-speaking",
+    "hm-state-work",
+    "hm-play-nod"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 13.01,
+   "on": [
+    "hm-speaking",
+    "hm-state-work"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 13.36,
+   "on": [
+    "hm-speaking",
+    "hm-state-idle"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 13.96,
+   "on": [
+    "hm-state-idle"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 14.27,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 14.89,
+   "on": [
+    "hm-state-idle"
+   ],
+   "where": "card"
+  }
+ ],
+ "apertus": []
+}

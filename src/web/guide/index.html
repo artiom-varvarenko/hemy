@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-mode="present">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Hemy guides you: a night porter for hotels without one. Team SPARK, Helbling challenge, Hack Apertus Basel 2026</title>
+<link rel="preload" href="../stage/fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../stage/fonts/InstrumentSans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stage/deck.css">
+<link rel="stylesheet" href="guide.css">
+<link rel="icon" href="data:,"><!-- no favicon request: the preview server has none, and its 404 counted as a page error -->
+</head>
+<body>
+<!-- The guided deck (src/web/guide): the stage deck's shell with Hemy as the guide. Present: index.html; tour: index.html?tour=1.
+     Pictograms (design/directions/signage via the kiosk): a 48-unit grid, 4-unit strokes, square caps, currentColor.
+     Use: <svg class="pg" viewBox="0 0 48 48" width="64" height="64"><use href="#p-key"/></svg>, or ctx.ui.picto('p-key', 64). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="p-suitcase" viewBox="0 0 48 48"><rect x="7" y="15" width="34" height="25" rx="3"/><path d="M18 15 V9 H30 V15"/><path d="M16 15 V40 M32 15 V40"/></symbol>
+  <symbol id="p-key" viewBox="0 0 48 48"><circle cx="14" cy="24" r="8"/><path d="M22 24 H43 M37 24 V32 M43 24 V30"/></symbol>
+  <symbol id="p-out" viewBox="0 0 48 48"><path d="M27 7 H9 V41 H27"/><path d="M19 24 H43 M35 16 L43 24 L35 32"/></symbol>
+  <symbol id="p-cup" viewBox="0 0 48 48"><path d="M7 18 H33 V28 A8 8 0 0 1 25 36 H15 A8 8 0 0 1 7 28 Z"/><path d="M33 21 H37 A4 4 0 0 1 37 29 H33"/><path d="M14 6 V11 M20 6 V11 M26 6 V11"/><path d="M5 42 H37"/></symbol>
+  <symbol id="p-calendar" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31"/><path d="M7 18 H41 M15 5 V13 M33 5 V13"/><path d="M16 29 L22 35 L33 24"/></symbol>
+  <symbol id="p-ask" viewBox="0 0 48 48"><path d="M6 8 H42 V33 H22 L13 41 V33 H6 Z"/><circle fill="currentColor" stroke="none" cx="24" cy="15" r="2.6"/><path d="M24 21 V28"/></symbol>
+  <symbol id="p-passport" viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="2"/><circle cx="24" cy="19" r="7.5"/><path d="M16.5 19 H31.5 M24 11.5 C20 15 20 23 24 26.5 C28 23 28 15 24 11.5"/><path d="M15 33 H33 M15 38 H33"/></symbol>
+  <symbol id="p-idcard" viewBox="0 0 48 48"><rect x="4" y="11" width="40" height="27" rx="3"/><path d="M10 19 H38 M10 25 H31 M10 31 H24"/></symbol>
+  <symbol id="p-lift" viewBox="0 0 48 48"><rect x="8" y="5" width="32" height="38"/><path fill="currentColor" stroke="none" d="M17 20 L24 12 L31 20 Z M17 28 L24 36 L31 28 Z"/></symbol>
+  <symbol id="p-wifi" viewBox="0 0 48 48"><path d="M7 20 A24 24 0 0 1 41 20 M13 27 A15 15 0 0 1 35 27 M19 34 A7 7 0 0 1 29 34"/><circle fill="currentColor" stroke="none" cx="24" cy="40" r="3"/></symbol>
+  <symbol id="p-minibar" viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="2"/><path d="M9 15 H39 M33 20 V27"/><path fill="currentColor" stroke="none" d="M17 21 H21 V24 L23 27 V39 H15 V27 L17 24 Z"/><rect fill="currentColor" stroke="none" x="25" y="31" width="8" height="8"/></symbol>
+  <symbol id="p-bell" viewBox="0 0 48 48"><path d="M6 38 H42"/><path fill="currentColor" stroke="none" d="M9 34 A15 15 0 0 1 39 34 Z"/><path d="M24 19 V13 M19 12 H29"/></symbol>
+  <symbol id="p-phone" viewBox="0 0 48 48"><path fill="currentColor" stroke="none" d="M13 5 L20 5 L23 15 L18.5 18.5 C21 24 24 27 29.5 29.5 L33 25 L43 28 V35 C43 39 40 43 36 43 C19 43 5 29 5 12 C5 8 9 5 13 5 Z"/></symbol>
+  <symbol id="p-taxi" viewBox="0 0 48 48"><path d="M5 34 V25 L11 14 H37 L43 25 V34 Z"/><path d="M19 14 V9 H29 V14"/><path d="M5 25 H43"/><circle fill="currentColor" stroke="none" cx="14" cy="38" r="4.5"/><circle fill="currentColor" stroke="none" cx="34" cy="38" r="4.5"/></symbol>
+  <symbol id="p-nfc" viewBox="0 0 24 24"><path d="M7 8.5a5 5 0 0 1 0 7"/><path d="M10.8 5.8a8.6 8.6 0 0 1 0 12.4"/><path d="M14.6 3a12.6 12.6 0 0 1 0 18"/></symbol>
+</svg>
+<div id="viewport"><div id="stage"></div></div>
+<div id="black" aria-hidden="true"></div>
+<aside id="notes-overlay" aria-label="Speaker notes" hidden></aside>
+<div id="overview" aria-label="All slides" hidden></div>
+<div id="deck-toast" aria-live="polite"></div>
+<noscript><p style="color:#ECE3DB;font:24px sans-serif;padding:40px">The Hemy guided deck needs JavaScript (ES modules). Serve this folder over http, for example with pitch/tools/serve_static.sh.</p></noscript>
+<script type="module" src="deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{"ts": "2026-12-01T21:06:54+01:00", "room": "203", "outlet": "bar", "items": ["Glass of white wine", "Gin tonic"], "stay_id": "S0011"}
+{"ts": "2026-12-02T20:32:45+01:00", "room": "106", "outlet": "bar", "items": ["Gin tonic"], "stay_id": "S0037"}
+{"ts": "2026-12-02T20:50:45+01:00", "room": "106", "outlet": "bar", "items": ["Espresso", "Glass of white wine"], "stay_id": "S0037"}
+{"ts": "2026-12-02T20:59:42+01:00", "room": "309", "outlet": "bar", "items": ["Glass of white wine", "Rivella"], "stay_id": "S0025"}
+{"ts": "2026-12-03T12:28:31+01:00", "room": "308", "outlet": "restaurant", "items": ["Fish of the day", "Vegetable curry", "Tiramisu"], "stay_id": "S0024"}
+{"ts": "2026-12-03T17:01:54+01:00", "room": "309", "outlet": "bar", "items": ["Rivella"], "stay_id": "S0025"}
+{"ts": "2026-12-03T18:35:19+01:00", "room": "406", "outlet": "restaurant", "items": ["Zürcher Geschnetzeltes"], "stay_id": "S0031"}
+{"ts": "2026-12-03T20:05:17+01:00", "room": "409", "outlet": "bar", "items": ["Apple juice"], "stay_id": "S0034"}
+{"ts": "2026-12-03T20:18:50+01:00", "room": "405", "outlet": "restaurant", "items": ["Vegetable curry"], "stay_id": "S0030"}
+{"ts": "2026-12-03T22:45:58+01:00", "room": "409", "outlet": "bar", "items": ["Apple juice", "Whisky"], "stay_id": "S0034"}
+{"ts": "2026-12-03T23:02:41+01:00", "room": "406", "outlet": "bar", "items": ["Espresso"], "stay_id": "S0031"}
+{"ts": "2026-12-03T23:27:03+01:00", "room": "401", "outlet": "bar", "items": ["Rivella"], "stay_id": "S0036"}
+{"ts": "2026-12-04T17:04:45+01:00", "room": "202", "outlet": "bar", "items": ["Aperol Spritz", "Glass of red wine"], "stay_id": "S0010"}
+{"ts": "2026-12-04T17:07:05+01:00", "room": "407", "outlet": "bar", "items": ["Espresso", "Glass of white wine", "Espresso"], "stay_id": "S0032"}
+{"ts": "2026-12-04T17:17:25+01:00", "room": "408", "outlet": "bar", "items": ["Whisky", "Glass of red wine"], "stay_id": "S0033"}
+{"ts": "2026-12-04T17:24:03+01:00", "room": "205", "outlet": "bar", "items": ["Mineral water", "Beer"], "stay_id": "S0013"}
+{"ts": "2026-12-04T17:25:02+01:00", "room": "207", "outlet": "bar", "items": ["Aperol Spritz", "Mineral water", "Espresso"], "stay_id": "S0015"}
+{"ts": "2026-12-04T17:29:00+01:00", "room": "105", "outlet": "bar", "items": ["Glass of white wine"], "stay_id": "S0005"}
+{"ts": "2026-12-04T17:31:30+01:00", "room": "105", "outlet": "bar", "items": ["Aperol Spritz", "Mineral water"], "stay_id": "S0005"}
+{"ts": "2026-12-04T17:36:26+01:00", "room": "303", "outlet": "bar", "items": ["Glass of white wine", "Rivella", "Cappuccino"], "stay_id": "S0020"}
+{"ts": "2026-12-04T17:39:09+01:00", "room": "301", "outlet": "bar", "items": ["Gin tonic", "Mineral water"], "stay_id": "S0018"}

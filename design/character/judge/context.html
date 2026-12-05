@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hemy judge: the character in the keycard layout</title>
+<!--
+  A simplified mock of design/DECISION.md (keycard) screens at 1280x800, to judge how a character concept sits in the
+  real field. Not the kiosk: Arial stands in for Archivo / Instrument Sans.
+  ?c=face|porter|keytag  &svg=URL (optional)  &screen=attract-day|attract-night|home-day|question-night|checkin-day|human-night  &t=MS
+-->
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+:root{--u:12.8px}
+body{font-family:Arial,Helvetica,sans-serif;overflow:hidden;width:100vw;height:100vh;position:relative}
+body.day{--ground:#F2F1EE;--ink:#151313;--soft:#5C5653;--surface:#E2DFDA;--field:#DA291C;--fink:#FFFFFF;--accent:#151313;
+  --hemy-body:#FFFFFF;--hemy-ink:#151313;--hemy-accent:#151313}
+body.night{--ground:#171211;--ink:#ECE3DB;--soft:#A3958C;--surface:#2B2220;--field:#4A0F0C;--fink:#F3E7DE;--accent:#C02E1E;
+  --hemy-body:#E6D8CE;--hemy-ink:#0C0A0A;--hemy-accent:#C02E1E}
+body{background:var(--ground);color:var(--ink)}
+.field{position:absolute;left:0;top:0;bottom:0;width:40vw;background:var(--field);color:var(--fink)}
+.all .field{width:100vw}
+.mark{position:absolute;left:calc(4*var(--u));top:calc(4*var(--u));font-size:22px;display:flex;align-items:center;gap:10px}
+.mark i{display:inline-block;width:16px;height:16px;background:var(--fink)}
+.mark b{font-weight:800}
+.L{font-size:calc(4*var(--u));font-weight:700;letter-spacing:-.02em;line-height:1.05}
+.M{font-size:24px;line-height:1.3}
+.S{font-size:22px;line-height:1.3}
+.XL{font-size:calc(17*var(--u));font-weight:800;letter-spacing:-.03em;line-height:.9}
+.work{position:absolute;left:40vw;right:0;top:0;bottom:0;padding:calc(4*var(--u));display:flex;flex-direction:column;gap:var(--u)}
+.tiles{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:var(--u);margin-top:calc(2*var(--u))}
+.tile{background:var(--surface);border-radius:calc(.7*var(--u));padding:calc(1.6*var(--u));display:flex;flex-direction:column;justify-content:space-between}
+.tile.f{background:var(--field);color:var(--fink)}
+.tile .t{font-size:calc(3*var(--u));font-weight:700}
+.opts{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:var(--u);margin-top:calc(2*var(--u))}
+.opt{background:var(--surface);border-radius:calc(.7*var(--u));padding:0 calc(2.2*var(--u));display:flex;align-items:center;font-size:24px;font-weight:600}
+.btnrow{display:flex;gap:var(--u);margin-top:var(--u)}
+.btn{height:88px;padding:0 calc(2.2*var(--u));display:flex;align-items:center;border-radius:calc(.7*var(--u));background:var(--surface);font-size:24px;font-weight:600}
+.btn.a{background:var(--accent);color:var(--fink);margin-left:auto}
+.langs{position:absolute;left:calc(4*var(--u));bottom:calc(4*var(--u));display:flex;gap:var(--u)}
+.langs span{border:2px solid var(--fink);border-radius:calc(.7*var(--u));padding:0 18px;height:60px;display:flex;align-items:center;font-size:22px;font-weight:600}
+.langs span.on{background:var(--fink);color:var(--field)}
+.ticks{position:absolute;left:calc(4*var(--u));bottom:calc(4*var(--u));display:flex;gap:10px}
+.ticks i{width:calc(3.2*var(--u));height:calc(1.2*var(--u));border:2px solid var(--fink);border-radius:99px}
+.ticks i.on{background:var(--fink)}
+.card{position:absolute;left:calc(4*var(--u));top:calc(20*var(--u));width:calc(20.5*var(--u));height:calc(20.5*1.585*var(--u));
+  background:#151313;color:#fff;border-radius:calc(20.5*.058*var(--u));padding:calc(20.5*.075*var(--u))}
+.night .card{background:#0C0A0A;color:#E8DDD4;box-shadow:inset 0 0 0 1px rgba(243,231,222,.14)}
+.card .cm{display:flex;gap:8px;align-items:center;font-weight:800;font-size:20px}
+.card .cm i{width:14px;height:14px;background:#DA291C;display:inline-block}
+.route{position:absolute;left:calc(4*var(--u));right:calc(4*var(--u));bottom:calc(4*var(--u));height:calc(4.5*var(--u));font-size:20px}
+.route .ln{position:absolute;left:8px;right:8px;top:8px;height:2px;background:var(--fink);opacity:.4}
+.route .st{position:absolute;top:0;width:18px;height:18px;border-radius:99px;background:var(--fink)}
+.route .st.cur{background:var(--field);border:2px solid var(--fink)}
+.route .w{position:absolute;top:28px}
+.input{height:88px;border:2px solid var(--soft);border-radius:calc(.7*var(--u));display:flex;align-items:center;padding:0 20px;font-size:24px;color:var(--soft);flex:1}
+#hemy{position:absolute}
+#hemy svg{display:block;width:100%;height:100%;overflow:visible}
+</style></head>
+<body>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const C = q.get('c') || 'face';
+const SCREEN = q.get('screen') || 'home-day';
+const T = q.has('t') ? +q.get('t') : null;
+const u = 12.8;
+const night = /night/.test(SCREEN);
+document.body.className = night ? 'night' : 'day';
+const H = (html) => { document.body.insertAdjacentHTML('beforeend', html); };
+let slot, state = 'listen', look = null;
+if (SCREEN.indexOf('attract') === 0) {
+  document.body.classList.add('all');
+  H(`<div class="field"><div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="XL" style="position:absolute;left:${4*u}px;top:${9*u}px;font-variant-numeric:tabular-nums">${night ? '01:12' : '17:42'}</div>
+    <div class="L" style="position:absolute;left:${4*u}px;top:${34*u}px">${night ? 'Good evening, I’m Hemy.' : 'Hello, I’m Hemy.'}</div>
+    <div class="M" style="position:absolute;left:${4*u}px;top:${34*u + 62}px">Tap anywhere to start.</div>
+    <div class="langs"><span class="on">English</span><span>Deutsch</span><span>Français</span><span>Italiano</span></div></div>`);
+  slot = { left: 640 + (640 - 28*u)/2, top: 58.5*u - 28*u, size: 28*u };
+  state = night ? 'sleep' : 'idle';
+} else if (SCREEN === 'home-day') {
+  H(`<div class="field"><div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="langs" style="flex-wrap:wrap;width:${32*u}px"><span class="on">English</span><span>Deutsch</span><span>Français</span><span>Italiano</span></div></div>
+    <div class="work"><div class="L">How can I help?</div><div class="tiles">
+    <div class="tile f"><span class="t">Check in</span><span class="S">Your key in about 2 minutes</span></div>
+    <div class="tile f"><span class="t">Lost key</span><span class="S">Back into your room, day or night</span></div>
+    <div class="tile"><span class="t">Check out</span><span class="S">Any time until 11:00</span></div>
+    <div class="tile"><span class="t">Breakfast</span><span class="S">06:30–10:30 in the Salon</span></div>
+    <div class="tile"><span class="t">Book</span><span class="S">A table, the spa or a taxi</span></div>
+    <div class="tile"><span class="t">Ask Hemy</span><span class="S">Wi-Fi, parking, the city</span></div></div></div>`);
+  slot = { left: 4*u, top: 8*u, size: 28*u };
+  state = 'listen';
+} else if (SCREEN === 'question-night') {
+  H(`<div class="field"><div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="L" style="position:absolute;left:${4*u}px;top:${39*u}px">Question 2</div>
+    <div class="S" style="position:absolute;left:${4*u}px;top:${39*u + 60}px">About your stay, never about you.</div>
+    <div class="ticks"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="work"><div class="L">What did you take from the minibar tonight?</div><div class="opts">
+    <div class="opt">Toblerone</div><div class="opt">Rivella</div><div class="opt">Salted peanuts</div><div class="opt">Beer</div>
+    <div class="opt">Mineral water</div><div class="opt">I don’t know</div></div>
+    <div class="btnrow"><div class="btn">Type my answer</div><div class="btn">Talk to the night manager</div></div></div>`);
+  slot = { left: 4*u, top: 8*u, size: 28*u };
+  state = 'listen';
+} else if (SCREEN === 'checkin-day') {
+  H(`<div class="field"><div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="card"><div class="cm"><i></i>Apertus</div><div class="S" style="margin-top:${12*u}px;opacity:.72">Your key</div></div>
+    <div class="route"><div class="ln"></div><div class="st cur" style="left:0"></div><div class="st" style="left:33%;opacity:.5"></div><div class="st" style="left:66%;opacity:.5"></div><div class="st" style="left:calc(100% - 18px);opacity:.5"></div>
+    <div class="w" style="left:0;font-weight:700">Booking</div><div class="w" style="left:33%">ID</div><div class="w" style="left:66%">Form</div><div class="w" style="right:0">Key</div></div></div>
+    <div class="work"><div class="L">Let’s find your booking.</div>
+    <div class="btnrow" style="margin-top:${2*u}px"><div class="input">Surname or booking code</div><div class="btn a" style="margin-left:0">Search</div></div>
+    <div class="opt" style="height:110px;flex:none;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px">L. Meier<span class="S" style="font-weight:400;color:var(--soft)">Fri 4 – Sun 6 Dec · 2 nights · Double, courtyard</span></div>
+    <div style="flex:1"></div><div class="btnrow"><div class="btn">Back</div><div class="btn">I have no booking</div></div></div>`);
+  slot = { left: 40*u - 4*u - 14*u, top: 4*u, size: 14*u };
+  state = 'listen'; look = [0.7, 0.1];
+} else if (SCREEN === 'human-night') {
+  H(`<div class="field"><div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div></div>
+    <div class="work"><div class="L">The night manager will help you.</div>
+    <div class="M" style="color:var(--soft)">This is routine when I can’t be sure on my own. Nothing is wrong.</div>
+    <div style="flex:1"></div><div class="btnrow"><div class="btn" style="margin-left:auto">Back to start</div></div></div>`);
+  slot = { left: (40*u - 26*u)/2, top: (62.5*u - 26*u)/2, size: 26*u };
+  state = 'reassure';
+}
+const src = await (await fetch(q.get('svg') || `../concepts/${C}/hemy.svg`, { cache: 'no-cache' })).text();
+const svg = document.importNode(new DOMParser().parseFromString(src, 'image/svg+xml').documentElement, true);
+Array.from(svg.classList).filter((c) => c.indexOf('hm-state-') === 0).forEach((c) => svg.classList.remove(c));
+svg.classList.add('hm-state-' + (q.get('state') || state));
+if (night) svg.classList.add('hm-night');
+svg.setAttribute('width', '100%'); svg.setAttribute('height', '100%');
+svg.setAttribute('preserveAspectRatio', 'xMidYMax meet');
+const host = document.createElement('div'); host.id = 'hemy';
+Object.assign(host.style, { left: slot.left + 'px', top: slot.top + 'px', width: slot.size + 'px', height: slot.size + 'px' });
+host.appendChild(svg); document.body.appendChild(host);
+if (look) { const p = svg.querySelector('.hm-pupils') || svg.querySelector('.hm-eyes'); if (p) p.style.translate = (look[0]*22) + 'px ' + (look[1]*22) + 'px'; }
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+const t = T !== null ? T : 1000;
+void getComputedStyle(svg).opacity;
+for (const a of svg.getAnimations({ subtree: true })) { a.pause(); a.currentTime = t; }
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+document.body.dataset.ready = '1';
+</script>
+</body></html>

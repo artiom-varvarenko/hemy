@@ -1,0 +1,674 @@
+{
+ "generated_at": "2026-12-04T21:36:53+0100",
+ "lines": [
+  {
+   "line_lang": "de",
+   "text": "Können wir auf Englisch weitermachen?",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "de",
+   "text": "Sprechen Sie Französisch?",
+   "expected": "fr",
+   "pattern": "fr",
+   "judge": null,
+   "final": "fr"
+  },
+  {
+   "line_lang": "de",
+   "text": "Bitte auf Italienisch.",
+   "expected": "it",
+   "pattern": "it",
+   "judge": null,
+   "final": "it"
+  },
+  {
+   "line_lang": "de",
+   "text": "Lieber auf Englisch, bitte.",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "de",
+   "text": "Englisch bitte",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "de",
+   "text": "Gibt es die Speisekarte auch auf Englisch?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.992,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 2100.1,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "de",
+   "text": "Mein Mann spricht nur Italienisch.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 292.2,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "de",
+   "text": "Ich habe Französisch in der Schule gelernt.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 239.9,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "de",
+   "text": "Ist die Stadtführung auf Englisch oder auf Deutsch?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.9984,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 235.0,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "de",
+   "text": "Die Führung gestern war auf Italienisch, das war schön.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 226.8,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "fr",
+   "text": "Parlez-vous anglais ?",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "fr",
+   "text": "On peut parler allemand ?",
+   "expected": "de",
+   "pattern": "de",
+   "judge": null,
+   "final": "de"
+  },
+  {
+   "line_lang": "fr",
+   "text": "En italien, s'il vous plaît.",
+   "expected": "it",
+   "pattern": "it",
+   "judge": null,
+   "final": "it"
+  },
+  {
+   "line_lang": "fr",
+   "text": "Anglais, s'il vous plaît.",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "fr",
+   "text": "Est-ce qu'on peut continuer en anglais ?",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "fr",
+   "text": "Ma femme ne parle qu'italien.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 219.4,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "fr",
+   "text": "Avez-vous un journal en anglais ?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.9999,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 234.4,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "fr",
+   "text": "J'ai appris l'allemand à l'école.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 218.2,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "fr",
+   "text": "Le guide de la ville existe-t-il en italien ?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.9997,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 213.3,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "fr",
+   "text": "Mon fils regarde des films en anglais.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 213.6,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "it",
+   "text": "Parla inglese?",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "it",
+   "text": "Possiamo parlare in tedesco?",
+   "expected": "de",
+   "pattern": "de",
+   "judge": null,
+   "final": "de"
+  },
+  {
+   "line_lang": "it",
+   "text": "In francese, per favore.",
+   "expected": "fr",
+   "pattern": "fr",
+   "judge": null,
+   "final": "fr"
+  },
+  {
+   "line_lang": "it",
+   "text": "Inglese per favore.",
+   "expected": "en",
+   "pattern": "en",
+   "judge": null,
+   "final": "en"
+  },
+  {
+   "line_lang": "it",
+   "text": "Mi può rispondere in inglese?",
+   "expected": "en",
+   "pattern": null,
+   "judge": {
+    "letter": "A",
+    "p": 0.9989,
+    "lang": "en",
+    "accepted": true,
+    "content": "A",
+    "ms": 257.2,
+    "parser": "production"
+   },
+   "final": "en"
+  },
+  {
+   "line_lang": "it",
+   "text": "Mia moglie parla inglese meglio di me.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 244.0,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "it",
+   "text": "Avete un giornale in inglese?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 215.3,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "it",
+   "text": "Ho studiato il francese a scuola.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 240.6,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "it",
+   "text": "La visita guidata è in inglese o in italiano?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 210.4,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "it",
+   "text": "Il menù è anche in tedesco?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.9955,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 198.4,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "en",
+   "text": "Do you speak German?",
+   "expected": "de",
+   "pattern": "de",
+   "judge": null,
+   "final": "de"
+  },
+  {
+   "line_lang": "en",
+   "text": "Can we switch to French?",
+   "expected": "fr",
+   "pattern": "fr",
+   "judge": null,
+   "final": "fr"
+  },
+  {
+   "line_lang": "en",
+   "text": "Italian please.",
+   "expected": "it",
+   "pattern": "it",
+   "judge": null,
+   "final": "it"
+  },
+  {
+   "line_lang": "en",
+   "text": "Could you speak German, please?",
+   "expected": "de",
+   "pattern": "de",
+   "judge": null,
+   "final": "de"
+  },
+  {
+   "line_lang": "en",
+   "text": "Please change the language to Italian.",
+   "expected": "it",
+   "pattern": "it",
+   "judge": null,
+   "final": "it"
+  },
+  {
+   "line_lang": "en",
+   "text": "Is there an English newspaper?",
+   "expected": null,
+   "pattern": null,
+   "judge": null,
+   "final": null
+  },
+  {
+   "line_lang": "en",
+   "text": "My husband can only speak German.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 0.7935,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 205.0,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "en",
+   "text": "I learned French at school.",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 197.0,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "en",
+   "text": "Is the city tour in German or in English?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 190.0,
+    "parser": "production"
+   },
+   "final": null
+  },
+  {
+   "line_lang": "en",
+   "text": "Do you have the breakfast menu in German?",
+   "expected": null,
+   "pattern": null,
+   "judge": {
+    "letter": "B",
+    "p": 1.0,
+    "lang": "de",
+    "accepted": true,
+    "content": "B",
+    "ms": 216.5,
+    "parser": "production"
+   },
+   "final": "de"
+  }
+ ],
+ "judge_mode": "live",
+ "rule": "src/hemy/voice/decide.py (production rule and text checks)",
+ "summary": {
+  "patterns": {
+   "caught": {
+    "k": 19,
+    "n": 20,
+    "p": 0.95,
+    "lo": 0.7639,
+    "hi": 0.9911
+   },
+   "right_language": {
+    "k": 19,
+    "n": 20,
+    "p": 0.95,
+    "lo": 0.7639,
+    "hi": 0.9911
+   },
+   "false_switches": 0,
+   "false_switch_rate": {
+    "k": 0,
+    "n": 20,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.1611
+   }
+  },
+  "patterns_plus_judge": {
+   "caught": {
+    "k": 20,
+    "n": 20,
+    "p": 1.0,
+    "lo": 0.8389,
+    "hi": 1.0
+   },
+   "right_language": {
+    "k": 20,
+    "n": 20,
+    "p": 1.0,
+    "lo": 0.8389,
+    "hi": 1.0
+   },
+   "false_switches": 1,
+   "false_switch_rate": {
+    "k": 1,
+    "n": 20,
+    "p": 0.05,
+    "lo": 0.0089,
+    "hi": 0.2361
+   }
+  },
+  "n_lines": 40,
+  "judge_calls": 20
+ },
+ "audio_judge": {
+  "n_texts": 14,
+  "answers": {
+   "Auf viele Nahen restiert an Italien.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 1981.9,
+    "parser": "production"
+   },
+   "Auf vielen anderen Städten in Italien und am Rest von der Welt, für und allem in Polen, gaufen ähnlich Anrichtungen gebaut, die für ganz viele Menschen gesehen gaufen.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 322.5,
+    "parser": "production"
+   },
+   "Auf vielen anderen steht an Italien an einem Rest von Italien.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 229.0,
+    "parser": "production"
+   },
+   "Eine folge der Kapelle aus Karabineri, die auch die italienische Flache heiste.": {
+    "letter": "E",
+    "p": 0.9998,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 274.6,
+    "parser": "production"
+   },
+   "Er ist Befehlshaber der russisch-deutschen Legion geworden, wo er mit": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 313.8,
+    "parser": "production"
+   },
+   "Er ist Befehlshaber von der Russisch-Deutsch.": {
+    "letter": "E",
+    "p": 0.9999,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 219.4,
+    "parser": "production"
+   },
+   "Er ist Befehlshaber von der russisch-deutschen Legion wurde, wo er mit der Nordarmee vereinigt hat.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 262.7,
+    "parser": "production"
+   },
+   "Gruppenführungen werden in verschiedenen Sprachen unter anderem auf Deutsch durchgeführt.": {
+    "letter": "E",
+    "p": 0.9885,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 207.1,
+    "parser": "production"
+   },
+   "In metropolitana gli annunci ordinari sono solo in catalano. Eventuali interruzioni del servizio non programmate vengono comunicate in un'ampia varietà di lingue tra cui spagnolo, inglese, francese, arabo e giapponese, grazie a un sistema automatico.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 396.6,
+    "parser": "production"
+   },
+   "Kapitel 1. Dort haben wir eine Änderung vom Artikel 1 in der französischen Version. Ist das bestritten? So genehmigt. Änderung vom Titel 2. Auch das betrifft nur die französische Version. Bestritten? Nicht der Fall. Titel 2.1.9. Nicht bestritten? Genehmigt. Die Änderung vom Artikel 2. Absatz 1. Auch das betrifft nur die französische Version. Ist das bestritten?": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 459.1,
+    "parser": "production"
+   },
+   "Kapitel 1. Dort haben wir eine Änderung vom Artikel 1 in der französischen...": {
+    "letter": "E",
+    "p": 0.9762,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 172.2,
+    "parser": "production"
+   },
+   "Auf vielen Ähnere steht an Italien, an am Rest von der Welt, für und allem an Polen,": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 1852.5,
+    "parser": "production"
+   },
+   "Er ist Befehlshaber von der russisch-deutschen Legion worden, wo er mit der Nordarmee vereinigt hat.": {
+    "letter": "E",
+    "p": 1.0,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 191.2,
+    "parser": "production"
+   },
+   "Probeführer werden die verschiedene Sprachen, unter anderem aus Deutsch, führen.": {
+    "letter": "E",
+    "p": 0.9999,
+    "lang": null,
+    "accepted": false,
+    "content": "E",
+    "ms": 279.2,
+    "parser": "production"
+   }
+  },
+  "accepted": 0,
+  "judged_at": "2026-12-05T01:18:01+0100",
+  "calls_this_run": 3,
+  "failed_this_run": 0
+ }
+}

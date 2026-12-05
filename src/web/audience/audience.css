@@ -1,0 +1,145 @@
+/* /audience: the beamer view (1920x1080 stage, scaled to fit; judges read it from 5 m).
+   Top band: the dominant colour field with the live question and what Apertus just did; it floods with the outcome.
+   Below: the one chart. Evidence after each answer as a staircase in odds (log scale), the key lines, a meter.
+   Four sizes: fs-3 labels, fs-4 headings, fs-5 the question and the hero figure, fs-6 the decision. */
+
+html, body { overflow: hidden; background: var(--c-ground); }
+.a-viewport { position: fixed; inset: 0; overflow: hidden; background: var(--c-ground); }
+.a-stage {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px;
+  transform-origin: 0 0;
+  display: grid; grid-template-rows: 400px 680px;
+  background: var(--c-ground); color: var(--c-ink);
+  font-size: var(--fs-3);
+}
+
+/* ---------- band ---------- */
+.a-band {
+  position: relative; overflow: hidden;
+  background: var(--c-field); color: var(--c-field-ink);
+  padding: 40px 80px 0;
+}
+.a-flood {
+  position: absolute; inset: 0; transform: scaleX(0); transform-origin: 0 50%;
+  background: var(--c-ok); pointer-events: none;
+}
+.a-stage[data-outcome="FULL"] .a-flood { background: var(--c-ok); }
+.a-stage[data-outcome="LIMITED"] .a-flood { background: var(--c-warn); }
+.a-stage[data-outcome="LIMITED"] .a-band { color: var(--c-ink); }
+.a-stage[data-outcome="LIMITED"] .a-seal { border-color: var(--c-ink); }
+.a-band.is-flooded .a-flood { transform: none; transition: transform 700ms var(--e-in-out); }
+.a-band > *:not(.a-flood) { position: relative; }
+
+.a-top { display: flex; align-items: center; gap: 24px; height: 56px; }
+.a-hotel { font-weight: 700; }
+.a-where { opacity: .72; }
+.a-clock { opacity: .72; min-width: 90px; text-align: right; }
+.a-seal {
+  margin-left: auto;
+  display: inline-flex; align-items: center; gap: 12px;
+  height: 56px; padding: 0 24px 0 18px; border-radius: 999px;
+  border: 3px solid var(--c-field-ink); background: transparent; color: inherit;
+  font-weight: 700; font-size: var(--fs-3);
+}
+.a-seal-icon { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.a-seal-icon rect { fill: currentColor; stroke: none; }
+.a-shackle { transition: transform var(--d-mid) var(--e-spring); transform-origin: 16px 10px; }
+.a-seal[aria-pressed="false"] .a-shackle, .a-seal[data-open="1"] .a-shackle { transform: translateY(-2.5px) rotate(28deg); }
+.a-seal[aria-pressed="false"] { opacity: .8; }
+
+.a-main { display: grid; grid-template-columns: 1fr 520px; gap: 80px; margin-top: 24px; }
+.a-say { min-width: 0; }
+.a-kicker { margin: 0 0 8px; font-size: var(--fs-3); opacity: .8; min-height: 40px; }
+.a-line {
+  margin: 0; font-family: var(--f-display); font-weight: 700;
+  font-size: var(--fs-5); line-height: 1.05; letter-spacing: -0.02em;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.a-stage[data-mode="decided"] .a-line { font-size: var(--fs-6); line-height: 1; -webkit-line-clamp: 1; }
+.a-sub { margin: 14px 0 0; font-size: var(--fs-3); line-height: 1.3; opacity: .85; max-width: 1140px; }
+.a-swap { animation: a-swap var(--d-slow) var(--e-out) both; }
+@keyframes a-swap { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+
+.a-porter { min-width: 0; }
+.a-porter-head { margin: 0 0 12px; display: flex; align-items: baseline; gap: 14px; min-height: 40px; }
+.a-porter-name { font-weight: 700; }
+.a-porter-model { opacity: .72; }
+.a-jobs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.a-job { display: flex; align-items: center; gap: 16px; height: 48px; }
+.a-job-dot { width: 14px; height: 14px; border-radius: 50%; background: currentColor; flex: none; }
+.a-job-text { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.a-job-ms { font-variant-numeric: tabular-nums; font-weight: 700; }
+.a-job.is-old { opacity: .55; }
+.a-job.is-fallback .a-job-dot { background: transparent; border: 3px solid currentColor; }
+.a-job.is-new { animation: a-job var(--d-mid) var(--e-out) both; }
+@keyframes a-job { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
+.a-job.is-new .a-job-dot { animation: a-ping 900ms var(--e-out) both; }
+@keyframes a-ping { 0% { transform: scale(.3); } 45% { transform: scale(1.7); } 100% { transform: scale(1); } }
+
+/* ---------- chart ---------- */
+.a-chart { padding: 26px 80px 0; display: flex; flex-direction: column; }
+.a-chart-head { display: flex; align-items: flex-end; justify-content: space-between; height: 84px; }
+.a-title { margin: 0; font-size: var(--fs-4); font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; }
+.a-hero { display: flex; align-items: baseline; gap: 18px; }
+.a-hero-num { font-size: var(--fs-5); font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
+.a-hero-cap { color: var(--c-ink-soft); }
+.a-hero.is-bump .a-hero-num { animation: a-bump var(--d-mid) var(--e-spring); }
+@keyframes a-bump { from { transform: scale(1.12); } to { transform: none; } }
+.a-svg { width: 1760px; height: 560px; margin-top: 10px; overflow: visible; font-family: var(--f-text); }
+
+/* svg parts */
+.z-full { fill: var(--c-ok); fill-opacity: .12; }
+.z-lim { fill: var(--c-warn); fill-opacity: .12; }
+.z-hum { fill: var(--c-stop); fill-opacity: .08; }
+.t-full { stroke: var(--c-ok); stroke-width: 4; }
+.t-lim { stroke: var(--c-warn); stroke-width: 4; }
+.t-hum { stroke: var(--c-stop); stroke-width: 4; }
+.grid { stroke: var(--c-line); stroke-width: 2; }
+.tick { fill: var(--c-ink-soft); font-size: 30px; font-variant-numeric: tabular-nums; }
+.tick-strong { fill: var(--c-ink); font-weight: 700; }
+.zlab { fill: var(--c-ink); font-size: 30px; font-weight: 700; }
+.zlab-sub { fill: var(--c-ink-soft); font-size: 30px; font-weight: 500; }
+.zkey { stroke-width: 0; }
+.zkey-full { fill: var(--c-ok); }
+.zkey-lim { fill: var(--c-warn); }
+.zkey-hum { fill: var(--c-stop); }
+.xlab { fill: var(--c-ink-soft); font-size: 30px; font-variant-numeric: tabular-nums; }
+.fam { fill: var(--c-ink); font-size: 30px; font-weight: 600; }
+.fam-wait { fill: var(--c-ink-soft); }
+.res { fill: var(--c-ink-soft); font-size: 30px; font-variant-numeric: tabular-nums; }
+.glyph { fill: none; stroke: var(--c-ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+
+.track { fill: var(--c-surface); }
+.meter-pos, .meter-neg { transform-box: fill-box; transition: transform 600ms var(--e-out); }
+.meter-pos { transform-origin: 50% 100%; }
+.meter-neg { transform-origin: 50% 0%; }
+.meter-ink { fill: var(--c-ink); }
+.meter-ok { fill: var(--c-ok); }
+.meter-warn { fill: var(--c-warn); }
+.meter-stop { fill: var(--c-stop); }
+.zero { stroke: var(--c-ink); stroke-width: 3; }
+
+.seg { stroke: var(--c-ink); stroke-width: 7; stroke-linecap: round; fill: none; }
+.seg-h, .seg-v { transform-box: fill-box; }
+.seg-h { transform-origin: 0% 50%; }
+.dot { fill: var(--c-ink); stroke: var(--c-ground); stroke-width: 5; }
+.dot-start { fill: var(--c-ground); stroke: var(--c-ink); stroke-width: 6; }
+.dot-pop { transform-box: fill-box; transform-origin: 50% 50%; }
+.burst { fill: none; stroke-width: 6; transform-box: fill-box; transform-origin: 50% 50%; }
+.burst-ok { stroke: var(--c-ok); }
+.burst-stop { stroke: var(--c-stop); }
+.wait-dot { fill: none; stroke: var(--c-ink-soft); stroke-width: 4; }
+.cursor { fill: var(--c-ink); }
+.cursor-pulse { transform-box: fill-box; transform-origin: 50% 50%; animation: a-pulse 1.6s var(--e-out) infinite; fill: var(--c-ink); opacity: .25; }
+@keyframes a-pulse { 0% { transform: scale(.6); opacity: .35; } 100% { transform: scale(2.6); opacity: 0; } }
+
+.sealnote { fill: var(--c-ink); font-size: 44px; font-weight: 700; }
+.sealnote-sub { fill: var(--c-ink-soft); font-size: 30px; }
+.seal-big { fill: none; stroke: var(--c-ink); stroke-width: 5; stroke-linecap: round; }
+.seal-big-body { fill: var(--c-ink); }
+
+.a-stage[data-mode="idle"] .ghost { opacity: .9; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-pulse { display: none; }
+}

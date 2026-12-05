@@ -1,0 +1,1095 @@
+{
+ "listen": {
+  "client_ms": {
+   "n": 30,
+   "p50": 3909.5,
+   "p90": 4633.7,
+   "min": 3294.6,
+   "max": 5444.1
+  },
+  "ok": 30,
+  "n": 30,
+  "client_ms_load_le_8": {
+   "n": 23,
+   "p50": 3860.0,
+   "p90": 4633.7,
+   "min": 3294.6,
+   "max": 5444.1
+  },
+  "server_ms_by_stage": {
+   "asr": {
+    "n": 30,
+    "p50": 368.5,
+    "p90": 485,
+    "min": 177,
+    "max": 787
+   },
+   "checks": {
+    "n": 30,
+    "p50": 0.0,
+    "p90": 0,
+    "min": 0,
+    "max": 0
+   },
+   "judge": {
+    "n": 30,
+    "p50": 0.0,
+    "p90": 0,
+    "min": 0,
+    "max": 0
+   },
+   "lid": {
+    "n": 30,
+    "p50": 3497.0,
+    "p90": 4208,
+    "min": 3022,
+    "max": 4889
+   },
+   "total": {
+    "n": 30,
+    "p50": 3907.0,
+    "p90": 4632,
+    "min": 3293,
+    "max": 5441
+   },
+   "vad": {
+    "n": 30,
+    "p50": 24.0,
+    "p90": 27,
+    "min": 12,
+    "max": 101
+   },
+   "wav": {
+    "n": 30,
+    "p50": 0.0,
+    "p90": 0,
+    "min": 0,
+    "max": 1
+   }
+  },
+  "load": {
+   "n": 30,
+   "p50": 7.7,
+   "p90": 8.0,
+   "min": 7.0,
+   "max": 8.5
+  },
+  "speech_ms": {
+   "n": 30,
+   "p50": 7073.0,
+   "p90": 8846,
+   "min": 3868,
+   "max": 9322
+  },
+  "decisions": {
+   "switch": 30
+  },
+  "wrong_switches": 0
+ },
+ "reply": {
+  "client_ms": {
+   "n": 0
+  },
+  "ok": 0,
+  "n": 0,
+  "skipped": "not run: /reply goes to the porter on the live server (:8000), which serves real guests tonight; the porter's latency is measured by the porter evaluation"
+ },
+ "tts": {
+  "client_ms": {
+   "n": 20,
+   "p50": 55.5,
+   "p90": 69.5,
+   "min": 42.2,
+   "max": 85.1
+  },
+  "ok": 20,
+  "n": 20,
+  "client_ms_cache_miss": {
+   "n": 20,
+   "p50": 55.5,
+   "p90": 69.5,
+   "min": 42.2,
+   "max": 85.1
+  },
+  "cache": {
+   "miss": 20
+  }
+ },
+ "raw": {
+  "base": "http://127.0.0.1:8043/api/voice",
+  "started": "2026-12-04T21:48:48+0100",
+  "load_start": 7.08,
+  "mem_start_mb": 1846,
+  "listen": [
+   {
+    "id": "fleurs/en_us/1043394666292127188",
+    "status": 200,
+    "client_ms": 3984.4,
+    "server_ms": {
+     "wav": 0,
+     "vad": 25,
+     "lid": 3648,
+     "asr": 307,
+     "checks": 0,
+     "judge": 0,
+     "total": 3983
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 8504,
+    "truth": "en",
+    "load": 7.9,
+    "mem_mb": 1892,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/10294884782884582016",
+    "status": 200,
+    "client_ms": 3929.8,
+    "server_ms": {
+     "wav": 0,
+     "vad": 25,
+     "lid": 3603,
+     "asr": 298,
+     "checks": 0,
+     "judge": 0,
+     "total": 3928
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 7266,
+    "truth": "it",
+    "load": 7.58,
+    "mem_mb": 1820,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10243976286554101786",
+    "status": 200,
+    "client_ms": 3860.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3481,
+     "asr": 352,
+     "checks": 0,
+     "judge": 0,
+     "total": 3858
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 7864,
+    "truth": "de",
+    "load": 7.7,
+    "mem_mb": 1963,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/103625751236710165",
+    "status": 200,
+    "client_ms": 5267.9,
+    "server_ms": {
+     "wav": 0,
+     "vad": 21,
+     "lid": 4889,
+     "asr": 355,
+     "checks": 0,
+     "judge": 0,
+     "total": 5266
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 7128,
+    "truth": "de",
+    "load": 7.72,
+    "mem_mb": 2184,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10308608197319017935",
+    "status": 200,
+    "client_ms": 4271.4,
+    "server_ms": {
+     "wav": 0,
+     "vad": 17,
+     "lid": 4024,
+     "asr": 227,
+     "checks": 0,
+     "judge": 0,
+     "total": 4269
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 4952,
+    "truth": "de",
+    "load": 7.26,
+    "mem_mb": 2255,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10229344228128634115",
+    "status": 200,
+    "client_ms": 4561.5,
+    "server_ms": {
+     "wav": 0,
+     "vad": 22,
+     "lid": 4154,
+     "asr": 382,
+     "checks": 0,
+     "judge": 0,
+     "total": 4559
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 5400,
+    "truth": "de",
+    "load": 7.4,
+    "mem_mb": 2152,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/10210638754804006465",
+    "status": 200,
+    "client_ms": 4263.9,
+    "server_ms": {
+     "wav": 0,
+     "vad": 20,
+     "lid": 3987,
+     "asr": 254,
+     "checks": 0,
+     "judge": 0,
+     "total": 4262
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 4604,
+    "truth": "it",
+    "load": 7.4,
+    "mem_mb": 1977,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/10473501692975174389",
+    "status": 200,
+    "client_ms": 4633.7,
+    "server_ms": {
+     "wav": 0,
+     "vad": 26,
+     "lid": 4208,
+     "asr": 396,
+     "checks": 0,
+     "judge": 0,
+     "total": 4632
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 6694,
+    "truth": "fr",
+    "load": 7.37,
+    "mem_mb": 2061,
+    "error": null
+   },
+   {
+    "id": "fleurs/en_us/10471564175308895403",
+    "status": 200,
+    "client_ms": 4156.7,
+    "server_ms": {
+     "wav": 0,
+     "vad": 13,
+     "lid": 3963,
+     "asr": 177,
+     "checks": 0,
+     "judge": 0,
+     "total": 4155
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 4380,
+    "truth": "en",
+    "load": 7.5,
+    "mem_mb": 2005,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10240730312646485406",
+    "status": 200,
+    "client_ms": 4058.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 23,
+     "lid": 3607,
+     "asr": 424,
+     "checks": 0,
+     "judge": 0,
+     "total": 4056
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 8642,
+    "truth": "de",
+    "load": 7.62,
+    "mem_mb": 2089,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/1040642958705021773",
+    "status": 200,
+    "client_ms": 5444.1,
+    "server_ms": {
+     "wav": 0,
+     "vad": 101,
+     "lid": 4837,
+     "asr": 502,
+     "checks": 0,
+     "judge": 0,
+     "total": 5441
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 7914,
+    "truth": "it",
+    "load": 7.81,
+    "mem_mb": 1987,
+    "error": null
+   },
+   {
+    "id": "fleurs/en_us/1038214857203833067",
+    "status": 200,
+    "client_ms": 3538.1,
+    "server_ms": {
+     "wav": 0,
+     "vad": 12,
+     "lid": 3285,
+     "asr": 239,
+     "checks": 0,
+     "judge": 0,
+     "total": 3536
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 4220,
+    "truth": "en",
+    "load": 7.83,
+    "mem_mb": 1859,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/10603531439273760949",
+    "status": 200,
+    "client_ms": 4525.1,
+    "server_ms": {
+     "wav": 0,
+     "vad": 25,
+     "lid": 3927,
+     "asr": 570,
+     "checks": 0,
+     "judge": 0,
+     "total": 4523
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 7206,
+    "truth": "fr",
+    "load": 8.16,
+    "mem_mb": 1807,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10287357790080034783",
+    "status": 200,
+    "client_ms": 5203.9,
+    "server_ms": {
+     "wav": 0,
+     "vad": 31,
+     "lid": 4381,
+     "asr": 787,
+     "checks": 0,
+     "judge": 0,
+     "total": 5201
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 9130,
+    "truth": "de",
+    "load": 8.47,
+    "mem_mb": 1701,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/10363722267618555781",
+    "status": 200,
+    "client_ms": 3889.2,
+    "server_ms": {
+     "wav": 1,
+     "vad": 27,
+     "lid": 3546,
+     "asr": 310,
+     "checks": 0,
+     "judge": 0,
+     "total": 3886
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 6172,
+    "truth": "it",
+    "load": 8.03,
+    "mem_mb": 1565,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10347138311808731867",
+    "status": 200,
+    "client_ms": 3647.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 26,
+     "lid": 3393,
+     "asr": 223,
+     "checks": 0,
+     "judge": 0,
+     "total": 3644
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 5578,
+    "truth": "de",
+    "load": 8.03,
+    "mem_mb": 1686,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/10481242713503018126",
+    "status": 200,
+    "client_ms": 3615.6,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3271,
+     "asr": 317,
+     "checks": 0,
+     "judge": 0,
+     "total": 3614
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 5684,
+    "truth": "fr",
+    "load": 7.63,
+    "mem_mb": 1608,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/1021451608744266497",
+    "status": 200,
+    "client_ms": 3859.4,
+    "server_ms": {
+     "wav": 0,
+     "vad": 23,
+     "lid": 3348,
+     "asr": 485,
+     "checks": 0,
+     "judge": 0,
+     "total": 3857
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 8582,
+    "truth": "it",
+    "load": 8.06,
+    "mem_mb": 1836,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/10583265778505453148",
+    "status": 200,
+    "client_ms": 3848.7,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3483,
+     "asr": 338,
+     "checks": 0,
+     "judge": 0,
+     "total": 3846
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 6332,
+    "truth": "fr",
+    "load": 7.97,
+    "mem_mb": 1693,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/10550408276028637262",
+    "status": 200,
+    "client_ms": 3677.1,
+    "server_ms": {
+     "wav": 0,
+     "vad": 25,
+     "lid": 3236,
+     "asr": 411,
+     "checks": 0,
+     "judge": 0,
+     "total": 3674
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 5428,
+    "truth": "fr",
+    "load": 7.97,
+    "mem_mb": 1685,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10342213717361642954",
+    "status": 200,
+    "client_ms": 3613.8,
+    "server_ms": {
+     "wav": 0,
+     "vad": 12,
+     "lid": 3359,
+     "asr": 239,
+     "checks": 0,
+     "judge": 0,
+     "total": 3611
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 3868,
+    "truth": "de",
+    "load": 7.5,
+    "mem_mb": 1586,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/10225734229056439938",
+    "status": 200,
+    "client_ms": 3464.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3047,
+     "asr": 389,
+     "checks": 0,
+     "judge": 0,
+     "total": 3462
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 8846,
+    "truth": "it",
+    "load": 6.97,
+    "mem_mb": 1481,
+    "error": null
+   },
+   {
+    "id": "fleurs/en_us/1046653381869710616",
+    "status": 200,
+    "client_ms": 3294.6,
+    "server_ms": {
+     "wav": 0,
+     "vad": 21,
+     "lid": 3022,
+     "asr": 249,
+     "checks": 0,
+     "judge": 0,
+     "total": 3293
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 6844,
+    "truth": "en",
+    "load": 6.97,
+    "mem_mb": 1487,
+    "error": null
+   },
+   {
+    "id": "fleurs/fr_fr/1057422269812878594",
+    "status": 200,
+    "client_ms": 3577.8,
+    "server_ms": {
+     "wav": 0,
+     "vad": 23,
+     "lid": 3095,
+     "asr": 456,
+     "checks": 0,
+     "judge": 0,
+     "total": 3576
+    },
+    "decision": "switch",
+    "lang": "fr",
+    "reply_lang": "fr",
+    "speech_ms": 7018,
+    "truth": "fr",
+    "load": 7.22,
+    "mem_mb": 1475,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/10331901392264121024",
+    "status": 200,
+    "client_ms": 3558.3,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3091,
+     "asr": 440,
+     "checks": 0,
+     "judge": 0,
+     "total": 3556
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 8522,
+    "truth": "it",
+    "load": 7.2,
+    "mem_mb": 1375,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10271188615398617841",
+    "status": 200,
+    "client_ms": 4611.8,
+    "server_ms": {
+     "wav": 0,
+     "vad": 23,
+     "lid": 4164,
+     "asr": 422,
+     "checks": 0,
+     "judge": 0,
+     "total": 4610
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 7682,
+    "truth": "de",
+    "load": 7.5,
+    "mem_mb": 1717,
+    "error": null
+   },
+   {
+    "id": "fleurs/en_us/10405958125670257178",
+    "status": 200,
+    "client_ms": 3944.2,
+    "server_ms": {
+     "wav": 0,
+     "vad": 24,
+     "lid": 3497,
+     "asr": 419,
+     "checks": 0,
+     "judge": 0,
+     "total": 3942
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 8938,
+    "truth": "en",
+    "load": 8.02,
+    "mem_mb": 1749,
+    "error": null
+   },
+   {
+    "id": "fleurs/en_us/10383288285905292158",
+    "status": 200,
+    "client_ms": 3944.3,
+    "server_ms": {
+     "wav": 0,
+     "vad": 31,
+     "lid": 3467,
+     "asr": 443,
+     "checks": 0,
+     "judge": 0,
+     "total": 3942
+    },
+    "decision": "switch",
+    "lang": "en",
+    "reply_lang": "en",
+    "speech_ms": 9322,
+    "truth": "en",
+    "load": 8.02,
+    "mem_mb": 1785,
+    "error": null
+   },
+   {
+    "id": "fleurs/it_it/1024005671072986451",
+    "status": 200,
+    "client_ms": 3838.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 26,
+     "lid": 3346,
+     "asr": 462,
+     "checks": 0,
+     "judge": 0,
+     "total": 3836
+    },
+    "decision": "switch",
+    "lang": "it",
+    "reply_lang": "it",
+    "speech_ms": 7686,
+    "truth": "it",
+    "load": 7.7,
+    "mem_mb": 1705,
+    "error": null
+   },
+   {
+    "id": "fleurs/de_de/10320843719886214788",
+    "status": 200,
+    "client_ms": 3843.0,
+    "server_ms": {
+     "wav": 0,
+     "vad": 27,
+     "lid": 3497,
+     "asr": 315,
+     "checks": 0,
+     "judge": 0,
+     "total": 3841
+    },
+    "decision": "switch",
+    "lang": "de",
+    "reply_lang": "de",
+    "speech_ms": 6776,
+    "truth": "de",
+    "load": 7.33,
+    "mem_mb": 1549,
+    "error": null
+   }
+  ],
+  "reply": [],
+  "tts": [
+   {
+    "status": 200,
+    "client_ms": 68.1,
+    "bytes": 115756,
+    "lang": "de",
+    "chars": 46,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 59.6,
+    "bytes": 110124,
+    "lang": "fr",
+    "chars": 49,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 65.8,
+    "bytes": 119340,
+    "lang": "it",
+    "chars": 46,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 54.3,
+    "bytes": 93228,
+    "lang": "en",
+    "chars": 38,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 44.3,
+    "bytes": 80940,
+    "lang": "de",
+    "chars": 27,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 69.1,
+    "bytes": 93740,
+    "lang": "fr",
+    "chars": 31,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 48.0,
+    "bytes": 84524,
+    "lang": "it",
+    "chars": 30,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 42.2,
+    "bytes": 72748,
+    "lang": "en",
+    "chars": 30,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 49.6,
+    "bytes": 90668,
+    "lang": "de",
+    "chars": 32,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 62.0,
+    "bytes": 116780,
+    "lang": "fr",
+    "chars": 37,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 49.2,
+    "bytes": 82988,
+    "lang": "it",
+    "chars": 31,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 48.1,
+    "bytes": 76844,
+    "lang": "en",
+    "chars": 32,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 85.1,
+    "bytes": 122924,
+    "lang": "de",
+    "chars": 45,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 51.9,
+    "bytes": 103468,
+    "lang": "fr",
+    "chars": 38,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 51.6,
+    "bytes": 96300,
+    "lang": "it",
+    "chars": 37,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 79.4,
+    "bytes": 116780,
+    "lang": "en",
+    "chars": 36,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 69.5,
+    "bytes": 113196,
+    "lang": "de",
+    "chars": 37,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 56.7,
+    "bytes": 105004,
+    "lang": "fr",
+    "chars": 33,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 53.1,
+    "bytes": 87084,
+    "lang": "it",
+    "chars": 37,
+    "cache": "miss"
+   },
+   {
+    "status": 200,
+    "client_ms": 62.7,
+    "bytes": 87596,
+    "lang": "en",
+    "chars": 33,
+    "cache": "miss"
+   }
+  ],
+  "health": {
+   "ok": true,
+   "engine": "cpu",
+   "loaded": true,
+   "busy": false,
+   "mode": "live",
+   "models": {
+    "whisper": "large-v3-turbo@0a363e91",
+    "vad": "silero-v6.3",
+    "textlid": null,
+    "tts": {
+     "de": "de_DE-kerstin-medium",
+     "fr": "fr_FR-siwis-medium",
+     "it": "it_IT-paola-medium",
+     "en": "en_GB-cori-medium"
+    }
+   },
+   "tts_ok": true,
+   "mem_available_mb": 1846,
+   "rule": {
+    "min_speech_act_s": 2.0,
+    "p_act": 0.7,
+    "p_strong": 0.9,
+    "slavic_min_s": 3.0
+   }
+  },
+  "waited_for_load_s": 0.1,
+  "first_turn_after_load": {
+   "status": 200,
+   "client_ms": 4955.6,
+   "note": "not counted in the 30 turns"
+  },
+  "summary": {
+   "listen": {
+    "client_ms": {
+     "n": 30,
+     "p50": 3909.5,
+     "p90": 4633.7,
+     "min": 3294.6,
+     "max": 5444.1
+    },
+    "ok": 30,
+    "n": 30,
+    "client_ms_load_le_8": {
+     "n": 23,
+     "p50": 3860.0,
+     "p90": 4633.7,
+     "min": 3294.6,
+     "max": 5444.1
+    },
+    "server_ms_by_stage": {
+     "asr": {
+      "n": 30,
+      "p50": 368.5,
+      "p90": 485,
+      "min": 177,
+      "max": 787
+     },
+     "checks": {
+      "n": 30,
+      "p50": 0.0,
+      "p90": 0,
+      "min": 0,
+      "max": 0
+     },
+     "judge": {
+      "n": 30,
+      "p50": 0.0,
+      "p90": 0,
+      "min": 0,
+      "max": 0
+     },
+     "lid": {
+      "n": 30,
+      "p50": 3497.0,
+      "p90": 4208,
+      "min": 3022,
+      "max": 4889
+     },
+     "total": {
+      "n": 30,
+      "p50": 3907.0,
+      "p90": 4632,
+      "min": 3293,
+      "max": 5441
+     },
+     "vad": {
+      "n": 30,
+      "p50": 24.0,
+      "p90": 27,
+      "min": 12,
+      "max": 101
+     },
+     "wav": {
+      "n": 30,
+      "p50": 0.0,
+      "p90": 0,
+      "min": 0,
+      "max": 1
+     }
+    },
+    "load": {
+     "n": 30,
+     "p50": 7.7,
+     "p90": 8.0,
+     "min": 7.0,
+     "max": 8.5
+    },
+    "speech_ms": {
+     "n": 30,
+     "p50": 7073.0,
+     "p90": 8846,
+     "min": 3868,
+     "max": 9322
+    },
+    "decisions": {
+     "switch": 30
+    },
+    "wrong_switches": 0
+   },
+   "reply": {
+    "client_ms": {
+     "n": 0
+    },
+    "ok": 0,
+    "n": 0,
+    "skipped": "not run: /reply goes to the porter on the live server (:8000), which serves real guests tonight; the porter's latency is measured by the porter evaluation"
+   },
+   "tts": {
+    "client_ms": {
+     "n": 20,
+     "p50": 61.0,
+     "p90": 284.4,
+     "min": 46.9,
+     "max": 305.6
+    },
+    "ok": 20,
+    "n": 20
+   }
+  },
+  "load_end": 7.33,
+  "mem_end_mb": 1311,
+  "tts_run": {
+   "started": "2026-12-04T21:51:25+0100",
+   "load": 5.12
+  }
+ }
+}

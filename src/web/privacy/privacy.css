@@ -1,0 +1,112 @@
+/* /privacy: guest-facing, en/de/fr/it. Left: the dominant field (edge to edge) with what Hemy may ask about.
+   Right: what is never kept (struck-out pictures), what staff see, and the human route.
+   Fits 1280x800 and 1920x1200 without scrolling (kiosk); stacks and scrolls on a phone. Night mode via data-time. */
+
+html, body { height: 100%; }
+.pv {
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr;
+  grid-template-areas: "left bar" "left right"; min-height: 100vh;
+}
+.pv-left { grid-area: left; background: var(--c-field); color: var(--c-field-ink); padding: var(--s-6) var(--s-7) var(--s-6); display: flex; flex-direction: column; }
+.pv-bar { grid-area: bar; padding: var(--s-6) var(--s-7) 0; }
+.pv-right { grid-area: right; padding: 0 var(--s-7) var(--s-6); display: flex; flex-direction: column; }
+.pv-h-first { margin-top: var(--s-6); }
+
+.pv-brand { margin: 0; min-height: 88px; display: flex; align-items: center; gap: var(--s-3); }
+.pv-hotel { font-weight: 700; }
+.pv-title { opacity: .75; }
+.pv-hero { margin: var(--s-2) 0 0; font-size: var(--fs-4); }
+.pv-sub { margin: var(--s-3) 0 0; font-weight: 700; }
+.pv-h { margin: var(--s-5) 0 var(--s-3); font-size: var(--fs-2); font-weight: 700; }
+.pv-left .pv-h { margin-top: var(--s-6); }
+.pv-left .pv-h { opacity: .85; }
+
+.pv-used { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s-2); }
+.pv-item { display: grid; grid-template-columns: 52px 1fr; align-items: center; gap: var(--s-4); min-height: 56px; }
+.pv-ic { width: 52px; height: 52px; border-radius: var(--r-2); background: var(--c-support); color: var(--c-field); display: flex; align-items: center; justify-content: center; }
+:root[data-time="night"] .pv-ic { color: var(--c-field); }
+.pv-ic svg { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pv-item-t { font-weight: 700; line-height: 1.2; }
+.pv-item-d { opacity: .8; line-height: 1.2; }
+.pv-item-t::after { content: " "; }
+.pv-used { gap: var(--s-3); }
+.pv-decide { margin: 0; max-width: 40em; }
+
+.pv-bar { display: flex; align-items: center; gap: var(--s-3); min-height: 88px; }
+.pv-back { min-height: 88px; padding: 0 var(--s-5); border-radius: var(--r-2); }
+.pv-langs { margin-left: auto; gap: var(--s-2); }
+.pv-langs > button {
+  min-width: 88px; min-height: 88px; border-radius: var(--r-2);
+  border: 2px solid var(--c-line); background: var(--c-ground); color: var(--c-ink); font-weight: 700;
+  transition: transform var(--d-fast) var(--e-out);
+}
+.pv-langs > button:active { transform: scale(.95); }
+.pv-langs > button[aria-pressed="true"] { background: var(--c-field); border-color: var(--c-field); color: var(--c-field-ink); }
+
+.pv-never { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+.pv-no > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.pv-no { display: flex; align-items: center; gap: var(--s-3); min-height: 76px; padding: var(--s-3) var(--s-4); border-radius: var(--r-2); background: var(--c-surface); font-weight: 700; line-height: 1.15; }
+.pv-no-ic { position: relative; width: 48px; height: 48px; flex: none; color: var(--c-ink); }
+.pv-no-ic svg { width: 48px; height: 48px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pv-no-ic .pv-strike { stroke: var(--c-accent); stroke-width: 3.2; }
+.pv-staff { margin: var(--s-3) 0 0; color: var(--c-ink-soft); }
+.pv-decide { color: var(--c-ink); }
+.pv-human { margin: 0; }
+.pv-human b { white-space: nowrap; }
+
+/* language change: the texts slide in */
+.pv-swap { animation: pv-swap var(--d-mid) var(--e-out) both; }
+@keyframes pv-swap { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.pv-strike { stroke-dasharray: 60; stroke-dashoffset: 0; }
+.pv-no.is-in .pv-strike { animation: pv-strike 520ms var(--e-out) both; }
+@keyframes pv-strike { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+.pv-strike { transform-box: fill-box; transform-origin: 50% 50%; }
+
+/* the big kiosk screen: one step up in size */
+@media (min-width: 1600px) and (min-height: 1150px) {
+  body { font-size: var(--fs-3); }
+  .pv-hero { font-size: var(--fs-5); }
+  .pv-h { font-size: var(--fs-3); margin-top: var(--s-7); }
+  .pv-left { padding: var(--s-7) var(--s-8); }
+  .pv-bar { padding: var(--s-7) var(--s-8) 0; }
+  .pv-right { padding: 0 var(--s-8) var(--s-7); }
+  .pv-item { grid-template-columns: 64px 1fr; min-height: 76px; }
+  .pv-ic { width: 64px; height: 64px; }
+  .pv-ic svg { width: 40px; height: 40px; }
+  .pv-no { min-height: 112px; }
+  .pv-no-ic, .pv-no-ic svg { width: 60px; height: 60px; }
+}
+/* laptop-height screens (1280x800): a little less air at top and bottom */
+@media (max-height: 860px) and (min-width: 1000px) {
+  .pv-left { padding-top: var(--s-5); padding-bottom: var(--s-5); }
+  .pv-bar { padding-top: var(--s-5); }
+  .pv-right { padding-bottom: var(--s-5); }
+}
+/* short screens (1280x720 = a 1920x1080 robot at 1.5x) */
+@media (max-height: 760px) and (min-width: 1000px) {
+  .pv-left { padding-top: var(--s-5); padding-bottom: var(--s-5); }
+  .pv-bar { padding-top: var(--s-5); }
+  .pv-right { padding-bottom: var(--s-4); }
+  .pv-brand, .pv-bar { min-height: 80px; }
+  .pv-back, .pv-langs > button { min-height: 80px; min-width: 80px; }
+  .pv-h, .pv-left .pv-h { margin-top: var(--s-4); }
+  .pv-item { min-height: 48px; }
+  .pv-ic { width: 44px; height: 44px; }
+  .pv-item { grid-template-columns: 44px 1fr; }
+  .pv-no { min-height: 64px; padding-top: var(--s-2); padding-bottom: var(--s-2); }
+  .pv-no-ic, .pv-no-ic svg { width: 40px; height: 40px; }
+}
+/* phone */
+@media (max-width: 999px) {
+  .pv { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; grid-template-areas: "bar" "left" "right"; }
+  .pv-left { padding: var(--s-5) var(--s-4); }
+  .pv-bar { padding: var(--s-3) var(--s-4); min-height: 0; }
+  .pv-right { padding: 0 var(--s-4) var(--s-6); }
+  .pv-langs > button { min-width: 48px; min-height: 52px; padding: 0; }
+  .pv-langs { gap: 6px; }
+  .pv-back { min-height: 52px; padding: 0 var(--s-4); }
+  .pv-brand { min-height: 0; }
+  .pv-never { grid-template-columns: minmax(0, 1fr); gap: var(--s-2); }
+  .pv-no { min-height: 60px; padding-top: var(--s-2); padding-bottom: var(--s-2); }
+  .pv-no-ic, .pv-no-ic svg { width: 40px; height: 40px; }
+}

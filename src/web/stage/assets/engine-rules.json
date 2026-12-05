@@ -1,0 +1,46 @@
+{
+ "generated_at": "2026-12-05T01:03:22+01:00",
+ "made_by": "pitch/tools/sync_engine.py (read with ast, nothing imported)",
+ "source": {
+  "config.py": "88660e720bf1a9b2",
+  "questions.py": "f75f732aa3210983"
+ },
+ "bits": {
+  "full": 9.965784284662087,
+  "limited": 6.643856189774724,
+  "human": -4.321928094887363,
+  "cap": 4.321928094887363
+ },
+ "max_questions": 6,
+ "sessions_per_room_night": 2,
+ "global_failed_lock": 3,
+ "limited_until": "07:00",
+ "checkout_time": "11:00",
+ "p_stranger_max": 0.99,
+ "weights": {
+  "right": "min(WEIGHT_CAP, max(0, log2(p_guest / p_stranger)))",
+  "wrong": "min(0, log2((1 - p_guest) / (1 - p_stranger)))",
+  "dont_know": "0",
+  "formula_matches": true,
+  "where": "src/hemy/questions.py:291 weights()"
+ },
+ "settings": {
+  "HEMY_NIGHT_CALL": {
+   "default": "on",
+   "where": "src/hemy/config.py"
+  }
+ },
+ "where": {
+  "FULL_AT": "src/hemy/config.py:39  FULL_AT = math.log2(1000)        # 9.97: stop with a key until checkout",
+  "LIMITED_AT": "src/hemy/config.py:40  LIMITED_AT = math.log2(100)      # 6.64: after the last question, key until 07:00",
+  "HUMAN_AT": "src/hemy/config.py:41  HUMAN_AT = math.log2(1 / 20)     # -4.32: stop and hand over to the night manager",
+  "WEIGHT_CAP": "src/hemy/config.py:42  WEIGHT_CAP = math.log2(20)       # 4.32: no single answer may add more than this",
+  "MAX_QUESTIONS": "src/hemy/config.py:43  MAX_QUESTIONS = 6",
+  "SESSIONS_PER_ROOM_NIGHT": "src/hemy/config.py:44  SESSIONS_PER_ROOM_NIGHT = 2      # the second session can reach LIMITED at most",
+  "GLOBAL_FAILED_LOCK": "src/hemy/config.py:45  GLOBAL_FAILED_LOCK = 3           # failed sessions per hotel night before self-service stops (or pauses)",
+  "LIMITED_UNTIL": "src/hemy/config.py:51  LIMITED_UNTIL = \"07:00\"",
+  "CHECKOUT_TIME": "src/hemy/config.py:50  CHECKOUT_TIME = \"11:00\"",
+  "P_STRANGER_MAX": "src/hemy/questions.py:35  P_STRANGER_MAX = 0.99"
+ },
+ "missing": []
+}

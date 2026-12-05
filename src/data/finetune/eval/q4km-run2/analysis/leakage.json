@@ -1,0 +1,161 @@
+{
+ "held_out_470": {
+  "label": {
+   "n": 150,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 6,
+   "surface_examples": [
+    "Nummer drei",
+    "e Pizza",
+    "either no or Yes",
+    "ja",
+    "soit jeudi soit vendredi",
+    "я взял мармеладных мишек"
+   ],
+   "surface_overlap_by_kind": {
+    "other_lang": 2,
+    "no_match": 1,
+    "partial": 2,
+    "ordinal": 1
+   }
+  },
+  "screen": {
+   "n": 150,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 1,
+   "surface_examples": [
+    "мінеральну воду"
+   ],
+   "surface_overlap_by_kind": {
+    "answer": 1
+   }
+  },
+  "choose": {
+   "n": 150,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 110,
+   "surface_examples": [
+    "<<<I asked Hemy about breakfast earlier>>>",
+    "<<<I didn't go to the bar>>>",
+    "<<<I lost my key card at dinner>>>",
+    "<<<I never ordered room service>>>",
+    "<<<I never went to the bar tonight, I was out in town>>>",
+    "<<<I was at the bar with friends>>>",
+    "<<<I'm so tired>>>",
+    "<<<al bar dell'hotel non ci sono stato>>>",
+    "<<<al ristorante non ho mangiato>>>",
+    "<<<die Karte geht nicht mehr>>>",
+    "<<<ha prenotato la mia azienda, non so i dettagli>>>",
+    "<<<ich bin müde>>>"
+   ],
+   "surface_overlap_by_kind": {
+    "plain": 56,
+    "neutral_remark": 22,
+    "skip_remark": 32
+   }
+  },
+  "phrase": {
+   "n": 20,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 0,
+   "surface_examples": [],
+   "surface_overlap_by_kind": {}
+  }
+ },
+ "all_test_828": {
+  "label": {
+   "n": 420,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 21,
+   "surface_examples": [
+    "Antwort C",
+    "C",
+    "Nummer drei",
+    "die dritte",
+    "e Pizza",
+    "either no or Yes",
+    "es Fondue",
+    "ich ha d Gummibärli gno",
+    "ja",
+    "la prima",
+    "number four",
+    "risposta C"
+   ],
+   "surface_overlap_by_kind": {
+    "ordinal": 9,
+    "no_match": 5,
+    "other_lang": 5,
+    "partial": 2
+   }
+  },
+  "screen": {
+   "n": 238,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 1,
+   "surface_examples": [
+    "мінеральну воду"
+   ],
+   "surface_overlap_by_kind": {
+    "answer": 1
+   }
+  },
+  "choose": {
+   "n": 150,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 110,
+   "surface_examples": [
+    "<<<I asked Hemy about breakfast earlier>>>",
+    "<<<I didn't go to the bar>>>",
+    "<<<I lost my key card at dinner>>>",
+    "<<<I never ordered room service>>>",
+    "<<<I never went to the bar tonight, I was out in town>>>",
+    "<<<I was at the bar with friends>>>",
+    "<<<I'm so tired>>>",
+    "<<<al bar dell'hotel non ci sono stato>>>",
+    "<<<al ristorante non ho mangiato>>>",
+    "<<<die Karte geht nicht mehr>>>",
+    "<<<ha prenotato la mia azienda, non so i dettagli>>>",
+    "<<<ich bin müde>>>"
+   ],
+   "surface_overlap_by_kind": {
+    "plain": 56,
+    "neutral_remark": 22,
+    "skip_remark": 32
+   }
+  },
+  "phrase": {
+   "n": 20,
+   "exact_rendered_prompt_in_train_or_valid": 0,
+   "exact_messages_in_train_or_valid": 0,
+   "normalised_user_message_in_train_or_valid": 0,
+   "normalised_surface_text_in_train_or_valid": 0,
+   "surface_examples": [],
+   "surface_overlap_by_kind": {}
+  }
+ },
+ "files": {
+  "train.jsonl": "ec72ce61a1827bd90daa537325851d7387bbe1c4204eda8aba2da54bd43c3401",
+  "valid.jsonl": "1e10ff7965a566a753b9a592e555995cbbc52cb29b8fc86deacb1d518da46a96",
+  "test.jsonl": "22890e5a2a84726b5aec9b54ba535c3032a048d15cd82405722acef04607763f",
+  "mlx/train.jsonl": "e625f90de426bf70b65f06eeb5abb9a1f0c0c17ec4293cfe228b668738926c5b",
+  "mlx/valid.jsonl": "a7d47643e2cb2b9499d6aa0c5532fe831dbbc18c4beb9806aeb03c8139c3b93c",
+  "mlx/test.jsonl": "b71dd9b85f51a218e4853d5f2da9f3e3167e6d32625d2d8afa1867121f72ca72"
+ },
+ "held_out_ids_sha256": "6944b2e335a0cf51f55c9b5843d124e67bd2a998ed63551d5014dcc04d67baf7",
+ "n_train": 5336,
+ "n_valid": 360
+}

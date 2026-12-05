@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: the host beside the robot screen</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  /* Recorded on the frame's own background (#0d0a09, web/frame.html) and laid over the robot-screen scenes by
+     tools/assemble.py, in the free corner below the door panel (crop HOST_BOX). The character talks while Hemy's
+     lines play and listens while Lena speaks (timeline from WORK/narration.json, tools/shoot.mjs --host 1). */
+  body { background: #0d0a09; }
+  .host { position: absolute; left: 1588px; top: 828px; width: 252px; height: 252px; }
+</style>
+</head>
+<body>
+  <div class="host" data-hemy="listen" data-hemy-name="host"></div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

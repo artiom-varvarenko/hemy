@@ -1,0 +1,58 @@
+{
+ "set": "/home/user/projects/hack-apertus-basel/hemy/docs/core-task/bench/blind_set.jsonl",
+ "set_sha256": "7702b76ac4817f1dfa14d86b3cc32c4c3003d82d19d121ae15b5b48938ac7fed",
+ "n_rows": 880,
+ "seed": 7,
+ "base": "https://gateway.keera.ch/api/v1",
+ "model": "apertus-v1-5-70b",
+ "prompt_version": "r2",
+ "transport": "gateway",
+ "logprobs_requested": true,
+ "chat_template_kwargs_sent": true,
+ "timeout_s": 90,
+ "interval_s": 1.0,
+ "frozen_check": {
+  "checked": [],
+  "not_listed": [
+   "prompts.py",
+   "reader.py",
+   "baseline.py",
+   "run.py",
+   "analyse.py"
+  ]
+ },
+ "settings": {
+  "CONF_BAR": 0.0,
+  "EXACT_LIST_RULE": true,
+  "MAX_TEXT": 300,
+  "MAX_TOKENS": 48,
+  "ORDERINGS": 1
+ },
+ "sha256": {
+  "prompts.py": "6d8d1c4f2f74f1a8a2d7e14b1d2392c36a879de9124b400276b55213c0d092c0",
+  "reader.py": "6119fd494e37928d0b7b7595c032223fb587b083001b522d20ad3367a58f3ab5",
+  "baseline.py": "0007d7d22ebf205e593735c9b5476296d1834729329f76f4c9ddb4f6160eb3ff",
+  "run.py": "025ca59dc8c0c80dcd41bd93010e9ebdd0e57f26d6c627e6b5ae260ebbcdfe2f",
+  "analyse.py": "532fd961e7211e035027865c829c5f32cec69e73345f90b8ce23f5e53aee1a64",
+  "ft/run_gateway.py": "c340b8d1cac25f32b50a72d615e9328cf9c38485a9a4fdb79cc95c1e7522c5cc"
+ },
+ "catalog_sha256": "bb59334281eace6a1ca8d1068f8bd46331d76309310fd4ea802f12541831e249",
+ "list_sizes": {
+  "bar": 13,
+  "minibar": 14,
+  "restaurant": 10,
+  "room_service": 5,
+  "request_kinds": 10,
+  "special_requests": 8
+ },
+ "started": "2026-12-05T00:52:05",
+ "sessions": [
+  "2026-12-05T00:52:05"
+ ],
+ "served_models": {
+  "apertus-v1-5-70b": 854
+ },
+ "retries_this_session": 0,
+ "skipped_this_session": 0,
+ "finished": "2026-12-05T01:07:17"
+}

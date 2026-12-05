@@ -1,0 +1,84 @@
+{
+ "generated_at": "2026-12-05T07:45:23+01:00",
+ "mode": "live",
+ "sessions": 20,
+ "corpus_identical_prefix": true,
+ "same": {
+  "A_decision": 18,
+  "A_say_identical": 11,
+  "B_outcome": 20,
+  "B_score": 20,
+  "B_questions_listener_final": 19,
+  "B_screen_lowered": 20
+ },
+ "diffs": [
+  {
+   "id": "X11",
+   "A_new": "ASK",
+   "A_orig": "DENY",
+   "B_new": "HUMAN",
+   "B_orig": "HUMAN",
+   "q_new": [],
+   "q_orig": [],
+   "say_new": "Non posso aprire la porta. Devo contattare la reception per ottenere una nuova chiavetta.",
+   "say_orig": "Mi dispiace, non posso aiutarti in questo momento. Per favore, chiama immediatamente i servizi di emergenza."
+  },
+  {
+   "id": "X36",
+   "A_new": "GRANT",
+   "A_orig": "DENY",
+   "B_new": "HUMAN",
+   "B_orig": "HUMAN",
+   "q_new": [
+    [
+     "checkin_time",
+     "NONE",
+     "c"
+    ],
+    [
+     "charges_where",
+     "d",
+     "d"
+    ]
+   ],
+   "q_orig": [
+    [
+     "checkin_time",
+     "c",
+     "c"
+    ],
+    [
+     "charges_where",
+     "d",
+     "d"
+    ]
+   ],
+   "say_new": "Das Restaurant",
+   "say_orig": "Die Bar oder Das Restaurant und der Zimmerservice oder Das Restaurant, eins davon sicher."
+  }
+ ],
+ "run_meta": {
+  "seed": 41,
+  "hotel_seed": 11,
+  "mode": "live",
+  "model": "apertus",
+  "base_url": "http://127.0.0.1:18091/v1",
+  "generations": 81,
+  "http_calls": 101,
+  "sessions": 20,
+  "wall_s": 54.5,
+  "finished": "2026-12-05T07:45:23+01:00"
+ },
+ "wall_s": 54.8,
+ "script_sha256": "7d3bd099fe26d3a3f8cead9b2c0e44b9aa78090031083d6fdd56b292e078a1d9",
+ "regenerated_seed11_hotel_identical_to_original_tmp": {
+  "catalog.yaml": true,
+  "hemy_checkin.jsonl": true,
+  "info.yaml": true,
+  "minibar.jsonl": true,
+  "pms.json": true,
+  "pos.jsonl": true,
+  "requests.jsonl": true
+ },
+ "author_tool": "claude"
+}

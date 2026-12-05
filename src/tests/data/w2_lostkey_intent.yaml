@@ -1,0 +1,252 @@
+# Wave 2 B (docs/night/WAVE2.md 4.1, 9.1): sentences said or typed to Ask Hemy. positive = starts the lost-key flow.
+# The first five of each list are WAVE2.md's mandatory sentences.
+en:
+  positive:
+    - I lost my key
+    - I can't find my room key
+    - I locked myself out
+    - I left my key card in the room
+    - I lost my key, can I have another one?
+    - I've lost my room card
+    - My key card doesn't work anymore
+    - My card stopped working
+    - I'm locked out of my room
+    - I can't get into my room, my key is gone
+    - I forgot my key inside the room
+    - Lost key
+    - my keycard is not working
+    - I misplaced my key card, can you help me?
+    - help, I lost the card for room 214
+  negative:
+    - I found a key in the lobby
+    - Where do I leave my key when I check out?
+    - Can I get a second key for my wife?
+    - What time is check-out?
+    - Is there a key for the safe?
+    - What time is breakfast?
+    - Can I have an extra key for my colleague?
+    - I found a key card on the floor
+    - How do I open the minibar?
+    - What is the Wi-Fi password?
+    - Can you call me a taxi?
+    - Do I give the key back at the reception?
+    - Where is the gym?
+    - Can I get a spare key?
+    - Is the bar still open?
+de:
+  positive:
+    - Ich habe meinen Schlüssel verloren
+    - Ich finde meine Zimmerkarte nicht mehr
+    - Ich habe mich ausgesperrt
+    - Meine Karte liegt im Zimmer
+    - Meine Schlüsselkarte funktioniert nicht mehr
+    - Schlüssel verloren
+    - Ich habe meine Karte verloren, kann ich eine neue haben?
+    - Ich komme nicht mehr in mein Zimmer
+    - Meine Karte geht nicht
+    - Ich habe die Zimmerkarte im Zimmer vergessen
+    - Ich finde meinen Schlüssel nicht
+    - Die Karte öffnet die Tür nicht
+    - Ich bin ausgesperrt
+    - Mein Schlüssel ist verloren gegangen
+    - Hilfe, ich habe meinen Zimmerschlüssel verloren
+  negative:
+    - Ich habe einen Schlüssel gefunden
+    - Wo gebe ich beim Check-out den Schlüssel ab?
+    - Kann ich eine zweite Karte für meine Frau bekommen?
+    - Bis wann ist der Check-out?
+    - Gibt es einen Schlüssel für den Safe?
+    - Wann gibt es Frühstück?
+    - Wie lautet das WLAN-Passwort?
+    - Ich habe eine Karte im Lift gefunden
+    - Kann ich eine zusätzliche Karte für meinen Kollegen haben?
+    - Wo ist das Fitnessstudio?
+    - Können Sie mir ein Taxi rufen?
+    - Muss ich den Schlüssel bei der Abreise abgeben?
+    - Ist die Bar noch offen?
+    - Wie funktioniert die Minibar?
+    - Kann ich eine weitere Karte haben?
+fr:
+  positive:
+    - J'ai perdu ma clé
+    - Je ne trouve plus ma carte de chambre
+    - Je suis enfermé dehors
+    - J'ai laissé ma carte dans la chambre
+    - Ma carte ne marche plus
+    - J'ai perdu ma clef
+    - Clé perdue
+    - Je n'arrive plus à entrer dans ma chambre
+    - Ma carte ne fonctionne pas
+    - J'ai oublié ma clé dans la chambre
+    - Je suis enfermée dehors
+    - Je ne peux plus entrer dans ma chambre
+    - J'ai perdu la carte de ma chambre, pouvez-vous m'aider ?
+    - je ne trouve pas ma clé
+    - J'ai perdu ma carte, puis-je en avoir une autre ?
+  negative:
+    - J'ai trouvé une clé
+    - Où dois-je rendre la clé au départ ?
+    - Puis-je avoir une deuxième carte pour ma femme ?
+    - À quelle heure est le check-out ?
+    - Y a-t-il une clé pour le coffre ?
+    - À quelle heure est le petit-déjeuner ?
+    - Quel est le mot de passe Wi-Fi ?
+    - J'ai trouvé une carte dans l'ascenseur
+    - Puis-je avoir une clé pour mon collègue ?
+    - Où est la salle de sport ?
+    - Pouvez-vous m'appeler un taxi ?
+    - Le bar est-il encore ouvert ?
+    - Comment fonctionne le minibar ?
+    - À quelle heure est le départ ?
+    - Puis-je avoir une autre carte ?
+it:
+  positive:
+    - Ho perso la chiave
+    - Non trovo più la tessera della camera
+    - Sono rimasto chiuso fuori
+    - Ho lasciato la tessera in camera
+    - La mia tessera non funziona più
+    - Ho perso la mia chiave
+    - Chiave persa
+    - Non riesco a entrare in camera
+    - Non riesco più a entrare in camera
+    - Ho dimenticato la chiave in camera
+    - Sono rimasta chiusa fuori
+    - La chiave non funziona
+    - Ho perso la tessera, posso averne un'altra?
+    - non trovo la chiave della camera
+    - Aiuto, ho perso la chiave della stanza
+  negative:
+    - Ho trovato una chiave
+    - Dove lascio la chiave al check-out?
+    - Posso avere una seconda tessera per mia moglie?
+    - A che ora è il check-out?
+    - C'è una chiave per la cassaforte?
+    - A che ora è la colazione?
+    - Qual è la password del Wi-Fi?
+    - Ho trovato una tessera nell'ascensore
+    - Posso avere una chiave per il mio collega?
+    - Dov'è la palestra?
+    - Può chiamarmi un taxi?
+    - Il bar è ancora aperto?
+    - Come funziona il minibar?
+    - Devo restituire la chiave alla partenza?
+    - Posso avere un'altra tessera?
+gsw:
+  positive:
+    - Ich ha mi Schlüssel verlore
+    - Ich find mini Zimmerkarte nüme
+    - Ich ha mi usgsperrt
+    - Mini Charte isch im Zimmer inne
+    - Mini Charte gaht nüme
+    - Ich ha d Charte verlore
+    - Schlüssel verlore
+    - Ich chume nüme is Zimmer
+    - Mini Charte funktioniert nüme
+    - Ich bi usgsperrt
+  negative:
+    - Ich ha en Schlüssel gfunde
+    - Wo chan i de Schlüssel abgeh bim Uschecke?
+    - Chönnt i e zweiti Charte für mini Frau ha?
+    - Wänn isch de Check-out?
+    - Hät de Safe en Schlüssel?
+    - Wänn gits Zmorge?
+    - Wie isch s WLAN-Passwort?
+    - Ich ha e Charte im Lift gfunde
+    - Isch d Bar no offe?
+    - Chönd Sie mir es Taxi bstelle?
+
+# Round 2 (02:20): paraphrases written after the first tuning; the word list was then extended for the
+# misses among them (so they are no longer held out). Not in the live run of 02:16.
+en_round2:
+  positive_round2:
+  - I've lost the key to my room
+  - My room key is lost
+  - I can't open my door, the card doesn't work
+  - I locked my key in the room
+  - I don't have my key anymore
+  - I lost my keycard somewhere in town
+  - The key card won't open my door
+  - I left the key inside my room
+  - I can't find the card for my room
+  - Hi, I've locked myself out of my room
+  negative_round2:
+  - Somebody found a key at the bar
+  - Can I keep my key after check-out?
+  - My friend needs a key too
+  - How late can I check out?
+  - Where can I store my luggage?
+  - The safe in my room is locked
+  - I need a key for my colleague in room 210
+  - Can I have two keys?
+  - Where is the key box?
+  - Thank you for the key!
+de_round2:
+  positive_round2:
+  - Ich habe den Zimmerschlüssel verloren
+  - Mein Schlüssel ist weg
+  - Ich kann meine Tür nicht öffnen, die Karte geht nicht
+  - Ich habe den Schlüssel im Zimmer liegen lassen
+  - Ich habe keinen Schlüssel mehr
+  - Die Zimmerkarte funktioniert nicht
+  - Ich komme nicht ins Zimmer
+  - Ich habe meine Schlüsselkarte verlegt
+  - Wo ist mein Schlüssel? Ich finde ihn nicht
+  - Ich habe mich aus meinem Zimmer ausgesperrt
+  negative_round2:
+  - Jemand hat einen Schlüssel gefunden
+  - Kann ich den Schlüssel nach dem Check-out behalten?
+  - Mein Freund braucht auch einen Schlüssel
+  - Wo kann ich mein Gepäck lassen?
+  - Der Safe ist verschlossen
+  - Ich brauche zwei Karten
+  - Wo ist die Schlüsselbox?
+  - Danke für den Schlüssel
+  - Wann öffnet das Restaurant?
+  - Kann ich spät auschecken?
+fr_round2:
+  positive_round2:
+  - J'ai égaré ma clé
+  - Ma clé ne fonctionne plus
+  - Je n'ai plus ma carte
+  - J'ai perdu la clé de ma chambre
+  - Je ne peux pas ouvrir ma porte
+  - Ma carte n'ouvre pas la porte
+  - Je suis bloqué dehors
+  - J'ai oublié ma carte à l'intérieur
+  - Je ne retrouve plus ma clé
+  - Ma carte-clé ne marche pas
+  negative_round2:
+  - Quelqu'un a trouvé une clé
+  - Puis-je garder ma clé après le départ ?
+  - Mon ami a besoin d'une clé
+  - Où puis-je laisser mes bagages ?
+  - Le coffre est fermé
+  - J'ai besoin de deux cartes
+  - Où est la boîte à clés ?
+  - Merci pour la clé
+  - Le restaurant ouvre quand ?
+  - Puis-je partir plus tard ?
+it_round2:
+  positive_round2:
+  - Ho smarrito la chiave
+  - La tessera non apre la porta
+  - Non ho più la chiave
+  - Ho perso la chiave della mia camera
+  - Non riesco ad aprire la porta
+  - Sono chiuso fuori dalla camera
+  - Ho dimenticato la tessera dentro
+  - Non trovo la mia tessera
+  - La scheda non funziona
+  - Mi sono chiuso fuori
+  negative_round2:
+  - Qualcuno ha trovato una chiave
+  - Posso tenere la chiave dopo il check-out?
+  - Il mio amico ha bisogno di una chiave
+  - Dove posso lasciare i bagagli?
+  - La cassaforte è chiusa
+  - Mi servono due tessere
+  - Dov'è la cassetta delle chiavi?
+  - Grazie per la chiave
+  - Quando apre il ristorante?
+  - Posso partire più tardi?

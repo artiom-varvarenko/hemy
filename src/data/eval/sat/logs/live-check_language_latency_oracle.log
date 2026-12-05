@@ -1,0 +1,36 @@
+{
+ "n_rooms": 33,
+ "reps": 5,
+ "sessions": 165,
+ "all_rooms": {
+  "n": 165,
+  "outcomes": {
+   "FULL": 79,
+   "LIMITED": 86
+  },
+  "questions_median": 6
+ },
+ "session_rooms": {
+  "n": 20,
+  "outcomes": {
+   "FULL": 20
+  },
+  "questions_median": 6.0
+ },
+ "other_rooms": {
+  "n": 145,
+  "outcomes": {
+   "FULL": 59,
+   "LIMITED": 86
+  },
+  "questions_median": 6
+ },
+ "bottom_half_rooms": {
+  "n": 85,
+  "outcomes": {
+   "FULL": 19,
+   "LIMITED": 66
+  },
+  "questions_median": 6
+ }
+}

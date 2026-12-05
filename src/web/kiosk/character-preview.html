@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy · character preview</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/kiosk/kiosk.css">
+<style>
+  /* Every state of the character from /static/shared/character/ (or the built-in placeholder), at the kiosk's
+     three sizes for a 1280x800 robot screen, on the day and the night field. See design/CHARACTER-SPEC.md. */
+  body.kiosk.preview { overflow: auto; height: auto; min-height: 100vh; padding: 32px; box-sizing: border-box; font-size: 18px; -webkit-user-select: text; user-select: text; }
+  .pv-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; margin-bottom: 24px; }
+  .pv-head h1 { font-family: var(--f-display); font-size: 34px; font-weight: 760; letter-spacing: -0.02em; margin-right: 12px; }
+  .pv-head .meta { color: var(--c-ink-soft); }
+  .pv-ctl { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .pv-ctl button { font: inherit; font-weight: 600; padding: 10px 16px; border-radius: 8px; border: 0; background: var(--c-surface); color: var(--c-ink); cursor: pointer; }
+  .pv-ctl button.on { background: var(--c-ink); color: var(--c-ground); }
+  .pv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--cell), 1fr)); gap: 20px; }
+  .pv-cell { display: flex; flex-direction: column; gap: 8px; }
+  .pv-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .pv-box { position: relative; display: flex; align-items: flex-end; justify-content: center; padding: 14px; border-radius: 8px; min-height: var(--box); }
+  .pv-box.day { background: #DA291C; }
+  .pv-box.night { background: #4A0F0C;
+    --k-card: #0C0A0A; --k-card-ink: #E8DDD4; --k-card-mark: #C02E1E; --k-card-edge: rgba(243,231,222,.14);
+    --hemy-body: #E6D8CE; --hemy-ink: #0C0A0A; --hemy-accent: #C02E1E; }
+  .pv-host { position: relative; flex: none; }
+  .pv-cell b { font-weight: 650; }
+  .pv-cell span { color: var(--c-ink-soft); font-size: 15px; }
+</style>
+</head>
+<body class="kiosk preview">
+<div class="pv-head"><h1>Hemy, every state</h1><span class="meta" id="meta">loading</span></div>
+<div class="pv-ctl" id="ctl"></div>
+<main class="pv-grid" id="grid"></main>
+<script type="module">
+import { mountCharacter } from '/static/shared/character.js';
+
+// loops stay on; one-shots replay every 2.6 s (their fallbacks show what the kiosk would get)
+// the same lists as character.json (states, oneshots): happy is a one-shot, point-right the other arm's point
+const LOOPS = ['idle', 'listen', 'talk', 'think', 'work', 'reassure', 'sleep', 'sad'];
+const ONESHOTS = ['happy', 'celebrate', 'wake', 'greet', 'goodbye', 'nod', 'wink', 'surprised', 'confused', 'point', 'point-right'];
+// the three kiosk sizes on the 1280x800 robot screen (u = 12.8 px): hero and attract 28u, outcome 26u, corner 14u
+const SIZES = [['Hero, attract (28u)', 358, 'hero'], ['Outcome (26u)', 333, 'outcome'], ['Corner (14u)', 179, 'companion']];
+const grid = document.getElementById('grid');
+const ctl = document.getElementById('ctl');
+let size = 2;
+let speaking = false;
+let live = [];
+let timers = [];
+
+async function build() {
+  timers.forEach(clearInterval); timers = [];
+  live.forEach((c) => { try { c.destroy(); } catch (e) { /* ignore */ } });
+  live = [];
+  grid.textContent = '';
+  const [label, px, place] = SIZES[size];
+  grid.style.setProperty('--cell', Math.max(260, px * 2 + 40) + 'px');
+  let first = null;
+  for (const name of LOOPS.concat(ONESHOTS)) {
+    const cell = document.createElement('div');
+    cell.className = 'pv-cell';
+    const pair = document.createElement('div');
+    pair.className = 'pv-pair';
+    for (const time of ['day', 'night']) {
+      const box = document.createElement('div');
+      box.className = 'pv-box ' + time;
+      const host = document.createElement('div');
+      host.className = 'pv-host';
+      box.appendChild(host);
+      pair.appendChild(box);
+      const c = await mountCharacter(host, { placement: place, state: 'idle' });
+      first = first || c;
+      const w = Math.min(px, px * c.aspect);
+      host.style.width = Math.round(w) + 'px';
+      host.style.height = Math.round(w / c.aspect) + 'px';
+      box.style.setProperty('--box', Math.round(w / c.aspect + 28) + 'px');
+      c.setPlacement(place);
+      c.setNight(time === 'night');
+      c.setSpeaking(speaking);
+      if (LOOPS.indexOf(name) >= 0) c.setState(name);
+      else { c.play(name); timers.push(setInterval(() => c.play(name), 2600)); }
+      live.push(c);
+    }
+    const cap = document.createElement('div');
+    const b = document.createElement('b');
+    b.textContent = name;
+    const kind = document.createElement('span');
+    kind.textContent = LOOPS.indexOf(name) >= 0 ? ' loop' : ' one-shot, every 2.6 s';
+    cap.append(b, kind);
+    cell.append(pair, cap);
+    grid.appendChild(cell);
+  }
+  document.getElementById('meta').textContent = first
+    ? `format ${first.format}, name ${first.name}, aspect ${first.aspect.toFixed(3)}; size ${label}, ${px} px wide at most`
+    : 'no character';
+}
+
+function controls() {
+  ctl.textContent = '';
+  SIZES.forEach((s, i) => {
+    const b = document.createElement('button');
+    b.textContent = s[0];
+    b.className = i === size ? 'on' : '';
+    b.onclick = () => { size = i; controls(); build(); };
+    ctl.appendChild(b);
+  });
+  const sp = document.createElement('button');
+  sp.textContent = speaking ? 'Speaking: on' : 'Speaking: off';
+  sp.className = speaking ? 'on' : '';
+  sp.onclick = () => { speaking = !speaking; live.forEach((c) => c.setSpeaking(speaking)); controls(); };
+  ctl.appendChild(sp);
+}
+// the eyes follow the pointer, as Hemy glances at a tap on the kiosk
+addEventListener('pointermove', (e) => {
+  const x = (e.clientX / innerWidth) * 2 - 1;
+  const y = (e.clientY / innerHeight) * 2 - 1;
+  live.forEach((c) => c.lookAt(x, y));
+});
+const q = new URLSearchParams(location.search);
+if (q.has('size')) size = Math.max(0, Math.min(2, Number(q.get('size')) || 0));
+controls();
+build();
+</script>
+</body>
+</html>

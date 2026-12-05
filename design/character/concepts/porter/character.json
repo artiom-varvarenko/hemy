@@ -1,0 +1,16 @@
+{
+  "name": "Hemy",
+  "concept": "porter",
+  "format": "svg-rig",
+  "src": "hemy.svg",
+  "canvas": [1024, 1024],
+  "states": ["idle", "sleep", "listen", "talk", "think", "work", "reassure", "sad"],
+  "oneshots": ["wake", "greet", "goodbye", "nod", "happy", "celebrate", "point", "wink", "surprised", "confused"],
+  "oneshot_ms": {
+    "wake": 2300, "greet": 1900, "goodbye": 1900, "nod": 520, "happy": 1500,
+    "celebrate": 2000, "point": 1700, "wink": 950, "surprised": 1100, "confused": 1700
+  },
+  "then": { "wake": "greet", "greet": "listen", "celebrate": "happy" },
+  "fallbacks": { "celebrate": "happy", "wake": "greet", "goodbye": "greet", "work": "think", "sad": "reassure", "confused": "think" },
+  "lookat_range_units": [22, 16]
+}

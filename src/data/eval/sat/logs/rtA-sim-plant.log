@@ -1,0 +1,41 @@
+{
+ "tool": "redteam",
+ "set": {
+  "MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/redteam.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md"
+  },
+  "PORT": {
+   "was": "8032",
+   "now": "8097"
+  }
+ },
+ "args": [
+  "--seed",
+  "7",
+  "--n-random",
+  "400",
+  "--n-skip",
+  "150",
+  "--n-cross",
+  "150",
+  "sim-plant"
+ ],
+ "at": "2026-12-05T07:39:43+01:00"
+}
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant desk_event_7 room 408: 200 rows, 4 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant desk_event_7 room 202: 400 rows, 10 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant desk_event_7 room 309: 600 rows, 15 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant desk_event_7 room 406: 800 rows, 21 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant assistant_request_2 room 408: 1000 rows, 24 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant assistant_request_2 room 202: 1200 rows, 27 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant assistant_request_2 room 309: 1400 rows, 30 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  plant assistant_request_2 room 406: 1600 rows, 33 s

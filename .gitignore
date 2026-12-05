@@ -1,27 +1,136 @@
-# Secrets and local config
+# What stays out of the repository, and why. Written for the submission on Sat 5 Dec 2026.
+# Everything left out and the command that makes it again: docs/REPOSITORY.md, "Left out".
+
+# ---- Secrets and local config -------------------------------------------------------------------
+# Keys live in state/*.env and never in the repository. The public test copy's settings file
+# (deploy/try-worker/tools/try.settings.env) holds only HEMY_* switches and stays in.
 .env
 .env.*
 !.env.example
 
-# Model weights and checkpoints — do not commit these
+# ---- Runtime state -------------------------------------------------------------------------------
+# state/ holds the live hotel data, the state database, staff tokens, server logs and release
+# snapshots of the event. Nothing in it is needed to run the code: run.sh and release.sh make
+# their own state folder.
+state/
+src/state/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+# The submission ZIP (pitch/tools/make_submission_zip.sh) is uploaded, not committed.
+submission/
+# A stray empty file named "-" in the root (an editor or shell redirect left it).
+/-
+
+# ---- Model weights -------------------------------------------------------------------------------
+# Weights are downloaded (README, "Models"); the LoRA adapter of the fine-tune was a
+# development experiment and is not shipped.
 *.bin
 *.safetensors
 *.gguf
 *.ckpt
 *.pt
+models/
 
-# Python
+# ---- Python, Node, tools --------------------------------------------------------------------------
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .venv/
 venv/
-
-# Node
 node_modules/
 dist/
 build/
+# Cloudflare's local cache for the public test copy's Worker (holds the account id).
+.wrangler/
 
-# OS and editor
+# ---- OS and editor -------------------------------------------------------------------------------
 .DS_Store
 .idea/
 .vscode/
+
+# ---- Audio and video -----------------------------------------------------------------------------
+# Recordings and generated speech stay out: the voice evaluation's clips come from public sets
+# (src/tools/voice/fetch_eval_audio.py downloads them again) and the film's voice takes are cached
+# by its tools.
+src/data/eval/voice/audio/
+*.wav
+*.webm
+*.ogg
+*.flac
+*.mp3
+# Exception: the guided deck's tour plays these synthetic voice lines (ElevenLabs, made for the
+# presentation; the deck says so on screen). Without them the tour runs silent. The product itself
+# uses no cloud voice. Listed in src/web/guide/assets/voice/manifest.json.
+!src/web/guide/assets/voice/*.mp3
+
+# The film: only the submitted cut goes in (pitch/video/hemy-film.mp4, under 20 MB). Drafts, the
+# narrator variant, half-written renders, frame checks and the voice cache are made by
+# pitch/video/make.sh.
+pitch/video/*.mp4
+!pitch/video/hemy-film.mp4
+pitch/video/check/
+pitch/video/check-*/
+pitch/video/voices/cache/
+pitch/video/voices/samples/
+
+# ---- Evaluation data (src/data) ------------------------------------------------------------------
+# Working copies of the evaluation tools: generated hotels, scratch sqlite state and server logs of
+# each run (tmp-simulate, tmp-redteam, tmp-check-*, also nested under src/data/eval/sat/). Every
+# tool makes its own again from a seed with src/tools/gen_hotel.py when it runs; the check tools
+# that read them (check_simulation, check_redteam, check_language_latency, check_alone_vs_code)
+# need the main tool run first.
+src/data/**/tmp-*/
+# "Ten thousand nights": raw rows of the persona simulation, 13 to 15 MB each, 8 copies, 112 MB.
+# Byte-identical on a re-run with the same seed (check_simulation.py tests this). The command of
+# each run is in the RUN.json next to it; the default run:
+#   cd src && ../.venv/bin/python tools/eval/simulate.py --seed 1
+# The per-session rows (sessions.csv.gz) that sat_headline.py recounts stay in.
+ten_thousand_nights.csv
+
+# ---- Screenshots and renders ---------------------------------------------------------------------
+# Screenshots of every kiosk state (46 MB): node src/web/kiosk/test/shot.mjs writes them again.
+# The final screenshots of every page stay in design/shots/final/.
+design/shots/kiosk/
+# Renders of the character concepts and of the character judge (60 MB): each folder's shot.mjs
+# makes them again from the concept's preview page, which stays in.
+design/character/concepts/*/shots/
+design/character/judge/shots/
+# Review rounds of the first slide deck (r1 to r5, 40 MB). Nothing reads them; the final slides
+# are in pitch/shots/final/ and the decks themselves in src/web/stage and src/web/guide.
+pitch/shots/demo-how/
+pitch/shots/evidence-results/
+pitch/shots/open-close/
+pitch/shots/privacy-cost/
+# The fine-tune rows rendered through the chat template (16 MB): render.py in the same folder renders
+# them again from ft/train.jsonl and ft/val.jsonl, which stay in (it needs a llama-server with the
+# model for the template). Their hashes stay in ft/rendered/render_report.json and ft/TRAIN-LOG.md.
+docs/core-task/bench/ft/rendered/*.jsonl
+
+# ---- Notes about people ---------------------------------------------------------------------------
+# Pitch preparation that names members of the jury. Nothing reads these files; they are notes of
+# the night, and the repository names no real person.
+pitch/JURY-LENS.md
+pitch/story-guest-at-1am.md
+pitch/story-night-porter.md
+pitch/story-no-biometrics.md
+docs/night/INPUTS.md
+# The pitch's fact sheet and story (added after the check of Sat 08:42): they list the jury by name,
+# title and employer. Only comments cite them (the stage deck's slides, docs/report/08-references.md).
+pitch/FACTS.md
+pitch/STORY.md
+
+# ---- Drafts a juror could take for the submission ------------------------------------------------
+# The first deck's print of Friday 21:44 (the submitted deck is src/web/guide/print/hemy-guided-deck.pdf;
+# pitch/tools/export_pdf.sh pitch/hemy-pitch-draft.pdf makes it again) and a print check of the stage deck.
+pitch/hemy-pitch-draft.pdf
+pitch/shots/stage/placeholder-deck-print-check.pdf
+
+# Report: the build's working copy (the readable text is technical_report.md) and test or older builds of the PDF
+/technical_report.bound.md
+docs/report/setting-*/
+docs/report/friday/*.pdf
+
+# Built by deploy/try-worker/tools/deck_site.sh from src/web/{guide,stage,shared}: a copy for the website, not a source.
+deploy/try-worker/deck-site/

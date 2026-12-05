@@ -1,0 +1,81 @@
+{
+ "same_ids_same_order": true,
+ "porter_MAX_TOKENS": {
+  "label": 4,
+  "screen": 8,
+  "choose": 90,
+  "phrase": 70,
+  "say": 170,
+  "info": 260,
+  "report": 420
+ },
+ "request_equal_except_lora": {
+  "rows_differing_by_task": {}
+ },
+ "lora_field_pairs": {
+  "[{\"id\": 0, \"scale\": 0.0}] -> [{\"id\": 0, \"scale\": 1.0}]": 470
+ },
+ "prompt_hash_equal_to_test_row": {
+  "label:True": 150,
+  "screen:True": 150,
+  "choose:True": 150,
+  "choose_schema_enum=eligible:True": 150,
+  "phrase:True": 20
+ },
+ "thinking_off_in_chat_requests": {
+  "label:True": 150,
+  "screen:True": 150,
+  "phrase:True": 20
+ },
+ "request_shape_equals_llm_py": {
+  "label:True": 150,
+  "screen:True": 150,
+  "choose:True": 150,
+  "phrase:True": 20
+ },
+ "responses_with_reasoning_text": {
+  "label:False": 300,
+  "screen:False": 300,
+  "choose:False": 300,
+  "phrase:False": 40
+ },
+ "system_fingerprints": {
+  "b12977-1579b0254": 640,
+  "none": 300
+ },
+ "choose_prompt_tail": "the day they check out\n- card_type (family booking, 1.2 bits): the card left as a deposit<|user_end|><|assistant_start|>",
+ "server_base": [
+  "http://127.0.0.1:18093",
+  "b12977-1579b0254",
+  "/Users/user/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf",
+  1,
+  8192,
+  "[{\"id\": 0, \"path\": \"/Users/user/hemy-finetune/adapters/run2-lora-f16.gguf\", \"scale\": 0.0, \"task_name\": \"\", \"prompt_prefix\": \"\"}]"
+ ],
+ "server_tuned": [
+  "http://127.0.0.1:18093",
+  "b12977-1579b0254",
+  "/Users/user/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf",
+  1,
+  8192,
+  "[{\"id\": 0, \"path\": \"/Users/user/hemy-finetune/adapters/run2-lora-f16.gguf\", \"scale\": 0.0, \"task_name\": \"\", \"prompt_prefix\": \"\"}]"
+ ],
+ "same_server_settings": true,
+ "pass_times": [
+  "2026-12-04 21:09:18 +0100",
+  "2026-12-04 21:14:38 +0100"
+ ],
+ "cache_used_base_tuned": {
+  "(True, True)": 470
+ },
+ "ood": {
+  "messages_equal_label_messages": 164,
+  "request_hash_equal": 164,
+  "dk_option_present": 0,
+  "request_equal_except_lora": 164,
+  "thinking_off": 164,
+  "max_tokens_4_logprobs_8": 164,
+  "lora_0_and_1": 164,
+  "n": 164
+ }
+}

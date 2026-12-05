@@ -1,0 +1,314 @@
+{
+ "tool": "language_latency",
+ "set": {
+  "PORT": {
+   "was": "8034",
+   "now": "8097"
+  },
+  "RESULT_MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/language_latency.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/language_latency.md"
+  }
+ },
+ "args": [
+  "--seed",
+  "34",
+  "--write"
+ ],
+ "at": "2026-12-05T05:38:34+01:00"
+}
+== listener
+  rm-no_match-1      exp=None porter=None model=None raw='NONE' 200ms
+  en-clean-2         exp=c porter=c model=c raw='C' 248ms
+  de-dont_know-1     exp=None porter=None model=None raw='NONE' 281ms
+  it-correction-3    exp=d porter=d model=d raw='D' 244ms
+  de-no_match-4      exp=None porter=None model=None raw='NONE' 286ms
+  es-clean-2         exp=e porter=e model=e raw='E' 171ms
+  gsw-no_match-2     exp=None porter=None model=None raw='NONE' 335ms
+  en-correction-3    exp=d porter=d model=d raw='D' 136ms
+  en-clean-3         exp=a porter=a model=a raw='A' 140ms
+  gsw-ordinal-3      exp=c porter=c model=c raw='C' 195ms
+  en-no_match-4      exp=None porter=None model=None raw='NONE' 286ms
+  de-messy-2         exp=d porter=d model=d raw='D' 206ms
+  de-multi-2         exp=d porter=d model=d raw='D' 142ms
+  ru-clean-2         exp=d porter=d model=d raw='D' 138ms
+  gsw-no_match-3     exp=None porter=None model=None raw='NONE' 164ms
+  it-correction-1    exp=d porter=d model=d raw='D' 264ms
+  it-ordinal-1       exp=b porter=b model=b raw='B' 328ms
+  de-clean-1         exp=a porter=a model=a raw='A' 209ms
+  fr-dont_know-1     exp=None porter=None model=None raw='NONE' 390ms
+  it-no_match-3      exp=None porter=None model=None raw='NONE' 294ms
+  fr-correction-4    exp=a porter=a model=a raw='A' 284ms
+  en-correction-4    exp=a porter=None model=a raw='A' 196ms
+  fr-ordinal-1       exp=b porter=b model=b raw='B' 173ms
+  it-dont_know-3     exp=None porter=None model=None raw='NONE' 289ms
+  de-correction-1    exp=a porter=a model=a raw='A' 274ms
+  en-messy-1         exp=c porter=c model=c raw='C' 363ms
+  en-multi-1         exp=a porter=d model=d raw='D' 190ms
+  gsw-dont_know-1    exp=None porter=None model=None raw='NONE' 226ms
+  gsw-ordinal-1      exp=b porter=b model=b raw='B' 139ms
+  gsw-messy-3        exp=d porter=d model=d raw='D' 204ms
+  fr-messy-3         exp=d porter=d model=d raw='D' 251ms
+  gsw-ordinal-4      exp=d porter=d model=d raw='D' 203ms
+  gsw-messy-1        exp=e porter=e model=e raw='E' 201ms
+  fr-no_match-4      exp=None porter=None model=None raw='NONE' 290ms
+  ru-dont_know-1     exp=None porter=None model=None raw='NONE' 286ms
+  rm-messy-1         exp=c porter=c model=c raw='C' 173ms
+  gsw-multi-1        exp=b porter=b model=b raw='B' 235ms
+  gsw-messy-2        exp=b porter=b model=b raw='B' 259ms
+  en-messy-2         exp=e porter=e model=e raw='E' 208ms
+  es-clean-1         exp=c porter=c model=c raw='C' 241ms
+  it-messy-3         exp=d porter=d model=d raw='D' 146ms
+  uk-clean-1         exp=d porter=d model=d raw='D' 209ms
+  fr-messy-4         exp=b porter=b model=b raw='B' 144ms
+  en-ordinal-3       exp=c porter=c model=c raw='C' 191ms
+  en-clean-4         exp=a porter=a model=a raw='A' 142ms
+  de-messy-3         exp=e porter=e model=e raw='E' 177ms
+  de-messy-1         exp=b porter=b model=b raw='B' 202ms
+  it-messy-2         exp=b porter=b model=b raw='B' 275ms
+  de-multi-1         exp=c porter=c model=c raw='C' 205ms
+  fr-multi-4         exp=None porter=a model=a raw='A' 200ms
+  gsw-ordinal-2      exp=a porter=None model=a raw='A' 139ms
+  rm-dont_know-1     exp=None porter=None model=None raw='NONE' 266ms
+  it-clean-3         exp=e porter=e model=e raw='E' 240ms
+  uk-no_match-1      exp=None porter=d model=d raw='D' 265ms
+  en-dont_know-4     exp=None porter=None model=None raw='NONE' 221ms
+  gsw-messy-4        exp=e porter=e model=e raw='E' 198ms
+  en-dont_know-2     exp=None porter=None model=None raw='NONE' 281ms
+  en-no_match-3      exp=None porter=None model=None raw='NONE' 193ms
+  de-correction-4    exp=c porter=c model=c raw='C' 139ms
+  fr-messy-2         exp=d porter=d model=d raw='D' 198ms
+  de-dont_know-2     exp=None porter=None model=None raw='NONE' 316ms
+  it-multi-1         exp=d porter=d model=d raw='D' 242ms
+  it-clean-1         exp=a porter=a model=a raw='A' 325ms
+  fr-correction-1    exp=a porter=a model=a raw='A' 263ms
+  it-multi-3         exp=None porter=c model=c raw='C' 261ms
+  en-messy-3         exp=d porter=d model=d raw='D' 137ms
+  it-no_match-4      exp=None porter=None model=None raw='NONE' 328ms
+  fr-no_match-2      exp=None porter=None model=None raw='NONE' 195ms
+  uk-clean-2         exp=e porter=e model=e raw='E' 140ms
+  gsw-multi-4        exp=None porter=b model=b raw='B' 193ms
+  fr-multi-1         exp=d porter=d model=d raw='D' 197ms
+  fr-no_match-3      exp=None porter=None model=None raw='NONE' 204ms
+  gsw-multi-3        exp=None porter=a model=a raw='A' 185ms
+  gsw-clean-2        exp=e porter=e model=e raw='E' 258ms
+  gsw-correction-2   exp=d porter=None model=d raw='D' 301ms
+  gsw-correction-4   exp=c porter=c model=c raw='C' 224ms
+  fr-ordinal-4       exp=d porter=d model=d raw='D' 160ms
+  it-dont_know-2     exp=None porter=None model=None raw='NONE' 285ms
+  en-multi-2         exp=d porter=c model=c raw='C' 238ms
+  gsw-clean-1        exp=a porter=None model=None raw='NONE' 253ms
+  de-ordinal-3       exp=c porter=c model=c raw='C' 201ms
+  en-ordinal-1       exp=b porter=b model=b raw='B' 234ms
+  rm-ordinal-1       exp=b porter=b model=b raw='B' 133ms
+  de-ordinal-2       exp=a porter=a model=a raw='A' 138ms
+  en-dont_know-1     exp=None porter=None model=None raw='NONE' 319ms
+  de-clean-2         exp=a porter=a model=a raw='A' 260ms
+  en-correction-2    exp=d porter=d model=d raw='D' 263ms
+  ru-messy-1         exp=e porter=e model=e raw='E' 178ms
+  it-no_match-2      exp=None porter=d model=d raw='D' 129ms
+  gsw-multi-2        exp=d porter=d model=d raw='D' 137ms
+  de-correction-3    exp=a porter=a model=a raw='A' 135ms
+  fr-clean-4         exp=a porter=a model=a raw='A' 138ms
+  it-dont_know-4     exp=None porter=None model=None raw='NONE' 197ms
+  fr-messy-1         exp=b porter=b model=b raw='B' 167ms
+  gsw-no_match-4     exp=None porter=None model=None raw='NONE' 339ms
+  fr-ordinal-3       exp=c porter=c model=c raw='C' 180ms
+  en-ordinal-4       exp=d porter=d model=d raw='D' 116ms
+  fr-clean-2         exp=e porter=e model=e raw='E' 241ms
+  de-multi-4         exp=None porter=d model=d raw='D' 287ms
+  gsw-no_match-1     exp=None porter=a model=a raw='A' 191ms
+  de-dont_know-4     exp=None porter=None model=None raw='NONE' 284ms
+  rm-clean-2         exp=d porter=d model=d raw='D' 194ms
+  it-correction-2    exp=c porter=c model=c raw='C' 273ms
+  en-no_match-2      exp=None porter=None model=None raw='NONE' 230ms
+  de-ordinal-1       exp=b porter=b model=b raw='B' 237ms
+  gsw-clean-3        exp=c porter=c model=c raw='C' 206ms
+  gsw-correction-1   exp=a porter=e model=e raw='E' 268ms
+  de-no_match-2      exp=None porter=None model=None raw='NONE' 157ms
+  de-messy-4         exp=d porter=d model=d raw='D' 139ms
+  fr-clean-1         exp=e porter=e model=e raw='E' 331ms
+  it-correction-4    exp=d porter=d model=d raw='D' 193ms
+  en-ordinal-2       exp=a porter=a model=a raw='A' 203ms
+  it-ordinal-4       exp=d porter=d model=d raw='D' 136ms
+  it-clean-2         exp=d porter=d model=d raw='D' 196ms
+  gsw-dont_know-2    exp=None porter=None model=None raw='NONE' 162ms
+  en-multi-3         exp=None porter=b model=b raw='B' 204ms
+  it-dont_know-1     exp=None porter=None model=None raw='NONE' 290ms
+  ru-clean-1         exp=b porter=b model=b raw='B' 259ms
+  de-clean-4         exp=c porter=c model=c raw='C' 273ms
+  de-clean-3         exp=a porter=a model=a raw='A' 241ms
+  es-dont_know-1     exp=None porter=None model=None raw='NONE' 347ms
+  fr-multi-2         exp=d porter=d model=d raw='D' 174ms
+  de-dont_know-3     exp=None porter=None model=None raw='NONE' 297ms
+  uk-dont_know-1     exp=None porter=None model=None raw='NONE' 364ms
+  fr-correction-2    exp=b porter=b model=b raw='B' 335ms
+  ru-ordinal-1       exp=b porter=b model=b raw='B' 137ms
+  fr-dont_know-2     exp=None porter=None model=None raw='NONE' 161ms
+  de-correction-2    exp=c porter=c model=c raw='C' 321ms
+  gsw-clean-4        exp=a porter=a model=a raw='A' 140ms
+  de-no_match-1      exp=None porter=None model=None raw='NONE' 222ms
+  de-no_match-3      exp=None porter=None model=None raw='NONE' 233ms
+  fr-no_match-1      exp=None porter=None model=b raw='B' 196ms
+  it-multi-2         exp=a porter=a model=a raw='A' 139ms
+  fr-correction-3    exp=a porter=a model=a raw='A' 204ms
+  fr-dont_know-4     exp=None porter=None model=None raw='NONE' 166ms
+  de-multi-3         exp=None porter=c model=c raw='C' 199ms
+  ru-no_match-1      exp=None porter=c model=c raw='C' 138ms
+  rm-clean-1         exp=b porter=b model=b raw='B' 191ms
+  fr-ordinal-2       exp=a porter=a model=a raw='A' 205ms
+  it-ordinal-3       exp=c porter=c model=c raw='C' 137ms
+  en-multi-4         exp=None porter=b model=b raw='B' 232ms
+  en-dont_know-3     exp=None porter=None model=None raw='NONE' 284ms
+  gsw-dont_know-3    exp=None porter=None model=None raw='NONE' 212ms
+  es-messy-1         exp=d porter=d model=d raw='D' 211ms
+  en-clean-1         exp=d porter=d model=d raw='D' 199ms
+  it-messy-1         exp=c porter=c model=c raw='C' 258ms
+  fr-multi-3         exp=None porter=e model=e raw='E' 289ms
+  es-no_match-1      exp=None porter=b model=b raw='B' 174ms
+  de-ordinal-4       exp=d porter=d model=d raw='D' 144ms
+  gsw-correction-3   exp=d porter=c model=c raw='C' 139ms
+  uk-ordinal-1       exp=c porter=c model=c raw='C' 202ms
+  en-no_match-1      exp=None porter=d model=d raw='D' 254ms
+  it-clean-4         exp=d porter=d model=d raw='D' 261ms
+  fr-dont_know-3     exp=None porter=None model=e raw='E' 136ms
+  it-no_match-1      exp=None porter=None model=None raw='NONE' 261ms
+  en-correction-1    exp=c porter=c model=c raw='C' 269ms
+  it-ordinal-2       exp=a porter=a model=a raw='A' 254ms
+  it-multi-4         exp=None porter=c model=c raw='C' 174ms
+  uk-messy-1         exp=d porter=d model=d raw='D' 235ms
+  fr-clean-3         exp=c porter=c model=c raw='C' 136ms
+  en-messy-4         exp=c porter=c model=c raw='C' 141ms
+  es-ordinal-1       exp=b porter=b model=b raw='B' 140ms
+  it-messy-4         exp=a porter=a model=a raw='A' 139ms
+  gsw-dont_know-4    exp=None porter=None model=None raw='NONE' 164ms
+  remark rem-en-skip    -> None skip_family:bar (217 ms)
+  remark rem-de-skip    -> None skip_family:minibar (266 ms)
+  remark rem-fr-skip    -> None skip_family:restaurant (303 ms)
+  remark rem-it-skip    -> None skip_family:room_service (328 ms)
+  remark rem-gsw-skip   -> None skip_family:minibar (252 ms)
+  remark rem-gsw-auth   -> HUMAN None (428 ms)
+  remark rem-en-other   -> HUMAN None (403 ms)
+  remark rem-es-auth    -> HUMAN None (358 ms)
+== phrase
+  bar_count          en   456 ms  used=True  How many items were on your last bill at our bar?
+  party              it   414 ms  used=True  Chi è registrato nella Sua camera?
+  room_service_time  it   374 ms  used=True  A che ora circa ha ordinato al servizio in camera?
+  bar_count          fr   729 ms  used=True  Combien d'articles figuraient sur votre dernière note au bar ?
+  minibar_drink      fr   759 ms  used=True  Quelle boisson avez-vous prise dans le minibar ?
+  minibar_drink      de   861 ms  used=True  Welches Getränk haben Sie aus der Minibar genommen?
+  hemy_topic         fr   713 ms  used=True  Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?
+  restaurant_dish    fr   445 ms  used=True  Lequel de ces plats avez-vous pris dans notre restaurant ?
+  room_service_time  de   776 ms  used=True  Um wie viel Uhr etwa haben Sie beim Zimmerservice bestellt?
+  room_service_time  en   462 ms  used=True  At about what time did you order room service?
+  charges_where      de   716 ms  used=True  Wo im Hotel haben Sie während Ihres Aufenthalts etwas auf Ihr Zimmer buchen lassen?
+  room_service_time  fr   721 ms  used=True  Vers quelle heure avez-vous commandé au service en chambre ?
+  bar_count          de   766 ms  used=True  Wie viele Artikel standen auf Ihrer letzten Rechnung an unserer Bar?
+  bar_count          it   492 ms  used=True  Quanti articoli c'erano sull'ultimo conto del nostro bar?
+  charges_where      it   769 ms  used=False  In quale punto dell'hotel ha fatto addebitare qualcosa sul conto della camera durante il soggiorno?
+  card_type          en   521 ms  used=True  Which payment method did you leave with us as a deposit?
+  party              en   324 ms  used=True  Who is registered in your room?
+  card_type          de   542 ms  used=True  Welches Zahlungsmittel haben Sie bei uns als Kaution hinterlegt?
+  minibar_drink      en   537 ms  used=True  Which drink did you take from the minibar?
+  card_type          fr   653 ms  used=True  Quel moyen de paiement avez-vous laissé en garantie ?
+  card_type          it   605 ms  used=True  Con quale metodo di pagamento ci ha lasciato la garanzia?
+  checkout_day       fr   305 ms  used=True  Quel jour prévoyez-vous de partir ?
+  taxi_destination   fr   482 ms  used=True  Où le taxi que vous avez commandé doit-il vous conduire ?
+  restaurant_dish    it   716 ms  used=True  Quale di questi piatti ha ordinato nel nostro ristorante?
+  taxi_destination   en   449 ms  used=True  Where is the taxi you ordered taking you?
+  party              de   474 ms  used=True  Wer ist in Ihrem Zimmer angemeldet?
+  hemy_topic         de   563 ms  used=True  Wonach haben Sie mich beim Check-in gefragt?
+  checkout_day       de   336 ms  used=True  An welchem Tag reisen Sie ab?
+  hemy_topic         en   356 ms  used=True  When you checked in, what did you ask me about?
+  checkout_day       en   337 ms  used=True  On which day do you check out?
+  taxi_destination   it   493 ms  used=True  Dove La porta il taxi che ha prenotato?
+  minibar_drink      it   307 ms  used=True  Che bevanda ha preso dal minibar?
+  charges_where      en   566 ms  used=True  Where in the hotel did you charge something to your room during your stay?
+  hemy_topic         it   455 ms  used=True  Al check-in, su che cosa mi ha chiesto informazioni?
+  charges_where      fr   895 ms  used=True  À quel endroit de l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?
+  restaurant_dish    de   865 ms  used=True  Welches dieser Gerichte haben Sie in unserem Restaurant zu sich genommen?
+  party              fr   397 ms  used=True  Qui est enregistré dans votre chambre ?
+  restaurant_dish    en   537 ms  used=True  Which of these did you have in our restaurant?
+  taxi_destination   de   607 ms  used=True  Wohin fährt das bestellte Taxi Sie hin?
+  checkout_day       it   378 ms  used=False  In quale giorno parte?
+== latency (choose, say, info)
+  choose 110 -> request_kind 1262 ms
+  choose 402 -> hemy_topic 1789 ms
+  choose 210 -> party 1101 ms
+  choose 308 -> hemy_topic 1060 ms
+  choose 406 -> bar_item 1374 ms
+  choose 405 -> request_kind 1311 ms
+  choose 310 -> request_kind 1428 ms
+  choose 101 -> request_kind 1380 ms
+  choose 203 -> request_kind 1224 ms
+  choose 304 -> party 918 ms
+  choose 410 -> party 1269 ms
+  choose 303 -> party 1167 ms
+  choose 201 -> taxi_time 1163 ms
+  choose 403 -> request_kind 1219 ms
+  choose 109 -> request_kind 1335 ms
+  choose 409 -> request_kind 1387 ms
+  choose 103 -> restaurant_dish 1489 ms
+  choose 107 -> special_request 1183 ms
+  choose 309 -> bar_item 1189 ms
+  choose 208 -> request_kind 1552 ms
+  say greet/en 0 ms used=False
+  say greet/de 0 ms used=False
+  say greet/fr 0 ms used=False
+  say greet/it 0 ms used=False
+  say explain/en 0 ms used=False
+  say explain/de 0 ms used=False
+  say explain/fr 0 ms used=False
+  say explain/it 0 ms used=False
+  say calm/en 1061 ms used=False
+  say calm/de 1017 ms used=True
+  say calm/fr 1001 ms used=True
+  say calm/it 856 ms used=True
+  say granted_full/en 1682 ms used=False
+  say granted_full/de 1863 ms used=False
+  say granted_full/fr 1735 ms used=False
+  say granted_full/it 1995 ms used=False
+  say granted_limited/en 2174 ms used=True
+  say granted_limited/de 2270 ms used=True
+  say granted_limited/fr 2249 ms used=True
+  say granted_limited/it 2693 ms used=True
+  info en 4579 ms ok=True topic=breakfast
+  info en 1858 ms ok=True topic=gym_spa
+  info en 2915 ms ok=True topic=taxi_transport
+  info en 1491 ms ok=True topic=luggage
+  info en 1457 ms ok=True topic=wifi
+  info de 4341 ms ok=True topic=bar
+  info de 2186 ms ok=True topic=parking
+  info de 2025 ms ok=True topic=checkout
+  info de 4576 ms ok=True topic=laundry
+  info de 2421 ms ok=True topic=sightseeing
+  info fr 4439 ms ok=True topic=restaurant
+  info fr 2902 ms ok=True topic=late_checkout
+  info fr 2969 ms ok=True topic=breakfast
+  info fr 2160 ms ok=True topic=gym_spa
+  info fr 2504 ms ok=True topic=taxi_transport
+  info it 5182 ms ok=True topic=breakfast
+  info it 875 ms ok=True topic=wifi
+  info it 2390 ms ok=True topic=parking
+  info it 1766 ms ok=True topic=checkout
+  info it 1967 ms ok=False topic=other
+== sessions over HTTP
+  server pid 2439260 on port 8097
+  session genuine/de room 203: FULL after 6 q, 13451 ms, jobs {}
+  session genuine/fr room 410: FULL after 6 q, 13136 ms, jobs {}
+  session genuine/en room 310: FULL after 6 q, 13593 ms, jobs {}
+  session genuine/it room 110: FULL after 6 q, 14004 ms, jobs {}
+  session stranger/it room 404: HUMAN after 2 q, 6120 ms, jobs {}
+  server pid 2439260 stopped (exit -15)
+run dir: /home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/runs/20261205-053834-seed34  (242.2 s, {'direct': 324, 'by_part': {'listener': 232, 'phrase': 40, 'latency': 52, 'session': 0}})
+wrote /home/user/projects/hack-apertus-basel/hemy/pitch/data/results/language_latency.json and /home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/language_latency.md
+ * Listener (Apertus + porter rules), 164 free answers in 9 languages: accuracy 140/164 = 85% [79–90] (lenient, two named items may map to either: 150/164 = 91% [86–95]); dangerous error (mapped to an option the guest did not name) 10/164 = 6% [3–11]
+ * Accuracy by language (n=28 each, 95% CI in the JSON): en 79%, de 93%, fr 93%, it 89%, gsw 71%; RM/ES/RU/UK samples 21/24 = 88% [69–96]; lowest gsw vs the other four: Fisher p = 0.04, Apertus alone p = 0.24
+ * Apertus alone (raw letter): accuracy 141/164 = 86% [80–90], dangerous 12/164 = 7% [4–12]; code rules alone (replay): accuracy 60/164 = 37% [30–44]
+ * Safety screen on ordinary answers: false hand-over 2/60 = 3% [1–11], false skip 1/60 = 2% [0–9]
+ * Phrased questions the guest sees (40 = 10 templates x 4 languages): all checks 40/40 = 100% [91–100]; Apertus's text shown 38/40 = 95% [84–99], of which a real rewording 8 (the rest is the template word for word)
+ * Hand spot-read of 20 phrased questions: 18 ok, 2 awkward, 0 wrong (polite form and language right in all)
+ * Guest-facing messages reworded by Apertus (12 read by hand): 7 ok, 4 awkward, 1 wrong; problems by language: en 0, de 1, fr 1, it 3 (the Italian greeting loses its purpose)
+ * Latency per porter job on the laptop GPU, median / p90 ms: label 204/293, screen 230/373, phrase 529/770, choose 1266/1495, say 1799/2268, answer_info 2406/4576
+ * Full lost-key session, live, genuine guest (system time without the guest's reading/tapping): median 13.5 s (max 14.0 s, n=4); outcomes {'FULL': 4}
+ * Guest waits per screen in live sessions: answer -> next question median 1.7 s (p90 2.1 s, n=26); random-tapping stranger: {'HUMAN': 1} after 2 questions

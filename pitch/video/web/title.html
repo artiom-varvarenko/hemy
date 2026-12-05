@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy video: title</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .clock { position: absolute; left: 74px; top: 190px; font: 800 236px/1 var(--f-display); letter-spacing: -.03em; color: #F3E7DE; font-variant-numeric: tabular-nums; }
+  .lines { position: absolute; left: 82px; top: 560px; width: 600px; display: grid; gap: 18px; font: 500 36px/1.25 var(--f-text); color: #F3E7DE; }
+  .lines span { display: block; }
+  .title { position: absolute; left: 880px; top: 150px; width: 960px; }
+  .title h1 { font-size: 168px; }
+  .title p { font: 500 50px/1.15 var(--f-text); color: #ECE3DB; margin-top: 18px; }
+  .title .kicker { margin-top: 34px; }
+  .hemy { left: 1100px; top: 470px; width: 420px; height: 420px; }
+</style>
+</head>
+<body>
+  <div class="field"></div>
+  <div class="brand"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+  <div class="clock">01:07</div>
+  <div class="lines">
+    <span class="fade" data-at="0.6">Lena's key card is dead.</span>
+    <span class="fade" data-at="2.2">Her phone is in her room.</span>
+    <span class="fade" data-at="3.8">The desk is dark.</span>
+  </div>
+  <div class="title">
+    <h1>Hemy</h1>
+    <p>Can a robot verify its guest?</p>
+    <div class="kicker">Team SPARK · Helbling challenge · Hack Apertus Basel</div>
+  </div>
+  <div class="hemy" data-hemy="sleep" data-hemy-at="5.2:wake"></div>
+  <div id="caption" class="caption"></div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Binary files: no line-ending changes, no text diffs.
+*.mp4    binary
+*.mp3    binary
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.woff2  binary
+*.gz     binary
+
+# Evaluation rows, result files and fine-tune data are written by tools: GitHub folds them in diffs and
+# leaves them out of the language statistics.
+src/data/**              linguist-generated
+pitch/data/**            linguist-generated
+src/web/guide/data/**    linguist-generated
+src/web/stage/data/**    linguist-generated
+docs/core-task/bench/**/*.jsonl linguist-generated

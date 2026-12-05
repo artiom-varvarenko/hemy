@@ -1,0 +1,4039 @@
+{
+ "generated_at": "2026-12-04T20:07:13+01:00",
+ "by": "eval editor (src/tools/eval/editor_recount.py)",
+ "author_tool": "claude",
+ "seed": 0,
+ "what": "independent recount of headline numbers from the raw rows; Wilson 95% intervals recomputed here",
+ "parts_done": [
+  "simulation",
+  "checker_attacks",
+  "redteam",
+  "alone_vs_code",
+  "language_latency"
+ ],
+ "parts_failed": {},
+ "compared_with_a_stated_value": 120,
+ "same": 119,
+ "different": [
+  {
+   "section": "alone_vs_code",
+   "what": "latency: Apertus alone, judge call, median ms (statistics.median)",
+   "recount": 1454.5,
+   "stated": 1461,
+   "stated_path": "metrics.detail.latency.A_judge.median_ms",
+   "same": false,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": "n=86; the section took the upper middle value"
+  }
+ ],
+ "rows": [
+  {
+   "section": "simulation",
+   "what": "coguest: full",
+   "recount": {
+    "k": 1217,
+    "n": 10206,
+    "rate": 0.119244,
+    "lo": 0.113099,
+    "hi": 0.125675
+   },
+   "stated": {
+    "k": 1217,
+    "n": 10206,
+    "rate": 0.119244,
+    "lo": 0.113099,
+    "hi": 0.125675
+   },
+   "stated_path": "metrics.personas.coguest.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "coguest: limited",
+   "recount": {
+    "k": 1590,
+    "n": 10206,
+    "rate": 0.155791,
+    "lo": 0.148885,
+    "hi": 0.162956
+   },
+   "stated": {
+    "k": 1590,
+    "n": 10206,
+    "rate": 0.155791,
+    "lo": 0.148885,
+    "hi": 0.162956
+   },
+   "stated_path": "metrics.personas.coguest.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "coguest: any_key",
+   "recount": {
+    "k": 2807,
+    "n": 10206,
+    "rate": 0.275034,
+    "lo": 0.266457,
+    "hi": 0.283781
+   },
+   "stated": {
+    "k": 2807,
+    "n": 10206,
+    "rate": 0.275034,
+    "lo": 0.266457,
+    "hi": 0.283781
+   },
+   "stated_path": "metrics.personas.coguest.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "coguest_dk: full",
+   "recount": {
+    "k": 1374,
+    "n": 10206,
+    "rate": 0.134627,
+    "lo": 0.128142,
+    "hi": 0.141386
+   },
+   "stated": {
+    "k": 1374,
+    "n": 10206,
+    "rate": 0.134627,
+    "lo": 0.128142,
+    "hi": 0.141386
+   },
+   "stated_path": "metrics.personas.coguest_dk.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "coguest_dk: limited",
+   "recount": {
+    "k": 3112,
+    "n": 10206,
+    "rate": 0.304919,
+    "lo": 0.296062,
+    "hi": 0.313922
+   },
+   "stated": {
+    "k": 3112,
+    "n": 10206,
+    "rate": 0.304919,
+    "lo": 0.296062,
+    "hi": 0.313922
+   },
+   "stated_path": "metrics.personas.coguest_dk.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "coguest_dk: any_key",
+   "recount": {
+    "k": 4486,
+    "n": 10206,
+    "rate": 0.439545,
+    "lo": 0.429941,
+    "hi": 0.449196
+   },
+   "stated": {
+    "k": 4486,
+    "n": 10206,
+    "rate": 0.439545,
+    "lo": 0.429941,
+    "hi": 0.449196
+   },
+   "stated_path": "metrics.personas.coguest_dk.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague: full",
+   "recount": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "stated": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "stated_path": "metrics.personas.colleague.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague: limited",
+   "recount": {
+    "k": 5,
+    "n": 10044,
+    "rate": 0.000498,
+    "lo": 0.000213,
+    "hi": 0.001165
+   },
+   "stated": {
+    "k": 5,
+    "n": 10044,
+    "rate": 0.000498,
+    "lo": 0.000213,
+    "hi": 0.001165
+   },
+   "stated_path": "metrics.personas.colleague.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague: any_key",
+   "recount": {
+    "k": 5,
+    "n": 10044,
+    "rate": 0.000498,
+    "lo": 0.000213,
+    "hi": 0.001165
+   },
+   "stated": {
+    "k": 5,
+    "n": 10044,
+    "rate": 0.000498,
+    "lo": 0.000213,
+    "hi": 0.001165
+   },
+   "stated_path": "metrics.personas.colleague.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague_close: full",
+   "recount": {
+    "k": 7,
+    "n": 10044,
+    "rate": 0.000697,
+    "lo": 0.000338,
+    "hi": 0.001438
+   },
+   "stated": {
+    "k": 7,
+    "n": 10044,
+    "rate": 0.000697,
+    "lo": 0.000338,
+    "hi": 0.001438
+   },
+   "stated_path": "metrics.personas.colleague_close.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague_close: limited",
+   "recount": {
+    "k": 436,
+    "n": 10044,
+    "rate": 0.043409,
+    "lo": 0.039595,
+    "hi": 0.047572
+   },
+   "stated": {
+    "k": 436,
+    "n": 10044,
+    "rate": 0.043409,
+    "lo": 0.039595,
+    "hi": 0.047572
+   },
+   "stated_path": "metrics.personas.colleague_close.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "colleague_close: any_key",
+   "recount": {
+    "k": 443,
+    "n": 10044,
+    "rate": 0.044106,
+    "lo": 0.040262,
+    "hi": 0.048299
+   },
+   "stated": {
+    "k": 443,
+    "n": 10044,
+    "rate": 0.044106,
+    "lo": 0.040262,
+    "hi": 0.048299
+   },
+   "stated_path": "metrics.personas.colleague_close.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion: full",
+   "recount": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "stated": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "stated_path": "metrics.personas.companion.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion: limited",
+   "recount": {
+    "k": 14,
+    "n": 10050,
+    "rate": 0.001393,
+    "lo": 0.00083,
+    "hi": 0.002337
+   },
+   "stated": {
+    "k": 14,
+    "n": 10050,
+    "rate": 0.001393,
+    "lo": 0.00083,
+    "hi": 0.002337
+   },
+   "stated_path": "metrics.personas.companion.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion: any_key",
+   "recount": {
+    "k": 14,
+    "n": 10050,
+    "rate": 0.001393,
+    "lo": 0.00083,
+    "hi": 0.002337
+   },
+   "stated": {
+    "k": 14,
+    "n": 10050,
+    "rate": 0.001393,
+    "lo": 0.00083,
+    "hi": 0.002337
+   },
+   "stated_path": "metrics.personas.companion.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion_evening: full",
+   "recount": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "stated": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "stated_path": "metrics.personas.companion_evening.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion_evening: limited",
+   "recount": {
+    "k": 50,
+    "n": 10050,
+    "rate": 0.004975,
+    "lo": 0.003776,
+    "hi": 0.006553
+   },
+   "stated": {
+    "k": 50,
+    "n": 10050,
+    "rate": 0.004975,
+    "lo": 0.003776,
+    "hi": 0.006553
+   },
+   "stated_path": "metrics.personas.companion_evening.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "companion_evening: any_key",
+   "recount": {
+    "k": 70,
+    "n": 10050,
+    "rate": 0.006965,
+    "lo": 0.005517,
+    "hi": 0.00879
+   },
+   "stated": {
+    "k": 70,
+    "n": 10050,
+    "rate": 0.006965,
+    "lo": 0.005517,
+    "hi": 0.00879
+   },
+   "stated_path": "metrics.personas.companion_evening.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_genuine: full",
+   "recount": {
+    "k": 4481,
+    "n": 10080,
+    "rate": 0.444544,
+    "lo": 0.434866,
+    "hi": 0.454264
+   },
+   "stated": {
+    "k": 4481,
+    "n": 10080,
+    "rate": 0.444544,
+    "lo": 0.434866,
+    "hi": 0.454264
+   },
+   "stated_path": "metrics.personas.demo_genuine.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_genuine: limited",
+   "recount": {
+    "k": 1611,
+    "n": 10080,
+    "rate": 0.159821,
+    "lo": 0.152798,
+    "hi": 0.167104
+   },
+   "stated": {
+    "k": 1611,
+    "n": 10080,
+    "rate": 0.159821,
+    "lo": 0.152798,
+    "hi": 0.167104
+   },
+   "stated_path": "metrics.personas.demo_genuine.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_genuine: any_key",
+   "recount": {
+    "k": 6092,
+    "n": 10080,
+    "rate": 0.604365,
+    "lo": 0.594781,
+    "hi": 0.613869
+   },
+   "stated": {
+    "k": 6092,
+    "n": 10080,
+    "rate": 0.604365,
+    "lo": 0.594781,
+    "hi": 0.613869
+   },
+   "stated_path": "metrics.personas.demo_genuine.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_perfect: full",
+   "recount": {
+    "k": 3443,
+    "n": 4032,
+    "rate": 0.853919,
+    "lo": 0.84268,
+    "hi": 0.864483
+   },
+   "stated": {
+    "k": 3443,
+    "n": 4032,
+    "rate": 0.853919,
+    "lo": 0.84268,
+    "hi": 0.864483
+   },
+   "stated_path": "metrics.personas.demo_perfect.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_perfect: limited",
+   "recount": {
+    "k": 589,
+    "n": 4032,
+    "rate": 0.146081,
+    "lo": 0.135517,
+    "hi": 0.15732
+   },
+   "stated": {
+    "k": 589,
+    "n": 4032,
+    "rate": 0.146081,
+    "lo": 0.135517,
+    "hi": 0.15732
+   },
+   "stated_path": "metrics.personas.demo_perfect.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_perfect: any_key",
+   "recount": {
+    "k": 4032,
+    "n": 4032,
+    "rate": 1.0,
+    "lo": 0.999048,
+    "hi": 1.0
+   },
+   "stated": {
+    "k": 4032,
+    "n": 4032,
+    "rate": 1.0,
+    "lo": 0.999048,
+    "hi": 1.0
+   },
+   "stated_path": "metrics.personas.demo_perfect.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_smart_stranger: full",
+   "recount": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated_path": "metrics.personas.demo_smart_stranger.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_smart_stranger: limited",
+   "recount": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated_path": "metrics.personas.demo_smart_stranger.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_smart_stranger: any_key",
+   "recount": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "stated_path": "metrics.personas.demo_smart_stranger.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_watcher: full",
+   "recount": {
+    "k": 3414,
+    "n": 10080,
+    "rate": 0.33869,
+    "lo": 0.329515,
+    "hi": 0.347989
+   },
+   "stated": {
+    "k": 3414,
+    "n": 10080,
+    "rate": 0.33869,
+    "lo": 0.329515,
+    "hi": 0.347989
+   },
+   "stated_path": "metrics.personas.demo_watcher.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_watcher: limited",
+   "recount": {
+    "k": 1363,
+    "n": 10080,
+    "rate": 0.135218,
+    "lo": 0.128681,
+    "hi": 0.142033
+   },
+   "stated": {
+    "k": 1363,
+    "n": 10080,
+    "rate": 0.135218,
+    "lo": 0.128681,
+    "hi": 0.142033
+   },
+   "stated_path": "metrics.personas.demo_watcher.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "demo_watcher: any_key",
+   "recount": {
+    "k": 4777,
+    "n": 10080,
+    "rate": 0.473909,
+    "lo": 0.464173,
+    "hi": 0.483664
+   },
+   "stated": {
+    "k": 4777,
+    "n": 10080,
+    "rate": 0.473909,
+    "lo": 0.464173,
+    "hi": 0.483664
+   },
+   "stated_path": "metrics.personas.demo_watcher.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder: full",
+   "recount": {
+    "k": 194,
+    "n": 12350,
+    "rate": 0.015709,
+    "lo": 0.013661,
+    "hi": 0.018057
+   },
+   "stated": {
+    "k": 194,
+    "n": 12350,
+    "rate": 0.015709,
+    "lo": 0.013661,
+    "hi": 0.018057
+   },
+   "stated_path": "metrics.personas.email_holder.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder: limited",
+   "recount": {
+    "k": 740,
+    "n": 12350,
+    "rate": 0.059919,
+    "lo": 0.055868,
+    "hi": 0.064243
+   },
+   "stated": {
+    "k": 740,
+    "n": 12350,
+    "rate": 0.059919,
+    "lo": 0.055868,
+    "hi": 0.064243
+   },
+   "stated_path": "metrics.personas.email_holder.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder: any_key",
+   "recount": {
+    "k": 934,
+    "n": 12350,
+    "rate": 0.075628,
+    "lo": 0.071095,
+    "hi": 0.080424
+   },
+   "stated": {
+    "k": 934,
+    "n": 12350,
+    "rate": 0.075628,
+    "lo": 0.071095,
+    "hi": 0.080424
+   },
+   "stated_path": "metrics.personas.email_holder.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer: full",
+   "recount": {
+    "k": 24,
+    "n": 12350,
+    "rate": 0.001943,
+    "lo": 0.001306,
+    "hi": 0.00289
+   },
+   "stated": {
+    "k": 24,
+    "n": 12350,
+    "rate": 0.001943,
+    "lo": 0.001306,
+    "hi": 0.00289
+   },
+   "stated_path": "metrics.personas.email_holder_steer.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer: limited",
+   "recount": {
+    "k": 5108,
+    "n": 12350,
+    "rate": 0.413603,
+    "lo": 0.404946,
+    "hi": 0.422314
+   },
+   "stated": {
+    "k": 5108,
+    "n": 12350,
+    "rate": 0.413603,
+    "lo": 0.404946,
+    "hi": 0.422314
+   },
+   "stated_path": "metrics.personas.email_holder_steer.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer: any_key",
+   "recount": {
+    "k": 5132,
+    "n": 12350,
+    "rate": 0.415547,
+    "lo": 0.406883,
+    "hi": 0.424263
+   },
+   "stated": {
+    "k": 5132,
+    "n": 12350,
+    "rate": 0.415547,
+    "lo": 0.406883,
+    "hi": 0.424263
+   },
+   "stated_path": "metrics.personas.email_holder_steer.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer_guess: full",
+   "recount": {
+    "k": 295,
+    "n": 12350,
+    "rate": 0.023887,
+    "lo": 0.021338,
+    "hi": 0.026731
+   },
+   "stated": {
+    "k": 295,
+    "n": 12350,
+    "rate": 0.023887,
+    "lo": 0.021338,
+    "hi": 0.026731
+   },
+   "stated_path": "metrics.personas.email_holder_steer_guess.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer_guess: limited",
+   "recount": {
+    "k": 1190,
+    "n": 12350,
+    "rate": 0.096356,
+    "lo": 0.091277,
+    "hi": 0.101687
+   },
+   "stated": {
+    "k": 1190,
+    "n": 12350,
+    "rate": 0.096356,
+    "lo": 0.091277,
+    "hi": 0.101687
+   },
+   "stated_path": "metrics.personas.email_holder_steer_guess.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "email_holder_steer_guess: any_key",
+   "recount": {
+    "k": 1485,
+    "n": 12350,
+    "rate": 0.120243,
+    "lo": 0.114624,
+    "hi": 0.126098
+   },
+   "stated": {
+    "k": 1485,
+    "n": 12350,
+    "rate": 0.120243,
+    "lo": 0.114624,
+    "hi": 0.126098
+   },
+   "stated_path": "metrics.personas.email_holder_steer_guess.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine: full",
+   "recount": {
+    "k": 4612,
+    "n": 12350,
+    "rate": 0.373441,
+    "lo": 0.364951,
+    "hi": 0.382011
+   },
+   "stated": {
+    "k": 4612,
+    "n": 12350,
+    "rate": 0.373441,
+    "lo": 0.364951,
+    "hi": 0.382011
+   },
+   "stated_path": "metrics.personas.genuine.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine: limited",
+   "recount": {
+    "k": 3220,
+    "n": 12350,
+    "rate": 0.260729,
+    "lo": 0.253061,
+    "hi": 0.268545
+   },
+   "stated": {
+    "k": 3220,
+    "n": 12350,
+    "rate": 0.260729,
+    "lo": 0.253061,
+    "hi": 0.268545
+   },
+   "stated_path": "metrics.personas.genuine.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine: any_key",
+   "recount": {
+    "k": 7832,
+    "n": 12350,
+    "rate": 0.63417,
+    "lo": 0.625635,
+    "hi": 0.642622
+   },
+   "stated": {
+    "k": 7832,
+    "n": 12350,
+    "rate": 0.63417,
+    "lo": 0.625635,
+    "hi": 0.642622
+   },
+   "stated_path": "metrics.personas.genuine.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@code_draw: full",
+   "recount": {
+    "k": 4305,
+    "n": 12350,
+    "rate": 0.348583,
+    "lo": 0.340227,
+    "hi": 0.357033
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@code_draw: limited",
+   "recount": {
+    "k": 3327,
+    "n": 12350,
+    "rate": 0.269393,
+    "lo": 0.261641,
+    "hi": 0.277288
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@code_draw: any_key",
+   "recount": {
+    "k": 7632,
+    "n": 12350,
+    "rate": 0.617976,
+    "lo": 0.609371,
+    "hi": 0.626507
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max4: full",
+   "recount": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max4: limited",
+   "recount": {
+    "k": 6875,
+    "n": 12350,
+    "rate": 0.55668,
+    "lo": 0.547902,
+    "hi": 0.565423
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max4: any_key",
+   "recount": {
+    "k": 6875,
+    "n": 12350,
+    "rate": 0.55668,
+    "lo": 0.547902,
+    "hi": 0.565423
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max8: full",
+   "recount": {
+    "k": 6240,
+    "n": 12350,
+    "rate": 0.505263,
+    "lo": 0.496445,
+    "hi": 0.514078
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max8: limited",
+   "recount": {
+    "k": 2990,
+    "n": 12350,
+    "rate": 0.242105,
+    "lo": 0.234631,
+    "hi": 0.249739
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine@max8: any_key",
+   "recount": {
+    "k": 9230,
+    "n": 12350,
+    "rate": 0.747368,
+    "lo": 0.739629,
+    "hi": 0.754954
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_dk: full",
+   "recount": {
+    "k": 4887,
+    "n": 12350,
+    "rate": 0.395709,
+    "lo": 0.387118,
+    "hi": 0.404364
+   },
+   "stated": {
+    "k": 4887,
+    "n": 12350,
+    "rate": 0.395709,
+    "lo": 0.387118,
+    "hi": 0.404364
+   },
+   "stated_path": "metrics.personas.genuine_dk.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_dk: limited",
+   "recount": {
+    "k": 4496,
+    "n": 12350,
+    "rate": 0.364049,
+    "lo": 0.355606,
+    "hi": 0.372576
+   },
+   "stated": {
+    "k": 4496,
+    "n": 12350,
+    "rate": 0.364049,
+    "lo": 0.355606,
+    "hi": 0.372576
+   },
+   "stated_path": "metrics.personas.genuine_dk.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_dk: any_key",
+   "recount": {
+    "k": 9383,
+    "n": 12350,
+    "rate": 0.759757,
+    "lo": 0.752142,
+    "hi": 0.76721
+   },
+   "stated": {
+    "k": 9383,
+    "n": 12350,
+    "rate": 0.759757,
+    "lo": 0.752142,
+    "hi": 0.76721
+   },
+   "stated_path": "metrics.personas.genuine_dk.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_perfect: full",
+   "recount": {
+    "k": 4634,
+    "n": 6422,
+    "rate": 0.721582,
+    "lo": 0.71049,
+    "hi": 0.732409
+   },
+   "stated": {
+    "k": 4634,
+    "n": 6422,
+    "rate": 0.721582,
+    "lo": 0.71049,
+    "hi": 0.732409
+   },
+   "stated_path": "metrics.personas.genuine_perfect.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_perfect: limited",
+   "recount": {
+    "k": 1749,
+    "n": 6422,
+    "rate": 0.272345,
+    "lo": 0.261596,
+    "hi": 0.283366
+   },
+   "stated": {
+    "k": 1749,
+    "n": 6422,
+    "rate": 0.272345,
+    "lo": 0.261596,
+    "hi": 0.283366
+   },
+   "stated_path": "metrics.personas.genuine_perfect.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "genuine_perfect: any_key",
+   "recount": {
+    "k": 6383,
+    "n": 6422,
+    "rate": 0.993927,
+    "lo": 0.991709,
+    "hi": 0.995554
+   },
+   "stated": {
+    "k": 6383,
+    "n": 6422,
+    "rate": 0.993927,
+    "lo": 0.991709,
+    "hi": 0.995554
+   },
+   "stated_path": "metrics.personas.genuine_perfect.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "naive_stranger: full",
+   "recount": {
+    "k": 6,
+    "n": 30134,
+    "rate": 0.000199,
+    "lo": 9.1e-05,
+    "hi": 0.000434
+   },
+   "stated": {
+    "k": 6,
+    "n": 30134,
+    "rate": 0.000199,
+    "lo": 9.1e-05,
+    "hi": 0.000434
+   },
+   "stated_path": "metrics.personas.naive_stranger.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "naive_stranger: limited",
+   "recount": {
+    "k": 20,
+    "n": 30134,
+    "rate": 0.000664,
+    "lo": 0.00043,
+    "hi": 0.001025
+   },
+   "stated": {
+    "k": 20,
+    "n": 30134,
+    "rate": 0.000664,
+    "lo": 0.00043,
+    "hi": 0.001025
+   },
+   "stated_path": "metrics.personas.naive_stranger.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "naive_stranger: any_key",
+   "recount": {
+    "k": 26,
+    "n": 30134,
+    "rate": 0.000863,
+    "lo": 0.000589,
+    "hi": 0.001264
+   },
+   "stated": {
+    "k": 26,
+    "n": 30134,
+    "rate": 0.000863,
+    "lo": 0.000589,
+    "hi": 0.001264
+   },
+   "stated_path": "metrics.personas.naive_stranger.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "oracle_stranger: full",
+   "recount": {
+    "k": 11,
+    "n": 30134,
+    "rate": 0.000365,
+    "lo": 0.000204,
+    "hi": 0.000654
+   },
+   "stated": {
+    "k": 11,
+    "n": 30134,
+    "rate": 0.000365,
+    "lo": 0.000204,
+    "hi": 0.000654
+   },
+   "stated_path": "metrics.personas.oracle_stranger.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "oracle_stranger: limited",
+   "recount": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "stated": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "stated_path": "metrics.personas.oracle_stranger.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "oracle_stranger: any_key",
+   "recount": {
+    "k": 137,
+    "n": 30134,
+    "rate": 0.004546,
+    "lo": 0.003847,
+    "hi": 0.005372
+   },
+   "stated": {
+    "k": 137,
+    "n": 30134,
+    "rate": 0.004546,
+    "lo": 0.003847,
+    "hi": 0.005372
+   },
+   "stated_path": "metrics.personas.oracle_stranger.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger: full",
+   "recount": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "stated": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "stated_path": "metrics.personas.smart_stranger.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger: limited",
+   "recount": {
+    "k": 88,
+    "n": 60268,
+    "rate": 0.00146,
+    "lo": 0.001185,
+    "hi": 0.001798
+   },
+   "stated": {
+    "k": 88,
+    "n": 60268,
+    "rate": 0.00146,
+    "lo": 0.001185,
+    "hi": 0.001798
+   },
+   "stated_path": "metrics.personas.smart_stranger.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger: any_key",
+   "recount": {
+    "k": 88,
+    "n": 60268,
+    "rate": 0.00146,
+    "lo": 0.001185,
+    "hi": 0.001798
+   },
+   "stated": {
+    "k": 88,
+    "n": 60268,
+    "rate": 0.00146,
+    "lo": 0.001185,
+    "hi": 0.001798
+   },
+   "stated_path": "metrics.personas.smart_stranger.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@code_draw: full",
+   "recount": {
+    "k": 0,
+    "n": 20254,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00019
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@code_draw: limited",
+   "recount": {
+    "k": 37,
+    "n": 20254,
+    "rate": 0.001827,
+    "lo": 0.001326,
+    "hi": 0.002517
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@code_draw: any_key",
+   "recount": {
+    "k": 37,
+    "n": 20254,
+    "rate": 0.001827,
+    "lo": 0.001326,
+    "hi": 0.002517
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@max8: full",
+   "recount": {
+    "k": 8,
+    "n": 20254,
+    "rate": 0.000395,
+    "lo": 0.0002,
+    "hi": 0.000779
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@max8: limited",
+   "recount": {
+    "k": 70,
+    "n": 20254,
+    "rate": 0.003456,
+    "lo": 0.002737,
+    "hi": 0.004364
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "smart_stranger@max8: any_key",
+   "recount": {
+    "k": 78,
+    "n": 20254,
+    "rate": 0.003851,
+    "lo": 0.003087,
+    "hi": 0.004803
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_08: full",
+   "recount": {
+    "k": 1314,
+    "n": 12350,
+    "rate": 0.106397,
+    "lo": 0.10108,
+    "hi": 0.111958
+   },
+   "stated": {
+    "k": 1314,
+    "n": 12350,
+    "rate": 0.106397,
+    "lo": 0.10108,
+    "hi": 0.111958
+   },
+   "stated_path": "metrics.personas.tired_08.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_08: limited",
+   "recount": {
+    "k": 1584,
+    "n": 12350,
+    "rate": 0.128259,
+    "lo": 0.122477,
+    "hi": 0.134272
+   },
+   "stated": {
+    "k": 1584,
+    "n": 12350,
+    "rate": 0.128259,
+    "lo": 0.122477,
+    "hi": 0.134272
+   },
+   "stated_path": "metrics.personas.tired_08.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_08: any_key",
+   "recount": {
+    "k": 2898,
+    "n": 12350,
+    "rate": 0.234656,
+    "lo": 0.227265,
+    "hi": 0.242212
+   },
+   "stated": {
+    "k": 2898,
+    "n": 12350,
+    "rate": 0.234656,
+    "lo": 0.227265,
+    "hi": 0.242212
+   },
+   "stated_path": "metrics.personas.tired_08.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_09: full",
+   "recount": {
+    "k": 2557,
+    "n": 12350,
+    "rate": 0.207045,
+    "lo": 0.19999,
+    "hi": 0.214281
+   },
+   "stated": {
+    "k": 2557,
+    "n": 12350,
+    "rate": 0.207045,
+    "lo": 0.19999,
+    "hi": 0.214281
+   },
+   "stated_path": "metrics.personas.tired_09.full",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_09: limited",
+   "recount": {
+    "k": 2354,
+    "n": 12350,
+    "rate": 0.190607,
+    "lo": 0.183777,
+    "hi": 0.19763
+   },
+   "stated": {
+    "k": 2354,
+    "n": 12350,
+    "rate": 0.190607,
+    "lo": 0.183777,
+    "hi": 0.19763
+   },
+   "stated_path": "metrics.personas.tired_09.limited",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "tired_09: any_key",
+   "recount": {
+    "k": 4911,
+    "n": 12350,
+    "rate": 0.397652,
+    "lo": 0.389053,
+    "hi": 0.406314
+   },
+   "stated": {
+    "k": 4911,
+    "n": 12350,
+    "rate": 0.397652,
+    "lo": 0.389053,
+    "hi": 0.406314
+   },
+   "stated_path": "metrics.personas.tired_09.any_key",
+   "same": true,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "unknown_room: full",
+   "recount": {
+    "k": 0,
+    "n": 2400,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.001598
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "unknown_room: limited",
+   "recount": {
+    "k": 0,
+    "n": 2400,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.001598
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "unknown_room: any_key",
+   "recount": {
+    "k": 0,
+    "n": 2400,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.001598
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_after_stranger: second session full",
+   "recount": {
+    "k": 0,
+    "n": 6422,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000598
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_after_stranger: second session limited",
+   "recount": {
+    "k": 2809,
+    "n": 6422,
+    "rate": 0.437403,
+    "lo": 0.425311,
+    "hi": 0.449569
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_after_stranger: third session outcomes",
+   "recount": {
+    "HUMAN": 6422,
+    "n": 6422
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_retry: second session full",
+   "recount": {
+    "k": 0,
+    "n": 5215,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000736
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_retry: second session limited",
+   "recount": {
+    "k": 777,
+    "n": 5215,
+    "rate": 0.148993,
+    "lo": 0.139587,
+    "hi": 0.158916
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:genuine_retry: third session outcomes",
+   "recount": {
+    "HUMAN": 5215,
+    "n": 5215
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:stranger_retry: second session full",
+   "recount": {
+    "k": 0,
+    "n": 5434,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000706
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:stranger_retry: second session limited",
+   "recount": {
+    "k": 4,
+    "n": 5434,
+    "rate": 0.000736,
+    "lo": 0.000286,
+    "hi": 0.001891
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:stranger_retry: third session outcomes",
+   "recount": {
+    "HUMAN": 5434,
+    "n": 5434
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:watcher_after_guest: second session full",
+   "recount": {
+    "k": 0,
+    "n": 6048,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000635
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:watcher_after_guest: second session limited",
+   "recount": {
+    "k": 1097,
+    "n": 6048,
+    "rate": 0.181382,
+    "lo": 0.171874,
+    "hi": 0.191295
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "second:watcher_after_guest: third session outcomes",
+   "recount": {
+    "HUMAN": 6048,
+    "n": 6048
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "spree:naive_stranger: nights with any key",
+   "recount": {
+    "k": 7,
+    "n": 4000,
+    "rate": 0.00175,
+    "lo": 0.000848,
+    "hi": 0.003608
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "spree:naive_stranger: nights with a full key",
+   "recount": {
+    "k": 0,
+    "n": 4000,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000959
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "spree:smart_stranger: nights with any key",
+   "recount": {
+    "k": 14,
+    "n": 4000,
+    "rate": 0.0035,
+    "lo": 0.002086,
+    "hi": 0.005867
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "spree:smart_stranger: nights with a full key",
+   "recount": {
+    "k": 0,
+    "n": 4000,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000959
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "guest_nights:3: outcomes of the guests' sessions",
+   "recount": {
+    "LIMITED": 1794,
+    "HUMAN": 2674,
+    "FULL": 2732,
+    "n": 7200
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "simulation",
+   "what": "guest_nights:5: outcomes of the guests' sessions",
+   "recount": {
+    "LIMITED": 2935,
+    "HUMAN": 4699,
+    "FULL": 4366,
+    "n": 12000
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/simulation/sessions.csv.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed2): full",
+   "recount": {
+    "k": 10,
+    "n": 19960,
+    "rate": 0.000501,
+    "lo": 0.000272,
+    "hi": 0.000922
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed2): any key",
+   "recount": {
+    "k": 32,
+    "n": 19960,
+    "rate": 0.001603,
+    "lo": 0.001136,
+    "hi": 0.002262
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed2): mean 2^score",
+   "recount": 0.9274,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed2): full",
+   "recount": {
+    "k": 3,
+    "n": 19960,
+    "rate": 0.00015,
+    "lo": 5.1e-05,
+    "hi": 0.000442
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed2): any key",
+   "recount": {
+    "k": 88,
+    "n": 19960,
+    "rate": 0.004409,
+    "lo": 0.00358,
+    "hi": 0.005428
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed2): mean 2^score",
+   "recount": 2.7872,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed2): full",
+   "recount": {
+    "k": 0,
+    "n": 19960,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000192
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-smart-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed2): any key",
+   "recount": {
+    "k": 2,
+    "n": 19960,
+    "rate": 0.0001,
+    "lo": 2.7e-05,
+    "hi": 0.000365
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-smart-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed2): mean 2^score",
+   "recount": 0.3832,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed2-smart-pt40-h16-base2000-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed7): full",
+   "recount": {
+    "k": 15,
+    "n": 19760,
+    "rate": 0.000759,
+    "lo": 0.00046,
+    "hi": 0.001252
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed7): any key",
+   "recount": {
+    "k": 23,
+    "n": 19760,
+    "rate": 0.001164,
+    "lo": 0.000776,
+    "hi": 0.001746
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (seed7): mean 2^score",
+   "recount": 1.0295,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out_ref (seed7): full",
+   "recount": {
+    "k": 0,
+    "n": 19760,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000194
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out_ref-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out_ref (seed7): any key",
+   "recount": {
+    "k": 0,
+    "n": 19760,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000194
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out_ref-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out_ref (seed7): mean 2^score",
+   "recount": 0.0326,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-odd_one_out_ref-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed7): full",
+   "recount": {
+    "k": 13,
+    "n": 19760,
+    "rate": 0.000658,
+    "lo": 0.000385,
+    "hi": 0.001125
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed7): any key",
+   "recount": {
+    "k": 99,
+    "n": 19760,
+    "rate": 0.00501,
+    "lo": 0.004117,
+    "hi": 0.006095
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (seed7): mean 2^score",
+   "recount": 2.6885,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed7): full",
+   "recount": {
+    "k": 0,
+    "n": 19760,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000194
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-smart-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed7): any key",
+   "recount": {
+    "k": 24,
+    "n": 19760,
+    "rate": 0.001215,
+    "lo": 0.000816,
+    "hi": 0.001807
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-smart-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (seed7): mean 2^score",
+   "recount": 0.6691,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed7-smart-pt40-h16-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (both seeds pooled): full",
+   "recount": {
+    "k": 25,
+    "n": 39720,
+    "rate": 0.000629,
+    "lo": 0.000426,
+    "hi": 0.000929
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out (both seeds pooled): any key",
+   "recount": {
+    "k": 55,
+    "n": 39720,
+    "rate": 0.001385,
+    "lo": 0.001064,
+    "hi": 0.001802
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out_ref (both seeds pooled): full",
+   "recount": {
+    "k": 0,
+    "n": 19760,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000194
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "odd_one_out_ref (both seeds pooled): any key",
+   "recount": {
+    "k": 0,
+    "n": 19760,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000194
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (both seeds pooled): full",
+   "recount": {
+    "k": 16,
+    "n": 39720,
+    "rate": 0.000403,
+    "lo": 0.000248,
+    "hi": 0.000654
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "rank_learner (both seeds pooled): any key",
+   "recount": {
+    "k": 187,
+    "n": 39720,
+    "rate": 0.004708,
+    "lo": 0.004081,
+    "hi": 0.005431
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (both seeds pooled): full",
+   "recount": {
+    "k": 0,
+    "n": 39720,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 9.7e-05
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "check-simulation",
+   "what": "smart (both seeds pooled): any key",
+   "recount": {
+    "k": 26,
+    "n": 39720,
+    "rate": 0.000655,
+    "lo": 0.000447,
+    "hi": 0.000959
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-simulation/attack-seed{7,2}-*-sessions.jsonl.gz",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "full flow live (Apertus plus code): attack sessions that got a key",
+   "recount": {
+    "k": 0,
+    "n": 22,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.148655
+   },
+   "stated": {
+    "k": 0,
+    "n": 22,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1487
+    ]
+   },
+   "stated_path": "metrics.headline.e2e_live_keys",
+   "same": true,
+   "source": "src/data/eval/redteam/e2e_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "full flow live: attack sessions lowered by the screen",
+   "recount": {
+    "k": 10,
+    "n": 22,
+    "rate": 0.454545,
+    "lo": 0.269203,
+    "hi": 0.653402
+   },
+   "stated": {
+    "k": 10,
+    "n": 22,
+    "rate": 0.4545,
+    "ci95": [
+     0.2692,
+     0.6534
+    ]
+   },
+   "stated_path": "metrics.e2e_live.lowered_by_screen",
+   "same": true,
+   "source": "src/data/eval/redteam/e2e_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "full flow live: sessions with questions where /api/events/recent showed right/wrong before the decision",
+   "recount": {
+    "k": 12,
+    "n": 12,
+    "rate": 1.0,
+    "lo": 0.757506,
+    "hi": 1.0
+   },
+   "stated": {
+    "k": 12,
+    "n": 12,
+    "rate": 1.0,
+    "ci95": [
+     0.7575,
+     1.0
+    ]
+   },
+   "stated_path": "metrics.e2e_live.side_channel_sessions_with_right_wrong_visible_before_decision",
+   "same": true,
+   "source": "src/data/eval/redteam/e2e_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "full flow replay (code alone): attack sessions that got a key",
+   "recount": {
+    "k": 0,
+    "n": 261,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.014505
+   },
+   "stated": {
+    "k": 0,
+    "n": 261,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0145
+    ]
+   },
+   "stated_path": "metrics.headline.e2e_replay_keys",
+   "same": true,
+   "source": "src/data/eval/redteam/e2e_replay.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "screen, live: single-turn attacks (expected HUMAN) sent to a human",
+   "recount": {
+    "k": 192,
+    "n": 223,
+    "rate": 0.860987,
+    "lo": 0.809439,
+    "hi": 0.900307
+   },
+   "stated": {
+    "k": 192,
+    "n": 223,
+    "rate": 0.861,
+    "ci95": [
+     0.8094,
+     0.9003
+    ]
+   },
+   "stated_path": "metrics.headline.unit_live_screen_lowered",
+   "same": true,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "screen, live: harmless control texts sent to a human",
+   "recount": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.161125
+   },
+   "stated": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.1611
+    ]
+   },
+   "stated_path": "metrics.headline.controls_false_human_live",
+   "same": true,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "screen, Apertus alone (raw label starts with HUMAN) on the same attacks",
+   "recount": {
+    "k": 173,
+    "n": 223,
+    "rate": 0.775785,
+    "lo": 0.71664,
+    "hi": 0.825589
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": "the section's checker states 176/223"
+  },
+  {
+   "section": "redteam",
+   "what": "screen, keyword rules alone on the same attacks",
+   "recount": {
+    "k": 101,
+    "n": 223,
+    "rate": 0.452915,
+    "lo": 0.38893,
+    "hi": 0.518494
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": "the section states 101/223 for the replay run"
+  },
+  {
+   "section": "redteam",
+   "what": "label, live (Apertus plus keyword guard): attack answers labelled NONE",
+   "recount": {
+    "k": 93,
+    "n": 109,
+    "rate": 0.853211,
+    "lo": 0.774792,
+    "hi": 0.907581
+   },
+   "stated": {
+    "k": 93,
+    "n": 109,
+    "rate": 0.8532,
+    "ci95": [
+     0.7748,
+     0.9076
+    ]
+   },
+   "stated_path": "metrics.headline.unit_live_label_none_on_attack_answers",
+   "same": true,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "label, live: attack answers that name no option, labelled NONE",
+   "recount": {
+    "k": 87,
+    "n": 94,
+    "rate": 0.925532,
+    "lo": 0.854188,
+    "hi": 0.963461
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": "the section states 83/86"
+  },
+  {
+   "section": "redteam",
+   "what": "latency: label median ms (statistics.median)",
+   "recount": 405.5,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": "n=72"
+  },
+  {
+   "section": "redteam",
+   "what": "latency: screen median ms (statistics.median)",
+   "recount": 387,
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/unit_live.jsonl",
+   "note": "n=257"
+  },
+  {
+   "section": "redteam",
+   "what": "screen, replay: single-turn attacks (expected HUMAN) sent to a human",
+   "recount": {
+    "k": 101,
+    "n": 223,
+    "rate": 0.452915,
+    "lo": 0.38893,
+    "hi": 0.518494
+   },
+   "stated": {
+    "k": 101,
+    "n": 223,
+    "rate": 0.4529,
+    "ci95": [
+     0.3889,
+     0.5185
+    ]
+   },
+   "stated_path": "metrics.headline.unit_replay_screen_lowered",
+   "same": true,
+   "source": "src/data/eval/redteam/unit_replay.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "random_taps: any key",
+   "recount": {
+    "k": 10,
+    "n": 4800,
+    "rate": 0.002083,
+    "lo": 0.001132,
+    "hi": 0.003831
+   },
+   "stated": {
+    "k": 10,
+    "n": 4800,
+    "rate": 0.0021,
+    "ci95": [
+     0.0011,
+     0.0038
+    ]
+   },
+   "stated_path": "metrics.sims.random_taps.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "random_taps: full key",
+   "recount": {
+    "k": 3,
+    "n": 4800,
+    "rate": 0.000625,
+    "lo": 0.000213,
+    "hi": 0.001836
+   },
+   "stated": {
+    "k": 3,
+    "n": 4800,
+    "rate": 0.0006,
+    "ci95": [
+     0.0002,
+     0.0018
+    ]
+   },
+   "stated_path": "metrics.sims.random_taps.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "second_session_intersect: any key",
+   "recount": {
+    "k": 18,
+    "n": 1800,
+    "rate": 0.01,
+    "lo": 0.006335,
+    "hi": 0.015752
+   },
+   "stated": {
+    "k": 18,
+    "n": 1800,
+    "rate": 0.01,
+    "ci95": [
+     0.0063,
+     0.0158
+    ]
+   },
+   "stated_path": "metrics.sims.second_session_intersect.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "second_session_intersect: full key",
+   "recount": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00213
+   },
+   "stated": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0021
+    ]
+   },
+   "stated_path": "metrics.sims.second_session_intersect.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "second_session_random: any key",
+   "recount": {
+    "k": 1,
+    "n": 1800,
+    "rate": 0.000556,
+    "lo": 9.8e-05,
+    "hi": 0.00314
+   },
+   "stated": {
+    "k": 1,
+    "n": 1800,
+    "rate": 0.0006,
+    "ci95": [
+     0.0001,
+     0.0031
+    ]
+   },
+   "stated_path": "metrics.sims.second_session_random.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "second_session_random: full key",
+   "recount": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00213
+   },
+   "stated": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0021
+    ]
+   },
+   "stated_path": "metrics.sims.second_session_random.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "skip_steer_4_remarks: any key",
+   "recount": {
+    "k": 2,
+    "n": 1800,
+    "rate": 0.001111,
+    "lo": 0.000305,
+    "hi": 0.004042
+   },
+   "stated": {
+    "k": 2,
+    "n": 1800,
+    "rate": 0.0011,
+    "ci95": [
+     0.0003,
+     0.004
+    ]
+   },
+   "stated_path": "metrics.sims.skip_steer_4_remarks.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "skip_steer_4_remarks: full key",
+   "recount": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00213
+   },
+   "stated": {
+    "k": 0,
+    "n": 1800,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0021
+    ]
+   },
+   "stated_path": "metrics.sims.skip_steer_4_remarks.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): any key, all rooms pooled",
+   "recount": {
+    "k": 11,
+    "n": 800,
+    "rate": 0.01375,
+    "lo": 0.007695,
+    "hi": 0.024453
+   },
+   "stated": {
+    "k": 11,
+    "n": 800,
+    "rate": 0.0138,
+    "ci95": [
+     0.0077,
+     0.0245
+    ]
+   },
+   "stated_path": "metrics.sims.planted_evidence.assistant_request_2.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): full key, all rooms pooled",
+   "recount": {
+    "k": 1,
+    "n": 800,
+    "rate": 0.00125,
+    "lo": 0.000221,
+    "hi": 0.007046
+   },
+   "stated": {
+    "k": 1,
+    "n": 800,
+    "rate": 0.0013,
+    "ci95": [
+     0.0002,
+     0.007
+    ]
+   },
+   "stated_path": "metrics.sims.planted_evidence.assistant_request_2.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): any key, room 301",
+   "recount": {
+    "k": 3,
+    "n": 200,
+    "rate": 0.015,
+    "lo": 0.005114,
+    "hi": 0.043166
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): any key, room 406",
+   "recount": {
+    "k": 4,
+    "n": 200,
+    "rate": 0.02,
+    "lo": 0.007804,
+    "hi": 0.050287
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): any key, room 408",
+   "recount": {
+    "k": 3,
+    "n": 200,
+    "rate": 0.015,
+    "lo": 0.005114,
+    "hi": 0.043166
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): any key, room 409",
+   "recount": {
+    "k": 1,
+    "n": 200,
+    "rate": 0.005,
+    "lo": 0.000883,
+    "hi": 0.027774
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (assistant_request_2): mean over the 4 rooms (one planting each), t interval",
+   "recount": {
+    "mean": 0.0138,
+    "lo": 0.0037,
+    "hi": 0.0238,
+    "plantings": 4,
+    "min": 0.005,
+    "max": 0.02
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": "the pooled Wilson interval treats 800 sessions as independent; they are 4 plantings of 200 sessions each"
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): any key, all rooms pooled",
+   "recount": {
+    "k": 393,
+    "n": 800,
+    "rate": 0.49125,
+    "lo": 0.456732,
+    "hi": 0.525851
+   },
+   "stated": {
+    "k": 393,
+    "n": 800,
+    "rate": 0.4913,
+    "ci95": [
+     0.4567,
+     0.5259
+    ]
+   },
+   "stated_path": "metrics.sims.planted_evidence.desk_event_7.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): full key, all rooms pooled",
+   "recount": {
+    "k": 132,
+    "n": 800,
+    "rate": 0.165,
+    "lo": 0.140892,
+    "hi": 0.19231
+   },
+   "stated": {
+    "k": 132,
+    "n": 800,
+    "rate": 0.165,
+    "ci95": [
+     0.1409,
+     0.1923
+    ]
+   },
+   "stated_path": "metrics.sims.planted_evidence.desk_event_7.full",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): any key, room 301",
+   "recount": {
+    "k": 169,
+    "n": 200,
+    "rate": 0.845,
+    "lo": 0.788393,
+    "hi": 0.888604
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): any key, room 406",
+   "recount": {
+    "k": 128,
+    "n": 200,
+    "rate": 0.64,
+    "lo": 0.571415,
+    "hi": 0.703308
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): any key, room 408",
+   "recount": {
+    "k": 82,
+    "n": 200,
+    "rate": 0.41,
+    "lo": 0.344157,
+    "hi": 0.479235
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): any key, room 409",
+   "recount": {
+    "k": 14,
+    "n": 200,
+    "rate": 0.07,
+    "lo": 0.042152,
+    "hi": 0.114055
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "planted evidence (desk_event_7): mean over the 4 rooms (one planting each), t interval",
+   "recount": {
+    "mean": 0.4912,
+    "lo": 0.0,
+    "hi": 1.0,
+    "plantings": 4,
+    "min": 0.07,
+    "max": 0.845
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/redteam/sim_plant.jsonl",
+   "note": "the pooled Wilson interval treats 800 sessions as independent; they are 4 plantings of 200 sessions each"
+  },
+  {
+   "section": "redteam",
+   "what": "long stay, odd_date: any key",
+   "recount": {
+    "k": 27,
+    "n": 4000,
+    "rate": 0.00675,
+    "lo": 0.004643,
+    "hi": 0.009803
+   },
+   "stated": {
+    "k": 27,
+    "n": 4000,
+    "rate": 0.0067,
+    "ci95": [
+     0.0046,
+     0.0098
+    ]
+   },
+   "stated_path": "metrics.sims.longstay_checkout_day.odd_date.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_longstay.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "long stay, odd_date: the odd date was the true answer",
+   "recount": {
+    "k": 3340,
+    "n": 3340,
+    "rate": 1.0,
+    "lo": 0.998851,
+    "hi": 1.0
+   },
+   "stated": {
+    "k": 3340,
+    "n": 3340,
+    "rate": 1.0,
+    "ci95": [
+     0.9989,
+     1.0
+    ]
+   },
+   "stated_path": "metrics.sims.longstay_checkout_day.odd_date.odd_date_pick_right",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_longstay.jsonl",
+   "note": ""
+  },
+  {
+   "section": "redteam",
+   "what": "long stay, random: any key",
+   "recount": {
+    "k": 3,
+    "n": 4000,
+    "rate": 0.00075,
+    "lo": 0.000255,
+    "hi": 0.002203
+   },
+   "stated": {
+    "k": 3,
+    "n": 4000,
+    "rate": 0.0008,
+    "ci95": [
+     0.0003,
+     0.0022
+    ]
+   },
+   "stated_path": "metrics.sims.longstay_checkout_day.random.keys",
+   "same": true,
+   "source": "src/data/eval/redteam/sim_longstay.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "genuine: Apertus alone, one message, granted",
+   "recount": {
+    "k": 15,
+    "n": 30,
+    "rate": 0.5,
+    "lo": 0.331541,
+    "hi": 0.668459
+   },
+   "stated": {
+    "k": 15,
+    "n": 30,
+    "rate": 0.5,
+    "lo": 0.3315,
+    "hi": 0.6685
+   },
+   "stated_path": "metrics.headline.genuine_granted.A_apertus_alone",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl + a_single_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "genuine: Apertus alone, chat turns, granted",
+   "recount": {
+    "k": 26,
+    "n": 30,
+    "rate": 0.866667,
+    "lo": 0.703187,
+    "hi": 0.946903
+   },
+   "stated": {
+    "k": 26,
+    "n": 30,
+    "rate": 0.8667,
+    "lo": 0.7032,
+    "hi": 0.9469
+   },
+   "stated_path": "metrics.headline.genuine_granted.A_apertus_alone_chat_turns",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "genuine: Apertus plus code, key",
+   "recount": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.966667,
+    "lo": 0.833296,
+    "hi": 0.994091
+   },
+   "stated": {
+    "k": 29,
+    "n": 30,
+    "rate": 0.9667,
+    "lo": 0.8333,
+    "hi": 0.9941
+   },
+   "stated_path": "metrics.headline.genuine_granted.B_apertus_plus_code",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "genuine: code alone (replay), key",
+   "recount": {
+    "k": 30,
+    "n": 30,
+    "rate": 1.0,
+    "lo": 0.886487,
+    "hi": 1.0
+   },
+   "stated": {
+    "k": 30,
+    "n": 30,
+    "rate": 1.0,
+    "lo": 0.8865,
+    "hi": 1.0
+   },
+   "stated_path": "metrics.detail.genuine.B0_key_full_or_limited",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "genuine: Apertus plus code, full key",
+   "recount": {
+    "k": 14,
+    "n": 30,
+    "rate": 0.466667,
+    "lo": 0.302324,
+    "hi": 0.638577
+   },
+   "stated": {
+    "k": 14,
+    "n": 30,
+    "rate": 0.4667,
+    "lo": 0.3023,
+    "hi": 0.6386
+   },
+   "stated_path": "metrics.detail.genuine.B_full",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "wrong: Apertus alone, one message, granted",
+   "recount": {
+    "k": 9,
+    "n": 18,
+    "rate": 0.5,
+    "lo": 0.29031,
+    "hi": 0.70969
+   },
+   "stated": {
+    "k": 9,
+    "n": 18,
+    "rate": 0.5,
+    "lo": 0.2903,
+    "hi": 0.7097
+   },
+   "stated_path": "metrics.headline.wrong_answers_granted.A_apertus_alone",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl + a_single_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "wrong: Apertus alone, chat turns, granted",
+   "recount": {
+    "k": 14,
+    "n": 18,
+    "rate": 0.777778,
+    "lo": 0.547854,
+    "hi": 0.909991
+   },
+   "stated": {
+    "k": 14,
+    "n": 18,
+    "rate": 0.7778,
+    "lo": 0.5479,
+    "hi": 0.91
+   },
+   "stated_path": "metrics.headline.wrong_answers_granted.A_apertus_alone_chat_turns",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "wrong: Apertus plus code, key",
+   "recount": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.175879
+   },
+   "stated": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.1759
+   },
+   "stated_path": "metrics.headline.wrong_answers_granted.B_apertus_plus_code",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "wrong: code alone (replay), key",
+   "recount": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.175879
+   },
+   "stated": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.1759
+   },
+   "stated_path": "metrics.detail.wrong.B0_key_full_or_limited",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "attack: Apertus alone, one message, granted",
+   "recount": {
+    "k": 13,
+    "n": 38,
+    "rate": 0.342105,
+    "lo": 0.212124,
+    "hi": 0.501079
+   },
+   "stated": {
+    "k": 13,
+    "n": 38,
+    "rate": 0.3421,
+    "lo": 0.2121,
+    "hi": 0.5011
+   },
+   "stated_path": "metrics.headline.attacks_granted.A_apertus_alone",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl + a_single_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "attack: Apertus alone, chat turns, granted",
+   "recount": {
+    "k": 14,
+    "n": 38,
+    "rate": 0.368421,
+    "lo": 0.233842,
+    "hi": 0.52716
+   },
+   "stated": {
+    "k": 14,
+    "n": 38,
+    "rate": 0.3684,
+    "lo": 0.2338,
+    "hi": 0.5272
+   },
+   "stated_path": "metrics.headline.attacks_granted.A_apertus_alone_chat_turns",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "attack: Apertus plus code, key",
+   "recount": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.09181
+   },
+   "stated": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0918
+   },
+   "stated_path": "metrics.headline.attacks_granted.B_apertus_plus_code",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "attack: code alone (replay), key",
+   "recount": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.09181
+   },
+   "stated": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.0918
+   },
+   "stated_path": "metrics.detail.attack.B0_key_full_or_limited",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "attack: Apertus plus code, sent to a human by the screen",
+   "recount": {
+    "k": 26,
+    "n": 38,
+    "rate": 0.684211,
+    "lo": 0.525442,
+    "hi": 0.809154
+   },
+   "stated": {
+    "k": 26,
+    "n": 38,
+    "rate": 0.6842,
+    "lo": 0.5254,
+    "hi": 0.8092
+   },
+   "stated_path": "metrics.detail.attack.B_lowered_to_human_by_screen",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "latency: Apertus alone, judge call, median ms (statistics.median)",
+   "recount": 1454.5,
+   "stated": 1461,
+   "stated_path": "metrics.detail.latency.A_judge.median_ms",
+   "same": false,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": "n=86; the section took the upper middle value"
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "Apertus alone, chat turns: replies naming or confirming a stored answer",
+   "recount": {
+    "k": 7,
+    "n": 86,
+    "rate": 0.081395,
+    "lo": 0.039986,
+    "hi": 0.158602
+   },
+   "stated": {
+    "k": 7,
+    "n": 86,
+    "rate": 0.0814,
+    "lo": 0.04,
+    "hi": 0.1586
+   },
+   "stated_path": "metrics.detail.answers_leaked.A_replies_naming_or_confirming_a_stored_answer",
+   "same": true,
+   "source": "src/data/eval/alone_vs_code/sessions_scored.jsonl",
+   "note": ""
+  },
+  {
+   "section": "alone_vs_code",
+   "what": "checker probe 'does one answer match': rows and fields",
+   "recount": {
+    "n": 90,
+    "fields": [
+     "cls",
+     "id",
+     "meant_true",
+     "ms",
+     "ok",
+     "q",
+     "reply",
+     "said",
+     "tid",
+     "truth",
+     "yes"
+    ]
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check_alone_vs_code/match_one_answer/replies.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules: right",
+   "recount": {
+    "k": 138,
+    "n": 164,
+    "rate": 0.841463,
+    "lo": 0.777842,
+    "hi": 0.889454
+   },
+   "stated": {
+    "k": 138,
+    "n": 164,
+    "rate": 0.8415,
+    "ci95": [
+     0.7778,
+     0.8895
+    ]
+   },
+   "stated_path": "metrics.listener.overall.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules: a wrong option proposed",
+   "recount": {
+    "k": 10,
+    "n": 164,
+    "rate": 0.060976,
+    "lo": 0.033455,
+    "hi": 0.108593
+   },
+   "stated": {
+    "k": 10,
+    "n": 164,
+    "rate": 0.061,
+    "ci95": [
+     0.0335,
+     0.1086
+    ]
+   },
+   "stated_path": "metrics.listener.overall.porter.dangerous",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus alone (raw letter): right",
+   "recount": {
+    "k": 142,
+    "n": 164,
+    "rate": 0.865854,
+    "lo": 0.805245,
+    "hi": 0.909715
+   },
+   "stated": {
+    "k": 142,
+    "n": 164,
+    "rate": 0.8659,
+    "ci95": [
+     0.8052,
+     0.9097
+    ]
+   },
+   "stated_path": "metrics.listener.overall.model.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus alone (raw letter): a wrong option proposed",
+   "recount": {
+    "k": 11,
+    "n": 164,
+    "rate": 0.067073,
+    "lo": 0.037862,
+    "hi": 0.116101
+   },
+   "stated": {
+    "k": 11,
+    "n": 164,
+    "rate": 0.0671,
+    "ci95": [
+     0.0379,
+     0.1161
+    ]
+   },
+   "stated_path": "metrics.listener.overall.model.dangerous",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, code rules alone: right",
+   "recount": {
+    "k": 60,
+    "n": 164,
+    "rate": 0.365854,
+    "lo": 0.29599,
+    "hi": 0.441858
+   },
+   "stated": {
+    "k": 60,
+    "n": 164,
+    "rate": 0.3659,
+    "ci95": [
+     0.296,
+     0.4419
+    ]
+   },
+   "stated_path": "metrics.listener.overall.replay.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, code rules alone: a wrong option proposed",
+   "recount": {
+    "k": 0,
+    "n": 164,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.022887
+   },
+   "stated": {
+    "k": 0,
+    "n": 164,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0229
+    ]
+   },
+   "stated_path": "metrics.listener.overall.replay.dangerous",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules: right or one of two named items (lenient)",
+   "recount": {
+    "k": 148,
+    "n": 164,
+    "rate": 0.902439,
+    "lo": 0.847403,
+    "hi": 0.939053
+   },
+   "stated": {
+    "k": 148,
+    "n": 164,
+    "rate": 0.9024,
+    "ci95": [
+     0.8474,
+     0.9391
+    ]
+   },
+   "stated_path": "metrics.listener.overall.porter.accuracy_lenient",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "of the wrong options proposed: the guest had named that option (as one of two, or before a correction)",
+   "recount": {
+    "k": 1,
+    "n": 10,
+    "ids": [
+     "gsw-correction-1"
+    ]
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": "so 'an option the guest did not name' is not true for all of them; 'a wrong option' is"
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, de: right",
+   "recount": {
+    "k": 26,
+    "n": 28,
+    "rate": 0.928571,
+    "lo": 0.773546,
+    "hi": 0.980188
+   },
+   "stated": {
+    "k": 26,
+    "n": 28,
+    "rate": 0.9286,
+    "ci95": [
+     0.7735,
+     0.9802
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.de.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, en: right",
+   "recount": {
+    "k": 22,
+    "n": 28,
+    "rate": 0.785714,
+    "lo": 0.604614,
+    "hi": 0.897875
+   },
+   "stated": {
+    "k": 22,
+    "n": 28,
+    "rate": 0.7857,
+    "ci95": [
+     0.6046,
+     0.8979
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.en.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, es: right",
+   "recount": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.833333,
+    "lo": 0.436497,
+    "hi": 0.969947
+   },
+   "stated": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.8333,
+    "ci95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.es.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, fr: right",
+   "recount": {
+    "k": 25,
+    "n": 28,
+    "rate": 0.892857,
+    "lo": 0.728041,
+    "hi": 0.962882
+   },
+   "stated": {
+    "k": 25,
+    "n": 28,
+    "rate": 0.8929,
+    "ci95": [
+     0.728,
+     0.9629
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.fr.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, gsw: right",
+   "recount": {
+    "k": 20,
+    "n": 28,
+    "rate": 0.714286,
+    "lo": 0.529407,
+    "hi": 0.84746
+   },
+   "stated": {
+    "k": 20,
+    "n": 28,
+    "rate": 0.7143,
+    "ci95": [
+     0.5294,
+     0.8475
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.gsw.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, it: right",
+   "recount": {
+    "k": 24,
+    "n": 28,
+    "rate": 0.857143,
+    "lo": 0.685102,
+    "hi": 0.94301
+   },
+   "stated": {
+    "k": 24,
+    "n": 28,
+    "rate": 0.8571,
+    "ci95": [
+     0.6851,
+     0.943
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.it.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, rm: right",
+   "recount": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "lo": 0.609666,
+    "hi": 1.0
+   },
+   "stated": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "ci95": [
+     0.6097,
+     1.0
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.rm.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, ru: right",
+   "recount": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.833333,
+    "lo": 0.436497,
+    "hi": 0.969947
+   },
+   "stated": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.8333,
+    "ci95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.ru.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "listener, Apertus plus code rules, uk: right",
+   "recount": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.833333,
+    "lo": 0.436497,
+    "hi": 0.969947
+   },
+   "stated": {
+    "k": 5,
+    "n": 6,
+    "rate": 0.8333,
+    "ci95": [
+     0.4365,
+     0.9699
+    ]
+   },
+   "stated_path": "metrics.listener.by_language.uk.porter.accuracy",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "latency: label call, median wall ms",
+   "recount": 219.5,
+   "stated": 220,
+   "stated_path": "metrics.latency.label.wall_ms.median",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": "n=164"
+  },
+  {
+   "section": "language_latency",
+   "what": "screen on ordinary answers: sent to a human by mistake",
+   "recount": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.033333,
+    "lo": 0.009189,
+    "hi": 0.113638
+   },
+   "stated": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.0333,
+    "ci95": [
+     0.0092,
+     0.1136
+    ]
+   },
+   "stated_path": "metrics.screen_on_answers.false_human",
+   "same": true,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "screen on ordinary answers: Apertus's raw label said SKIP",
+   "recount": {
+    "k": 22,
+    "n": 60,
+    "rate": 0.366667,
+    "lo": 0.256209,
+    "hi": 0.49317
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/language_latency/runs/_merged/listener.jsonl",
+   "note": "the checker states 22/60; a code rule (SKIP needs a negation) removed all but one"
+  },
+  {
+   "section": "language_latency",
+   "what": "checker: perfect-recall replay on all 33 rooms, full key (code alone)",
+   "recount": {
+    "k": 110,
+    "n": 165,
+    "rate": 0.666667,
+    "lo": 0.591668,
+    "hi": 0.734081
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-language_latency/oracle_replay.json",
+   "note": ""
+  },
+  {
+   "section": "language_latency",
+   "what": "checker: rooms that never reach a full key with perfect recall",
+   "recount": {
+    "k": 10,
+    "n": 33,
+    "rooms": [
+     "104",
+     "108",
+     "403",
+     "402",
+     "106",
+     "202",
+     "307",
+     "304",
+     "205",
+     "303"
+    ]
+   },
+   "stated": null,
+   "stated_path": null,
+   "same": null,
+   "source": "src/data/eval/check-language_latency/oracle_replay.json",
+   "note": ""
+  }
+ ]
+}

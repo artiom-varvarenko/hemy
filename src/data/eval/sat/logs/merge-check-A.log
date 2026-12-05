@@ -1,0 +1,12 @@
+merge_results: 8 sections: alone_vs_code, compare, core_task, finetune, language_latency, redteam, simulation, voice
+  alone_vs_code      mode live   n      86  generated 2026-12-05T07:44:23+01:00  recount 15/16 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  compare            mode replay n   61750  generated 2026-12-05T07:54:46+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  core_task          mode recount of stored rows (no model call) n     880  generated 2026-12-05T05:31:54+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  finetune           mode live   n     470  generated 2026-12-04T21:57:29+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  language_latency   mode live   n     164  generated 2026-12-05T07:37:02+01:00  recount 18/18 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  redteam            mode live   n     261  generated 2026-12-05T07:53:06+01:00  recount 22/22 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  simulation         mode replay n  534494  generated 2026-12-05T05:43:25+01:00  recount 66/66 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  voice              mode live   n    2385  generated 2026-12-05T02:06:18+0100  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  Wilson check: 3677 rates, 0 differ
+  headline numbers: 81, missing: 0
+  --check: nothing written

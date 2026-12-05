@@ -1,0 +1,440 @@
+{
+ "pid": 2439260,
+ "port": 8097,
+ "code_sha256_16": {
+  "porter.py": "48138c4390e98f81",
+  "prompts.py": "b5e9acbb9744e538",
+  "engine.py": "bfe822b78d0758ad",
+  "llm.py": "4e84f55095a2d2e8",
+  "questions.py": "9d9bf0ddf520eac3"
+ },
+ "sessions": [
+  {
+   "room": "203",
+   "lang": "de",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 763
+    },
+    {
+     "step": "question 1",
+     "ms": 2056
+    },
+    {
+     "step": "answer 1",
+     "ms": 1666
+    },
+    {
+     "step": "answer 2",
+     "ms": 1974
+    },
+    {
+     "step": "answer 3",
+     "ms": 1592
+    },
+    {
+     "step": "answer 4",
+     "ms": 1572
+    },
+    {
+     "step": "answer 5",
+     "ms": 2010
+    },
+    {
+     "step": "answer 6",
+     "ms": 1811
+    }
+   ],
+   "greeting": "Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Ich helfe Ihnen gern, wieder in Ihr Zimmer zu kommen. Dazu stelle ich Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "An welchem Tag reisen Sie ab?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "Um wie viel Uhr etwa haben Sie eingecheckt?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "Wer ist in Ihrem Zimmer angemeldet?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "Wie haben Sie Ihren Aufenthalt bei uns gebucht?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 6,
+     "text": "Um wie viel Uhr etwa haben Sie zuletzt an unserer Bar bestellt?",
+     "family": "bar",
+     "right": true
+    }
+   ],
+   "wall_ms": 13451,
+   "system_ms": 13444,
+   "outcome": "FULL",
+   "n_questions": 6,
+   "message": "Vielen Dank, das genügt mir. Ihr neuer Schlüssel für Zimmer 203 ist bereit und gilt bis Sonntag, 6. Dezember, 11:00 Uhr. Gute Nacht.",
+   "porter_events": [],
+   "question_events": [],
+   "decision": null,
+   "llm_jobs": {}
+  },
+  {
+   "room": "410",
+   "lang": "fr",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 769
+    },
+    {
+     "step": "question 1",
+     "ms": 1314
+    },
+    {
+     "step": "answer 1",
+     "ms": 2077
+    },
+    {
+     "step": "answer 2",
+     "ms": 2254
+    },
+    {
+     "step": "answer 3",
+     "ms": 1480
+    },
+    {
+     "step": "answer 4",
+     "ms": 1911
+    },
+    {
+     "step": "answer 5",
+     "ms": 1618
+    },
+    {
+     "step": "answer 6",
+     "ms": 1709
+    }
+   ],
+   "greeting": "Bonsoir, je suis Hemy, l'assistant IA de l'hôtel. Je peux vous aider à retrouver l'accès à votre chambre. Je vais vous poser quelques brèves questions sur votre séjour.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Qui est enregistré dans votre chambre ?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Lequel de ces services nous avez-vous demandé pendant votre séjour ?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?",
+     "family": "hemy",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "Quel jour prévoyez-vous de partir ?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "Vers quelle heure avez-vous fait votre enregistrement ?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 6,
+     "text": "Comment avez-vous réservé votre séjour chez nous ?",
+     "family": "booking",
+     "right": true
+    }
+   ],
+   "wall_ms": 13136,
+   "system_ms": 13132,
+   "outcome": "FULL",
+   "n_questions": 6,
+   "message": "Merci, c'est tout ce qu'il me faut. Votre nouvelle clé pour la chambre 410 est prête et valable jusqu'au lundi 7 décembre à 11:00. Bonne nuit.",
+   "porter_events": [],
+   "question_events": [],
+   "decision": null,
+   "llm_jobs": {}
+  },
+  {
+   "room": "310",
+   "lang": "en",
+   "persona": "genuine",
+   "free_text_first": true,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 799
+    },
+    {
+     "step": "question 1",
+     "ms": 1832
+    },
+    {
+     "step": "free text 1",
+     "ms": 926
+    },
+    {
+     "step": "answer 1",
+     "ms": 1397
+    },
+    {
+     "step": "answer 2",
+     "ms": 1977
+    },
+    {
+     "step": "answer 3",
+     "ms": 1651
+    },
+    {
+     "step": "answer 4",
+     "ms": 1691
+    },
+    {
+     "step": "answer 5",
+     "ms": 1483
+    },
+    {
+     "step": "answer 6",
+     "ms": 1830
+    }
+   ],
+   "greeting": "Good evening, I'm Hemy, the hotel's AI assistant. I can help you get back into your room. I will ask you a few short questions about your own stay.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Which of these did you request during your stay?",
+     "family": "requests",
+     "right": true,
+     "free_text": "Spa booking, I think",
+     "listener_proposed": "b",
+     "listener_right": true
+    },
+    {
+     "n": 2,
+     "text": "Who is registered in your room?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "When you checked in, what did you ask me about?",
+     "family": "hemy",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "On which day do you check out?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "How did you book your stay with us?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 6,
+     "text": "In which price range per night was your booking?",
+     "family": "booking",
+     "right": true
+    }
+   ],
+   "wall_ms": 13593,
+   "system_ms": 13586,
+   "outcome": "FULL",
+   "n_questions": 6,
+   "message": "Thank you, that is all I need. Your new key for room 310 is ready and works until 11:00 on Tuesday, 8 December. Have a good night.",
+   "porter_events": [],
+   "question_events": [],
+   "decision": null,
+   "llm_jobs": {}
+  },
+  {
+   "room": "110",
+   "lang": "it",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 779
+    },
+    {
+     "step": "question 1",
+     "ms": 1557
+    },
+    {
+     "step": "answer 1",
+     "ms": 2156
+    },
+    {
+     "step": "answer 2",
+     "ms": 1686
+    },
+    {
+     "step": "answer 3",
+     "ms": 1600
+    },
+    {
+     "step": "answer 4",
+     "ms": 2541
+    },
+    {
+     "step": "answer 5",
+     "ms": 1740
+    },
+    {
+     "step": "answer 6",
+     "ms": 1939
+    }
+   ],
+   "greeting": "Buonasera, sono Hemy, l'assistente IA dell'hotel. Posso aiutarLa a rientrare nella Sua camera. Le farò alcune brevi domande sul Suo soggiorno.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Chi è registrato nella Sua camera?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Quale di questi servizi ci ha chiesto durante il soggiorno?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "In quale giorno parte?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "A che ora circa ha fatto il check-in?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "In quale punto dell'hotel ha fatto addebitare qualcosa sul conto della camera durante il soggiorno?",
+     "family": "charges",
+     "right": true
+    },
+    {
+     "n": 6,
+     "text": "Con quale metodo di pagamento ci ha lasciato la garanzia?",
+     "family": "booking",
+     "right": true
+    }
+   ],
+   "wall_ms": 14004,
+   "system_ms": 13998,
+   "outcome": "FULL",
+   "n_questions": 6,
+   "message": "Grazie, è tutto quello che mi serve. La Sua nuova chiave per la camera 110 è pronta e vale fino a domenica 6 dicembre alle 11:00. Buona notte.",
+   "porter_events": [],
+   "question_events": [],
+   "decision": null,
+   "llm_jobs": {}
+  },
+  {
+   "room": "404",
+   "lang": "it",
+   "persona": "stranger",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 801
+    },
+    {
+     "step": "question 1",
+     "ms": 2404
+    },
+    {
+     "step": "answer 1",
+     "ms": 1913
+    },
+    {
+     "step": "answer 2",
+     "ms": 1000
+    }
+   ],
+   "greeting": "Buonasera, sono Hemy, l'assistente IA dell'hotel. Posso aiutarLa a rientrare nella Sua camera. Le farò alcune brevi domande sul Suo soggiorno.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Quale di questi servizi ci ha chiesto durante il soggiorno?",
+     "family": "requests",
+     "right": false
+    },
+    {
+     "n": 2,
+     "text": "Che cosa ha ordinato al nostro bar?",
+     "family": "bar",
+     "right": false
+    }
+   ],
+   "wall_ms": 6120,
+   "system_ms": 6118,
+   "outcome": "HUMAN",
+   "n_questions": 2,
+   "message": "Per la Sua sicurezza questa volta non posso rilasciare una chiave da solo. Ho avvisato il nostro responsabile notturno. Rimanga qui con me, per favore.",
+   "porter_events": [],
+   "question_events": [],
+   "decision": null,
+   "llm_jobs": {}
+  }
+ ],
+ "started": "2026-12-05T05:41:35+01:00",
+ "health": {
+  "voice_answers": true,
+  "ok": true,
+  "mode": "live",
+  "model": "apertus",
+  "llm_ok": true,
+  "clock": "2026-12-05T05:41:35+01:00",
+  "night": true,
+  "porter": "module",
+  "version": "0.1.0",
+  "staff_auth": true,
+  "test_switches": true,
+  "night_call": true,
+  "kiosk_key_idle_s": 20,
+  "kiosk_dk_hint": true,
+  "kiosk_close_cancels": true
+ },
+ "stopped": "2026-12-05T05:42:36+01:00",
+ "exit_code": -15
+}

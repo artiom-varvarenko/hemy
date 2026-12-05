@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "kind": "recorded demo session",
+  "label": "Recorded demo session (replay). Not a measurement.",
+  "scratch": "synthetic stay S0030 with the illustrative evening of slide 2; hotel clock set to about 01:06",
+  "mode": "live",
+  "model": "apertus",
+  "llm_ok": true,
+  "hotel_clock_at_start": "2026-12-05T01:05:33+01:00",
+  "greeting": "Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Ich helfe Ihnen gern, wieder in Ihr Zimmer zu kommen. Dazu stelle ich Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt.",
+  "outcome": "FULL",
+  "result_title": "Ihr Schlüssel ist bereit",
+  "result_message": "Vielen Dank, das genügt mir. Ihr neuer Schlüssel für Zimmer ••• ist bereit und gilt bis Sonntag, 6. Dezember, 11:00 Uhr. Gute Nacht.",
+  "questions": 5,
+  "recorded_at": "2026-12-04T19:19:09+01:00",
+  "patched": "Fri 4 Dec 21:05, final assembly: 1 question text(s) 'Worum davon haben Sie uns während Ihres Aufenthalts gebeten?' (the released German template of request_kind, which reads as wrong German) replaced by the corrected template 'Worum haben Sie uns während Ihres Aufenthalts gebeten?' (src/questions.yaml line 270, corrected 20:37, docs/HARDENING.md U11). Nothing else changed: events, timings, evidence and outcome are as recorded."
+ },
+ "events": [
+  {
+   "event": "porter",
+   "t": 0,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "say",
+    "ms": 2096,
+    "ok": true
+   }
+  },
+  {
+   "event": "session_started",
+   "t": 1,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "room_masked": "•••",
+    "lang": "de",
+    "n_max": 6
+   }
+  },
+  {
+   "event": "porter",
+   "t": 3724,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "choose",
+    "ms": 1704,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 4509,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "phrase",
+    "ms": 761,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 4509,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 1,
+    "max": 6,
+    "family": "minibar",
+    "text": "Welchen dieser Artikel haben Sie aus der Minibar in Ihrem Zimmer genommen?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 7735,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 1,
+    "family": "minibar",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 2.17,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 9767,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "choose",
+    "ms": 2029,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 10619,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "phrase",
+    "ms": 846,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 10620,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 2,
+    "max": 6,
+    "family": "requests",
+    "text": "Worum haben Sie uns während Ihres Aufenthalts gebeten?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 13237,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 2,
+    "family": "requests",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 4.34,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 15006,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "choose",
+    "ms": 1767,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 15640,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "phrase",
+    "ms": 625,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 15640,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 3,
+    "max": 6,
+    "family": "requests",
+    "text": "Für welche Uhrzeit haben Sie einen Weckruf bestellt?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 19260,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 3,
+    "family": "requests",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 6.51,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 20643,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "choose",
+    "ms": 1381,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 21186,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "phrase",
+    "ms": 536,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 21188,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 4,
+    "max": 6,
+    "family": "bar",
+    "text": "Was haben Sie an unserer Bar bestellt?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 24102,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 4,
+    "family": "bar",
+    "result": "right",
+    "delta_bits": 2.138,
+    "score_bits": 8.647,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 25384,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "choose",
+    "ms": 1280,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 25964,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "phrase",
+    "ms": 571,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 25964,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 5,
+    "max": 6,
+    "family": "booking",
+    "text": "Wer ist in Ihrem Zimmer angemeldet?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 29085,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "n": 5,
+    "family": "booking",
+    "result": "right",
+    "delta_bits": 1.363,
+    "score_bits": 10.01,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 31114,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "job": "say",
+    "ms": 2027,
+    "ok": true
+   }
+  },
+  {
+   "event": "decision",
+   "t": 31115,
+   "data": {
+    "sid": "g219p2xcmyCV",
+    "outcome": "FULL",
+    "score_bits": 10.01,
+    "caps": [],
+    "trace": [
+     {
+      "family": "minibar",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "bar",
+      "delta_bits": 2.138,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.363,
+      "result": "right"
+     }
+    ]
+   }
+  },
+  {
+   "event": "key_issued",
+   "t": 31115,
+   "data": {
+    "room_masked": "•••",
+    "valid_until": "2026-12-06T11:00:00+01:00",
+    "outcome": "FULL"
+   }
+  }
+ ]
+}

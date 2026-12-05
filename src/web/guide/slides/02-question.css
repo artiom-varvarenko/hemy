@@ -1,0 +1,21 @@
+[data-slide="02-question"] .q2-cols { margin-top: 48px; display: grid; grid-template-columns: 500px 560px 636px; gap: 40px; align-items: start; }
+[data-slide="02-question"] .q2-k { font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.15; margin: 0 0 22px; }
+[data-slide="02-question"] .q2-item { display: flex; align-items: center; gap: 18px; padding: 12px 16px; margin: 0 0 8px -16px; border-radius: 12px; font-size: 30px; line-height: 1.2; cursor: pointer; }
+[data-slide="02-question"] .q2-item:hover, [data-slide="02-question"] .q2-line:hover { background: var(--c-surface); }
+[data-slide="02-question"] .q2-item .pg { color: var(--c-ink-soft); }
+[data-slide="02-question"] .q2-item.is-struck span { text-decoration: line-through; text-decoration-thickness: 3px; color: var(--c-ink-soft); }
+/* the paper roll: dark ink on light paper, so a focus ring drawn inside it (the TV line) is dark too (guide.js reads --c-ink) */
+[data-slide="02-question"] .q2-roll { --c-ink: #171211; background: #ECE3DB; color: #171211; border-radius: 6px; padding: 16px 26px 18px; }
+[data-slide="02-question"] .q2-line { display: flex; gap: 22px; align-items: baseline; padding: 6px 10px; margin: 0 -10px; border-radius: 8px; font-size: 30px; line-height: 1.2; cursor: pointer; }
+[data-slide="02-question"] .q2-roll .q2-line:hover { background: #D8CCC2; }
+/* a mouse left resting on the slide must not light an item once the deck has hidden the cursor */
+body.cursor-idle [data-slide="02-question"] .q2-item:hover, body.cursor-idle [data-slide="02-question"] .q2-roll .q2-line:hover { background: none; }
+[data-slide="02-question"] .q2-t { width: 92px; flex: none; font-weight: 640; }
+[data-slide="02-question"] .q2-tv { color: #5C5653; }
+[data-slide="02-question"] .q2-tv.is-on .q2-strike { text-decoration: line-through; text-decoration-thickness: 3px; }
+/* the struck text has 10 px on each side inside its box (the step's ring goes round this box), so the ring never sits on
+   the "T" or the "s"; the negative margins keep the text where it was */
+[data-slide="02-question"] .q2-tv .q2-strike { padding: 0 10px; margin: 0 -10px; }
+[data-slide="02-question"] .q2-note { margin-top: 10px; font-size: var(--fs-s); color: var(--c-ink-soft); }
+[data-slide="02-question"] .q2-item:focus-visible, [data-slide="02-question"] .q2-line:focus-visible { outline: 3px solid var(--c-focus); }
+html[data-mode="print"] [data-slide="02-question"] .q2-tv .q2-strike { text-decoration: line-through; }

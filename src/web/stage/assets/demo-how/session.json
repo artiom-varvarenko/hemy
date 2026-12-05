@@ -1,0 +1,404 @@
+{
+ "meta": {
+  "kind": "recorded demo session",
+  "label": "Recorded demo session (replay). Not a measurement.",
+  "how": "the real kiosk page driven in headless Chromium; synthetic stay S0030 with the illustrative evening of slide 2; hotel clock about 01:06; the minibar answer typed (\"Rivella, glaub ich\"), the others tapped",
+  "mode": "live",
+  "model": "apertus",
+  "llm_ok": true,
+  "hotel_clock_at_start": "2026-12-05T01:06:14+01:00",
+  "llm": "Apertus v1.5 8B Q4_K_M, local llama-server http://127.0.0.1:18080/v1",
+  "greeting": "Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Ich helfe Ihnen gern, wieder in Ihr Zimmer zu kommen. Dazu stelle ich Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt.",
+  "outcome": "FULL",
+  "result_title": "Ihr Schlüssel ist bereit",
+  "result_message": "Vielen Dank, das genügt mir. Ihr neuer Schlüssel für Zimmer ••• ist bereit und gilt bis Sonntag, 6. Dezember, 11:00 Uhr. Gute Nacht.",
+  "questions": 5,
+  "recorded_at": "2026-12-04T18:45:33.010Z",
+  "patched": "Fri 4 Dec 21:05, final assembly: 1 question text(s) 'Worum davon haben Sie uns während Ihres Aufenthalts gebeten?' (the released German template of request_kind, which reads as wrong German) replaced by the corrected template 'Worum haben Sie uns während Ihres Aufenthalts gebeten?' (src/questions.yaml line 270, corrected 20:37, docs/HARDENING.md U11). Nothing else changed: events, timings, evidence and outcome are as recorded."
+ },
+ "events": [
+  {
+   "event": "porter",
+   "t": 0,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "say",
+    "ms": 4569,
+    "ok": true
+   }
+  },
+  {
+   "event": "session_started",
+   "t": 1,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "room_masked": "•••",
+    "lang": "de",
+    "n_max": 6
+   }
+  },
+  {
+   "event": "porter",
+   "t": 2943,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "choose",
+    "ms": 2928,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 6065,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "phrase",
+    "ms": 3084,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 6065,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 1,
+    "max": 6,
+    "family": "minibar",
+    "text": "Welchen dieser Artikel haben Sie aus der Minibar in Ihrem Zimmer genommen?"
+   }
+  },
+  {
+   "event": "porter",
+   "t": 12874,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "screen",
+    "ms": 293,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 13403,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "label",
+    "ms": 525,
+    "ok": true
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 16371,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 1,
+    "family": "minibar",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 2.17,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 18822,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "choose",
+    "ms": 2449,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 19678,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "phrase",
+    "ms": 845,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 19681,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 2,
+    "max": 6,
+    "family": "bar",
+    "text": "Was haben Sie an unserer Bar bestellt?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 24104,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 2,
+    "family": "bar",
+    "result": "right",
+    "delta_bits": 2.138,
+    "score_bits": 4.307,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 26773,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "choose",
+    "ms": 2670,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 29609,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "phrase",
+    "ms": 2821,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 29615,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 3,
+    "max": 6,
+    "family": "requests",
+    "text": "Worum haben Sie uns während Ihres Aufenthalts gebeten?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 34480,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 3,
+    "family": "requests",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 6.477,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 37109,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "choose",
+    "ms": 2626,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 38208,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "phrase",
+    "ms": 1092,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 38209,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 4,
+    "max": 6,
+    "family": "requests",
+    "text": "Für welche Uhrzeit haben Sie einen Weckruf bestellt?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 43153,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 4,
+    "family": "requests",
+    "result": "right",
+    "delta_bits": 2.17,
+    "score_bits": 8.647,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 45535,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "choose",
+    "ms": 2387,
+    "ok": true
+   }
+  },
+  {
+   "event": "porter",
+   "t": 49129,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "phrase",
+    "ms": 3572,
+    "ok": true
+   }
+  },
+  {
+   "event": "question",
+   "t": 49129,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 5,
+    "max": 6,
+    "family": "booking",
+    "text": "Wer ist in Ihrem Zimmer angemeldet?"
+   }
+  },
+  {
+   "event": "evidence",
+   "t": 53504,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "n": 5,
+    "family": "booking",
+    "result": "right",
+    "delta_bits": 1.363,
+    "score_bits": 10.01,
+    "full_at": 9.97,
+    "limited_at": 6.64,
+    "human_at": -4.32
+   }
+  },
+  {
+   "event": "porter",
+   "t": 58699,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "job": "say",
+    "ms": 5187,
+    "ok": true
+   }
+  },
+  {
+   "event": "decision",
+   "t": 58699,
+   "data": {
+    "sid": "MjfwlgpLo_7e",
+    "outcome": "FULL",
+    "score_bits": 10.01,
+    "caps": [],
+    "trace": [
+     {
+      "family": "minibar",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "bar",
+      "delta_bits": 2.138,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.363,
+      "result": "right"
+     }
+    ]
+   }
+  },
+  {
+   "event": "key_issued",
+   "t": 58699,
+   "data": {
+    "room_masked": "•••",
+    "valid_until": "2026-12-06T11:00:00+01:00",
+    "outcome": "FULL"
+   }
+  }
+ ],
+ "screens": [
+  {
+   "t": -11297,
+   "src": "assets/demo-how/kiosk-attract.png",
+   "label": "attract, night"
+  },
+  {
+   "t": -8875,
+   "src": "assets/demo-how/kiosk-home.png",
+   "label": "home, night"
+  },
+  {
+   "t": -4635,
+   "src": "assets/demo-how/kiosk-room.png",
+   "label": "room keypad (dots, no number)"
+  },
+  {
+   "t": 7782,
+   "src": "assets/demo-how/kiosk-q1.png",
+   "label": "question 1"
+  },
+  {
+   "t": 12545,
+   "src": "assets/demo-how/kiosk-q1-typed.png",
+   "label": "question 1: her typed answer"
+  },
+  {
+   "t": 14806,
+   "src": "assets/demo-how/kiosk-q1-confirm.png",
+   "label": "question 1: Apertus understood, she confirms"
+  },
+  {
+   "t": 21225,
+   "src": "assets/demo-how/kiosk-q2.png",
+   "label": "question 2"
+  },
+  {
+   "t": 31249,
+   "src": "assets/demo-how/kiosk-q3.png",
+   "label": "question 3"
+  },
+  {
+   "t": 39791,
+   "src": "assets/demo-how/kiosk-q4.png",
+   "label": "question 4"
+  },
+  {
+   "t": 50952,
+   "src": "assets/demo-how/kiosk-q5.png",
+   "label": "question 5"
+  },
+  {
+   "t": 61852,
+   "src": "assets/demo-how/kiosk-result.png",
+   "label": "result: FULL"
+  }
+ ]
+}

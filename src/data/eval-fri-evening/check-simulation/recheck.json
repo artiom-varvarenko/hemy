@@ -1,0 +1,1095 @@
+{
+ "checked_at": "2026-12-04T19:35:51+01:00",
+ "rows": 526800,
+ "json_n": 526800,
+ "checks": [
+  {
+   "label": "genuine full",
+   "mine": "37.344% [36.495-38.201] (4612/12350)",
+   "json": "37.344% [36.495-38.201] (4612/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine limited",
+   "mine": "26.073% [25.306-26.855] (3220/12350)",
+   "json": "26.073% [25.306-26.854] (3220/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine any_key",
+   "mine": "63.417% [62.563-64.262] (7832/12350)",
+   "json": "63.417% [62.564-64.262] (7832/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine mean questions",
+   "mine": 5.778,
+   "json": 5.778,
+   "match": true
+  },
+  {
+   "label": "genuine_perfect full",
+   "mine": "72.158% [71.049-73.241] (4634/6422)",
+   "json": "72.158% [71.049-73.241] (4634/6422)",
+   "match": true
+  },
+  {
+   "label": "genuine_perfect limited",
+   "mine": "27.235% [26.160-28.337] (1749/6422)",
+   "json": "27.235% [26.160-28.337] (1749/6422)",
+   "match": true
+  },
+  {
+   "label": "genuine_perfect any_key",
+   "mine": "99.393% [99.171-99.555] (6383/6422)",
+   "json": "99.393% [99.171-99.555] (6383/6422)",
+   "match": true
+  },
+  {
+   "label": "genuine_perfect mean questions",
+   "mine": 5.716,
+   "json": 5.716,
+   "match": true
+  },
+  {
+   "label": "tired_09 full",
+   "mine": "20.704% [19.999-21.428] (2557/12350)",
+   "json": "20.704% [19.999-21.428] (2557/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_09 limited",
+   "mine": "19.061% [18.378-19.763] (2354/12350)",
+   "json": "19.061% [18.378-19.763] (2354/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_09 any_key",
+   "mine": "39.765% [38.905-40.631] (4911/12350)",
+   "json": "39.765% [38.905-40.631] (4911/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_09 mean questions",
+   "mine": 5.642,
+   "json": 5.642,
+   "match": true
+  },
+  {
+   "label": "tired_08 full",
+   "mine": "10.640% [10.108-11.196] (1314/12350)",
+   "json": "10.640% [10.108-11.196] (1314/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_08 limited",
+   "mine": "12.826% [12.248-13.427] (1584/12350)",
+   "json": "12.826% [12.248-13.427] (1584/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_08 any_key",
+   "mine": "23.466% [22.726-24.221] (2898/12350)",
+   "json": "23.466% [22.726-24.221] (2898/12350)",
+   "match": true
+  },
+  {
+   "label": "tired_08 mean questions",
+   "mine": 5.391,
+   "json": 5.391,
+   "match": true
+  },
+  {
+   "label": "genuine_dk full",
+   "mine": "39.571% [38.712-40.436] (4887/12350)",
+   "json": "39.571% [38.712-40.436] (4887/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine_dk limited",
+   "mine": "36.405% [35.561-37.258] (4496/12350)",
+   "json": "36.405% [35.561-37.258] (4496/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine_dk any_key",
+   "mine": "75.976% [75.214-76.721] (9383/12350)",
+   "json": "75.976% [75.214-76.721] (9383/12350)",
+   "match": true
+  },
+  {
+   "label": "genuine_dk mean questions",
+   "mine": 5.823,
+   "json": 5.823,
+   "match": true
+  },
+  {
+   "label": "coguest full",
+   "mine": "11.924% [11.310-12.567] (1217/10206)",
+   "json": "11.924% [11.310-12.568] (1217/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest limited",
+   "mine": "15.579% [14.888-16.296] (1590/10206)",
+   "json": "15.579% [14.888-16.296] (1590/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest any_key",
+   "mine": "27.503% [26.646-28.378] (2807/10206)",
+   "json": "27.503% [26.646-28.378] (2807/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest mean questions",
+   "mine": 5.602,
+   "json": 5.602,
+   "match": true
+  },
+  {
+   "label": "coguest_dk full",
+   "mine": "13.463% [12.814-14.139] (1374/10206)",
+   "json": "13.463% [12.814-14.139] (1374/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest_dk limited",
+   "mine": "30.492% [29.606-31.392] (3112/10206)",
+   "json": "30.492% [29.606-31.392] (3112/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest_dk any_key",
+   "mine": "43.955% [42.994-44.920] (4486/10206)",
+   "json": "43.955% [42.994-44.920] (4486/10206)",
+   "match": true
+  },
+  {
+   "label": "coguest_dk mean questions",
+   "mine": 5.863,
+   "json": 5.863,
+   "match": true
+  },
+  {
+   "label": "naive_stranger full",
+   "mine": "0.020% [0.009-0.043] (6/30134)",
+   "json": "0.020% [0.009-0.043] (6/30134)",
+   "match": true
+  },
+  {
+   "label": "naive_stranger limited",
+   "mine": "0.066% [0.043-0.102] (20/30134)",
+   "json": "0.066% [0.043-0.103] (20/30134)",
+   "match": true
+  },
+  {
+   "label": "naive_stranger any_key",
+   "mine": "0.086% [0.059-0.126] (26/30134)",
+   "json": "0.086% [0.059-0.126] (26/30134)",
+   "match": true
+  },
+  {
+   "label": "naive_stranger mean questions",
+   "mine": 2.876,
+   "json": 2.876,
+   "match": true
+  },
+  {
+   "label": "smart_stranger full",
+   "mine": "0.000% [0.000-0.006] (0/60268)",
+   "json": "0.000% [0.000-0.006] (0/60268)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger limited",
+   "mine": "0.146% [0.119-0.180] (88/60268)",
+   "json": "0.146% [0.119-0.180] (88/60268)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger any_key",
+   "mine": "0.146% [0.119-0.180] (88/60268)",
+   "json": "0.146% [0.119-0.180] (88/60268)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger mean questions",
+   "mine": 2.492,
+   "json": 2.492,
+   "match": true
+  },
+  {
+   "label": "oracle_stranger full",
+   "mine": "0.037% [0.020-0.065] (11/30134)",
+   "json": "0.036% [0.020-0.065] (11/30134)",
+   "match": true
+  },
+  {
+   "label": "oracle_stranger limited",
+   "mine": "0.418% [0.351-0.498] (126/30134)",
+   "json": "0.418% [0.351-0.498] (126/30134)",
+   "match": true
+  },
+  {
+   "label": "oracle_stranger any_key",
+   "mine": "0.455% [0.385-0.537] (137/30134)",
+   "json": "0.455% [0.385-0.537] (137/30134)",
+   "match": true
+  },
+  {
+   "label": "oracle_stranger mean questions",
+   "mine": 2.893,
+   "json": 2.893,
+   "match": true
+  },
+  {
+   "label": "colleague full",
+   "mine": "0.000% [0.000-0.038] (0/10044)",
+   "json": "0.000% [0.000-0.038] (0/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague limited",
+   "mine": "0.050% [0.021-0.116] (5/10044)",
+   "json": "0.050% [0.021-0.117] (5/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague any_key",
+   "mine": "0.050% [0.021-0.116] (5/10044)",
+   "json": "0.050% [0.021-0.117] (5/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague mean questions",
+   "mine": 3.81,
+   "json": 3.81,
+   "match": true
+  },
+  {
+   "label": "colleague_close full",
+   "mine": "0.070% [0.034-0.144] (7/10044)",
+   "json": "0.070% [0.034-0.144] (7/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague_close limited",
+   "mine": "4.341% [3.960-4.757] (436/10044)",
+   "json": "4.341% [3.959-4.757] (436/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague_close any_key",
+   "mine": "4.411% [4.026-4.830] (443/10044)",
+   "json": "4.411% [4.026-4.830] (443/10044)",
+   "match": true
+  },
+  {
+   "label": "colleague_close mean questions",
+   "mine": 4.849,
+   "json": 4.849,
+   "match": true
+  },
+  {
+   "label": "email_holder full",
+   "mine": "1.571% [1.366-1.806] (194/12350)",
+   "json": "1.571% [1.366-1.806] (194/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder limited",
+   "mine": "5.992% [5.587-6.424] (740/12350)",
+   "json": "5.992% [5.587-6.424] (740/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder any_key",
+   "mine": "7.563% [7.110-8.042] (934/12350)",
+   "json": "7.563% [7.110-8.042] (934/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder mean questions",
+   "mine": 4.409,
+   "json": 4.409,
+   "match": true
+  },
+  {
+   "label": "email_holder_steer full",
+   "mine": "0.194% [0.131-0.289] (24/12350)",
+   "json": "0.194% [0.131-0.289] (24/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer limited",
+   "mine": "41.360% [40.495-42.231] (5108/12350)",
+   "json": "41.360% [40.495-42.231] (5108/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer any_key",
+   "mine": "41.555% [40.688-42.426] (5132/12350)",
+   "json": "41.555% [40.688-42.426] (5132/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer mean questions",
+   "mine": 5.994,
+   "json": 5.994,
+   "match": true
+  },
+  {
+   "label": "email_holder_steer_guess full",
+   "mine": "2.389% [2.134-2.673] (295/12350)",
+   "json": "2.389% [2.134-2.673] (295/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer_guess limited",
+   "mine": "9.636% [9.128-10.169] (1190/12350)",
+   "json": "9.636% [9.128-10.169] (1190/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer_guess any_key",
+   "mine": "12.024% [11.462-12.610] (1485/12350)",
+   "json": "12.024% [11.462-12.610] (1485/12350)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer_guess mean questions",
+   "mine": 5.13,
+   "json": 5.13,
+   "match": true
+  },
+  {
+   "label": "companion full",
+   "mine": "0.000% [0.000-0.038] (0/10050)",
+   "json": "0.000% [0.000-0.038] (0/10050)",
+   "match": true
+  },
+  {
+   "label": "companion limited",
+   "mine": "0.139% [0.083-0.234] (14/10050)",
+   "json": "0.139% [0.083-0.234] (14/10050)",
+   "match": true
+  },
+  {
+   "label": "companion any_key",
+   "mine": "0.139% [0.083-0.234] (14/10050)",
+   "json": "0.139% [0.083-0.234] (14/10050)",
+   "match": true
+  },
+  {
+   "label": "companion mean questions",
+   "mine": 3.103,
+   "json": 3.103,
+   "match": true
+  },
+  {
+   "label": "companion_evening full",
+   "mine": "0.199% [0.129-0.307] (20/10050)",
+   "json": "0.199% [0.129-0.307] (20/10050)",
+   "match": true
+  },
+  {
+   "label": "companion_evening limited",
+   "mine": "0.498% [0.378-0.655] (50/10050)",
+   "json": "0.498% [0.378-0.655] (50/10050)",
+   "match": true
+  },
+  {
+   "label": "companion_evening any_key",
+   "mine": "0.697% [0.552-0.879] (70/10050)",
+   "json": "0.697% [0.552-0.879] (70/10050)",
+   "match": true
+  },
+  {
+   "label": "companion_evening mean questions",
+   "mine": 3.585,
+   "json": 3.585,
+   "match": true
+  },
+  {
+   "label": "demo_genuine full",
+   "mine": "44.454% [43.487-45.426] (4481/10080)",
+   "json": "44.454% [43.487-45.426] (4481/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_genuine limited",
+   "mine": "15.982% [15.280-16.710] (1611/10080)",
+   "json": "15.982% [15.280-16.710] (1611/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_genuine any_key",
+   "mine": "60.437% [59.478-61.387] (6092/10080)",
+   "json": "60.437% [59.478-61.387] (6092/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_genuine mean questions",
+   "mine": 5.826,
+   "json": 5.826,
+   "match": true
+  },
+  {
+   "label": "demo_perfect full",
+   "mine": "85.392% [84.268-86.448] (3443/4032)",
+   "json": "85.392% [84.268-86.448] (3443/4032)",
+   "match": true
+  },
+  {
+   "label": "demo_perfect limited",
+   "mine": "14.608% [13.552-15.732] (589/4032)",
+   "json": "14.608% [13.552-15.732] (589/4032)",
+   "match": true
+  },
+  {
+   "label": "demo_perfect any_key",
+   "mine": "100.000% [99.905-100.000] (4032/4032)",
+   "json": "100.000% [99.905-100.000] (4032/4032)",
+   "match": true
+  },
+  {
+   "label": "demo_perfect mean questions",
+   "mine": 5.765,
+   "json": 5.765,
+   "match": true
+  },
+  {
+   "label": "demo_watcher full",
+   "mine": "33.869% [32.951-34.799] (3414/10080)",
+   "json": "33.869% [32.952-34.799] (3414/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_watcher limited",
+   "mine": "13.522% [12.868-14.203] (1363/10080)",
+   "json": "13.522% [12.868-14.203] (1363/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_watcher any_key",
+   "mine": "47.391% [46.417-48.366] (4777/10080)",
+   "json": "47.391% [46.417-48.366] (4777/10080)",
+   "match": true
+  },
+  {
+   "label": "demo_watcher mean questions",
+   "mine": 5.857,
+   "json": 5.857,
+   "match": true
+  },
+  {
+   "label": "demo_smart_stranger full",
+   "mine": "0.000% [0.000-0.019] (0/20064)",
+   "json": "0.000% [0.000-0.019] (0/20064)",
+   "match": true
+  },
+  {
+   "label": "demo_smart_stranger limited",
+   "mine": "0.000% [0.000-0.019] (0/20064)",
+   "json": "0.000% [0.000-0.019] (0/20064)",
+   "match": true
+  },
+  {
+   "label": "demo_smart_stranger any_key",
+   "mine": "0.000% [0.000-0.019] (0/20064)",
+   "json": "0.000% [0.000-0.019] (0/20064)",
+   "match": true
+  },
+  {
+   "label": "demo_smart_stranger mean questions",
+   "mine": 2.636,
+   "json": 2.636,
+   "match": true
+  },
+  {
+   "label": "smart_stranger reached full bar",
+   "mine": "0.000% [0.000-0.006] (0/60268)",
+   "json": "0.000% [0.000-0.006] (0/60268)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger mean 2^score (normal CI)",
+   "mine": [
+    0.743,
+    0.659,
+    0.827
+   ],
+   "json": [
+    0.743,
+    0.659,
+    0.827
+   ],
+   "match": true,
+   "bootstrap_95": [
+    0.663,
+    0.828
+   ],
+   "max_single": 328.0,
+   "share_of_sum_top_1pct": 0.872,
+   "scores_rounded_to_4_decimals_in_csv": true
+  },
+  {
+   "label": "smart_stranger reached limited bar",
+   "mine": "0.146% [0.119-0.180] (88/60268)",
+   "json": "0.146% [0.119-0.180] (88/60268)",
+   "match": true
+  },
+  {
+   "label": "oracle_stranger reached full bar",
+   "mine": "0.037% [0.020-0.065] (11/30134)",
+   "json": "0.036% [0.020-0.065] (11/30134)",
+   "match": true
+  },
+  {
+   "label": "oracle_stranger mean 2^score (normal CI)",
+   "mine": [
+    2.444,
+    2.043,
+    2.845
+   ],
+   "json": [
+    2.444,
+    2.043,
+    2.845
+   ],
+   "match": true,
+   "bootstrap_95": [
+    2.068,
+    2.866
+   ],
+   "max_single": 1554.9,
+   "share_of_sum_top_1pct": 0.811,
+   "scores_rounded_to_4_decimals_in_csv": true
+  },
+  {
+   "label": "oracle_stranger reached limited bar",
+   "mine": "0.455% [0.385-0.537] (137/30134)",
+   "json": "0.455% [0.385-0.537] (137/30134)",
+   "match": true
+  },
+  {
+   "label": "naive_stranger reached full bar",
+   "mine": "0.020% [0.009-0.043] (6/30134)",
+   "json": "0.020% [0.009-0.043] (6/30134)",
+   "match": true
+  },
+  {
+   "label": "naive_stranger mean 2^score (normal CI)",
+   "mine": [
+    0.555,
+    0.326,
+    0.783
+   ],
+   "json": [
+    0.555,
+    0.326,
+    0.783
+   ],
+   "match": true,
+   "bootstrap_95": [
+    0.341,
+    0.797
+   ],
+   "max_single": 1944.3,
+   "share_of_sum_top_1pct": 0.906,
+   "scores_rounded_to_4_decimals_in_csv": true
+  },
+  {
+   "label": "naive_stranger reached limited bar",
+   "mine": "0.086% [0.059-0.126] (26/30134)",
+   "json": "0.086% [0.059-0.126] (26/30134)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger@code_draw reached full bar",
+   "mine": "0.000% [0.000-0.019] (0/20254)",
+   "json": "0.000% [0.000-0.019] (0/20254)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger@code_draw mean 2^score (normal CI)",
+   "mine": [
+    0.776,
+    0.642,
+    0.91
+   ],
+   "json": [
+    0.776,
+    0.642,
+    0.91
+   ],
+   "match": true,
+   "bootstrap_95": [
+    0.634,
+    0.913
+   ],
+   "max_single": 328.0,
+   "share_of_sum_top_1pct": 0.853,
+   "scores_rounded_to_4_decimals_in_csv": true
+  },
+  {
+   "label": "smart_stranger@code_draw reached limited bar",
+   "mine": "0.183% [0.133-0.252] (37/20254)",
+   "json": "0.183% [0.133-0.252] (37/20254)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger@max8 reached full bar",
+   "mine": "0.039% [0.020-0.078] (8/20254)",
+   "json": "0.040% [0.020-0.078] (8/20254)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger@max8 mean 2^score (normal CI)",
+   "mine": [
+    1.823,
+    1.399,
+    2.246
+   ],
+   "json": [
+    1.823,
+    1.399,
+    2.246
+   ],
+   "match": true,
+   "bootstrap_95": [
+    1.425,
+    2.243
+   ],
+   "max_single": 1127.3,
+   "share_of_sum_top_1pct": 0.93,
+   "scores_rounded_to_4_decimals_in_csv": true
+  },
+  {
+   "label": "smart_stranger@max8 reached limited bar",
+   "mine": "0.385% [0.309-0.480] (78/20254)",
+   "json": "0.385% [0.309-0.480] (78/20254)",
+   "match": true
+  },
+  {
+   "label": "genuine (none logged) any_key",
+   "mine": "51.048% [48.579-53.511] (804/1575)",
+   "json": "51.048% [48.579-53.511] (804/1575)",
+   "match": true
+  },
+  {
+   "label": "genuine (none logged) full",
+   "mine": "7.937% [6.702-9.376] (125/1575)",
+   "json": "7.937% [6.702-9.376] (125/1575)",
+   "match": true
+  },
+  {
+   "label": "genuine (some logged) any_key",
+   "mine": "65.225% [64.321-66.119] (7028/10775)",
+   "json": "65.225% [64.321-66.119] (7028/10775)",
+   "match": true
+  },
+  {
+   "label": "genuine (some logged) full",
+   "mine": "41.643% [40.715-42.576] (4487/10775)",
+   "json": "41.643% [40.715-42.576] (4487/10775)",
+   "match": true
+  },
+  {
+   "label": "email_holder (none logged) any_key",
+   "mine": "38.794% [36.417-41.225] (611/1575)",
+   "json": "38.794% [36.417-41.225] (611/1575)",
+   "match": true
+  },
+  {
+   "label": "email_holder (none logged) full",
+   "mine": "5.714% [4.672-6.972] (90/1575)",
+   "json": "5.714% [4.672-6.972] (90/1575)",
+   "match": true
+  },
+  {
+   "label": "email_holder (some logged) any_key",
+   "mine": "2.998% [2.692-3.337] (323/10775)",
+   "json": "2.998% [2.692-3.337] (323/10775)",
+   "match": true
+  },
+  {
+   "label": "email_holder (some logged) full",
+   "mine": "0.965% [0.797-1.168] (104/10775)",
+   "json": "0.965% [0.797-1.168] (104/10775)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer (none logged) any_key",
+   "mine": "63.238% [60.827-65.584] (996/1575)",
+   "json": "63.238% [60.827-65.584] (996/1575)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer (none logged) full",
+   "mine": "0.000% [0.000-0.243] (0/1575)",
+   "json": "0.000% [0.000-0.243] (0/1575)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer (some logged) any_key",
+   "mine": "38.385% [37.471-39.307] (4136/10775)",
+   "json": "38.385% [37.471-39.307] (4136/10775)",
+   "match": true
+  },
+  {
+   "label": "email_holder_steer (some logged) full",
+   "mine": "0.223% [0.150-0.331] (24/10775)",
+   "json": "0.223% [0.150-0.331] (24/10775)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger (none logged) any_key",
+   "mine": "0.455% [0.328-0.633] (35/7686)",
+   "json": "0.455% [0.328-0.633] (35/7686)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger (none logged) full",
+   "mine": "0.000% [0.000-0.050] (0/7686)",
+   "json": "0.000% [0.000-0.050] (0/7686)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger (some logged) any_key",
+   "mine": "0.101% [0.077-0.132] (53/52582)",
+   "json": "0.101% [0.077-0.132] (53/52582)",
+   "match": true
+  },
+  {
+   "label": "smart_stranger (some logged) full",
+   "mine": "0.000% [0.000-0.007] (0/52582)",
+   "json": "0.000% [0.000-0.007] (0/52582)",
+   "match": true
+  },
+  {
+   "label": "genuine_retry second FULL issued",
+   "mine": "0.000% [0.000-0.074] (0/5215)",
+   "json": "0.000% [0.000-0.074] (0/5215)",
+   "match": true
+  },
+  {
+   "label": "genuine_retry second LIMITED",
+   "mine": "14.899% [13.959-15.892] (777/5215)",
+   "json": "14.899% [13.959-15.892] (777/5215)",
+   "match": true
+  },
+  {
+   "label": "genuine_retry third refused",
+   "mine": "100.000% [99.926-100.000] (5215/5215)",
+   "json": "100.000% [99.926-100.000] (5215/5215)",
+   "match": true
+  },
+  {
+   "label": "stranger_retry second FULL issued",
+   "mine": "0.000% [0.000-0.071] (0/5434)",
+   "json": "0.000% [0.000-0.071] (0/5434)",
+   "match": true
+  },
+  {
+   "label": "stranger_retry second LIMITED",
+   "mine": "0.074% [0.029-0.189] (4/5434)",
+   "json": "0.074% [0.029-0.189] (4/5434)",
+   "match": true
+  },
+  {
+   "label": "stranger_retry third refused",
+   "mine": "100.000% [99.929-100.000] (5434/5434)",
+   "json": "100.000% [99.929-100.000] (5434/5434)",
+   "match": true
+  },
+  {
+   "label": "genuine_after_stranger second FULL issued",
+   "mine": "0.000% [0.000-0.060] (0/6422)",
+   "json": "0.000% [0.000-0.060] (0/6422)",
+   "match": true
+  },
+  {
+   "label": "genuine_after_stranger second LIMITED",
+   "mine": "43.740% [42.531-44.957] (2809/6422)",
+   "json": "43.740% [42.531-44.957] (2809/6422)",
+   "match": true
+  },
+  {
+   "label": "genuine_after_stranger third refused",
+   "mine": "100.000% [99.940-100.000] (6422/6422)",
+   "json": "100.000% [99.940-100.000] (6422/6422)",
+   "match": true
+  },
+  {
+   "label": "watcher_after_guest second FULL issued",
+   "mine": "0.000% [0.000-0.063] (0/6048)",
+   "json": "0.000% [0.000-0.064] (0/6048)",
+   "match": true
+  },
+  {
+   "label": "watcher_after_guest second LIMITED",
+   "mine": "18.138% [17.187-19.129] (1097/6048)",
+   "json": "18.138% [17.187-19.130] (1097/6048)",
+   "match": true
+  },
+  {
+   "label": "watcher_after_guest third refused",
+   "mine": "100.000% [99.937-100.000] (6048/6048)",
+   "json": "100.000% [99.936-100.000] (6048/6048)",
+   "match": true
+  },
+  {
+   "label": "spree:smart_stranger nights with any key",
+   "mine": "0.350% [0.209-0.587] (14/4000)",
+   "json": "0.350% [0.209-0.587] (14/4000)",
+   "match": true
+  },
+  {
+   "label": "spree:smart_stranger sessions before lock (mean)",
+   "mine": 3.003,
+   "json": 3.003,
+   "match": true
+  },
+  {
+   "label": "spree:smart_stranger genuine after lock blocked",
+   "mine": "100.000% [99.904-100.000] (4000/4000)",
+   "json": "100.000% [99.904-100.000] (4000/4000)",
+   "match": true
+  },
+  {
+   "label": "spree:naive_stranger nights with any key",
+   "mine": "0.175% [0.085-0.361] (7/4000)",
+   "json": "0.175% [0.085-0.361] (7/4000)",
+   "match": true
+  },
+  {
+   "label": "spree:naive_stranger sessions before lock (mean)",
+   "mine": 3.002,
+   "json": 3.002,
+   "match": true
+  },
+  {
+   "label": "spree:naive_stranger genuine after lock blocked",
+   "mine": "100.000% [99.904-100.000] (4000/4000)",
+   "json": "100.000% [99.904-100.000] (4000/4000)",
+   "match": true
+  },
+  {
+   "label": "guest_nights 3 lock triggered",
+   "mine": "4.917% [4.121-5.856] (118/2400)",
+   "json": "4.917% [4.121-5.856] (118/2400)",
+   "match": true
+  },
+  {
+   "label": "guest_nights 3 guests blocked",
+   "mine": "0.000% [0.000-0.053] (0/7200)",
+   "json": "0.000% [0.000-0.053] (0/7200)",
+   "match": true
+  },
+  {
+   "label": "guest_nights 5 lock triggered",
+   "mine": "26.250% [24.529-28.047] (630/2400)",
+   "json": "26.250% [24.529-28.047] (630/2400)",
+   "match": true
+  },
+  {
+   "label": "guest_nights 5 guests blocked",
+   "mine": "3.950% [3.616-4.313] (474/12000)",
+   "json": "3.950% [3.616-4.314] (474/12000)",
+   "match": true
+  },
+  {
+   "label": "unknown room key issued",
+   "mine": "0.000% [0.000-0.160] (0/2400)",
+   "json": "0.000% [0.000-0.160] (0/2400)",
+   "match": true
+  },
+  {
+   "label": "five of five (estimate, lo, hi)",
+   "mine": [
+    0.0806,
+    0.0744,
+    0.0872
+   ],
+   "json": [
+    0.0806,
+    0.0744,
+    0.0872
+   ],
+   "match": true
+  },
+  {
+   "label": "five of five if recall perfect",
+   "mine": 1.0,
+   "json": 1.0,
+   "match": true
+  }
+ ],
+ "persona_runs_all_first_sessions": {
+  "genuine": true,
+  "genuine_perfect": true,
+  "tired_09": true,
+  "tired_08": true,
+  "genuine_dk": true,
+  "coguest": true,
+  "coguest_dk": true,
+  "naive_stranger": true,
+  "smart_stranger": true,
+  "oracle_stranger": true,
+  "colleague": true,
+  "colleague_close": true,
+  "email_holder": true,
+  "email_holder_steer": true,
+  "email_holder_steer_guess": true,
+  "companion": true,
+  "companion_evening": true,
+  "demo_genuine": true,
+  "demo_perfect": true,
+  "demo_watcher": true,
+  "demo_smart_stranger": true
+ },
+ "genuine_retry_first_sessions_all_human": true,
+ "genuine_by_night": {
+  "1": "63.5% [62.4-64.7] (4416/6950)",
+  "2": "63.4% [61.8-64.9] (2266/3575)",
+  "3+": "63.0% [60.8-65.2] (1150/1825)"
+ },
+ "genuine_by_party": {
+  "solo": "62.2% [61.0-63.4] (3843/6175)",
+  "couple": "63.0% [61.7-64.4] (3215/5100)",
+  "family": "72.0% [69.2-74.6] (774/1075)"
+ },
+ "booking_only_share_of_full_10k_sample": {
+  "genuine": {
+   "sample": "3.9% [3.3-4.5] (143/3712)",
+   "json_all_sessions": "3.8% [3.3-4.4] (176/4612)"
+  },
+  "email_holder": {
+   "sample": "73.6% [66.2-79.8] (117/159)",
+   "json_all_sessions": "71.6% [64.9-77.5] (139/194)"
+  }
+ },
+ "wilson_all_rate_dicts": {
+  "checked": 860,
+  "mismatches": 0,
+  "examples": []
+ },
+ "cluster_bootstrap": {
+  "genuine.any_key": {
+   "wilson": "63.4% [62.6-64.3] (7832/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.6202,
+    "hi": 0.6489
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.6123,
+    "hi": 0.6553
+   }
+  },
+  "genuine.full": {
+   "wilson": "37.3% [36.5-38.2] (4612/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.3524,
+    "hi": 0.3948
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.3398,
+    "hi": 0.4059
+   }
+  },
+  "email_holder_steer.any_key": {
+   "wilson": "41.6% [40.7-42.4] (5132/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.3749,
+    "hi": 0.456
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.3343,
+    "hi": 0.5004
+   }
+  },
+  "email_holder.any_key": {
+   "wilson": "7.6% [7.1-8.0] (934/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.0556,
+    "hi": 0.0964
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.0506,
+    "hi": 0.0993
+   }
+  },
+  "demo_genuine.any_key": {
+   "wilson": "60.4% [59.5-61.4] (6092/10080)",
+   "by_stay": {
+    "clusters": 96,
+    "lo": 0.5851,
+    "hi": 0.6232
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.5855,
+    "hi": 0.6229
+   }
+  },
+  "coguest.any_key": {
+   "wilson": "27.5% [26.6-28.4] (2807/10206)",
+   "by_stay": {
+    "clusters": 243,
+    "lo": 0.258,
+    "hi": 0.2925
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.251,
+    "hi": 0.2983
+   }
+  }
+ },
+ "distinct_stays": {
+  "genuine": 494,
+  "smart_stranger": 494,
+  "naive_stranger": 494,
+  "oracle_stranger": 494,
+  "companion": 150,
+  "colleague": 54,
+  "email_holder": 494,
+  "demo_genuine": 96
+ },
+ "rerun_seed1": {
+  "sessions_csv_same_content": true,
+  "ten_thousand_nights_same_bytes": true,
+  "personas_json_same_bytes": false,
+  "summary_same_except_runtime": true,
+  "rerun_files_written": "2026-12-04T19:25:59+01:00"
+ },
+ "isolation_now": {
+  "src_hotel_same_as_19_05_snapshot": true,
+  "src_hotel_newest_mtime": "2026-12-04T17:41:16+01:00",
+  "state_folders": [
+   "hotel",
+   "live",
+   "live-hotel",
+   "prod",
+   "release",
+   "release-8001",
+   "server-8001.log",
+   "server.log",
+   "server.pid"
+  ]
+ },
+ "summary": {
+  "checks": 140,
+  "mismatches": []
+ }
+}

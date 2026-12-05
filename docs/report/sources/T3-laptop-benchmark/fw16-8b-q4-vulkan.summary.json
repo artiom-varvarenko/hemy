@@ -1,0 +1,131 @@
+{
+ "tag": "fw16-8b-q4-vulkan",
+ "base_url": "http://127.0.0.1:18080",
+ "started": "2026-12-04 12:55:40",
+ "T0": {
+  "reply": "A hotel night porter assists guests with luggage and room-related needs during overnight hours. They ensure rooms are prepared for the next day's arrivals and maintain the hotel's nighttime operations.",
+  "secs": 1.12,
+  "timings": {
+   "cache_n": 0,
+   "prompt_n": 74,
+   "prompt_ms": 243.339,
+   "prompt_per_token_ms": 3.2883648648648647,
+   "prompt_per_second": 304.1025072018871,
+   "predicted_n": 38,
+   "predicted_ms": 872.27,
+   "predicted_per_token_ms": 23.574864864864864,
+   "predicted_per_second": 42.41805862863563
+  },
+  "usage": {
+   "completion_tokens": 38,
+   "prompt_tokens": 74,
+   "total_tokens": 112,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "error": null
+ },
+ "T1": {
+  "calls": 48,
+  "json_ok": 48,
+  "five_wrong": 48,
+  "all_distinct": 48,
+  "no_wrong_equals_correct": 48,
+  "language_cue": 48,
+  "all_checks": 48,
+  "secs_mean": 1.65,
+  "secs_max": 2.81
+ },
+ "T2": {
+  "n": 40,
+  "correct": 38,
+  "by_kind": {
+   "same language": {
+    "n": 6,
+    "correct": 6
+   },
+   "other language": {
+    "n": 10,
+    "correct": 10
+   },
+   "Swiss German": {
+    "n": 1,
+    "correct": 1
+   },
+   "paraphrase": {
+    "n": 2,
+    "correct": 2
+   },
+   "position": {
+    "n": 5,
+    "correct": 4
+   },
+   "no answer": {
+    "n": 7,
+    "correct": 6
+   },
+   "instruction": {
+    "n": 3,
+    "correct": 3
+   },
+   "speech noise": {
+    "n": 3,
+    "correct": 3
+   },
+   "correction": {
+    "n": 3,
+    "correct": 3
+   }
+  },
+  "wrong": [
+   {
+    "said": "die zweite",
+    "expected": "B",
+    "got": "NONE",
+    "kind": "position"
+   },
+   {
+    "said": "entweder die Apotheke oder die Bäckerei",
+    "expected": "NONE",
+    "got": "F",
+    "kind": "no answer"
+   }
+  ],
+  "secs_mean": 0.12,
+  "mapped_to_wrong_option": 0,
+  "none_expected_but_option_given": 1
+ },
+ "T4": {
+  "reply": "yes",
+  "logprobs_returned": true,
+  "first_token_top": [
+   {
+    "token": "yes",
+    "logprob": 0.0
+   },
+   {
+    "token": "Yes",
+    "logprob": -18.854
+   },
+   {
+    "token": "no",
+    "logprob": -19.014
+   },
+   {
+    "token": " yes",
+    "logprob": -23.367
+   },
+   {
+    "token": " Yes",
+    "logprob": -36.898
+   }
+  ],
+  "error": null
+ },
+ "T5": {
+  "identical_3_of_3": true,
+  "distinct_outputs": 1
+ },
+ "finished": "2026-12-04 12:57:10"
+}

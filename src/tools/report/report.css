@@ -1,0 +1,118 @@
+/* Print stylesheet for technical_report.pdf (A4, Chromium --print-to-pdf). */
+
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+  @bottom-left {
+    content: "Hemy \00B7  Team SPARK \00B7  Hack Apertus Basel 2026 \00B7  technical report";
+    font: 7.5pt "Instrument Sans", "Noto Sans", "Liberation Sans", sans-serif;
+    color: #6b7280;
+  }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font: 7.5pt "Instrument Sans", "Noto Sans", "Liberation Sans", sans-serif;
+    color: #6b7280;
+  }
+}
+
+:root {
+  --ink: #111827;
+  --muted: #4b5563;
+  --rule: #d1d5db;
+  --accent: #1f3a5f;
+  --sans: "Instrument Sans", "Noto Sans", "Liberation Sans", Arial, sans-serif;
+  --serif: "Caladea", "Liberation Serif", "Noto Serif", "Times New Roman", serif;
+  --mono: "Noto Sans Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+}
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 10.2pt;
+  line-height: 1.22;
+  color: var(--ink);
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  orphans: 2;
+  widows: 2;
+}
+main { max-width: none; }
+
+h1, h2, h3, h4 { font-family: var(--sans); color: var(--ink); break-after: avoid; page-break-after: avoid; }
+h1 { font-size: 15.5pt; line-height: 1.2; margin: 0 0 3pt; font-weight: 700; letter-spacing: -0.1pt; }
+h2 { font-size: 11.8pt; margin: 7pt 0 2pt; padding-top: 2pt; border-top: 0.6pt solid var(--rule); font-weight: 700; }
+h3 { font-size: 10.6pt; margin: 5pt 0 1pt; font-weight: 650; }
+h4 { font-size: 10.2pt; margin: 4pt 0 1pt; font-weight: 600; }
+h2 + h3 { margin-top: 3pt; }
+
+p { margin: 0 0 3pt; }
+ul, ol { margin: 0 0 3pt; padding-left: 13pt; }
+li { margin: 0 0 0.5pt; }
+li > p { margin: 0 0 1pt; }
+li > ul, li > ol { margin: 1pt 0 1pt; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+a { color: var(--accent); text-decoration: none; }
+code { font-family: var(--mono); font-size: 0.82em; background: #f3f4f6; padding: 0 1pt; border-radius: 1.5pt;
+       word-break: break-word; }
+pre { font-family: var(--mono); font-size: 7.8pt; line-height: 1.25; background: #f3f4f6; padding: 4pt 6pt;
+      margin: 2pt 0 5pt; white-space: pre-wrap; break-inside: avoid; border-radius: 2pt; }
+pre code { background: none; padding: 0; font-size: inherit; }
+sup, sub { line-height: 0; font-size: 0.72em; }
+
+/* title block */
+ul.meta { list-style: none; padding: 0; margin: 2pt 0 6pt; font-family: var(--sans); font-size: 8.6pt;
+          color: var(--muted); columns: 2; column-gap: 14pt; }
+ul.meta li { margin: 0 0 0.5pt; break-inside: avoid; }
+ul.meta strong { color: var(--ink); font-weight: 600; }
+
+/* tables */
+table { border-collapse: collapse; width: 100%; margin: 1pt 0 5pt; font-family: var(--sans); font-size: 9pt;
+        line-height: 1.2; break-inside: auto; }
+caption { caption-side: top; text-align: left; font-family: var(--sans); font-size: 8.8pt; font-style: normal;
+          color: var(--muted); padding: 0 0 2pt; }
+caption::first-line { }
+thead th { border-bottom: 0.8pt solid var(--ink); }
+th { text-align: left; font-weight: 650; vertical-align: bottom; padding: 1.2pt 4pt 1.2pt 0; }
+td { vertical-align: top; padding: 1.2pt 4pt 1.2pt 0; border-bottom: 0.4pt solid var(--rule); }
+tr { break-inside: avoid; page-break-inside: avoid; }
+/* never leave a caption, header and one or two rows alone at the foot of a page */
+caption { break-inside: avoid; page-break-inside: avoid; }
+caption, thead, thead tr { break-after: avoid; page-break-after: avoid; }
+tbody tr:first-child { break-before: avoid; page-break-before: avoid; }
+tbody tr:nth-child(-n+2) { break-after: avoid; page-break-after: avoid; }
+td code, th code { font-size: 0.92em; }
+table.compact td, table.compact th { padding-top: 1pt; padding-bottom: 1pt; }
+
+/* figures */
+figure { margin: 2pt 0 4pt; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+figure img { display: block; margin: 0 auto; width: 100%; height: auto; }
+figcaption { font-family: var(--sans); font-size: 8.8pt; color: var(--muted); text-align: left; margin: 2pt 6% 0;
+             line-height: 1.25; }
+
+/* results that do not exist yet (bind_results.py --pending) */
+.pending { font-family: var(--sans); font-size: 0.86em; background: #fef3c7; color: #92400e; padding: 0 2pt;
+           border-radius: 2pt; white-space: nowrap; }
+
+/* license and references: smaller type */
+section.license p { font-size: 9pt; }
+section.refs { font-size: 8.5pt; line-height: 1.2; }
+section.refs h2 { font-size: 11.8pt; }
+section.refs ol, section.refs ul { padding-left: 15pt; margin-bottom: 2pt; }
+section.refs li { margin-bottom: 0.6pt; break-inside: avoid; }
+section.refs p { margin-bottom: 2pt; }
+section.refs a { word-break: break-all; }
+
+/* explicit page break: <div class="pagebreak"></div> */
+.pagebreak { break-before: page; page-break-before: always; height: 0; }
+
+@media screen {
+  body { max-width: 180mm; margin: 12mm auto; padding: 0 8mm; }
+}
+
+/* small print under a table (footnotes): 9 pt */
+p.note, .note { font-family: var(--sans); font-size: 9pt; line-height: 1.22; color: var(--ink); }
+/* two-line result cells (bind_results.py |cell2): the percentage, then k/n and the 95% interval */
+td .kn { font-size: 0.9em; color: var(--muted); white-space: nowrap; }
+td i.who { font-size: 0.9em; color: var(--muted); }

@@ -1,0 +1,6 @@
+{
+ "base_url": "<KEERA_BASE_URL>",
+ "model": "apertus-v1-5-8b",
+ "generations": 52,
+ "ended": "2026-12-05T12:09:43+01:00"
+}

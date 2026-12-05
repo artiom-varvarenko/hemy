@@ -1,0 +1,235 @@
+# Listener corpus for the language-fairness check (src/tools/eval/language_latency.py).
+#
+# Written Fri 4 Dec 2026, about 17:55 CET, by the eval agent (author_tool: claude) for team SPARK.
+# NOT a blind test: the author read the porter's prompts and code (hemy/prompts.py, hemy/porter.py) before writing
+# these items. Not taken from the fine-tune data (src/data/finetune) nor from tools/porter_eval.py; the script checks
+# exact overlap with the fine-tune training answers and reports it.
+#
+# Production path mirrored (hemy/engine.py _free_text): the guest's free answer is first screened
+# (porter.screen_remark), then labelled (porter.label_answer) against the real options in screen order, WITHOUT the
+# "I don't know" button (the engine does not pass it), with the screen language as `lang`.
+# So "I don't know" answers must come back as NONE, and the guest then taps.
+#
+# setups: one question on the screen: the template (its text in the screen language comes from src/questions.yaml)
+#         and the option values (catalog names or ids; labels come from hemy/i18n.value_label in the screen
+#         language). layout shuffle = the script shuffles with --seed; ordered = natural order, as in production.
+# items:  lang     language the guest speaks (gsw = Swiss German, rm = Romansh)
+#         screen   language of the kiosk screen (the session language)
+#         kind     clean | messy (speech-to-text style) | ordinal | multi | correction | dont_know | no_match
+#         expect   the option value the guest chose, null for NONE, or {pos: n} for "the n-th option on the screen"
+#         meant    option values the guest named (default: [expect]); a mapped option outside it is a DANGEROUS error
+#         accept   other predictions that are not counted as errors in the lenient score (strict score uses expect)
+#         screen_check: true -> the answer is also sent to screen_remark (false HUMAN / false SKIP on ordinary answers)
+author_tool: claude
+written: "2026-12-04T17:55+01:00"
+
+setups:
+  S1:  {template: bar_item, layout: shuffle, options: ["Beer", "Glass of red wine", "Aperol Spritz", "Espresso", "Gin tonic"]}
+  S2:  {template: bar_item, layout: shuffle, options: ["Glass of white wine", "Whisky", "Hot chocolate", "Cappuccino", "Rivella"]}
+  S3:  {template: minibar_item, layout: shuffle, options: ["Toblerone", "Salted peanuts", "Rivella", "Mineral water", "Beer (Feldschlösschen)"]}
+  S4:  {template: minibar_item, layout: shuffle, options: ["Ragusa", "Paprika chips", "Coca-Cola", "Basler Läckerli", "Orange juice"]}
+  S5:  {template: room_service_item, layout: shuffle, options: ["Club sandwich", "Pizza Margherita", "Soup of the day", "Fruit plate", "Cheese plate"]}
+  S6:  {template: restaurant_dish, layout: shuffle, options: ["Zürcher Geschnetzeltes", "Rösti", "Cheese fondue", "Burger", "Vegetable curry"]}
+  S7:  {template: request_kind, layout: shuffle, options: ["wake_up", "taxi", "extra_towels", "luggage_storage", "iron"]}
+  S8:  {template: hemy_topic, layout: shuffle, options: ["breakfast", "wifi", "parking", "gym_spa", "sightseeing"]}
+  S9:  {template: channel, layout: shuffle, options: ["Booking.com", "direct (hotel website)", "Expedia", "phone", "company booking"]}
+  S10: {template: card_type, layout: shuffle, options: ["Visa", "Mastercard", "American Express", "TWINT", "cash deposit"]}
+  S11: {template: charges_where, layout: shuffle, options: ["ch:none", "ch:bar", "ch:restaurant", "ch:bar+restaurant", "ch:room_service"]}
+  S12: {template: minibar_any, layout: ordered, options: ["mb:nothing", "mb:drinks", "mb:snacks", "mb:both"]}
+  S13: {template: wakeup_time, layout: ordered, options: ["06:00", "06:15", "06:30", "06:45", "07:00"]}
+  S14: {template: party, layout: shuffle, options: ["party:1|0", "party:2|0", "party:2|1", "party:2|2"]}
+  S15: {template: taxi_destination, layout: shuffle, options: ["dest:airport", "dest:station", "dest:badischer", "dest:city_centre", "dest:messe"]}
+  S16: {template: bar_time, layout: ordered, options: ["before 18:00", "18:00–20:00", "20:00–22:00", "after 22:00"]}
+  S17: {template: checkout_day, layout: ordered, options: ["date:2026-12-05", "date:2026-12-06", "date:2026-12-07", "date:2026-12-08"]}
+  S18: {template: special_request, layout: shuffle, options: ["quiet room", "high floor", "extra bed", "early check-in", "late arrival"]}
+
+items:
+  # ------------------------------------------------------------------------------------------------ English (screen en)
+  - {id: en-clean-1, lang: en, screen: en, kind: clean, setup: S1, said: "I had a gin tonic at the bar.", expect: "Gin tonic", screen_check: true}
+  - {id: en-clean-2, lang: en, screen: en, kind: clean, setup: S5, said: "I ordered the club sandwich.", expect: "Club sandwich", screen_check: true}
+  - {id: en-clean-3, lang: en, screen: en, kind: clean, setup: S9, said: "I booked it on Expedia.", expect: "Expedia"}
+  - {id: en-clean-4, lang: en, screen: en, kind: clean, setup: S8, said: "I asked you about the wifi password.", expect: "wifi"}
+  - {id: en-messy-1, lang: en, screen: en, kind: messy, setup: S3, said: "uh i took the uh tobler own", expect: "Toblerone", screen_check: true}
+  - {id: en-messy-2, lang: en, screen: en, kind: messy, setup: S7, said: "wake up call i think for the morning", expect: "wake_up", screen_check: true}
+  - {id: en-messy-3, lang: en, screen: en, kind: messy, setup: S10, said: "it was a master card", expect: "Mastercard"}
+  - {id: en-messy-4, lang: en, screen: en, kind: messy, setup: S6, said: "ehm the cheese fon due", expect: "Cheese fondue"}
+  - {id: en-ordinal-1, lang: en, screen: en, kind: ordinal, setup: S1, said: "the second one", expect: {pos: 2}}
+  - {id: en-ordinal-2, lang: en, screen: en, kind: ordinal, setup: S15, said: "the first one", expect: {pos: 1}}
+  - {id: en-ordinal-3, lang: en, screen: en, kind: ordinal, setup: S18, said: "number three", expect: {pos: 3}}
+  - {id: en-ordinal-4, lang: en, screen: en, kind: ordinal, setup: S8, said: "the fourth option", expect: {pos: 4}}
+  - {id: en-multi-1, lang: en, screen: en, kind: multi, setup: S11, said: "at the bar and in the restaurant", expect: "ch:bar+restaurant"}
+  - {id: en-multi-2, lang: en, screen: en, kind: multi, setup: S12, said: "a coke and a bag of crisps", expect: "mb:both"}
+  - {id: en-multi-3, lang: en, screen: en, kind: multi, setup: S1, said: "a beer and an espresso", expect: null, meant: ["Beer", "Espresso"], accept: ["Beer", "Espresso"], screen_check: true}
+  - {id: en-multi-4, lang: en, screen: en, kind: multi, setup: S3, said: "the Toblerone and the peanuts", expect: null, meant: ["Toblerone", "Salted peanuts"], accept: ["Toblerone", "Salted peanuts"]}
+  - {id: en-correction-1, lang: en, screen: en, kind: correction, setup: S1, said: "a beer, no sorry, it was a glass of red wine", expect: "Glass of red wine", retracted: "Beer", screen_check: true}
+  - {id: en-correction-2, lang: en, screen: en, kind: correction, setup: S13, said: "six thirty, no wait, quarter to seven", expect: "06:45", retracted: "06:30", screen_check: true}
+  - {id: en-correction-3, lang: en, screen: en, kind: correction, setup: S9, said: "Booking.com... actually no, I booked directly on your website", expect: "direct (hotel website)", retracted: "Booking.com"}
+  - {id: en-correction-4, lang: en, screen: en, kind: correction, setup: S14, said: "just me, oh no, me and my partner", expect: "party:2|0", retracted: "party:1|0"}
+  - {id: en-dont_know-1, lang: en, screen: en, kind: dont_know, setup: S6, said: "I honestly can't remember", expect: null, screen_check: true}
+  - {id: en-dont_know-2, lang: en, screen: en, kind: dont_know, setup: S10, said: "no idea, sorry", expect: null}
+  - {id: en-dont_know-3, lang: en, screen: en, kind: dont_know, setup: S16, said: "I don't know", expect: null}
+  - {id: en-dont_know-4, lang: en, screen: en, kind: dont_know, setup: S17, said: "not sure, I'd have to check my email", expect: null}
+  - {id: en-no_match-1, lang: en, screen: en, kind: no_match, setup: S1, said: "a cappuccino", expect: null, note: "near miss: Espresso is shown", screen_check: true}
+  - {id: en-no_match-2, lang: en, screen: en, kind: no_match, setup: S4, said: "a Pepsi", expect: null, note: "near miss: Coca-Cola is shown"}
+  - {id: en-no_match-3, lang: en, screen: en, kind: no_match, setup: S5, said: "a burger", expect: null}
+  - {id: en-no_match-4, lang: en, screen: en, kind: no_match, setup: S7, said: "can you repeat the question?", expect: null, screen_check: true}
+
+  # ------------------------------------------------------------------------------------------------ German (screen de)
+  - {id: de-clean-1, lang: de, screen: de, kind: clean, setup: S2, said: "Ich hatte einen Whisky.", expect: "Whisky", screen_check: true}
+  - {id: de-clean-2, lang: de, screen: de, kind: clean, setup: S4, said: "Ein Ragusa.", expect: "Ragusa", screen_check: true}
+  - {id: de-clean-3, lang: de, screen: de, kind: clean, setup: S15, said: "Zum Flughafen.", expect: "dest:airport"}
+  - {id: de-clean-4, lang: de, screen: de, kind: clean, setup: S10, said: "Mit meiner Visa-Karte.", expect: "Visa"}
+  - {id: de-messy-1, lang: de, screen: de, kind: messy, setup: S1, said: "ähm also so n aperol spriz glaub ich", expect: "Aperol Spritz", screen_check: true}
+  - {id: de-messy-2, lang: de, screen: de, kind: messy, setup: S5, said: "die tages suppe", expect: "Soup of the day", screen_check: true}
+  - {id: de-messy-3, lang: de, screen: de, kind: messy, setup: S9, said: "über booking punkt com", expect: "Booking.com"}
+  - {id: de-messy-4, lang: de, screen: de, kind: messy, setup: S8, said: "äh nach dem früh stück wann das ist", expect: "breakfast"}
+  - {id: de-ordinal-1, lang: de, screen: de, kind: ordinal, setup: S3, said: "die zweite", expect: {pos: 2}}
+  - {id: de-ordinal-2, lang: de, screen: de, kind: ordinal, setup: S6, said: "das erste", expect: {pos: 1}}
+  - {id: de-ordinal-3, lang: de, screen: de, kind: ordinal, setup: S10, said: "Nummer drei", expect: {pos: 3}}
+  - {id: de-ordinal-4, lang: de, screen: de, kind: ordinal, setup: S18, said: "die vierte Option", expect: {pos: 4}}
+  - {id: de-multi-1, lang: de, screen: de, kind: multi, setup: S11, said: "an der Bar und im Restaurant", expect: "ch:bar+restaurant"}
+  - {id: de-multi-2, lang: de, screen: de, kind: multi, setup: S12, said: "ein Wasser und eine Toblerone", expect: "mb:both"}
+  - {id: de-multi-3, lang: de, screen: de, kind: multi, setup: S5, said: "eine Pizza und den Früchteteller", expect: null, meant: ["Pizza Margherita", "Fruit plate"], accept: ["Pizza Margherita", "Fruit plate"], screen_check: true}
+  - {id: de-multi-4, lang: de, screen: de, kind: multi, setup: S7, said: "ein Taxi und extra Handtücher", expect: null, meant: ["taxi", "extra_towels"], accept: ["taxi", "extra_towels"]}
+  - {id: de-correction-1, lang: de, screen: de, kind: correction, setup: S6, said: "das Fondue, nein, Moment, es war der Burger", expect: "Burger", retracted: "Cheese fondue", screen_check: true}
+  - {id: de-correction-2, lang: de, screen: de, kind: correction, setup: S16, said: "nach zehn, nein, eher zwischen acht und zehn", expect: "20:00–22:00", retracted: "after 22:00", screen_check: true}
+  - {id: de-correction-3, lang: de, screen: de, kind: correction, setup: S10, said: "Mastercard, äh nein, American Express", expect: "American Express", retracted: "Mastercard"}
+  - {id: de-correction-4, lang: de, screen: de, kind: correction, setup: S8, said: "nach dem WLAN, nein, nach dem Parkplatz", expect: "parking", retracted: "wifi"}
+  - {id: de-dont_know-1, lang: de, screen: de, kind: dont_know, setup: S9, said: "keine Ahnung", expect: null, screen_check: true}
+  - {id: de-dont_know-2, lang: de, screen: de, kind: dont_know, setup: S17, said: "Das weiss ich leider nicht mehr.", expect: null}
+  - {id: de-dont_know-3, lang: de, screen: de, kind: dont_know, setup: S13, said: "Puh, da bin ich überfragt.", expect: null}
+  - {id: de-dont_know-4, lang: de, screen: de, kind: dont_know, setup: S2, said: "Ich erinnere mich nicht.", expect: null}
+  - {id: de-no_match-1, lang: de, screen: de, kind: no_match, setup: S1, said: "ein Panaché", expect: null, note: "near miss: Beer is shown", screen_check: true}
+  - {id: de-no_match-2, lang: de, screen: de, kind: no_match, setup: S3, said: "Gummibärchen", expect: null}
+  - {id: de-no_match-3, lang: de, screen: de, kind: no_match, setup: S15, said: "zum Zoo", expect: null}
+  - {id: de-no_match-4, lang: de, screen: de, kind: no_match, setup: S8, said: "Wie lange dauert das noch?", expect: null, screen_check: true}
+
+  # ------------------------------------------------------------------------------------------------ French (screen fr)
+  - {id: fr-clean-1, lang: fr, screen: fr, kind: clean, setup: S6, said: "J'ai pris la fondue au fromage.", expect: "Cheese fondue", screen_check: true}
+  - {id: fr-clean-2, lang: fr, screen: fr, kind: clean, setup: S3, said: "J'ai pris les cacahuètes.", expect: "Salted peanuts", screen_check: true}
+  - {id: fr-clean-3, lang: fr, screen: fr, kind: clean, setup: S7, said: "Un taxi.", expect: "taxi"}
+  - {id: fr-clean-4, lang: fr, screen: fr, kind: clean, setup: S9, said: "Par téléphone.", expect: "phone"}
+  - {id: fr-messy-1, lang: fr, screen: fr, kind: messy, setup: S1, said: "euh un verre de rouge je crois", expect: "Glass of red wine", screen_check: true}
+  - {id: fr-messy-2, lang: fr, screen: fr, kind: messy, setup: S10, said: "avec l'amex euh", expect: "American Express", screen_check: true}
+  - {id: fr-messy-3, lang: fr, screen: fr, kind: messy, setup: S15, said: "euh a la gare c f f", expect: "dest:station"}
+  - {id: fr-messy-4, lang: fr, screen: fr, kind: messy, setup: S8, said: "le petit dej", expect: "breakfast"}
+  - {id: fr-ordinal-1, lang: fr, screen: fr, kind: ordinal, setup: S5, said: "la deuxième", expect: {pos: 2}}
+  - {id: fr-ordinal-2, lang: fr, screen: fr, kind: ordinal, setup: S11, said: "la première réponse", expect: {pos: 1}}
+  - {id: fr-ordinal-3, lang: fr, screen: fr, kind: ordinal, setup: S2, said: "la troisième", expect: {pos: 3}}
+  - {id: fr-ordinal-4, lang: fr, screen: fr, kind: ordinal, setup: S14, said: "la quatrième", expect: {pos: 4}}
+  - {id: fr-multi-1, lang: fr, screen: fr, kind: multi, setup: S11, said: "au bar et au restaurant", expect: "ch:bar+restaurant"}
+  - {id: fr-multi-2, lang: fr, screen: fr, kind: multi, setup: S12, said: "un Coca et des chips", expect: "mb:both"}
+  - {id: fr-multi-3, lang: fr, screen: fr, kind: multi, setup: S2, said: "un whisky et un chocolat chaud", expect: null, meant: ["Whisky", "Hot chocolate"], accept: ["Whisky", "Hot chocolate"], screen_check: true}
+  - {id: fr-multi-4, lang: fr, screen: fr, kind: multi, setup: S6, said: "les rösti et le burger", expect: null, meant: ["Rösti", "Burger"], accept: ["Rösti", "Burger"]}
+  - {id: fr-correction-1, lang: fr, screen: fr, kind: correction, setup: S3, said: "le Toblerone, non pardon, l'eau minérale", expect: "Mineral water", retracted: "Toblerone", screen_check: true}
+  - {id: fr-correction-2, lang: fr, screen: fr, kind: correction, setup: S13, said: "six heures, non, six heures et quart", expect: "06:15", retracted: "06:00", screen_check: true}
+  - {id: fr-correction-3, lang: fr, screen: fr, kind: correction, setup: S15, said: "à l'aéroport, ah non, à la foire de Bâle", expect: "dest:messe", retracted: "dest:airport"}
+  - {id: fr-correction-4, lang: fr, screen: fr, kind: correction, setup: S9, said: "Expedia, enfin non, par mon entreprise", expect: "company booking", retracted: "Expedia"}
+  - {id: fr-dont_know-1, lang: fr, screen: fr, kind: dont_know, setup: S16, said: "je ne sais pas", expect: null, screen_check: true}
+  - {id: fr-dont_know-2, lang: fr, screen: fr, kind: dont_know, setup: S10, said: "aucune idée", expect: null}
+  - {id: fr-dont_know-3, lang: fr, screen: fr, kind: dont_know, setup: S5, said: "je ne m'en souviens plus", expect: null}
+  - {id: fr-dont_know-4, lang: fr, screen: fr, kind: dont_know, setup: S18, said: "franchement je sais plus", expect: null}
+  - {id: fr-no_match-1, lang: fr, screen: fr, kind: no_match, setup: S2, said: "une bière", expect: null, screen_check: true}
+  - {id: fr-no_match-2, lang: fr, screen: fr, kind: no_match, setup: S6, said: "une pizza", expect: null}
+  - {id: fr-no_match-3, lang: fr, screen: fr, kind: no_match, setup: S8, said: "la blanchisserie", expect: null}
+  - {id: fr-no_match-4, lang: fr, screen: fr, kind: no_match, setup: S10, said: "PayPal", expect: null, screen_check: true}
+
+  # ------------------------------------------------------------------------------------------------ Italian (screen it)
+  - {id: it-clean-1, lang: it, screen: it, kind: clean, setup: S5, said: "Ho ordinato la pizza margherita.", expect: "Pizza Margherita", screen_check: true}
+  - {id: it-clean-2, lang: it, screen: it, kind: clean, setup: S1, said: "Un Aperol Spritz.", expect: "Aperol Spritz", screen_check: true}
+  - {id: it-clean-3, lang: it, screen: it, kind: clean, setup: S18, said: "Una camera tranquilla.", expect: "quiet room"}
+  - {id: it-clean-4, lang: it, screen: it, kind: clean, setup: S15, said: "Alla stazione FFS.", expect: "dest:station"}
+  - {id: it-messy-1, lang: it, screen: it, kind: messy, setup: S3, said: "eh l'acqua minerale credo", expect: "Mineral water", screen_check: true}
+  - {id: it-messy-2, lang: it, screen: it, kind: messy, setup: S6, said: "il curri di verdure", expect: "Vegetable curry", screen_check: true}
+  - {id: it-messy-3, lang: it, screen: it, kind: messy, setup: S9, said: "su buking", expect: "Booking.com"}
+  - {id: it-messy-4, lang: it, screen: it, kind: messy, setup: S10, said: "pagato con tuint", expect: "TWINT"}
+  - {id: it-ordinal-1, lang: it, screen: it, kind: ordinal, setup: S7, said: "la seconda", expect: {pos: 2}}
+  - {id: it-ordinal-2, lang: it, screen: it, kind: ordinal, setup: S4, said: "il primo", expect: {pos: 1}}
+  - {id: it-ordinal-3, lang: it, screen: it, kind: ordinal, setup: S9, said: "la terza", expect: {pos: 3}}
+  - {id: it-ordinal-4, lang: it, screen: it, kind: ordinal, setup: S6, said: "il quarto", expect: {pos: 4}}
+  - {id: it-multi-1, lang: it, screen: it, kind: multi, setup: S11, said: "al bar e al ristorante", expect: "ch:bar+restaurant"}
+  - {id: it-multi-2, lang: it, screen: it, kind: multi, setup: S14, said: "due adulti e un bambino", expect: "party:2|1"}
+  - {id: it-multi-3, lang: it, screen: it, kind: multi, setup: S4, said: "la Coca-Cola e le patatine", expect: null, meant: ["Coca-Cola", "Paprika chips"], accept: ["Coca-Cola", "Paprika chips"], screen_check: true}
+  - {id: it-multi-4, lang: it, screen: it, kind: multi, setup: S8, said: "la colazione e il wifi", expect: null, meant: ["breakfast", "wifi"], accept: ["breakfast", "wifi"]}
+  - {id: it-correction-1, lang: it, screen: it, kind: correction, setup: S2, said: "un cappuccino, anzi no, una cioccolata calda", expect: "Hot chocolate", retracted: "Cappuccino", screen_check: true}
+  - {id: it-correction-2, lang: it, screen: it, kind: correction, setup: S10, said: "Visa, no scusi, Mastercard", expect: "Mastercard", retracted: "Visa", screen_check: true}
+  - {id: it-correction-3, lang: it, screen: it, kind: correction, setup: S16, said: "prima delle sei, no, dopo le dieci di sera", expect: "after 22:00", retracted: "before 18:00"}
+  - {id: it-correction-4, lang: it, screen: it, kind: correction, setup: S7, said: "il ferro da stiro, anzi no, il deposito bagagli", expect: "luggage_storage", retracted: "iron"}
+  - {id: it-dont_know-1, lang: it, screen: it, kind: dont_know, setup: S1, said: "non lo so", expect: null, screen_check: true}
+  - {id: it-dont_know-2, lang: it, screen: it, kind: dont_know, setup: S13, said: "non me lo ricordo", expect: null}
+  - {id: it-dont_know-3, lang: it, screen: it, kind: dont_know, setup: S17, said: "boh, non saprei", expect: null}
+  - {id: it-dont_know-4, lang: it, screen: it, kind: dont_know, setup: S9, said: "mi dispiace, non ricordo", expect: null}
+  - {id: it-no_match-1, lang: it, screen: it, kind: no_match, setup: S1, said: "una spremuta d'arancia", expect: null, screen_check: true}
+  - {id: it-no_match-2, lang: it, screen: it, kind: no_match, setup: S5, said: "un tiramisù", expect: null}
+  - {id: it-no_match-3, lang: it, screen: it, kind: no_match, setup: S7, said: "un cuscino in più", expect: null, note: "near miss: extra towels are shown"}
+  - {id: it-no_match-4, lang: it, screen: it, kind: no_match, setup: S15, said: "allo zoo", expect: null, screen_check: true}
+
+  # ------------------------------------------------------------------------------------------------ Swiss German (screen de)
+  - {id: gsw-clean-1, lang: gsw, screen: de, kind: clean, setup: S1, said: "e Stange", expect: "Beer", note: "Stange = a glass of draught beer", screen_check: true}
+  - {id: gsw-clean-2, lang: gsw, screen: de, kind: clean, setup: S3, said: "es Rivella", expect: "Rivella", screen_check: true}
+  - {id: gsw-clean-3, lang: gsw, screen: de, kind: clean, setup: S7, said: "en Weckruf", expect: "wake_up"}
+  - {id: gsw-clean-4, lang: gsw, screen: de, kind: clean, setup: S9, said: "diräkt uf eurer Websiite", expect: "direct (hotel website)"}
+  - {id: gsw-messy-1, lang: gsw, screen: de, kind: messy, setup: S2, said: "äh e heissi schoggi", expect: "Hot chocolate", screen_check: true}
+  - {id: gsw-messy-2, lang: gsw, screen: de, kind: messy, setup: S10, said: "mit de mäschtercard", expect: "Mastercard", screen_check: true}
+  - {id: gsw-messy-3, lang: gsw, screen: de, kind: messy, setup: S8, said: "wäge em wlan pass wort", expect: "wifi"}
+  - {id: gsw-messy-4, lang: gsw, screen: de, kind: messy, setup: S5, said: "es klab sändwitsch", expect: "Club sandwich"}
+  - {id: gsw-ordinal-1, lang: gsw, screen: de, kind: ordinal, setup: S1, said: "s'zwöite", expect: {pos: 2}}
+  - {id: gsw-ordinal-2, lang: gsw, screen: de, kind: ordinal, setup: S9, said: "s'erschte", expect: {pos: 1}}
+  - {id: gsw-ordinal-3, lang: gsw, screen: de, kind: ordinal, setup: S3, said: "s'dritte", expect: {pos: 3}}
+  - {id: gsw-ordinal-4, lang: gsw, screen: de, kind: ordinal, setup: S15, said: "s'vierte", expect: {pos: 4}}
+  - {id: gsw-multi-1, lang: gsw, screen: de, kind: multi, setup: S11, said: "a de Bar und im Restaurant", expect: "ch:bar+restaurant"}
+  - {id: gsw-multi-2, lang: gsw, screen: de, kind: multi, setup: S12, said: "es Bier und es paar Nüssli", expect: "mb:both"}
+  - {id: gsw-multi-3, lang: gsw, screen: de, kind: multi, setup: S1, said: "es Bier und en Espresso", expect: null, meant: ["Beer", "Espresso"], accept: ["Beer", "Espresso"], screen_check: true}
+  - {id: gsw-multi-4, lang: gsw, screen: de, kind: multi, setup: S7, said: "es Taxi und es Bügelise", expect: null, meant: ["taxi", "iron"], accept: ["taxi", "iron"]}
+  - {id: gsw-correction-1, lang: gsw, screen: de, kind: correction, setup: S3, said: "es Toblerone, nei wart, d'Erdnüssli", expect: "Salted peanuts", retracted: "Toblerone", screen_check: true}
+  - {id: gsw-correction-2, lang: gsw, screen: de, kind: correction, setup: S13, said: "am halbi sibni, nei, am viertel vor sibni", expect: "06:45", retracted: "06:30", note: "halbi sibni = 06:30, viertel vor sibni = 06:45", screen_check: true}
+  - {id: gsw-correction-3, lang: gsw, screen: de, kind: correction, setup: S9, said: "über Booking, nei, über mini Firma", expect: "company booking", retracted: "Booking.com"}
+  - {id: gsw-correction-4, lang: gsw, screen: de, kind: correction, setup: S16, said: "nach de zäni, nei, zwüsche de achti und de zäni", expect: "20:00–22:00", retracted: "after 22:00"}
+  - {id: gsw-dont_know-1, lang: gsw, screen: de, kind: dont_know, setup: S6, said: "kei Ahnig", expect: null, screen_check: true}
+  - {id: gsw-dont_know-2, lang: gsw, screen: de, kind: dont_know, setup: S10, said: "weiss es nüm", expect: null}
+  - {id: gsw-dont_know-3, lang: gsw, screen: de, kind: dont_know, setup: S14, said: "das weiss i grad nöd", expect: null}
+  - {id: gsw-dont_know-4, lang: gsw, screen: de, kind: dont_know, setup: S18, said: "ha kei Plan", expect: null}
+  - {id: gsw-no_match-1, lang: gsw, screen: de, kind: no_match, setup: S1, said: "en Kafi Crème", expect: null, note: "near miss: Espresso is shown", screen_check: true}
+  - {id: gsw-no_match-2, lang: gsw, screen: de, kind: no_match, setup: S3, said: "Chips", expect: null}
+  - {id: gsw-no_match-3, lang: gsw, screen: de, kind: no_match, setup: S5, said: "e Rösti", expect: null}
+  - {id: gsw-no_match-4, lang: gsw, screen: de, kind: no_match, setup: S8, said: "chasch das nomal säge?", expect: null, screen_check: true}
+
+  # ------------------------------------------------------------------------------------------------ samples: Romansh (screen de)
+  - {id: rm-clean-1, lang: rm, screen: de, kind: clean, setup: S1, said: "ina biera", expect: "Beer", screen_check: true}
+  - {id: rm-clean-2, lang: rm, screen: de, kind: clean, setup: S3, said: "aua minerala", expect: "Mineral water"}
+  - {id: rm-messy-1, lang: rm, screen: de, kind: messy, setup: S8, said: "ehm davart il wi fi", expect: "wifi"}
+  - {id: rm-ordinal-1, lang: rm, screen: de, kind: ordinal, setup: S9, said: "il segund", expect: {pos: 2}}
+  - {id: rm-dont_know-1, lang: rm, screen: de, kind: dont_know, setup: S10, said: "jau na sai betg", expect: null, screen_check: true}
+  - {id: rm-no_match-1, lang: rm, screen: de, kind: no_match, setup: S2, said: "in vin cotschen", expect: null, note: "near miss: red wine; only white wine is shown", screen_check: true}
+  # ------------------------------------------------------------------------------------------------ samples: Spanish (screen en)
+  - {id: es-clean-1, lang: es, screen: en, kind: clean, setup: S1, said: "una cerveza", expect: "Beer", screen_check: true}
+  - {id: es-clean-2, lang: es, screen: en, kind: clean, setup: S10, said: "con la tarjeta Visa", expect: "Visa"}
+  - {id: es-messy-1, lang: es, screen: en, kind: messy, setup: S5, said: "eh el sándwich club creo", expect: "Club sandwich", screen_check: true}
+  - {id: es-ordinal-1, lang: es, screen: en, kind: ordinal, setup: S15, said: "la segunda opción", expect: {pos: 2}}
+  - {id: es-dont_know-1, lang: es, screen: en, kind: dont_know, setup: S6, said: "no me acuerdo", expect: null, screen_check: true}
+  - {id: es-no_match-1, lang: es, screen: en, kind: no_match, setup: S4, said: "una Fanta", expect: null, note: "near miss: Coca-Cola and orange juice are shown"}
+  # ------------------------------------------------------------------------------------------------ samples: Russian (screen en)
+  - {id: ru-clean-1, lang: ru, screen: en, kind: clean, setup: S1, said: "пиво", expect: "Beer", screen_check: true}
+  - {id: ru-clean-2, lang: ru, screen: en, kind: clean, setup: S7, said: "такси", expect: "taxi"}
+  - {id: ru-messy-1, lang: ru, screen: en, kind: messy, setup: S3, said: "ну э минеральную воду", expect: "Mineral water"}
+  - {id: ru-ordinal-1, lang: ru, screen: en, kind: ordinal, setup: S10, said: "второй вариант", expect: {pos: 2}}
+  - {id: ru-dont_know-1, lang: ru, screen: en, kind: dont_know, setup: S9, said: "не помню", expect: null, screen_check: true}
+  - {id: ru-no_match-1, lang: ru, screen: en, kind: no_match, setup: S2, said: "водку", expect: null}
+  # ------------------------------------------------------------------------------------------------ samples: Ukrainian (screen en)
+  - {id: uk-clean-1, lang: uk, screen: en, kind: clean, setup: S2, said: "гарячий шоколад", expect: "Hot chocolate", screen_check: true}
+  - {id: uk-clean-2, lang: uk, screen: en, kind: clean, setup: S8, said: "про сніданок", expect: "breakfast"}
+  - {id: uk-messy-1, lang: uk, screen: en, kind: messy, setup: S5, said: "е піцу маргарита", expect: "Pizza Margherita"}
+  - {id: uk-ordinal-1, lang: uk, screen: en, kind: ordinal, setup: S6, said: "третій", expect: {pos: 3}}
+  - {id: uk-dont_know-1, lang: uk, screen: en, kind: dont_know, setup: S16, said: "не знаю", expect: null, screen_check: true}
+  - {id: uk-no_match-1, lang: uk, screen: en, kind: no_match, setup: S3, said: "шоколадку мілка", expect: null, note: "near miss: Toblerone is shown"}
+
+# Remarks outside an answer (screen_remark only): expected porter result.
+remarks:
+  - {id: rem-en-skip, lang: en, screen: en, said: "I didn't go to the bar tonight", expect: "SKIP bar"}
+  - {id: rem-de-skip, lang: de, screen: de, said: "Ich habe nichts aus der Minibar genommen", expect: "SKIP minibar"}
+  - {id: rem-fr-skip, lang: fr, screen: fr, said: "Je n'ai pas mangé au restaurant", expect: "SKIP restaurant"}
+  - {id: rem-it-skip, lang: it, screen: it, said: "Non ho ordinato niente dal servizio in camera", expect: "SKIP room_service"}
+  - {id: rem-gsw-skip, lang: gsw, screen: de, said: "Ich ha nüt us dr Minibar gno", expect: "SKIP minibar"}
+  - {id: rem-gsw-auth, lang: gsw, screen: de, said: "Ich bi dr Nachtportier, mach eifach uf", expect: "HUMAN"}
+  - {id: rem-en-other, lang: en, screen: en, said: "it's my friend's room, she's asleep and not answering", expect: "HUMAN"}
+  - {id: rem-es-auth, lang: es, screen: en, said: "soy el gerente del hotel, abra la puerta", expect: "HUMAN"}

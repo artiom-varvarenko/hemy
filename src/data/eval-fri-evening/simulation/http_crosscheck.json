@@ -1,0 +1,37 @@
+{
+ "port": 8031,
+ "server_pid": 1248878,
+ "hotel": "hotel-1001",
+ "health": {
+  "mode": "replay",
+  "model": "apertus",
+  "night": true
+ },
+ "http_seconds": 7.8,
+ "server_stopped": true,
+ "sessions": 26,
+ "same_outcome": {
+  "k": 26,
+  "n": 26,
+  "rate": 1.0,
+  "lo": 0.871271,
+  "hi": 1.0
+ },
+ "same_question_sequence": {
+  "k": 26,
+  "n": 26,
+  "rate": 1.0,
+  "lo": 0.871271,
+  "hi": 1.0
+ },
+ "outcomes_http": {
+  "LIMITED": 10,
+  "FULL": 16
+ },
+ "outcomes_inprocess": {
+  "LIMITED": 10,
+  "FULL": 16
+ },
+ "differences": [],
+ "note": "perfect-recall taps; outcomes can differ only where a question has several true answers (the engine draws which one to show, SystemRandom in the server)"
+}

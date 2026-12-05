@@ -1,0 +1,276 @@
+{
+ "env": {
+  "date": "2026-12-04T19:44:42+0100",
+  "engine": "whisper.cpp v1.9.6 Vulkan, lid_probs (resident)",
+  "device": "0",
+  "model": "/home/user/models/hemy-voice/whisper.cpp/ggml-large-v3-turbo.bin",
+  "threads": 4,
+  "model_load_ms": 3360.6,
+  "loadavg_start": 36.94,
+  "clips": 74,
+  "crops": 318,
+  "bench_wall_s": 430.7,
+  "loadavg_end": 33.45,
+  "per_crop_wall_ms": {
+   "n": 318,
+   "median": 1310.0,
+   "p90": 1492.2,
+   "min": 944.8,
+   "max": 1850.4
+  },
+  "per_crop_lid_ms": {
+   "n": 318,
+   "median": 1289.2,
+   "p90": 1480.1,
+   "min": 939.4,
+   "max": 1845.1
+  },
+  "vulkan_device_line": "ggml_vulkan: 0 = AMD Radeon 780M Graphics (RADV PHOENIX) (radv) | uma: 1 | rebar: 1 | fp16: dot2 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat"
+ },
+ "summary": {
+  "lid": {
+   "ASGDTS Swiss German (10 cantons, read sentences)": {
+    "1|wcpp": {
+     "n": 74,
+     "open_ok": 48,
+     "median_p_true": 0.423
+    },
+    "2|wcpp": {
+     "n": 73,
+     "open_ok": 63,
+     "median_p_true": 0.936
+    },
+    "3|wcpp": {
+     "n": 64,
+     "open_ok": 60,
+     "median_p_true": 0.985
+    },
+    "5|wcpp": {
+     "n": 33,
+     "open_ok": 33,
+     "median_p_true": 0.988
+    },
+    "full|wcpp": {
+     "n": 74,
+     "open_ok": 72,
+     "median_p_true": 0.993
+    }
+   }
+  },
+  "gate": {
+   "ASGDTS Swiss German (10 cantons, read sentences)": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 47,
+      "right": 35
+     },
+     "closed_0.5": {
+      "accepted": 53,
+      "right": 42
+     },
+     "0.7": {
+      "accepted": 32,
+      "right": 26
+     },
+     "closed_0.7": {
+      "accepted": 40,
+      "right": 35
+     },
+     "0.9": {
+      "accepted": 20,
+      "right": 18
+     },
+     "closed_0.9": {
+      "accepted": 24,
+      "right": 21
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 61,
+      "right": 60
+     },
+     "closed_0.5": {
+      "accepted": 61,
+      "right": 61
+     },
+     "0.7": {
+      "accepted": 58,
+      "right": 58
+     },
+     "closed_0.7": {
+      "accepted": 59,
+      "right": 59
+     },
+     "0.9": {
+      "accepted": 43,
+      "right": 43
+     },
+     "closed_0.9": {
+      "accepted": 47,
+      "right": 47
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 61,
+      "right": 60
+     },
+     "closed_0.5": {
+      "accepted": 62,
+      "right": 60
+     },
+     "0.7": {
+      "accepted": 56,
+      "right": 56
+     },
+     "closed_0.7": {
+      "accepted": 57,
+      "right": 57
+     },
+     "0.9": {
+      "accepted": 52,
+      "right": 52
+     },
+     "closed_0.9": {
+      "accepted": 52,
+      "right": 52
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 33,
+      "right": 33
+     },
+     "closed_0.5": {
+      "accepted": 33,
+      "right": 33
+     },
+     "0.7": {
+      "accepted": 33,
+      "right": 33
+     },
+     "closed_0.7": {
+      "accepted": 33,
+      "right": 33
+     },
+     "0.9": {
+      "accepted": 27,
+      "right": 27
+     },
+     "closed_0.9": {
+      "accepted": 28,
+      "right": 28
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 72,
+      "right": 72
+     },
+     "closed_0.5": {
+      "accepted": 73,
+      "right": 73
+     },
+     "0.7": {
+      "accepted": 72,
+      "right": 72
+     },
+     "closed_0.7": {
+      "accepted": 72,
+      "right": 72
+     },
+     "0.9": {
+      "accepted": 68,
+      "right": 68
+     },
+     "closed_0.9": {
+      "accepted": 70,
+      "right": 70
+     }
+    }
+   }
+  },
+  "confusions": {
+   "ASGDTS Swiss German (10 cantons, read sentences)": {
+    "1|wcpp": {
+     "de->nl": 8,
+     "de->fr": 5,
+     "de->no": 2,
+     "de->en": 2,
+     "de->da": 1,
+     "de->tr": 1,
+     "de->sk": 1,
+     "de->cs": 1,
+     "de->pt": 1,
+     "de->sv": 1,
+     "de->ru": 1,
+     "de->sl": 1,
+     "de->et": 1
+    },
+    "2|wcpp": {
+     "de->en": 3,
+     "de->no": 2,
+     "de->nl": 1,
+     "de->da": 1,
+     "de->ro": 1,
+     "de->hu": 1,
+     "de->sl": 1
+    },
+    "3|wcpp": {
+     "de->nl": 3,
+     "de->en": 1
+    },
+    "full|wcpp": {
+     "de->sv": 1,
+     "de->en": 1
+    }
+   }
+  },
+  "latency": {
+   "VAD per clip (whole clip)": {
+    "n": 74,
+    "median": 73.5,
+    "p90": 104.0,
+    "min": 20.5,
+    "max": 190.2
+   },
+   "VAD per second of audio": {
+    "n": 74,
+    "median": 8.4,
+    "p90": 13.2,
+    "min": 3.6,
+    "max": 20.2
+   },
+   "language ID (wcpp pad): features+encoder+language step": {
+    "n": 318,
+    "median": 1303.9,
+    "p90": 1491.4,
+    "min": 944.5,
+    "max": 1849.9
+   },
+   "encoder pass alone": {
+    "n": 318,
+    "median": 1289.2,
+    "p90": 1480.1,
+    "min": 939.4,
+    "max": 1845.1
+   },
+   "language step alone (1 decoder step)": {
+    "n": 318,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "wer": {},
+  "load": {
+   "n": 74,
+   "median": 30.7,
+   "p90": 34.7,
+   "min": 26.2,
+   "max": 36.9
+  }
+ }
+}

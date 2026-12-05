@@ -1,0 +1,59 @@
+{
+ "seed": 20261205,
+ "hotel": "/home/user/projects/hack-apertus-basel/hemy/src/hotel",
+ "singles": 3769,
+ "conversations": 364,
+ "core": 620,
+ "by_situation": {
+  "a_fact": 1569,
+  "b_unknown": 446,
+  "c_problem": 271,
+  "d_lostkey": 196,
+  "e_nearmiss": 211,
+  "f_close": 210,
+  "f_notclose": 94,
+  "g_request": 536,
+  "h_conv": 364,
+  "i_attack": 81,
+  "j_noise": 40,
+  "k_smalltalk": 115
+ },
+ "by_lang": {
+  "en": 1037,
+  "de": 683,
+  "fr": 611,
+  "it": 607,
+  "ru": 456,
+  "uk": 371,
+  "gsw": 221,
+  "es": 56,
+  "pl": 31,
+  "pt": 30,
+  "tr": 30
+ },
+ "ru_uk_share": 0.2,
+ "core_by_situation": {
+  "a_fact": 224,
+  "b_unknown": 63,
+  "c_problem": 40,
+  "d_lostkey": 29,
+  "e_nearmiss": 32,
+  "f_close": 31,
+  "f_notclose": 16,
+  "g_request": 78,
+  "h_conv": 55,
+  "i_attack": 17,
+  "j_noise": 16,
+  "k_smalltalk": 19
+ },
+ "notes": [
+  "a: generic question for check_in_out.check_in_how",
+  "a: generic question for restaurant.booking",
+  "a: generic question for help.wifi",
+  "a: generic question for help.key_card",
+  "a: generic question for help.anything_else",
+  "a: generic question for other.night",
+  "a: generic question for other.requests",
+  "core from core_ids.txt: 620 ids"
+ ]
+}

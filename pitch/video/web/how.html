@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: how it works</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .host-spot { left: -120px; top: 200px; width: 700px; height: 700px; }
+  .host { left: 20px; top: 300px; width: 470px; height: 470px; }
+  .head { position: absolute; left: 520px; top: 56px; right: 70px; }
+  .cols { position: absolute; left: 520px; right: 60px; top: 190px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .col { background: #221a18; border-radius: 22px; padding: 28px 28px 30px; height: 640px; box-sizing: border-box; box-shadow: inset 0 0 0 2px #3A2E2B; position: relative; }
+  .col.hotel { background: #4A0F0C; box-shadow: none; }
+  .col .n { font: 800 24px/1 var(--f-display); color: #F08A7E; letter-spacing: .04em; }
+  .col h2 { font-size: 40px; margin: 10px 0 0; white-space: nowrap; }
+  .pic { height: 220px; margin: 22px 0 18px; position: relative; }
+  ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; font: 500 26px/1.25 var(--f-text); color: #ECE3DB; }
+  li { padding-left: 24px; position: relative; }
+  li::before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 10px; background: #C02E1E; }
+  .hotel li::before { background: #F3E7DE; }
+  .said { position: absolute; left: 0; top: 4px; padding: 14px 20px; border-radius: 22px 22px 22px 6px; background: #F3E7DE; color: #151313; font: 600 25px/1.2 var(--f-text); max-width: 340px; }
+  .arrow { position: absolute; left: 30px; top: 92px; font: 800 44px/1 var(--f-display); color: #A3958C; }
+  .opts { position: absolute; left: 0; top: 146px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .opt { padding: 12px 16px; border-radius: 10px; background: #2B2220; color: #A3958C; font: 600 23px/1 var(--f-text); box-shadow: inset 0 0 0 2px #3A2E2B; }
+  .opt.on { background: #F3E7DE; color: #151313; box-shadow: none; }
+  .meter { position: absolute; left: 0; right: 0; top: 66px; height: 56px; border-radius: 10px; background: #2B2220; overflow: hidden; }
+  .meter i { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #C02E1E; transform-origin: 0 50%; transform: scaleX(.08); transition: transform 3.2s var(--e-out); }
+  .lit .meter i { transform: scaleX(.86); }
+  .tick { position: absolute; top: 38px; width: 3px; height: 108px; background: #ECE3DB; }
+  .tick span { position: absolute; top: 114px; left: -70px; width: 140px; text-align: center; font: 600 19px/1.2 var(--f-text); color: #A3958C; }
+  .house { position: absolute; left: 0; top: 40px; width: 300px; height: 170px; border: 4px solid #F3E7DE; border-top: 0; box-sizing: border-box; }
+  .roof { position: absolute; left: -4px; top: -4px; width: 308px; height: 0; border-top: 4px solid #F3E7DE; }
+  .box { position: absolute; left: 18px; top: 30px; width: 170px; height: 112px; border-radius: 10px; background: #171211; color: #F3E7DE; font: 700 20px/1.2 var(--f-text); padding: 12px; box-sizing: border-box; }
+  .robot { position: absolute; left: 204px; top: 62px; width: 70px; height: 80px; border-radius: 10px; background: #2B2220; box-shadow: inset 0 0 0 3px #A3958C; }
+  .out { position: absolute; left: 310px; top: 70px; font: 700 19px/1.2 var(--f-text); color: #F3E7DE; width: 100px; }
+  .out b { display: block; font: 800 40px/1 var(--f-display); }
+</style>
+</head>
+<body>
+  <div class="host-spot"></div>
+  <div class="host" data-hemy="listen" data-look="1.4:0.6,-0.5;3.4:0.9,0;7.4:0.9,0.2;12.4:0.2,0"></div>
+  <div class="head">
+    <div class="kicker">How it works</div>
+    <h2 style="margin-top:10px; font-size:46px; white-space:nowrap">Apertus understands. Code decides. A person says no.</h2>
+  </div>
+  <div class="cols">
+    <div class="col step" data-at="0.4">
+      <div class="n">1</div>
+      <h2>Apertus understands</h2>
+      <div class="pic">
+        <div class="said">“The bar… a beer, I think?”</div>
+        <div class="arrow">↓</div>
+        <div class="opts"><span class="opt">Wine</span><span class="opt on">Beer</span><span class="opt">Cocktail</span></div>
+      </div>
+      <ul>
+        <li class="step" data-at="2.0">picks and words the next question, from the list the code allows</li>
+        <li class="step" data-at="4.0">maps what she says or types to one of the options; she confirms</li>
+        <li class="step" data-at="5.6">screens manipulation and hands over</li>
+      </ul>
+    </div>
+    <div class="col step" data-at="7.2">
+      <div class="n">2</div>
+      <h2>Code decides</h2>
+      <div class="pic">
+        <div class="meter"><i></i></div>
+        <div class="tick" style="left:42%"><span>key until 07:00</span></div>
+        <div class="tick" style="left:80%"><span>key until check-out</span></div>
+      </div>
+      <ul>
+        <li class="step" data-at="7.6">each answer counts by how rare it is among tonight's guests</li>
+        <li class="step" data-at="8.8">bars fixed in advance; caps per room and night</li>
+        <li class="step" data-at="9.8">Apertus can only lower an outcome; every no goes to a person</li>
+      </ul>
+    </div>
+    <div class="col hotel step" data-at="10.2">
+      <div class="n" style="color:#F3E7DE">3</div>
+      <h2>Stays in the hotel</h2>
+      <div class="pic">
+        <div class="house"><div class="roof"></div><div class="box">Apertus 8B<br>open weights<br>speech to text</div><div class="robot"></div></div>
+        <div class="out"><b>→</b>alert, notice</div>
+      </div>
+      <ul>
+        <li class="step" data-at="10.6">answers, voice and Apertus calls stay on one box in the back office</li>
+        <li class="step" data-at="11.8">only the alert to the night manager's phone and the guest's e-mail notice go out</li>
+      </ul>
+    </div>
+  </div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

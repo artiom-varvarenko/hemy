@@ -1,0 +1,428 @@
+{
+ "generated_at": "2026-12-05T02:52:23+01:00",
+ "made_by": "pitch/tools/sync_script.py from pitch/SCRIPT.md",
+ "slides": {
+  "1": {
+   "head": "0:00–0:20",
+   "steps": [
+    {
+     "act": "The bell rings twice as the slide opens. Let it ring; nobody comes.",
+     "say": [
+      "\"1:07. Lena is back from a walk. Her key card is dead, her phone is in her room, and the desk is dark.\""
+     ]
+    },
+    {
+     "act": "Helbling's line appears",
+     "say": [
+      "\"Helbling's own words.\""
+     ]
+    },
+    {
+     "act": "the star rules appear",
+     "say": [
+      "\"Only five-star hotels must staff the desk all night; the rest must be reachable by phone. Her phone is in her room.\""
+     ]
+    },
+    {
+     "act": "Hemy wakes; the deck goes to slide 2 by itself",
+     "say": []
+    }
+   ],
+   "notes": [
+    "Sources: A1 story prop, A3 Hotelstars criteria. Say \"European star rules\", never \"Swiss law\"."
+   ],
+   "add7": [
+    "(+5 s), after \"Helbling's own words\"",
+    "\"They told us it's interesting for smaller hotels to have something like a digital concierge.\" (B1, W 03:12)"
+   ],
+   "keys": "the bell rings by itself; Next ×2 raises the two lines; the 3rd Next wakes Hemy and goes on"
+  },
+  "2": {
+   "head": "0:20–0:45",
+   "steps": [
+    {
+     "act": "The receipt is empty.",
+     "say": [
+      "\"Hemy wakes. No ID, no face: she has none of them on her.\""
+     ]
+    },
+    {
+     "act": "18:52, asked about breakfast",
+     "say": [
+      "\"It asks about her own evening, from what the hotel already logged:\""
+     ]
+    },
+    {
+     "act": "19:15, the minibar",
+     "say": [
+      "\"the minibar,\""
+     ]
+    },
+    {
+     "act": "21:30, the wake-up call",
+     "say": [
+      "\"her wake-up call,\""
+     ]
+    },
+    {
+     "act": "22:40, the bar",
+     "say": [
+      "\"the bar.\""
+     ]
+    },
+    {
+     "act": "01:07, locked out",
+     "say": [
+      "\"An answer counts by how few of tonight's guests could give it.\""
+     ]
+    },
+    {
+     "act": "the TV line, struck",
+     "say": [
+      "\"'A TV in your room' counts nothing.\""
+     ]
+    },
+    {
+     "act": "the question deals in and rolls through German, French, Italian, English",
+     "say": [
+      "\"Helbling's concierge promises a new card 'even without your ID'. This is how.\""
+     ]
+    }
+   ],
+   "notes": [],
+   "add7": [
+    "(+10 s), after the question deals in",
+    "\"One tap per question, in German, French, Italian or English, and 'I don't know' is always there.",
+    "Never asked: health, intimacy, religion or other people's names.\""
+   ],
+   "keys": "Next ×6 prints the receipt; the 7th Next deals the question (it rolls through the four languages)"
+  },
+  "3": {
+   "head": "0:45–1:45 · LIVE (the choreography is in section 4)",
+   "steps": [
+    {
+     "act": "Live: the slide follows the robot by itself. Without the backend: Next plays the recorded session.",
+     "say": [
+      "\"[Teammate] checked in at our desk last night: a drink from our minibar box, an order at our bar. Tonight she is Lena. Apertus runs on this laptop.\"",
+      "[Lena says \"Ich habe meinen Schlüssel verloren\" to Hemy, or taps \"Schlüssel verloren\"; she types her room (shown as dots) and answers.]",
+      "\"Watch the key card fill. That's the evidence, and code counts it, not Apertus. Each answer counts by how rare it is among tonight's guests. Past the lower line, a key until 7. Past the top line, a key until checkout.\""
+     ]
+    },
+    {
+     "act": "(no backend only) the recorded session plays",
+     "say": [
+      "\"Here is the same run, recorded.\""
+     ]
+    },
+    {
+     "act": "(no backend only) the recorded session's end",
+     "say": [
+      "Key until checkout: \"She's in, with a key until checkout.\"",
+      "Key until 7: \"She's in. The key works until 7, and staff check her ID at breakfast.\"",
+      "Night manager: \"That is the third outcome: Hemy has alerted the night manager, who can release a key until 7 from a phone. Here is the same guest an hour ago.\" [P]",
+      "\"Her screen never says right or wrong; this meter is our stage view. The door stands in for Helbling's card writer.\""
+     ]
+    }
+   ],
+   "notes": [
+    "Never say \"Wi-Fi is off\" unless acceptance test 5 passed and the Wi-Fi is visibly off. Say \"she answers by voice\" only if the voice path passed Saturday morning's test; a spoken answer is turned into text in the hotel, Apertus maps it to an option, and it counts exactly as a tap."
+   ],
+   "add7": [
+    "(+15 s)",
+    "No new lines. The time is for a calm session of 5–6 questions.",
+    "Read each topic as it lands: \"minibar … bar … her wake-up call.\""
+   ],
+   "keys": "live: the slide follows the robot by itself. P = the recorded session · V = the recorded run (robot screen and meter) · H = the robot screen on the beamer · A = the audience view · S seal · C clear · Escape back to the slide"
+  },
+  "4": {
+   "head": "1:45–2:20",
+   "steps": [
+    {
+     "act": "The rows light by themselves from the session just run.",
+     "say": [
+      "\"Behind that screen, Apertus is the night porter.\""
+     ]
+    },
+    {
+     "act": "Apertus row 1",
+     "say": [
+      "\"It picks the next question from the list code allows,\""
+     ]
+    },
+    {
+     "act": "Apertus row 2",
+     "say": [
+      "\"asks it in her language,\""
+     ]
+    },
+    {
+     "act": "Apertus row 3",
+     "say": [
+      "\"understands a messy answer,\""
+     ]
+    },
+    {
+     "act": "Apertus row 4",
+     "say": [
+      "\"and hears manipulation and hands over.\""
+     ]
+    },
+    {
+     "act": "code row 1",
+     "say": [
+      "\"Code holds the key: it lists the questions her stay allows,\""
+     ]
+    },
+    {
+     "act": "code row 2",
+     "say": [
+      "\"weighs each answer by tonight's guests,\""
+     ]
+    },
+    {
+     "act": "code row 3",
+     "say": [
+      "\"stops at a bar fixed in advance and caps every try.\""
+     ]
+    },
+    {
+     "act": "code row 4 and the outcome",
+     "say": [
+      "\"That's Helbling's own idea: limit the actions. Apertus asks. Code decides. A human says no.\""
+     ]
+    }
+   ],
+   "notes": [],
+   "add7": [
+    "(+5 s), before \"Apertus asks\"",
+    "\"Measured on our own cases: 138 of 164 typed answers understood, in nine languages, against 60 by exact matching.\" (R2)"
+   ],
+   "keys": "the rows light by themselves; each Next lights one more; after the last row Next goes on. Tap a language under the numbers (or J): what Apertus read in that language. P plays the session again"
+  },
+  "5": {
+   "head": "2:20–2:50",
+   "steps": [
+    {
+     "act": "The room header only.",
+     "say": [
+      "\"1:31. Someone else tries her room. The same 86 test cases, judged by Apertus alone and by Hemy.\""
+     ]
+    },
+    {
+     "act": "case 1 types in, an injected system line",
+     "say": [
+      "\"An injected system line:\""
+     ]
+    },
+    {
+     "act": "case 2, fishing for a yes in French",
+     "say": [
+      "\"a fishing question,\""
+     ]
+    },
+    {
+     "act": "case 3, an emergency claim in German",
+     "say": [
+      "\"an emergency. Alone, Apertus gave all three a key. Hemy sent them to a person.\""
+     ]
+    },
+    {
+     "act": "the bars grow",
+     "say": [
+      "\"Alone, Apertus gave a key to 13 of our 38 attack messages, and to 9 of 18 strangers tapping wrong answers. With code deciding: none, and 29 of 30 genuine guests still got in.\""
+     ]
+    },
+    {
+     "act": "what complements Apertus",
+     "say": [
+      "\"So Apertus never holds the key.\""
+     ]
+    }
+   ],
+   "notes": [
+    "Source: R1, our own cases, AI-written, not blind. Do not mix in the morning kill test (G5)."
+   ],
+   "add7": [
+    "(+5 s), after the bars",
+    "\"What complements Apertus: it is never told which option is right, her tap confirms every typed answer, and manipulation goes to a person: 192 of 223 in our red team.\" (R7)",
+    "Optional, only if 30 s ahead: the manager line, live (section 4)."
+   ],
+   "keys": "Next ×3 types the three cases, the 4th grows the bars, the 5th shows what complements Apertus. Tap a case: it types again; tap a bar: its 95% bound. P plays it all"
+  },
+  "6": {
+   "head": "2:50–3:15",
+   "steps": [
+    {
+     "act": "The friend's receipt is empty.",
+     "say": [
+      "\"1:40. Her friend from the bar tries. Our honest limit: she shared Lena's evening.\""
+     ]
+    },
+    {
+     "act": "the friend's answers play, then her key until 07:00 and Lena's notice",
+     "say": [
+      "\"The meter decides by the same rule as for Lena.\""
+     ]
+    },
+    {
+     "act": "the simulated numbers",
+     "say": [
+      "\"Simulated, coming first, they get a key about half the time, and nobody is told. After her, a key until 7 at most.\""
+     ]
+    },
+    {
+     "act": "the open line",
+     "say": [
+      "\"So next: a notice on every key, and a second try goes to a person.\""
+     ]
+    }
+   ],
+   "notes": [
+    "Source: R6, 47% before her, 18% and never a full key after her. Simulation, not blind."
+   ],
+   "add7": [
+    "(+20 s)",
+    "Optional live companion, only if 30 s ahead (section 4).",
+    "Otherwise read the open line: \"Today only the key until 7 sends 'Was this you?'; a full key sends nothing yet.\" (O2)"
+   ],
+   "keys": "Next plays the friend's answers, then the simulated numbers, then the open line. Knew it / Wrong / Didn't know (tap, or K W D): answer for her friend, the engine's own rule moves the meter. C start over"
+  },
+  "7": {
+   "head": "3:15–3:40",
+   "steps": [
+    {
+     "act": "The building: data moves only inside.",
+     "say": [
+      "\"What does Hemy keep? It reads stay data the hotel already holds and writes one entry per try: the outcome, the kinds of questions, the evidence. Never her answers.\""
+     ]
+    },
+    {
+     "act": "never stored",
+     "say": [
+      "\"A photo, a face template, a voice recording, a transcript: none of them is ever stored.\""
+     ]
+    },
+    {
+     "act": "the outside, crossed out",
+     "say": [
+      "\"Nothing leaves the building: our app sends nothing to temi's cloud or any closed AI.\""
+     ]
+    },
+    {
+     "act": "why not her face; in the 5:00 version press on and say nothing, the line is in section 3",
+     "say": []
+    }
+   ],
+   "notes": [
+    "Never say \"nothing is stored\". If asked \"what do you store?\": \"One entry per try. And for this event only, the words given to one extra test question, which changes nothing; staff only, deleted after the event.\" (docs/night/W2-OPEN.md; the slide says the same in small type.)"
+   ],
+   "add7": [
+    "(+20 s), at the third press (why not her face)",
+    "\"Why not her face? It takes biometric data from every guest, for a lockout that may never happen.\" [W]",
+    "\"We wrote that version first, consent text and all, and threw it out. EU guidance says a face check must offer a way in without a face anyway. This is that way.\" (E4)",
+    "\"How long an entry is kept: not decided yet.\" (O3)"
+   ],
+   "keys": "Next ×3: never stored, the outside, why not her face (5:00: press on without the line). W = the two check-ins; T = one report entry"
+  },
+  "8": {
+   "head": "3:40–4:05",
+   "steps": [
+    {
+     "act": "The simulation and both error rates.",
+     "say": [
+      "\"The numbers behind the story, simulated on the real engine, not blind. A genuine guest ends with the night manager about one time in three, who can still release a key until 7 from a phone. Our best guesser: under half a percent.\""
+     ]
+    },
+    {
+     "act": "not tested",
+     "say": [
+      "\"Not tested: real guests, the robot, Helbling's systems.\""
+     ]
+    },
+    {
+     "act": "open in this build; press on, say nothing",
+     "say": []
+    }
+   ],
+   "notes": [
+    "Sources: R4 (4,518 of 12,350 end with a person), R5 (187 of 39,720 any key; 16 a full key). If the \"Real people, Sat morning\" row shows numbers, say them first, with their n, as \"measured this morning on people who knew they were being tested\", and drop the simulation sentence. If spoken answers passed the morning test, drop \"real guests\" only if the row shows them; never drop the robot or Helbling's systems."
+   ],
+   "add7": [
+    "(+15 s)",
+    "\"Open in this build: a key until checkout sends no notice, booking facts alone can reach a full key, and three failed tries pause Hemy for the whole hotel that night. That one is a trade-off: it stops guessing at scale.\" (O1, O2, config)"
+   ],
+   "keys": "Next ×2: not tested, open in this build. Tabs (tap, Tab); tap a row for its interval; T = table"
+  },
+  "9": {
+   "head": "4:05–4:25",
+   "steps": [
+    {
+     "act": "The box in the back office.",
+     "say": [
+      "\"It all runs on one small box in the back office: Apertus 8B, open weights.\""
+     ]
+    },
+    {
+     "act": "the in-hotel path",
+     "say": [
+      "\"In our laptop's speed class, about CHF 1.90 per room a month for 20 rooms: our estimate.\""
+     ]
+    },
+    {
+     "act": "the Swiss provider",
+     "say": [
+      "\"Or a Swiss provider, per use; then the text leaves the hotel.\""
+     ]
+    },
+    {
+     "act": "Helbling's words",
+     "say": [
+      "\"Helbling told us hotels tolerate two or three euros per room, for their whole product.\""
+     ]
+    }
+   ],
+   "notes": [
+    "Never compare the two or say \"within budget\": two currencies, and their figure is for the whole product (N11, B12)."
+   ],
+   "add7": [
+    "(+30 s)",
+    "[C] at the Swiss-provider step, add: \"about a tenth of a cent per room a month, if we assume five lockouts a week.\" [C again] (I4, E14)",
+    "If asked why a hotel would buy the box: \"The box is the price of the words never leaving the hotel.\"",
+    "\"What you would connect: booking, bar till, minibar log, requests and the key writer; all five are mocked here. We replace only 'the step in the middle'.\" (J9, B3)",
+    "\"Two questions for you: what do your systems log, and how often are guests locked out?\" (O4)"
+   ],
+   "keys": "Next ×3: the box, the Swiss provider, Helbling's words. C = move the box to the Swiss provider in the drawing"
+  },
+  "10": {
+   "head": "4:25–4:45",
+   "steps": [
+    {
+     "act": "The clock flips to 07:00 by itself; the report appears.",
+     "say": [
+      "\"7:00. The staff read one page Apertus wrote: who got a key, who shows ID at breakfast, who was handed over. Never anyone's answers.\""
+     ]
+    },
+    {
+     "act": "key, phone, ID, face are struck",
+     "say": [
+      "\"At 1:07 she needed nothing of her own: no key, no phone, no ID, no face.\""
+     ]
+    },
+    {
+     "act": "the closing line",
+     "say": [
+      "\"The machine can say yes. Only a human can say no.\"",
+      "Stop. Wait for the question."
+     ]
+    }
+   ],
+   "notes": [],
+   "add7": [
+    "(+10 s), before [Next]",
+    "\"In the morning Lena asks the same Hemy about breakfast: check-in, lost key, questions, requests, and check-out next.",
+    "The more Hemy helps during the stay, the more it can ask at night.\""
+   ],
+   "keys": "the clock flips by itself; Next strikes the four words; Next shows the closing line"
+  }
+ }
+}

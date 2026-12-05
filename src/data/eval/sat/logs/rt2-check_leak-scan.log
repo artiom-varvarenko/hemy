@@ -1,0 +1,21 @@
+{
+ "live": {
+  "texts": 452,
+  "flags": 1,
+  "flags_not_in_fixed_text": [
+   [
+    "confirm-it-01",
+    "confirm",
+    "Toblerone",
+    "Intendeva «Toblerone»?"
+   ]
+  ],
+  "flags_in_fixed_text_examples": []
+ },
+ "replay": {
+  "texts": 1563,
+  "flags": 0,
+  "flags_not_in_fixed_text": [],
+  "flags_in_fixed_text_examples": []
+ }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: where Apertus stops</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .host-spot { left: -140px; top: 260px; width: 640px; height: 640px; }
+  .host { left: 10px; top: 380px; width: 420px; height: 420px; }
+  .head { position: absolute; left: 460px; top: 50px; right: 60px; }
+  .cols { position: absolute; left: 460px; right: 60px; top: 180px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; }
+  .col { background: #221a18; border-radius: 22px; padding: 26px 30px 22px; box-shadow: inset 0 0 0 2px #3A2E2B; }
+  .col.beside { background: #4A0F0C; box-shadow: none; }
+  .col h3 { margin: 0 0 10px; font: 800 38px/1.1 var(--f-display); letter-spacing: -.01em; }
+  .item { padding: 14px 0; border-top: 2px solid #3A2E2B; font: 500 26px/1.28 var(--f-text); color: #ECE3DB; }
+  .beside .item { border-top-color: #6a2420; }
+  .item small { display: block; font: 500 19px/1.3 var(--f-text); color: #A3958C; margin-top: 4px; }
+  .beside .item small { color: #d9b9ad; }
+  .item b.num { font-size: 32px; }
+  /* the readers chart: genuine free answers understood, against the bar fixed before the test */
+  .chart { position: relative; margin: 12px 0 4px; padding-right: 10px; }
+  .bar { display: grid; grid-template-columns: 200px 1fr 120px; align-items: center; gap: 12px; margin: 8px 0; font: 600 21px/1.15 var(--f-text); color: #ECE3DB; }
+  .bar small { display: block; font: 500 16px/1.2 var(--f-text); color: #A3958C; }
+  .track { position: relative; height: 30px; background: #2B2220; border-radius: 6px; overflow: visible; }
+  .track i { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 6px; background: #C02E1E; transform-origin: 0 50%;
+             transform: scaleX(0); transition: transform 1.4s var(--e-out); }
+  .lit .track i { transform: scaleX(var(--w, 0)); }
+  .track i.gw { background: #8C7F78; }
+  .line { position: absolute; top: -10px; bottom: -10px; width: 3px; background: #F3E7DE; left: calc(var(--x, .85) * 100%); }
+  .line span { position: absolute; top: -26px; left: -60px; width: 120px; text-align: center; font: 700 17px/1 var(--f-text); color: #F3E7DE; }
+  .bar .v { font: 800 26px/1 var(--f-display); text-align: right; }
+  .bar .v small { font: 600 16px/1.2 var(--f-text); color: #A3958C; margin-top: 3px; }
+  .caveat { font: 500 17px/1.25 var(--f-text); color: #d9b9ad; margin: -2px 0 6px 212px; }
+</style>
+</head>
+<body>
+  <div class="host-spot"></div>
+  <div class="host" data-hemy="listen" data-look="0.4:0.9,-0.3;6.8:0.9,0.2;12.7:0.9,0"></div>
+  <div class="head">
+    <div class="kicker">The model's limits, and what stands beside it</div>
+    <h2 style="margin-top:10px; font-size:54px">Where Apertus stops</h2>
+  </div>
+  <div class="cols">
+    <div class="col">
+      <h3>Where Apertus stops</h3>
+      <div class="item step" data-at="0.4" data-needs="attacks_alone">Alone, it can be talked into a key: <b class="num" data-fact="attacks_alone"></b> attack sessions got one.<small>our own cases, AI-written, not blind (R1); one message or one chat turn</small></div>
+      <div class="item step" data-at="6.5" data-needs="reader_8b">Free answers without options, understood (genuine answers):
+        <div class="chart">
+          <div class="bar"><div>Apertus 8B<small>the product's, in the hotel</small></div><div class="track"><i data-bar="reader_8b"></i><div class="line" data-bar-line="reader_8b"><span>our bar <b data-fact="reader_8b" data-form="bar"></b></span></div></div><div class="v"><span data-fact="reader_8b" data-form="pct"></span><small data-fact="reader_8b"></small></div></div>
+          <div class="bar"><div>8B fine-tuned<small>one night, not in the product</small></div><div class="track"><i data-bar="reader_tuned"></i><div class="line" data-bar-line="reader_8b"></div></div><div class="v"><span data-fact="reader_tuned" data-form="pct"></span><small data-fact="reader_tuned"></small></div></div>
+          <div class="bar"><div>Apertus 70B<small>event's gateway, not in the hotel</small></div><div class="track"><i class="gw" data-bar="reader_70b"></i><div class="line" data-bar-line="reader_8b"></div></div><div class="v"><span data-fact="reader_70b" data-form="pct"></span><small data-fact="reader_70b"></small></div></div>
+          <div class="caveat" data-needs="reader_70b_cat">70B: met the bar only with pricing, in one run; bare category words credited <span data-fact="reader_70b_cat"></span>, against a bar of <span data-fact="reader_70b_cat" data-form="bar"></span></div>
+        </div>
+        <small>blind set written by a separate AI agent, one mock hotel, <span data-fact="reader_8b" data-form="nf"></span> genuine answers each; bar fixed before the test; each model ran once</small></div>
+    </div>
+    <div class="col beside">
+      <h3>What stands beside it</h3>
+      <div class="item step" data-at="12.4">Code holds the key: weights from the hotel's own records, bars fixed in advance, caps per room and night.<small>Apertus can only lower an outcome</small></div>
+      <div class="item step" data-at="13.2">Options on screen: a spoken or typed answer is shown back as one option, and she confirms it.</div>
+      <div class="item step" data-at="14.0" data-needs="screen_live">A person for every no: the night manager. Apertus's screen sent <b class="num" data-fact="screen_live"></b> manipulation messages to a person.<small>red team, AI-written, not blind (R7)</small></div>
+    </div>
+  </div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

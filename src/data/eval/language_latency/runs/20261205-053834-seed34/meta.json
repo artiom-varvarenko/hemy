@@ -1,0 +1,34 @@
+{
+ "seed": 34,
+ "mode": "live",
+ "started": "2026-12-05T05:38:34+01:00",
+ "model_info": {
+  "base_url": "http://127.0.0.1:18080/v1",
+  "name": "apertus",
+  "model_path": "/home/user/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf",
+  "build": "b12977-1579b0254",
+  "slots": 1
+ },
+ "code_sha256_16": {
+  "porter.py": "48138c4390e98f81",
+  "prompts.py": "b5e9acbb9744e538",
+  "engine.py": "bfe822b78d0758ad",
+  "llm.py": "4e84f55095a2d2e8",
+  "questions.py": "9d9bf0ddf520eac3",
+  "assistant.py": "33ed0dfbca3da318",
+  "i18n.py": "e0aad95a85794d6f",
+  "questions.yaml": "4b550853c3f2652c"
+ },
+ "corpus_sha256_16": "290cd83effc9c0df",
+ "finished": "2026-12-05T05:42:36+01:00",
+ "duration_s": 242.2,
+ "llm_generation_calls": {
+  "direct": 324,
+  "by_part": {
+   "listener": 232,
+   "phrase": 40,
+   "latency": 52,
+   "session": 0
+  }
+ }
+}

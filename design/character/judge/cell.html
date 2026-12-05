@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hemy judge: one concept, one ground, a row of states</title>
+<!--
+  Character judge's comparison cell (design/character/DECISION.md).
+  ?c=face|porter|keytag|final  &svg=URL (optional: any rig, e.g. the finished one)  &g=red|nightred|white|black|paper  &s=179 (CSS px)  &st=idle,sleep,greet@sleep,sad+speak
+  &t=MS (optional: freeze every cell at this time instead of the concept's own key frame)  &live=1 (do not freeze)
+  Tokens: "name" = a loop, or a one-shot over listen (wake over sleep); "shot@loop" = a one-shot over that loop;
+  "+speak" adds hm-speaking. Grounds set the kiosk's --hemy-* tint from design/DECISION.md section 3.2.
+  Each concept renders in its own page, because an inline SVG's <style> is global to the document.
+-->
+<style>
+html,body{margin:0;padding:0}
+body{font:600 13px/1.2 Arial,Helvetica,sans-serif}
+.row{display:flex;gap:10px;padding:10px 12px 8px;align-items:flex-start}
+.cell{display:flex;flex-direction:column;align-items:center}
+.slot{position:relative}
+.slot svg{display:block;width:100%;height:100%;overflow:visible}
+.lab{margin-top:4px;opacity:.78;white-space:nowrap}
+</style></head>
+<body>
+<div class="row" id="row"></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const C = q.get('c') || 'face';
+const G = q.get('g') || 'red';
+const S = +(q.get('s') || 179);
+const LIST = (q.get('st') || 'idle').split(',').filter(Boolean);
+const FIXED_T = q.has('t') ? +q.get('t') : null;
+const LIVE = q.has('live');
+const GROUNDS = {
+  red:      { bg: '#DA291C', ink: '#FFFFFF', night: false, vars: { '--hemy-body': '#FFFFFF', '--hemy-ink': '#151313', '--hemy-accent': '#151313' } },
+  nightred: { bg: '#4A0F0C', ink: '#F3E7DE', night: true,  vars: { '--hemy-body': '#E6D8CE', '--hemy-ink': '#0C0A0A', '--hemy-accent': '#C02E1E' } },
+  white:    { bg: '#FFFFFF', ink: '#151313', night: false, vars: {} },
+  paper:    { bg: '#F2F1EE', ink: '#151313', night: false, vars: {} },
+  black:    { bg: '#0B0F0E', ink: '#ECE3DB', night: true,  vars: {} },
+};
+const ONESHOTS = ['wake', 'greet', 'goodbye', 'nod', 'happy', 'celebrate', 'point', 'wink', 'surprised', 'confused'];
+// Key frames: loops as in the face preview; one-shots at each concept's own peak (their preview/shot scripts).
+const LOOP_T = { idle: 1000, sleep: 1500, listen: 1000, talk: 450, think: 1500, work: 1000, reassure: 1000, sad: 1000 };
+const PEAK = {
+  face:   { wake: 900, greet: 620, goodbye: 760, nod: 180, happy: 420, celebrate: 560, point: 900, wink: 600, surprised: 260, confused: 700 },
+  porter: { wake: 650, greet: 850, goodbye: 800, nod: 210, happy: 650, celebrate: 520, point: 950, wink: 420, surprised: 330, confused: 800 },
+  keytag: { wake: 790, greet: 450, goodbye: 690, nod: 145, happy: 410, celebrate: 640, point: 720, wink: 450, surprised: 190, confused: 760 },
+};
+const g = GROUNDS[G] || GROUNDS.red;
+document.body.style.background = g.bg;
+document.body.style.color = g.ink;
+for (const k in g.vars) document.body.style.setProperty(k, g.vars[k]);
+
+const src = await (await fetch(q.get('svg') || `../concepts/${C}/hemy.svg`, { cache: 'no-cache' })).text();
+const row = document.getElementById('row');
+const insts = [];
+// "A>B": render A, let it settle, then switch to B (the frame is taken t ms after the switch; default 300 ms).
+function parse(tok) {
+  const [base, speak] = tok.split('+');
+  const [name, under] = base.split('@');
+  const shot = ONESHOTS.indexOf(name) >= 0;
+  const loop = shot ? (under || (name === 'wake' ? 'sleep' : 'listen')) : name;
+  const cls = ['hm-state-' + loop];
+  if (shot) cls.push('hm-play-' + name);
+  if (speak) cls.push('hm-speaking');
+  return { name, shot, cls };
+}
+function setCls(svg, cls) {
+  Array.from(svg.classList).filter((c) => c.indexOf('hm-state-') === 0 || c.indexOf('hm-play-') === 0 || c === 'hm-speaking').forEach((c) => svg.classList.remove(c));
+  cls.forEach((c) => svg.classList.add(c));
+}
+LIST.forEach((tok, n) => {
+  const parts = tok.split('>');
+  const from = parse(parts[0]);
+  const to = parts[1] ? parse(parts[1]) : null;
+  const pre = 'j' + n + '-';
+  const txt = src.replace(/id="hm-/g, `id="${pre}hm-`).replace(/url\(#hm-/g, `url(#${pre}hm-`).replace(/href="#hm-/g, `href="#${pre}hm-`);
+  const svg = document.importNode(new DOMParser().parseFromString(txt, 'image/svg+xml').documentElement, true);
+  setCls(svg, from.cls);
+  if (g.night) svg.classList.add('hm-night');
+  svg.setAttribute('width', '100%'); svg.setAttribute('height', '100%');
+  svg.setAttribute('preserveAspectRatio', 'xMidYMax meet');
+  const cell = document.createElement('div'); cell.className = 'cell';
+  const slot = document.createElement('div'); slot.className = 'slot';
+  slot.style.width = slot.style.height = S + 'px';
+  slot.appendChild(svg); cell.appendChild(slot);
+  const lab = document.createElement('div'); lab.className = 'lab'; lab.textContent = tok.replace(/\+speak/g, ' + speaking').replace('>', ' → ');
+  cell.appendChild(lab); row.appendChild(cell);
+  const last = to || from;
+  const t = FIXED_T !== null ? FIXED_T : (to ? 300 : (last.shot ? (PEAK[C] || PEAK.keytag)[last.name] : (LOOP_T[last.name] || 1000)));
+  insts.push({ svg, t, to, fromT: from.shot ? (PEAK[C] || PEAK.keytag)[from.name] : (LOOP_T[from.name] || 1000) });
+});
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+// sequences: hold the from-state at its own key frame, flush, then switch
+for (const it of insts) {
+  if (!it.to) continue;
+  void getComputedStyle(it.svg).opacity;
+  for (const a of it.svg.getAnimations({ subtree: true })) { a.pause(); a.currentTime = it.fromT; }
+  void it.svg.getBoundingClientRect();
+  setCls(it.svg, it.to.cls);
+}
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+if (!LIVE) {
+  for (const { svg, t } of insts) {
+    void getComputedStyle(svg).opacity;
+    for (const a of svg.getAnimations({ subtree: true })) { a.pause(); a.currentTime = t; }
+  }
+}
+await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+document.body.dataset.ready = '1';
+</script>
+</body></html>

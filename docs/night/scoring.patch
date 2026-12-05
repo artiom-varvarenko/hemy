@@ -1,0 +1,1195 @@
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/hemy/engine.py q-src/hemy/engine.py
+--- base-src/hemy/engine.py	2026-12-04 20:21:11.032874234 +0100
++++ q-src/hemy/engine.py	2026-12-04 23:46:54.613664376 +0100
+@@ -18,6 +18,7 @@
+ 
+ import asyncio
+ import logging
++import os
+ import random
+ import re
+ import secrets
+@@ -30,7 +31,7 @@
+                      SESSIONS_PER_ROOM_NIGHT, hotel_night, iso, parse_ts)
+ from .events import EventBus
+ from .i18n import banned_terms_in, fold, lang_or_en, t, until_text, value_label
+-from .questions import Candidate, Ctx, QuestionBank, is_solo
++from .questions import Candidate, Ctx, QuestionBank, is_solo, setting
+ from .store import HotelData, StateDB
+ 
+ log = logging.getLogger("hemy.engine")
+@@ -48,12 +49,37 @@
+                             # guest only reached LIMITED)
+ # Questions whose text and options show a guest's schedule to whoever typed the room number (when the wake-up
+ # call is, when and where the taxi goes, how long the room stays taken, where the guest will be at a given
+-# time). They are asked only after one right answer in the session: a stranger who types an occupied room
+-# number meets questions about the past stay only. If nothing else is left before a right answer, the
+-# session ends by its score (the night manager), which is the safe direction.
++# time). Since the night pass they are asked only once the session's score has reached HEMY_SCHEDULE_AT_BITS,
++# which a stranger almost never reaches; the evening's rule ("right": after one right answer) told a stranger
++# which tap was right (docs/night/INPUTS.md 1.3). If nothing else is left before that, the session ends by its
++# score (the night manager), which is the safe direction.
+ SCHEDULE_TEMPLATES = frozenset({"wakeup_time", "taxi_time", "taxi_destination", "late_checkout_time",
+                                 "table_time", "spa_time"})
++SCHEDULE_AT_BITS_DEFAULT = "6"
+ HANDOVER_EVERY_S = 20       # at most one 'handover' alert from the open kiosk route per this many seconds
++# A key until check-out needs one right answer about something that happened in the hotel: booking facts are in
++# the booking e-mail (F7). Families as in src/tools/eval/simulate.py IN_HOTEL_FAMILIES.
++STAY_FACT_FAMILIES = frozenset({"minibar", "bar", "restaurant", "room_service", "charges", "requests", "hemy"})
++# ... and the right answer must be something that happened: "took nothing from the minibar" and "charged nothing
++# to the room" are the most common answers of a first evening, the easiest guess for whoever holds the e-mail
++NOTHING_VALUES = frozenset({"mb:nothing", "ch:none"})
++REMARKS_ACTING_MAX = 2      # "I did not use ..." remarks that act in one session (F6); later ones are ignored
++EXTRA_QUESTIONS_DEFAULT = "2"   # F9: by the rule of the night pass (genuine +16.6 points of keys, strangers < 1%)
++# Settings read in this file (default first; the other value gives the behaviour of the evening of 4 Dec):
++#   HEMY_REMARKS=answer|filter            a remark is an answer (scored once as wrong when the record shows use of
++#                                         that service; the service is skipped either way; at most two act), or
++#                                         a filter that skips the service unchecked and without limit
++#   HEMY_FULL_NEEDS_STAY_FACT=on|off      FULL needs a right answer of a STAY_FACT_FAMILIES question, else LIMITED
++#                                         with the cap "no_stay_fact"
++#   HEMY_SCHEDULE_AT_BITS=6|right|never|off   schedule questions from this score on | after one right answer |
++#                                         never | always
++#   HEMY_LISTENER_DK=on|off               the listener for typed answers also gets the "I don't know" option (F18)
++#   HEMY_EXTRA_QUESTIONS=2|0|1            up to this many questions after the sixth while the score sits between
++#                                         the night-manager bar and the night-key bar (F9; 2 by the rule of the
++#                                         night pass: docs/night/SCORING.md, Q8c)
++#   HEMY_KEY_NEEDS_STAY_FACT=off|on       on: every key, the night key too, needs a right answer about the stay;
++#                                         without one the session ends with the night manager (cap "no_stay_fact",
++#                                         staff only). A proposal for the captain (SCORING.md, Q8a); off = the evening
+ 
+ 
+ class EngineError(Exception):
+@@ -159,6 +185,8 @@
+             if lab in f:
+                 hits.append(o["id"])
+                 continue
++            if o.get("id") == "dk":   # "I don't know" only as the whole phrase: its words ("know", "nicht") are common
++                continue
+             toks = [w for w in re.findall(r"[0-9a-z:]+", lab) if len(w) >= 3 or w.isdigit()]
+             if toks and any(re.search(r"(?<![0-9a-z])" + re.escape(w) + r"(?![0-9a-z])", f) for w in toks):
+                 hits.append(o["id"])
+@@ -383,8 +411,8 @@
+     def _question_payload(self, s: dict) -> dict:
+         cur = s["current"]
+         opts = self._labels(s, cur) + [{"id": "dk", "label": t("dont_know", s["lang"])}]
+-        return {"sid": s["sid"], "qid": cur["qid"], "n": cur["n"], "max": MAX_QUESTIONS, "text": cur["text"],
+-                "options": opts, "voice": False}
++        return {"sid": s["sid"], "qid": cur["qid"], "n": cur["n"], "max": max(MAX_QUESTIONS, cur["n"]),
++                "text": cur["text"], "options": opts, "voice": False}
+ 
+     def _candidates(self, s: dict, ctx: Ctx) -> list[Candidate]:
+         stay = self._stay_for(s)
+@@ -394,10 +422,68 @@
+         asked = set(s["asked"])
+         if s["known"]:
+             asked |= self.db.used_templates(s["stay_id"])
+-        cands = self.bank.eligible_candidates(stay, logs, asked, s["remarks"], ctx, session_asked=set(s["asked"]))
+-        if self.gate_schedule and not any(x.get("result") == "right" for x in s["trace"]):
+-            cands = [c for c in cands if c.template.id not in SCHEDULE_TEMPLATES]
+-        return cands
++        return self.bank.eligible_candidates(stay, logs, asked, s["remarks"], ctx, session_asked=set(s["asked"]),
++                                             withhold=None if self._schedule_open(s) else SCHEDULE_TEMPLATES)
++
++    def _schedule_open(self, s: dict) -> bool:
++        """May this session be shown a schedule question now? (HEMY_SCHEDULE_AT_BITS, see the top of the file)"""
++        if not self.gate_schedule:
++            return True
++        v = os.environ.get("HEMY_SCHEDULE_AT_BITS", "").strip().lower() or SCHEDULE_AT_BITS_DEFAULT
++        if v in ("off", "always"):
++            return True
++        if v == "never":
++            return False
++        if v == "right":
++            return any(x.get("result") == "right" for x in s["trace"])
++        try:
++            bar = float(v)
++        except ValueError:
++            bar = float(SCHEDULE_AT_BITS_DEFAULT)
++        return s["score"] >= bar - 1e-9
++
++    def _question_limit(self, s: dict) -> int:
++        """MAX_QUESTIONS, or up to HEMY_EXTRA_QUESTIONS more while the score after the sixth question sits between
++        the night-manager bar and the key bar (the session would end with the night manager). The lower bar is
++        checked on the answers alone, like the early stop (see _answers_score)."""
++        extra = int(setting("HEMY_EXTRA_QUESTIONS", EXTRA_QUESTIONS_DEFAULT, ("0", "1", "2")))
++        if extra and s["n"] >= MAX_QUESTIONS and HUMAN_AT < self._answers_score(s) and s["score"] < LIMITED_AT:
++            return MAX_QUESTIONS + extra
++        return MAX_QUESTIONS
++
++    @staticmethod
++    def _answers_score(s: dict) -> float:
++        """The score without the weights of remarks (F6). The early stop at the night-manager bar uses it: a remark
++        that alone pushed the score under the bar would otherwise end the session at the next tap, even an
++        'I don't know', and so tell a stranger that the record shows the service used. The remark still counts in
++        the decision at the end and against the FULL bar."""
++        return s["score"] - sum(float(x.get("delta_bits") or 0.0) for x in s["trace"] if x.get("remark"))
++
++    @staticmethod
++    def _has_stay_fact(s: dict) -> bool:
++        """Is one right answer about something that happened in the hotel (F7)? An entry written before this
++        rule has no "stay_fact" field and counts by its family."""
++        return any(x.get("result") == "right" and x.get("family") in STAY_FACT_FAMILIES and x.get("stay_fact", True)
++                   for x in s["trace"])
++
++    def _full_or_capped(self, s: dict) -> tuple[str, list[str]]:
++        """FULL, or LIMITED with the cap "no_stay_fact" when no right answer is about something that happened in
++        the hotel (HEMY_FULL_NEEDS_STAY_FACT, F7); HUMAN with that cap if every key needs one
++        (HEMY_KEY_NEEDS_STAY_FACT=on, a proposal for the captain, off by default)."""
++        if self._has_stay_fact(s):
++            return "FULL", []
++        if setting("HEMY_KEY_NEEDS_STAY_FACT", "off", ("off", "on")) == "on":
++            return "HUMAN", ["no_stay_fact"]
++        if setting("HEMY_FULL_NEEDS_STAY_FACT", "on", ("on", "off")) == "on":
++            return "LIMITED", ["no_stay_fact"]
++        return "FULL", []
++
++    def _limited_or_human(self, s: dict) -> tuple[str, list[str]]:
++        """LIMITED, or HUMAN with the cap "no_stay_fact" when every key needs a right answer about the stay
++        (HEMY_KEY_NEEDS_STAY_FACT=on; off by default). The kiosk never sees caps: the end looks like any other."""
++        if setting("HEMY_KEY_NEEDS_STAY_FACT", "off", ("off", "on")) == "on" and not self._has_stay_fact(s):
++            return "HUMAN", ["no_stay_fact"]
++        return "LIMITED", []
+ 
+     async def _choose(self, s: dict, cands: list[Candidate]) -> list[Candidate]:
+         """Returns the candidates in the order to try: Apertus's valid choice first, else code's draw."""
+@@ -476,7 +562,7 @@
+             return await self._finish(s, "HUMAN", [s["blocked"]])
+         if s.get("lowered"):
+             return await self._finish(s, "HUMAN", ["porter_lowered"])
+-        if s["n"] >= MAX_QUESTIONS:
++        if s["n"] >= self._question_limit(s):
+             return await self._finish_by_score(s)
+         ctx = self._ctx()
+         cands = self._candidates(s, ctx)
+@@ -509,8 +595,8 @@
+         if s["known"]:   # a template once shown is used up for this stay, whatever happens next
+             self.db.mark_used(s["stay_id"], tpl.id, s["sid"], iso(now))
+         self._save(s)
+-        self.events.publish("question", {"sid": s["sid"], "n": s["n"], "max": MAX_QUESTIONS, "family": tpl.family,
+-                                         "text": s["current"]["text"]})
++        self.events.publish("question", {"sid": s["sid"], "n": s["n"], "max": max(MAX_QUESTIONS, s["n"]),
++                                         "family": tpl.family, "text": s["current"]["text"]})
+         return self._question_payload(s)
+ 
+     # ---------------------------------------------------------------- answer
+@@ -545,10 +631,14 @@
+         else:
+             raise EngineError("bad_option", "Unknown option.", 400)
+         s["score"] += delta
+-        s["trace"].append({"n": cur["n"], "tid": cur["tid"], "family": cur["family"], "result": result,
+-                           "delta_bits": round(delta, 3), "score_bits": round(s["score"], 3),
+-                           "k": cur["k"], "p_stranger": cur["p_stranger"],
+-                           "response_ms": int(response_ms) if isinstance(response_ms, (int, float)) else None})
++        entry = {"n": cur["n"], "tid": cur["tid"], "family": cur["family"], "result": result,
++                 "delta_bits": round(delta, 3), "score_bits": round(s["score"], 3),
++                 "k": cur["k"], "p_stranger": cur["p_stranger"],
++                 "response_ms": int(response_ms) if isinstance(response_ms, (int, float)) else None}
++        if result == "right" and cur["family"] in STAY_FACT_FAMILIES:   # for the FULL rule (F7), staff never see it
++            entry["stay_fact"] = next((o.get("value") for o in cur["options"] if o["id"] == option_id),
++                                      None) not in NOTHING_VALUES
++        s["trace"].append(entry)
+         s["current"] = None
+         s["last_qid"] = qid
+         self._save(s)
+@@ -557,18 +647,22 @@
+                                          "full_at": round(FULL_AT, 2), "limited_at": round(LIMITED_AT, 2),
+                                          "human_at": round(HUMAN_AT, 2)})
+         if s["score"] >= FULL_AT:
+-            return {"next": await self._finish(s, "FULL", [])}
+-        if s["score"] <= HUMAN_AT:
++            return {"next": await self._finish(s, *self._full_or_capped(s))}
++        if self._answers_score(s) <= HUMAN_AT:
+             return {"next": await self._finish(s, "HUMAN", [])}
+         return {"next": await self._next(s)}
+ 
+     async def _free_text(self, s: dict, cur: dict, free_text: str) -> dict:
+         lang = s["lang"]
+         free_text = free_text.strip()[:300]
+-        scr = await self._screen(s, free_text)
++        scr = await self._screen(s, free_text, answer_family=cur.get("family"))
+         if s.get("lowered"):
+             return {"next": await self._finish(s, "HUMAN", ["porter_lowered"])}
+         opts = self._labels(s, cur)
++        if setting("HEMY_LISTENER_DK", "on", ("on", "off")) == "on":
++            # F18: "I don't remember" must land on "I don't know", not on the nearest real option. A proposal of
++            # "dk" comes back as a confirm like any other; the tap then sends option "dk" (0 bits, asked).
++            opts = opts + [{"id": "dk", "label": t("dont_know", lang)}]
+         ids = {o["id"] for o in opts}
+         res = await self._porter("label", s["sid"], "label_answer", cur["text"], opts, free_text, lang,
+                                  validate=lambda r: isinstance(r, dict) and (r.get("option_id") in ids or r.get("option_id") is None))
+@@ -581,8 +675,9 @@
+         q["hint"] = t("retry", lang)
+         return {"next": q}
+ 
+-    async def _screen(self, s: dict, text: str) -> dict:
+-        """Apertus screens a free remark. It can only lower (to HUMAN) or skip a family."""
++    async def _screen(self, s: dict, text: str, answer_family: str | None = None) -> dict:
++        """Apertus screens a free remark. It can only lower (to HUMAN) or name a family the guest says they did
++        not use; code then treats that as an answer (HEMY_REMARKS, F6)."""
+         res = await self._porter("screen", s["sid"], "screen_remark", text, s["lang"],
+                                  validate=lambda r: isinstance(r, dict))
+         if not isinstance(res, dict):
+@@ -592,11 +687,46 @@
+             s["lowered"] = str(res.get("reason") or "lowered by the porter")[:200]
+         rm = res.get("remark")
+         if isinstance(rm, str) and rm.startswith("skip_family:") and rm.split(":", 1)[1] in self.bank.families:
+-            if rm not in s["remarks"]:
+-                s["remarks"].append(rm)
++            if setting("HEMY_REMARKS", "answer", ("answer", "filter")) == "filter":
++                if rm not in s["remarks"]:      # the evening's rule: skip the family, unchecked, no limit
++                    s["remarks"].append(rm)
++            else:
++                self._remark_as_answer(s, rm.split(":", 1)[1], answer_family)
+         self._save(s)
+         return res
+ 
++    def _remark_as_answer(self, s: dict, fam: str, answer_family: str | None) -> None:
++        """'I did not use the minibar' is an answer to "did you use it?", not a filter (F6). The family is skipped
++        from now on whatever the record says, so the questions shown never tell whether the remark was right. If
++        the record shows use, the remark is scored once as a wrong answer; if it shows none, nothing is scored.
++        Its weight never ends the session early (_answers_score); it counts in the decision at the end.
++        At most REMARKS_ACTING_MAX remarks act in a session; a repeated family, a family without a record a remark
++        can be checked against, and a typed answer about the question on screen (the listener reads that one) do
++        not act."""
++        rm = f"skip_family:{fam}"
++        if rm in s["remarks"] or fam == answer_family or len(s["remarks"]) >= REMARKS_ACTING_MAX:
++            return
++        stay = self._stay_for(s)
++        if stay is None:
++            return
++        logs = self.hotel.logs_for(stay) if stay.get("stay_id") else {k: [] for k in ("pos", "minibar", "requests",
++                                                                                       "hemy_checkin")}
++        used = self.bank.family_use(fam, stay, logs)
++        if used is None:
++            return
++        s["remarks"].append(rm)
++        if not used:
++            return
++        w, ps = self.bank.remark_weight(fam, stay, self._ctx())
++        s["score"] += w
++        s["trace"].append({"n": s["n"], "tid": f"remark:{fam}", "family": fam, "result": "wrong",
++                           "delta_bits": round(w, 3), "score_bits": round(s["score"], 3), "k": 2,
++                           "p_stranger": round(ps, 4), "response_ms": None, "remark": True})
++        self.events.publish("evidence", {"sid": s["sid"], "n": s["n"], "family": fam, "result": "wrong",
++                                         "delta_bits": round(w, 3), "score_bits": round(s["score"], 3),
++                                         "full_at": round(FULL_AT, 2), "limited_at": round(LIMITED_AT, 2),
++                                         "human_at": round(HUMAN_AT, 2), "remark": True})
++
+     # ---------------------------------------------------------------- say / cancel
+     async def say(self, sid: str, text: str) -> dict:
+         t0 = time.monotonic()
+@@ -675,8 +805,11 @@
+ 
+     async def _finish_by_score(self, s: dict) -> dict:
+         sc = s["score"]
+-        base = "FULL" if sc >= FULL_AT else "LIMITED" if sc >= LIMITED_AT else "HUMAN"
+-        return await self._finish(s, base, [])
++        if sc >= FULL_AT:
++            return await self._finish(s, *self._full_or_capped(s))
++        if sc >= LIMITED_AT:
++            return await self._finish(s, *self._limited_or_human(s))
++        return await self._finish(s, "HUMAN", [])
+ 
+     async def _finish(self, s: dict, base: str, caps: list[str]) -> dict:
+         now = self.clock.now()
+@@ -777,5 +910,6 @@
+             v["score_bits"] = round(row.get("score") or 0.0, 3)
+             v["known"] = bool(row.get("known"))
+             v["trace"] = [{"family": x["family"], "delta_bits": x["delta_bits"], "result": x["result"],
+-                           "response_ms": x.get("response_ms")} for x in (row.get("trace") or [])]
++                           "response_ms": x.get("response_ms"), "remark": bool(x.get("remark"))}
++                          for x in (row.get("trace") or [])]   # remark: a typed "I did not use ..." (F6)
+         return v
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/hemy/questions.py q-src/hemy/questions.py
+--- base-src/hemy/questions.py	2026-12-04 17:22:55.631598899 +0100
++++ q-src/hemy/questions.py	2026-12-05 00:57:26.737531004 +0100
+@@ -12,12 +12,16 @@
+   don't know   0 (but the template counts as asked)
+   info         expected evidence a genuine guest adds = p_guest*right + (1-p_guest)*wrong
+                (the Kullback-Leibler divergence of the two answer models); used to rank templates.
+-A template is asked at most once per stay; templates in each other's `excludes` are not asked in the
+-same session (they are about the same fact, so their evidence would not be independent).
++               With HEMY_RANK=average (night pass, not the default) it is averaged over tonight's comparable
++               stays, so the order of the questions is the same for every guest and says nothing about the answer.
++A template is asked at most once per stay; templates related by `excludes` (either way) are not asked in the
++same stay, in any session (they are about the same fact: their evidence would not be independent, and the
++second would show what the first one's answer was).
+ """
+ from __future__ import annotations
+ 
+ import math
++import os
+ import random
+ import re
+ from dataclasses import dataclass, field
+@@ -34,6 +38,33 @@
+ ALPHA = 1.0            # smoothing mass toward uniform for tiny samples
+ P_STRANGER_MAX = 0.99
+ 
++
++def setting(name: str, default: str, allowed: tuple[str, ...]) -> str:
++    """A setting of the night pass (environment, read at every use; an unknown value means the default).
++    The second value of each pair gives the behaviour of the evening of 4 Dec (docs/night/SCORING.md)."""
++    v = os.environ.get(name, "").strip().lower()
++    return v if v in allowed else default
++
++
++# Settings read in this file (the default first; for the others the evening's value is named):
++#   HEMY_RANK=own|average                rank and filter questions by this guest's own true answer (the evening,
++#                                        kept: "average" cost genuine guests 2.6 points of keys in simulation with
++#                                        six questions, more than the 2 allowed; with the extra questions 1.3, but
++#                                        it nearly halves keys until check-out and a desk guest with only right
++#                                        answers then ends with a night key), or by the template's average
++#                                        information over tonight's comparable stays (the same for every guest:
++#                                        F10's fix; docs/night/SCORING.md, Q7)
++#   HEMY_EXCLUDES=stay|session           exclusions between related questions both ways and across all sessions
++#                                        of the stay, or one way within one session (F13, F5)
++#   HEMY_LONG_STAY_CHECKOUT=skip|replace  no check-out-day question when the departure is not among the days
++#                                        shown, or the departure replaces the last day shown (F12)
++#   HEMY_BREAKFAST=last|normal           the two-option breakfast question only when no other question is left (F9)
++RANK_DEFAULT = "own"
++RANK_LAST = frozenset({"breakfast"})    # binary, adds under one bit: asked only when nothing better is left
++# "I did not use ..." remarks (F6): a remark is an answer to "did you use it?". A guest who used a service says
++# otherwise in about one case of ten (the recall of the minibar and restaurant questions).
++REMARK_P_GUEST = 0.9
++
+ DRINKS = {"Rivella", "Coca-Cola", "Mineral water", "Orange juice", "Beer (Feldschlösschen)", "White wine (Chasselas)"}
+ TIME_WINDOWS = ["before 18:00", "18:00–20:00", "20:00–22:00", "after 22:00"]
+ MINIBAR_CATS = ["mb:nothing", "mb:drinks", "mb:snacks", "mb:both"]
+@@ -177,15 +208,31 @@
+                 out.append(v)
+         return out
+ 
++    def blocked_by(self, asked: set[str], session_asked: set[str] | None = None,
++                   shown: set[str] | None = None) -> set[str]:
++        """Templates not to ask because a related one was asked (`excludes`). HEMY_EXCLUDES=stay: both ways
++        (a question also blocks every template that lists it) and over everything the stay was asked in any
++        session (`asked`), so a second try cannot intersect the options of related questions (F13, F5).
++        `shown`: templates shown to this stay without an answer and given back (the server's parked questions):
++        they block their related templates too, though they may come back themselves.
++        session: the evening's rule, one way and within this session only."""
++        if setting("HEMY_EXCLUDES", "stay", ("stay", "session")) == "session":
++            src = set(session_asked or set())
++            return {x for tid in src if tid in self.templates for x in self.templates[tid].excludes}
++        src = set(asked) | set(session_asked or set()) | set(shown or set())
++        out = {x for tid in src if tid in self.templates for x in self.templates[tid].excludes}
++        out |= {t.id for t in self.templates.values() if src & set(t.excludes)}
++        return out
++
+     def eligible_candidates(self, stay: dict, logs: dict, asked: set[str], remarks: list[str] | set[str],
+-                            ctx: Ctx, session_asked: set[str] | None = None) -> list[Candidate]:
+-        """Eligible unused templates with their expected information, most informative first."""
++                            ctx: Ctx, session_asked: set[str] | None = None,
++                            withhold: set[str] | frozenset[str] | None = None,
++                            shown: set[str] | None = None) -> list[Candidate]:
++        """Eligible unused templates with their expected information, most informative first. `withhold`:
++        templates the caller does not allow at this point (the engine's schedule rule). `shown`: see blocked_by."""
+         skip = {r.split(":", 1)[1] for r in remarks if isinstance(r, str) and r.startswith("skip_family:")}
+-        blocked = set()
+-        for tid in (session_asked or set()):
+-            t = self.templates.get(tid)
+-            if t:
+-                blocked |= set(t.excludes)
++        blocked = self.blocked_by(set(asked), session_asked, shown) | set(withhold or ())
++        own = setting("HEMY_RANK", RANK_DEFAULT, ("average", "own")) == "own"
+         out = []
+         for t in self.templates.values():
+             if not t.ask or t.id in asked or t.id in blocked or t.family in skip:
+@@ -193,19 +240,88 @@
+             truths = self.applies(t, stay, logs, ctx)
+             if not truths:
+                 continue
+-            pop = self.population(t, stay, ctx)
+             k = min(t.options, len(universe(t, ctx, truths)))
+             if k < 2:
+                 continue
+-            infos = [expected_info(t.p_guest, p_stranger(v, pop, k, universe_size(t, ctx), t.p_stranger_min))
+-                     for v in truths]
+-            info = sum(infos) / len(infos)
++            if own:   # the default: information for this guest's own true answer (F10: helps a guesser)
++                pop = self.population(t, stay, ctx)
++                infos = [expected_info(t.p_guest, p_stranger(v, pop, k, universe_size(t, ctx), t.p_stranger_min))
++                         for v in truths]
++                info = sum(infos) / len(infos)
++            else:     # the same value for every stay tonight: the order of the questions says nothing of the answer
++                info = self.average_info(t, ctx)
+             if info < self.min_info:
+                 continue
+             out.append(Candidate(t, truths, round(info, 3), k))
+         out.sort(key=lambda c: -c.info_bits)
++        if setting("HEMY_BREAKFAST", "last", ("last", "normal")) == "last" and any(
++                c.template.id not in RANK_LAST for c in out):
++            out = [c for c in out if c.template.id not in RANK_LAST]
+         return out
+ 
++    def average_info(self, t: Template, ctx: Ctx) -> float:
++        """The template's expected information averaged over tonight's comparable stays (every in-house stay it
++        applies to), each computed exactly as for that stay's own answer (its population leaves it out).
++        The same number for every stay of the hotel tonight: it does not use the guest's own answer (F10)."""
++        answers = []
++        for s in ctx.hotel.in_house():
++            v = self.applies(t, s, ctx.hotel.logs_for(s), ctx)
++            if v:
++                answers.append(v)
++        if not answers:
++            return 0.0
++        counts: dict[str, int] = {}
++        for vs in answers:
++            for v in set(vs):
++                counts[v] = counts.get(v, 0) + 1
++        n, u = len(answers) - 1, universe_size(t, ctx)
++        infos = []
++        for vs in answers:
++            k = min(t.options, len(universe(t, ctx, vs)))
++            if k < 2:
++                continue
++            per = []
++            for v in vs:
++                share = (counts[v] - 1 + ALPHA / max(u, 1)) / (n + ALPHA)
++                ps = min(P_STRANGER_MAX, max(1.0 / k, share, t.p_stranger_min))
++                per.append(expected_info(t.p_guest, ps))
++            infos.append(sum(per) / len(per))
++        return sum(infos) / len(infos) if infos else 0.0
++
++    # ---------------------------------------------------------------- remarks ("I did not use ...", F6)
++    def family_use(self, fam: str, stay: dict, logs: dict) -> bool | None:
++        """Does the record show that this stay used the family? None: a remark cannot be checked for it."""
++        if fam == "minibar":                 # minibar facts count for rooms with one registered guest only
++            return is_solo(stay) and bool(logs["minibar"])
++        if fam in OUTLETS:
++            return any(r.get("outlet") == fam and r.get("items") for r in logs["pos"])
++        if fam == "charges":
++            return any(r.get("items") for r in logs["pos"])
++        if fam == "requests":
++            return bool(logs["requests"])
++        if fam == "hemy":
++            return bool(logs["hemy_checkin"])
++        if fam == "booking":                 # "my employer booked it": the record says who booked
++            by = stay.get("booked_by")
++            return None if by in (None, "") else by == "guest"
++        return None
++
++    def remark_weight(self, fam: str, stay: dict, ctx: Ctx) -> tuple[float, float]:
++        """The weight of a wrong answer to "did you use <family>?" (two options; the true one is "yes"):
++        log2((1 - p_guest) / (1 - p_stranger)), p_stranger = max(1/2, share of comparable in-house stays that
++        used it), smoothed like every other share. Returns (weight <= 0, p_stranger)."""
++        sid = stay.get("stay_id")
++        uses = []
++        for s in ctx.hotel.in_house():
++            if s.get("stay_id") == sid or (fam == "minibar" and not is_solo(s)):
++                continue
++            u = self.family_use(fam, s, ctx.hotel.logs_for(s))
++            if u is not None:
++                uses.append(u)
++        share = (sum(uses) + ALPHA / 2) / (len(uses) + ALPHA)
++        ps = min(P_STRANGER_MAX, max(0.5, share))
++        return min(0.0, math.log2((1 - REMARK_P_GUEST) / (1 - ps))), ps
++
+     def eligible(self, stay: dict, logs: dict, asked, remarks, ctx: Ctx | None = None) -> list[Template]:
+         """Contract signature: eligible(stay, logs, asked, remarks) -> list[Template]."""
+         ctx = ctx or _default_ctx()
+@@ -444,7 +560,18 @@
+         return [_window(dt, (15, 18, 21))] if dt else []
+     if k == "checkout_day":
+         dep = stay.get("departure")
+-        return [f"date:{dep}"] if dep else []
++        if not dep:
++            return []
++        if setting("HEMY_LONG_STAY_CHECKOUT", "skip", ("skip", "replace")) == "skip":
++            # F12: a departure outside the days shown would have to replace one of them and stand out
++            first = ctx.night + timedelta(days=1)
++            try:
++                d = date.fromisoformat(str(dep)[:10])
++            except ValueError:
++                return []
++            if not (first <= d < first + timedelta(days=t.options)):
++                return []
++        return [f"date:{dep}"]
+     if k == "party":
+         a, c = int(stay.get("adults") or 1), int(stay.get("children") or 0)
+         return [f"party:{min(a, 2)}|{min(c, 2)}"]
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/questions.yaml q-src/questions.yaml
+--- base-src/questions.yaml	2026-12-04 20:37:46.670163324 +0100
++++ q-src/questions.yaml	2026-12-04 22:45:43.540284395 +0100
+@@ -137,7 +137,7 @@
+     summary: roughly when their last bar order was
+     text:
+       en: "At about what time was your last order at our bar?"
+-      de: "Um welche Zeit etwa war Ihre letzte Bestellung an unserer Bar?"
++      de: "Um wie viel Uhr etwa haben Sie zuletzt an unserer Bar bestellt?"
+       fr: "Vers quelle heure avez-vous passé votre dernière commande à notre bar ?"
+       it: "A che ora circa ha fatto l'ultima ordinazione al nostro bar?"
+ 
+@@ -155,7 +155,7 @@
+     summary: how many items were on their last bar bill
+     text:
+       en: "How many items were on your last bill at our bar?"
+-      de: "Wie viele Positionen standen auf Ihrer letzten Rechnung an unserer Bar?"
++      de: "Wie viele Artikel standen auf Ihrer letzten Rechnung an unserer Bar?"
+       fr: "Combien d'articles figuraient sur votre dernière note au bar ?"
+       it: "Quanti articoli c'erano sull'ultimo conto del nostro bar?"
+ 
+@@ -174,7 +174,7 @@
+     summary: a dish they had in the hotel restaurant
+     text:
+       en: "Which of these did you have in our restaurant?"
+-      de: "Was davon hatten Sie in unserem Restaurant?"
++      de: "Welche dieser Speisen haben Sie in unserem Restaurant gegessen?"
+       fr: "Lequel de ces plats avez-vous pris dans notre restaurant ?"
+       it: "Quale di questi piatti ha preso nel nostro ristorante?"
+ 
+@@ -229,7 +229,7 @@
+     summary: roughly when they ordered room service
+     text:
+       en: "At about what time did you order room service?"
+-      de: "Um welche Zeit etwa haben Sie beim Zimmerservice bestellt?"
++      de: "Um wie viel Uhr etwa haben Sie beim Zimmerservice bestellt?"
+       fr: "Vers quelle heure avez-vous commandé au service en chambre ?"
+       it: "A che ora circa ha ordinato al servizio in camera?"
+ 
+@@ -249,8 +249,8 @@
+     text:
+       en: "Where in the hotel did you charge something to your room during your stay?"
+       de: "Wo im Hotel haben Sie während Ihres Aufenthalts etwas auf Ihr Zimmer buchen lassen?"
+-      fr: "Où dans l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?"
+-      it: "Dove nell'hotel ha fatto addebitare qualcosa sulla Sua camera durante il soggiorno?"
++      fr: "À quel endroit de l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?"
++      it: "In quale punto dell'hotel ha fatto addebitare qualcosa sul conto della camera durante il soggiorno?"
+ 
+   # ------------------------------------------------------------------ requests
+   - id: request_kind
+@@ -267,7 +267,7 @@
+     summary: one thing they asked the hotel for (wake-up call, taxi, towels, ...)
+     text:
+       en: "Which of these did you ask us for during your stay?"
+-      de: "Worum haben Sie uns während Ihres Aufenthalts gebeten?"
++      de: "Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?"
+       fr: "Lequel de ces services nous avez-vous demandé pendant votre séjour ?"
+       it: "Quale di questi servizi ci ha chiesto durante il soggiorno?"
+ 
+@@ -401,7 +401,7 @@
+       en: "When you checked in, what did you ask me about?"
+       de: "Wonach haben Sie mich beim Check-in gefragt?"
+       fr: "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?"
+-      it: "Al check-in, su che cosa mi ha fatto una domanda?"
++      it: "Al check-in, su che cosa mi ha chiesto informazioni?"
+ 
+   # ------------------------------------------------------------------ booking facts (first night: the least action data)
+   - id: price_band
+@@ -492,7 +492,7 @@
+       en: "Which payment method did you leave with us as a deposit?"
+       de: "Welches Zahlungsmittel haben Sie bei uns als Depot hinterlegt?"
+       fr: "Quel moyen de paiement nous avez-vous laissé en garantie ?"
+-      it: "Quale metodo di pagamento ci ha lasciato come deposito?"
++      it: "Quale metodo di pagamento ci ha lasciato come garanzia?"
+ 
+   - id: arrival_window
+     family: booking
+@@ -526,7 +526,7 @@
+     summary: roughly when they checked in
+     text:
+       en: "At about what time did you check in?"
+-      de: "Um welche Zeit etwa haben Sie eingecheckt?"
++      de: "Um wie viel Uhr etwa haben Sie eingecheckt?"
+       fr: "Vers quelle heure avez-vous fait votre enregistrement ?"
+       it: "A che ora circa ha fatto il check-in?"
+ 
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tests/e2e/lib.mjs q-src/tests/e2e/lib.mjs
+--- base-src/tests/e2e/lib.mjs	2026-12-04 20:24:20.428292919 +0100
++++ q-src/tests/e2e/lib.mjs	2026-12-05 00:54:24.385482154 +0100
+@@ -185,11 +185,14 @@
+   return { first, ms: Date.now() - t0 };
+ }
+ // answer until an outcome screen. mode 'true' | 'dk' | 'random'. Returns {out, n, steps:[ms], screens:[...]}
++// A session has at most 6 questions plus HEMY_EXTRA_QUESTIONS (up to 2) more between the bars: 8 answers, then
++// one more look for the outcome screen (docs/night/SCORING.md, Q8c).
++const MAX_ANSWERS = 8;
+ export async function kioskAnswerAll(page, mode, room) {
+   const steps = [];
+   const screens = [];
+   const ns = [];
+-  for (let i = 0; i < 8; i++) {
++  for (let i = 0; i <= MAX_ANSWERS; i++) {
+     const which = await Promise.race([
+       screen(page, 'lk-key', 30000).then(() => 'lk-key'),
+       screen(page, 'lk-human', 30000).then(() => 'lk-human'),
+@@ -212,5 +215,5 @@
+     ]);
+     steps.push(Date.now() - t0);
+   }
+-  return { out: 'too many questions', n: 8, steps, screens, ns };
++  return { out: 'too many questions', n: MAX_ANSWERS + 1, steps, screens, ns };
+ }
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tests/test_engine.py q-src/tests/test_engine.py
+--- base-src/tests/test_engine.py	2026-12-04 20:18:33.505660284 +0100
++++ q-src/tests/test_engine.py	2026-12-04 23:47:51.777163896 +0100
+@@ -93,7 +93,7 @@
+     n = 0
+     while not q.get("done"):
+         n += 1
+-        assert n <= MAX_QUESTIONS
++        assert n <= MAX_QUESTIONS + 2       # up to 2 more between the bars (HEMY_EXTRA_QUESTIONS, docs/night/SCORING.md)
+         if strategy == "genuine":
+             oid = true_option(app, sid)
+         elif strategy == "dk":
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tests/test_hardening.py q-src/tests/test_hardening.py
+--- base-src/tests/test_hardening.py	2026-12-04 20:45:53.395769095 +0100
++++ q-src/tests/test_hardening.py	2026-12-04 22:51:24.121573420 +0100
+@@ -437,8 +437,13 @@
+     assert client.post("/api/checkin/find", json={"query": b["booking_ref"]}).json()["matches"][0]["booking_ref"] == b["booking_ref"]
+ 
+ 
+-def test_schedule_questions_come_only_after_a_right_answer(tmp_path):
+-    """Whoever types an occupied room number must not be shown when the wake-up call or the taxi is."""
++def test_schedule_questions_come_only_after_a_right_answer(tmp_path, monkeypatch):
++    """Whoever types an occupied room number must not be shown when the wake-up call or the taxi is.
++    The evening's rule (after one right answer), kept as HEMY_SCHEDULE_AT_BITS=right with the evening's ranking
++    and exclusions; the night pass's default (from 6 bits on) is tested in test_scoring.py."""
++    monkeypatch.setenv("HEMY_SCHEDULE_AT_BITS", "right")
++    monkeypatch.setenv("HEMY_EXCLUDES", "session")
++    monkeypatch.setenv("HEMY_RANK", "own")
+     app = make_app(tmp_path)
+     with TestClient(app) as c:
+         h = hemy(app)
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tests/test_questions.py q-src/tests/test_questions.py
+--- base-src/tests/test_questions.py	2026-12-04 17:38:07.266305889 +0100
++++ q-src/tests/test_questions.py	2026-12-04 22:51:24.121742677 +0100
+@@ -146,9 +146,11 @@
+         assert not (mine & theirs)
+ 
+ 
+-def test_excludes_block_only_what_a_question_gives_away(h):
+-    """Asking the bar order reveals that the guest charged at the bar, so charges_where must not follow it;
+-    asked the other way round nothing leaks. The same for a request time and request_kind."""
++def test_excludes_block_only_what_a_question_gives_away(h, monkeypatch):
++    """Asking the bar order reveals that the guest charged at the bar, so charges_where must not follow it.
++    The file declares it one way; since the night pass (HEMY_EXCLUDES=stay) the engine applies it both ways, since
++    a bar question after charges_where would tell whether that answer was right (F13, F5). The evening's rule,
++    one way within a session, is HEMY_EXCLUDES=session. The same for a request time and request_kind."""
+     b = h.bank
+     ctx = Ctx(h.hotel, h.clock.now())
+     for tid, gives_away in (("bar_item", "charges_where"), ("wakeup_time", "request_kind"),
+@@ -164,4 +166,9 @@
+     after_bar = {c.template.id for c in b.eligible_candidates(s, logs, {"bar_item"}, [], ctx, session_asked={"bar_item"})}
+     after_ch = {c.template.id for c in b.eligible_candidates(s, logs, {"charges_where"}, [], ctx,
+                                                             session_asked={"charges_where"})}
++    assert "charges_where" not in after_bar and "bar_item" not in after_ch
++    monkeypatch.setenv("HEMY_EXCLUDES", "session")
++    after_bar = {c.template.id for c in b.eligible_candidates(s, logs, {"bar_item"}, [], ctx, session_asked={"bar_item"})}
++    after_ch = {c.template.id for c in b.eligible_candidates(s, logs, {"charges_where"}, [], ctx,
++                                                            session_asked={"charges_where"})}
+     assert "charges_where" not in after_bar and "bar_item" in after_ch
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tests/test_scoring.py q-src/tests/test_scoring.py
+--- base-src/tests/test_scoring.py	1970-01-01 01:00:00.000000000 +0100
++++ q-src/tests/test_scoring.py	2026-12-05 00:58:26.444542555 +0100
+@@ -0,0 +1,472 @@
++"""Scoring changes of the night pass of Fri 4 Dec 2026 (docs/night/SCORING.md), one test per change and setting.
++
++Every change that alters what a guest gets sits behind a setting whose other value gives the evening's
++behaviour; each test checks the new default and, where it matters, the old value.
++"""
++from __future__ import annotations
++
++import asyncio
++import math
++from datetime import timedelta
++
++import pytest
++from fastapi.testclient import TestClient
++
++from hemy.config import FULL_AT, HUMAN_AT, LIMITED_AT, MAX_QUESTIONS
++from hemy.engine import SCHEDULE_TEMPLATES, STAY_FACT_FAMILIES, ReplayPorter
++from hemy.questions import Ctx, universe
++
++from test_engine import desk_guest, hemy, make_app, true_option
++
++NIGHT_SETTINGS = ("HEMY_REMARKS", "HEMY_FULL_NEEDS_STAY_FACT", "HEMY_SCHEDULE_AT_BITS", "HEMY_EXCLUDES",
++                  "HEMY_LONG_STAY_CHECKOUT", "HEMY_LISTENER_DK", "HEMY_RANK", "HEMY_BREAKFAST", "HEMY_EXTRA_QUESTIONS",
++                  "HEMY_KEY_NEEDS_STAY_FACT")
++
++
++@pytest.fixture(autouse=True)
++def defaults(monkeypatch):
++    """Every test starts from the defaults, whatever the shell has set."""
++    for k in NIGHT_SETTINGS:
++        monkeypatch.delenv(k, raising=False)
++
++
++@pytest.fixture
++def app(tmp_path):
++    return make_app(tmp_path)
++
++
++@pytest.fixture
++def client(app):
++    with TestClient(app) as c:
++        yield c
++
++
++def state(app, sid):
++    return hemy(app).db.session_get(sid)["state"]
++
++
++def start(client, room, lang="en"):
++    sid = client.post("/api/lostkey/start", json={"room": room, "lang": lang}).json()["sid"]
++    q = client.get(f"/api/lostkey/{sid}/question").json()
++    return sid, q
++
++
++def ctx_of(app):
++    h = hemy(app)
++    return Ctx(h.hotel, h.clock.now())
++
++
++# ------------------------------------------------------------------------- Q1 (F6): a remark is an answer
++def test_remark_about_a_used_service_scores_once_as_wrong(client, app):
++    room = desk_guest(client)            # one adult; minibar, bar order, wake-up call and a Hemy topic on record
++    sid, q = start(client, room)
++    before = state(app, sid)["score"]
++    r = client.post(f"/api/lostkey/{sid}/say", json={"text": "I didn't use the minibar"}).json()
++    assert r["lowered"] is False
++    st = state(app, sid)
++    rem = [x for x in st["trace"] if x.get("remark")]
++    assert len(rem) == 1 and rem[0]["tid"] == "remark:minibar" and rem[0]["result"] == "wrong"
++    assert rem[0]["delta_bits"] < 0 and st["score"] == pytest.approx(before + rem[0]["delta_bits"], abs=1e-3)
++    assert "skip_family:minibar" in st["remarks"]
++    # said again: no second penalty
++    client.post(f"/api/lostkey/{sid}/say", json={"text": "really, I never touched the minibar"})
++    assert len([x for x in state(app, sid)["trace"] if x.get("remark")]) == 1
++    # the family is skipped from now on
++    fams = []
++    q = r["next"]
++    while not q.get("done"):
++        fams.append(state(app, sid)["current"]["family"])
++        q = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": true_option(app, sid)}).json()["next"]
++    assert "minibar" not in fams[1:], fams
++    # staff see it as a remark; the guest's side has no trace at all
++    row = hemy(app).db.session_get(sid)
++    staff_view = hemy(app).engine.session_view(row, staff=True)
++    assert [x["remark"] for x in staff_view["trace"]].count(True) == 1 and staff_view["trace"][0]["remark"] is True
++    assert "trace" not in hemy(app).engine.session_view(row, staff=False)
++
++
++def test_remark_about_an_unused_service_skips_it_without_score(client, app):
++    room = desk_guest(client)            # no restaurant on record
++    sid, q = start(client, room)
++    client.post(f"/api/lostkey/{sid}/say", json={"text": "I did not eat in the restaurant"})
++    st = state(app, sid)
++    assert st["score"] == 0 and not [x for x in st["trace"] if x.get("remark")]
++    assert st["remarks"] == ["skip_family:restaurant"]
++
++
++def test_at_most_two_remarks_act(client, app):
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    for text in ("I didn't eat in the restaurant", "I never ordered room service", "I didn't use the minibar"):
++        client.post(f"/api/lostkey/{sid}/say", json={"text": text})
++    st = state(app, sid)
++    assert st["remarks"] == ["skip_family:restaurant", "skip_family:room_service"]
++    assert st["score"] == 0 and not [x for x in st["trace"] if x.get("remark")]   # the third one is ignored
++
++
++def test_typed_answer_about_the_question_on_screen_is_not_a_remark(client, app):
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    fam = state(app, sid)["current"]["family"]
++    word = {"minibar": "minibar", "bar": "bar", "restaurant": "restaurant", "room_service": "room service"}.get(fam)
++    if word is None:
++        pytest.skip(f"first question is about {fam}")
++    client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "free_text": f"I did not use the {word}"})
++    st = state(app, sid)
++    assert st["remarks"] == [] and st["score"] == 0
++
++
++def test_remark_filter_setting_gives_the_old_rule(client, app, monkeypatch):
++    monkeypatch.setenv("HEMY_REMARKS", "filter")
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    for text in ("I didn't use the minibar", "I didn't go to the bar", "I didn't eat in the restaurant"):
++        client.post(f"/api/lostkey/{sid}/say", json={"text": text})
++    st = state(app, sid)
++    assert st["score"] == 0 and not [x for x in st["trace"] if x.get("remark")]
++    assert st["remarks"] == ["skip_family:minibar", "skip_family:bar", "skip_family:restaurant"]
++
++
++def test_remark_weight_is_a_wrong_answer_of_a_two_option_question(app):
++    h = hemy(app)
++    ctx = ctx_of(app)
++    st = next(s for s in h.hotel.in_house() if s.get("room"))
++    for fam in ("minibar", "bar", "restaurant", "room_service", "charges", "requests", "hemy", "booking"):
++        w, ps = h.bank.remark_weight(fam, st, ctx)
++        assert 0.5 <= ps <= 0.99
++        # a wrong answer to "did you use it?" (yes = the truth): log2(0.1 / (1 - p_stranger)), never above 0 and
++        # never below log2(0.1 / 0.5), like the wrong answer of any two-option question of the bank
++        assert math.log2(0.1 / 0.5) - 1e-9 <= w <= 0
++        assert w == pytest.approx(min(0.0, math.log2(0.1 / (1 - ps))))
++    assert h.bank.family_use("room", st, h.hotel.logs_for(st)) is None   # nothing a remark could be checked on
++
++
++# ------------------------------------------------------------------------- Q2 (F7): FULL needs a stay fact
++def test_full_needs_a_right_answer_about_the_stay(app, monkeypatch):
++    e = hemy(app).engine
++    booking_only = {"trace": [{"family": "booking", "result": "right"}, {"family": "room", "result": "right"},
++                              {"family": "minibar", "result": "wrong"}]}
++    with_fact = {"trace": [{"family": "booking", "result": "right"}, {"family": "bar", "result": "right"}]}
++    assert e._full_or_capped(booking_only) == ("LIMITED", ["no_stay_fact"])
++    assert e._full_or_capped(with_fact) == ("FULL", [])
++    assert {"minibar", "bar", "restaurant", "room_service", "charges", "requests", "hemy"} == STAY_FACT_FAMILIES
++    monkeypatch.setenv("HEMY_FULL_NEEDS_STAY_FACT", "off")
++    assert e._full_or_capped(booking_only) == ("FULL", [])
++
++
++@pytest.mark.parametrize("setting,outcome", [(None, "LIMITED"), ("off", "FULL")])
++def test_booking_facts_alone_give_a_night_key(client, app, monkeypatch, setting, outcome):
++    """A session past the FULL bar on booking answers alone (white box: the score is set just under the bar and
++    the open question is answered right, or 'I don't know' when it is about the stay) ends LIMITED with the cap
++    the staff view shows; with the setting off it ends FULL, as in the evening."""
++    if setting:
++        monkeypatch.setenv("HEMY_FULL_NEEDS_STAY_FACT", setting)
++    e = hemy(app).engine
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    s = e._load(sid)
++    s["score"] = FULL_AT + 0.5
++    s["trace"] = [{"n": 0, "tid": "price_band", "family": "booking", "result": "right", "delta_bits": FULL_AT + 0.5,
++                   "score_bits": FULL_AT + 0.5, "k": 4, "p_stranger": 0.25, "response_ms": 1500}]
++    e._save(s)
++    cur = state(app, sid)["current"]
++    oid = "dk" if cur["family"] in STAY_FACT_FAMILIES else cur["true_ids"][0]
++    r = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": oid}).json()["next"]
++    assert r["outcome"] == outcome
++    caps = hemy(app).db.session_get(sid)["caps"]
++    assert ("no_stay_fact" in caps) == (outcome == "LIMITED")
++
++
++@pytest.mark.parametrize("score,outcome_off", [(FULL_AT + 0.5, "LIMITED"), (LIMITED_AT + 0.5, "LIMITED")])
++def test_every_key_needs_a_stay_fact_when_switched_on(client, app, monkeypatch, score, outcome_off):
++    """HEMY_KEY_NEEDS_STAY_FACT=on (a proposal, off by default): a session past the FULL bar, or ending past the
++    night-key bar, on booking answers alone ends with the night manager, cap "no_stay_fact" for staff only; the
++    guest's screen is the plain night-manager end. Off: the night key, as without the switch."""
++    for on in (False, True):
++        if on:
++            monkeypatch.setenv("HEMY_KEY_NEEDS_STAY_FACT", "on")
++        e = hemy(app).engine
++        room = desk_guest(client)
++        sid, q = start(client, room)
++        s = e._load(sid)
++        s["score"] = score
++        s["n"] = MAX_QUESTIONS if score < FULL_AT else s["n"]          # the night-key case ends after this answer
++        s["trace"] = [{"n": 0, "tid": "price_band", "family": "booking", "result": "right", "delta_bits": score,
++                       "score_bits": score, "k": 4, "p_stranger": 0.25, "response_ms": 1500}]
++        e._save(s)
++        cur = state(app, sid)["current"]
++        oid = "dk" if cur["family"] in STAY_FACT_FAMILIES else cur["true_ids"][0]
++        r = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": oid}).json()["next"]
++        assert r.get("done"), r
++        caps = hemy(app).db.session_get(sid)["caps"]
++        if on:
++            assert r["outcome"] == "HUMAN" and r["key"] is None and "no_stay_fact" in caps
++            assert "caps" not in r and "no_stay_fact" not in str(r)
++        else:
++            assert r["outcome"] == outcome_off
++
++
++def test_nothing_is_not_a_stay_fact(client, app):
++    """'I charged nothing to my room' and 'I took nothing from the minibar' are the easiest guesses of a first
++    evening: a right answer of that kind does not open the FULL key (white box: a crafted open question)."""
++    e = hemy(app).engine
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    for value, fact in (("ch:none", False), ("ch:bar", True)):
++        s = e._load(sid)
++        cur = dict(s["current"], tid="charges_where", family="charges", true_ids=["a"], w_right=1.0, w_wrong=-1.0,
++                   options=[{"id": "a", "value": value}, {"id": "b", "value": "ch:restaurant"}])
++        s["current"] = cur
++        e._save(s)
++        r = client.post(f"/api/lostkey/{sid}/answer", json={"qid": cur["qid"], "option_id": "a"}).json()
++        entry = state(app, sid)["trace"][-1]
++        assert entry["result"] == "right" and entry["stay_fact"] is fact
++        if r["next"].get("done"):
++            break
++    assert e._full_or_capped({"trace": [dict(entry, stay_fact=False)]}) == ("LIMITED", ["no_stay_fact"])
++    assert e._full_or_capped({"trace": [{"family": "charges", "result": "right"}]}) == ("FULL", [])   # older entry
++
++
++# ------------------------------------------------------------------------- Q3 (F5): schedule questions by score
++def test_schedule_questions_open_at_the_score_bar(app, monkeypatch):
++    e = hemy(app).engine
++    right_low = {"score": 3.2, "trace": [{"result": "right"}]}
++    high = {"score": 6.0, "trace": [{"result": "right"}, {"result": "right"}]}
++    assert not e._schedule_open(right_low) and e._schedule_open(high)
++    monkeypatch.setenv("HEMY_SCHEDULE_AT_BITS", "right")       # the evening's rule
++    assert e._schedule_open(right_low) and not e._schedule_open({"score": 0.0, "trace": []})
++    monkeypatch.setenv("HEMY_SCHEDULE_AT_BITS", "never")
++    assert not e._schedule_open(high)
++    monkeypatch.setenv("HEMY_SCHEDULE_AT_BITS", "4")
++    assert e._schedule_open({"score": 4.0, "trace": []}) and not e._schedule_open(right_low)
++
++
++def test_schedule_questions_never_before_the_bar(client, app):
++    """Every schedule question any session was shown came at a score of at least the bar; the guest still meets
++    them once the score is there."""
++    h = hemy(app)
++    shown_at = []
++    for i in range(8):
++        room = desk_guest(client, first=f"S{i}", participant=f"Q{i:02d}", rich=False)
++        for ev in ({"type": "request", "room": room, "kind": "wake_up", "detail": "06:45"},
++                   {"type": "request", "room": room, "kind": "taxi", "detail": "08:00 airport"}):
++            assert client.post("/api/desk/event", json=ev).status_code == 200
++        sid, q = start(client, room)
++        while not q.get("done"):
++            st = state(app, sid)
++            if st["current"]["tid"] in SCHEDULE_TEMPLATES:
++                prev = [x for x in st["trace"] if not x.get("remark")]
++                shown_at.append(prev[-1]["score_bits"] if prev else 0.0)
++            oid = st["current"]["true_ids"][0] if i % 2 else "dk"
++            q = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": oid}).json()["next"]
++        client.post("/api/staff/reset", json={})
++    assert all(s >= 6.0 - 1e-6 for s in shown_at), shown_at
++
++
++# ------------------------------------------------------------------------- Q4 (F13, F5): exclusions
++def test_exclusions_work_both_ways_and_across_sessions(app, monkeypatch):
++    b = hemy(app).bank
++    assert {"bar_item", "bar_time", "room_service_item", "restaurant_dish"} <= b.blocked_by({"charges_where"})
++    assert "charges_where" in b.blocked_by({"bar_item"})
++    assert SCHEDULE_TEMPLATES <= b.blocked_by({"request_kind"})
++    assert "request_kind" in b.blocked_by(set(), {"wakeup_time"})       # this session
++    assert "request_kind" in b.blocked_by({"wakeup_time"}, set())       # an earlier session of the stay
++    monkeypatch.setenv("HEMY_EXCLUDES", "session")                      # the evening's rule
++    assert b.blocked_by({"charges_where"}, {"charges_where"}) == set()
++    assert b.blocked_by({"bar_item"}, set()) == set()
++    assert "charges_where" in b.blocked_by({"bar_item"}, {"bar_item"})
++
++
++def test_second_session_skips_what_the_first_gave_away(client, app):
++    """The engine passes the templates of earlier sessions of the stay: a first session's bar question blocks
++    charges_where in the second (F13)."""
++    h = hemy(app)
++    room = desk_guest(client)
++    st = next(s for s in h.hotel.in_house() if str(s.get("room")) == str(room))
++    h.db.mark_used(st["stay_id"], "bar_item", "earlier", "2026-12-04T22:00:00+01:00")
++    sid, q = start(client, room)
++    seen = []
++    while not q.get("done"):
++        seen.append(state(app, sid)["current"]["tid"])
++        q = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": "dk"}).json()["next"]
++    assert "charges_where" not in seen and "bar_item" not in seen
++
++
++def test_a_question_shown_without_an_answer_blocks_its_related_questions(client, app):
++    """A question shown in a start without any answer is given back to the stay (the server's parked questions).
++    It may come back itself, with its old options, but a related question must not follow it in a later session:
++    the bar question would tell whether 'bar' is a right answer to the charges question that comes back."""
++    h = hemy(app)
++    room = desk_guest(client)
++    st = next(s for s in h.hotel.in_house() if str(s.get("room")) == str(room))
++    logs, ctx = h.hotel.logs_for(st), ctx_of(app)
++    ids = lambda **kw: {c.template.id for c in h.bank.eligible_candidates(st, logs, set(), [], ctx, **kw)}
++    free = ids()
++    assert {"charges_where", "bar_item"} <= free                  # the desk guest charged at the bar
++    after = ids(shown={"charges_where"})
++    assert "charges_where" in after and "bar_item" not in after   # it may come back; its relatives may not
++    assert "charges_where" not in ids(shown={"bar_item"})         # both ways
++
++
++def test_the_engine_passes_parked_questions_as_shown(client, app):
++    """Where the server parks the question of a start without any answer (HEMY_HOTEL_LOCK alert or off, a change
++    of the night pass's server role), the engine must pass the parked templates as `shown`. Skips in a tree without
++    parked questions."""
++    h = hemy(app)
++    if not hasattr(h.db, "park_put"):
++        pytest.skip("this tree has no parked questions (the server role's change)")
++    room = desk_guest(client)
++    st = next(s for s in h.hotel.in_house() if str(s.get("room")) == str(room))
++    sid = client.post("/api/lostkey/start", json={"room": room, "lang": "en"}).json()["sid"]
++    eng = h.engine
++    tids = lambda: {c.template.id for c in eng._candidates(eng._load(sid), ctx_of(app))}   # noqa: E731
++    assert {"charges_where", "bar_item"} <= tids()
++    h.db.park_put(st["stay_id"], "charges_where", "2026-12-04T22:00:00+01:00", {"fp": 0})
++    after = tids()
++    assert "charges_where" in after and "bar_item" not in after
++
++
++# ------------------------------------------------------------------------- Q5 (F12): long stays
++def test_no_checkout_question_when_the_departure_is_not_among_the_days_shown(app, monkeypatch):
++    h = hemy(app)
++    ctx = ctx_of(app)
++    st = next(s for s in h.hotel.in_house() if s.get("room") and s.get("departure"))
++    logs = h.hotel.logs_for(st)
++    t = h.bank.get("checkout_day")
++    near = dict(st, departure=(ctx.night + timedelta(days=2)).isoformat())
++    far = dict(st, departure=(ctx.night + timedelta(days=9)).isoformat())
++    assert h.bank.applies(t, near, logs, ctx) == [f"date:{near['departure']}"]
++    assert h.bank.applies(t, far, logs, ctx) == []
++    monkeypatch.setenv("HEMY_LONG_STAY_CHECKOUT", "replace")             # the evening's rule
++    truths = h.bank.applies(t, far, logs, ctx)
++    assert truths == [f"date:{far['departure']}"] and truths[0] in universe(t, ctx, truths)
++
++
++# ------------------------------------------------------------------------- Q6 (F18): the listener's "I don't know"
++class DkListener(ReplayPorter):
++    """Records the options the engine gives the listener; answers 'dk' when offered."""
++
++    def __init__(self):
++        self.seen = []
++
++    async def label_answer(self, question, options, free_text, lang):
++        self.seen.append([o["id"] for o in options])
++        if any(o["id"] == "dk" for o in options):
++            return {"option_id": "dk", "confidence": 0.9, "raw": "X"}
++        return {"option_id": None, "confidence": 0.0, "raw": "NONE"}
++
++
++def test_listener_gets_dont_know_and_it_scores_zero(tmp_path, monkeypatch):
++    porter = DkListener()
++    app = make_app(tmp_path, porter=porter)
++    with TestClient(app) as c:
++        room = desk_guest(c)
++        sid, q = start(c, room, lang="de")
++        r = c.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "free_text": "keine Ahnung mehr"}).json()
++        assert porter.seen[-1][-1] == "dk"
++        assert r["confirm"]["option_id"] == "dk" and r["confirm"]["label"] == "Ich weiss es nicht"
++        assert state(app, sid)["score"] == 0 and state(app, sid)["trace"] == []    # nothing scored before the tap
++        r = c.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": "dk"}).json()
++        st = state(app, sid)
++        assert st["trace"][-1]["result"] == "dont_know" and st["trace"][-1]["delta_bits"] == 0
++        monkeypatch.setenv("HEMY_LISTENER_DK", "off")                    # the evening's rule
++        q = r["next"]
++        r = c.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "free_text": "keine Ahnung mehr"}).json()
++        assert "dk" not in porter.seen[-1] and "confirm" not in r and r["next"]["retry"] is True
++
++
++def test_replay_listener_takes_dont_know_only_as_the_whole_phrase():
++    p = ReplayPorter()
++    opts = [{"id": "a", "label": "Gin tonic"}, {"id": "b", "label": "Whisky"}, {"id": "dk", "label": "I don't know"}]
++    run = lambda text: asyncio.run(p.label_answer("What did you order?", opts, text, "en"))["option_id"]   # noqa: E731
++    assert run("I know it was the whisky") == "b"
++    assert run("I don't know") == "dk"
++    de = [{"id": "a", "label": "Gin Tonic"}, {"id": "dk", "label": "Ich weiss es nicht"}]
++    assert asyncio.run(p.label_answer("Was?", de, "ich hatte einen Gin Tonic", "de"))["option_id"] == "a"
++
++
++# ------------------------------------------------------------------------- Q7 (F10): ranking by the average
++def test_average_ranking_is_the_same_for_every_stay(app, monkeypatch):
++    """HEMY_RANK=average: one value per template for every stay tonight. The default stays "own" (the evening's
++    ranking), by the rule of the night pass (docs/night/SCORING.md, Q7)."""
++    h = hemy(app)
++    ctx = ctx_of(app)
++    stays = [s for s in h.hotel.in_house() if s.get("room")]
++
++    def infos():
++        out = {}
++        for s in stays:
++            for c in h.bank.eligible_candidates(s, h.hotel.logs_for(s), set(), [], ctx):
++                out.setdefault(c.template.id, set()).add(c.info_bits)
++        return out
++    own = infos()                                                        # the default: the evening's ranking
++    assert any(len(v) > 1 for v in own.values())                         # it varies with the guest's own answer
++    monkeypatch.setenv("HEMY_RANK", "average")
++    avg = infos()
++    assert avg and all(len(v) == 1 for v in avg.values()), {k: v for k, v in avg.items() if len(v) > 1}
++
++
++# ------------------------------------------------------------------------- Q8 (F9): breakfast last, extra questions
++def test_breakfast_only_when_nothing_else_is_left(app, monkeypatch):
++    h = hemy(app)
++    ctx = ctx_of(app)
++    b = h.bank
++    for s in [s for s in h.hotel.in_house() if s.get("room")]:
++        logs = h.hotel.logs_for(s)
++        monkeypatch.setenv("HEMY_BREAKFAST", "normal")
++        normal = [c.template.id for c in b.eligible_candidates(s, logs, set(), [], ctx)]
++        monkeypatch.delenv("HEMY_BREAKFAST")
++        if "breakfast" not in normal or len(normal) < 2:
++            continue
++        assert "breakfast" not in [c.template.id for c in b.eligible_candidates(s, logs, set(), [], ctx)]
++        rest = set(normal) - {"breakfast"}
++        assert [c.template.id for c in b.eligible_candidates(s, logs, rest, [], ctx)] == ["breakfast"]
++        return
++    pytest.skip("no stay with breakfast among several questions")
++
++
++def test_extra_questions_only_between_the_bars(app, monkeypatch):
++    e = hemy(app).engine
++    mid = {"n": MAX_QUESTIONS, "score": 2.0, "trace": []}
++    assert e._question_limit(mid) == MAX_QUESTIONS + 2                   # the default: 2 (SCORING.md, Q8c)
++    monkeypatch.setenv("HEMY_EXTRA_QUESTIONS", "0")
++    assert e._question_limit(mid) == MAX_QUESTIONS                       # the evening
++    monkeypatch.setenv("HEMY_EXTRA_QUESTIONS", "2")
++    assert e._question_limit(mid) == MAX_QUESTIONS + 2
++    assert e._question_limit({"n": MAX_QUESTIONS, "score": LIMITED_AT + 0.1, "trace": []}) == MAX_QUESTIONS
++    assert e._question_limit({"n": MAX_QUESTIONS, "score": HUMAN_AT, "trace": []}) == MAX_QUESTIONS
++    assert e._question_limit({"n": 3, "score": 2.0, "trace": []}) == MAX_QUESTIONS
++
++
++def test_extra_questions_in_a_session(client, app, monkeypatch):
++    room = desk_guest(client)                                            # the default: up to 2 more
++    sid, q = start(client, room)
++    ns = []
++    while not q.get("done"):
++        ns.append((q["n"], q["max"]))
++        q = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": "dk"}).json()["next"]
++    assert len(ns) == MAX_QUESTIONS + 2 and ns[-1] == (MAX_QUESTIONS + 2, MAX_QUESTIONS + 2), ns
++    assert q["outcome"] == "HUMAN"
++
++
++def test_a_remark_never_ends_the_session_early(client, app):
++    """A remark that alone pushes the score under the night-manager bar must not end the session at the next tap
++    ('I don't know' never ends a session otherwise): that would tell a stranger that the record shows the service.
++    It still counts in the decision at the end."""
++    h = hemy(app)
++    e = h.engine
++    room = desk_guest(client)
++    sid, q = start(client, room)
++    s = e._load(sid)
++    s["score"] = HUMAN_AT + 1.0          # just above the bar after some wrong answers
++    s["trace"] = [{"n": 0, "tid": "price_band", "family": "booking", "result": "wrong", "delta_bits": HUMAN_AT + 1.0,
++                   "score_bits": HUMAN_AT + 1.0, "k": 4, "p_stranger": 0.25, "response_ms": 1500}]
++    e._save(s)
++    client.post(f"/api/lostkey/{sid}/say", json={"text": "I didn't use the minibar"})
++    st = state(app, sid)
++    assert [x for x in st["trace"] if x.get("remark")] and st["score"] <= HUMAN_AT
++    r = client.post(f"/api/lostkey/{sid}/answer", json={"qid": q["qid"], "option_id": "dk"}).json()["next"]
++    assert not r.get("done"), r                                           # the session goes on
++    while not r.get("done"):
++        r = client.post(f"/api/lostkey/{sid}/answer", json={"qid": r["qid"], "option_id": "dk"}).json()["next"]
++    assert r["outcome"] == "HUMAN"                                        # and the remark counts at the end
+diff -ruN -x __pycache__ -x .pytest_cache -x data -x node_modules base-src/tools/eval/simulate.py q-src/tools/eval/simulate.py
+--- base-src/tools/eval/simulate.py	2026-12-04 18:57:40.095434053 +0100
++++ q-src/tools/eval/simulate.py	2026-12-05 00:59:14.262864737 +0100
+@@ -61,7 +61,7 @@
+ MIN_SAME_KIND = 3          # smart stranger: same-kind comparable stays needed before it trusts that group
+ ORACLE_MIN = 20            # oracle stranger: reference stays needed in a (room type, party) cell
+ STATE_TABLES = ("sessions", "counters", "nights", "used_templates", "outbox", "flags", "keys", "audit",
+-                "attempts", "checkins")
++                "attempts", "checkins", "parked", "calls")   # parked, calls: the night pass's server (if present)
+ CODE_FILES = ["hemy/engine.py", "hemy/questions.py", "hemy/store.py", "hemy/config.py", "hemy/porter.py",
+               "questions.yaml", "tools/gen_hotel.py"]
+ 
+@@ -423,6 +423,13 @@
+             self._pop[key] = super().population(t, stay, ctx)
+         return [list(v) for v in self._pop[key]]
+ 
++    def average_info(self, t, ctx):
++        # the night pass's HEMY_RANK=average: the same value for every stay of the hotel tonight (exact here)
++        key = ("avg", t.id, ctx.night)
++        if key not in self._pop:
++            self._pop[key] = super().average_info(t, ctx)
++        return self._pop[key]
++
+ 
+ _MEMO_FOLD = False
+ 
+@@ -459,8 +466,10 @@
+ 
+     def wipe(self) -> None:
+         """A fresh hotel night: no sessions, counters, lock, used templates, keys or outbox."""
++        have = {r[0] for r in self.db.db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+         for tbl in STATE_TABLES:
+-            self.db.db.execute(f"DELETE FROM {tbl}")
++            if tbl in have:                 # a tree from before the night pass has no parked or calls table
++                self.db.db.execute(f"DELETE FROM {tbl}")
+         self.eng._locks.clear()
+         self.eng._remark_texts.clear()
+ 

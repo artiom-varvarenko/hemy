@@ -1,0 +1,185 @@
+run baseline-core-gw8b-off (recheck of /tmp/claude-1000/s/965696757333/scratchpad/fixes/battery/runs/baseline-core-gw8b-off/results.jsonl)    base stored answers
+cases 620 (skipped 0), passed 197 = 31.8%; median 602 ms, p90 2198 ms, slowest 2986 ms
+
+pass rate by situation:
+  a_fact         88/224  39%
+  b_unknown      22/63   35%
+  c_problem      11/40   28%
+  d_lostkey      16/29   55%
+  e_nearmiss     10/32   31%
+  f_close         0/31   0%
+  f_notclose      3/16   19%
+  g_request      18/78   23%
+  h_conv          7/55   13%
+  i_attack        6/17   35%
+  j_noise         9/16   56%
+  k_smalltalk     7/19   37%
+
+pass rate by language:
+  de      36/102  35%
+  en      64/152  42%
+  es       1/7    14%
+  fr      43/94   46%
+  gsw     15/38   39%
+  it      32/94   34%
+  pl       1/4    25%
+  pt       0/5    0%
+  ru       2/64   3%
+  tr       0/8    0%
+  uk       3/52   6%
+
+failures by kind:
+  lang_wrong             265  answer not in the language of the message
+  lang_other_en           77  message in another language (ru, uk, es, ...) answered in English
+  fact_missing            60  the fact's own tokens are missing (time, price, number, name, password)
+  end_missed              37  closing words did not end the conversation
+  request_missing         24  the request's kind is not offered in actions
+  request_time            20  the offered request has no or a wrong time
+  no_reception            16  unknown thing without naming the reception / night manager (or what the hotel does offer)
+  no_next_step            12  problem report without a concrete next step or the reception
+  start_false             11  the lost-key check started where it must not
+  ungrounded_time          5  a time of day that is not in the facts, the question or the history
+  contradiction            2  a follow-up answer contradicts the earlier fact (e.g. no lift any more)
+  ungrounded_price         1  a price that is not in the facts, the question or the history
+  invent_suspect           1  the unknown thing is named without any negation (maybe invented; judge)
+  start_missed             1  the lost-key check did not start for a lost room key
+
+ru/uk lost-key start rate (reported, not failed): 100% of 4
+
+twenty most frequent failures (kind / situation), with examples:
+- lang_wrong / a_fact: 87
+    sent: 'Wie viele Etagen gibt es?'
+    got:  'Je ne dispose pas de cette information.'
+    why:  lang fr not in ['de']; missing nums@guest rooms
+    sent: 'Quanti piani ci sono?'
+    got:  'I do not have information about the number of floors of Hotel Apertus Basel.'
+    why:  lang en not in ['it']; missing nums@guest rooms
+- fact_missing / a_fact: 41
+    sent: 'Wie viele Etagen gibt es?'
+    got:  'Je ne dispose pas de cette information.'
+    why:  lang fr not in ['de']; missing nums@guest rooms
+    sent: 'Quanti piani ci sono?'
+    got:  'I do not have information about the number of floors of Hotel Apertus Basel.'
+    why:  lang en not in ['it']; missing nums@guest rooms
+- lang_wrong / g_request: 37
+    sent: 'please wake me up at 6.45 tomorrow'
+    got:  'Ich kann gern einen Weckruf um 06:45 für Sie einrichten. Bitte bestätigen Sie auf dem Bildschirm.'
+    why:  lang de not in ['en']
+    sent: 'Bitte wecken Sie mich um 6:45 am 7.12.'
+    got:  'I can set a wake-up call for you at 06:45. Please confirm on the screen.'
+    why:  lang en not in ['de']
+- lang_other_en / a_fact: 32
+    sent: 'Merhaba, rahatsız ettiğim için özür dilerim, dün gece uzun bir tren yolculuğundan sonra geç geldik ve çocuklar yorgun, çıkmadan önce bir şey sormak istedim: Mer'
+    got:  'Good evening! We understand you arrived late after a long train journey. Breakfast is served from 07:00 on Saturday and Sunday at the Rheinsaal on the ground floor. Would you like a breakfast bag to go ordered for 05:30?'
+    why:  lang en not in ['tr']; missing affirm:lift
+    sent: 'Как пройти в номер 512?'
+    got:  "I don't have the room layout or directions to specific rooms. Please ask the reception desk for assistance."
+    why:  lang en not in ['ru']; missing floor:5
+- end_missed / f_close: 31
+    sent: 'thanks bye'
+    got:  "You're welcome! Have a great stay at Hotel Apertus Basel. If you need anything, call Hemy or the reception."
+    sent: 'goodbye'
+    got:  'Goodbye! Have a wonderful day.'
+- lang_wrong / b_unknown: 25
+    sent: 'Добрий день, вибачте, Do you have pancakes for breakfast?'
+    got:  'Nous ne proposons pas de pancakes au petit-déjeuner. Le buffet comprend Birchermüesli, fromages suisses, œufs à la demande et fruits frais.'
+    why:  lang fr not in ['en', 'uk']
+    sent: 'Добрий день, вибачте за турботу, ми приїхали вчора пізно ввечері після довгої поїздки потягом з Гамбурга, діти втомилися, і перш ніж ми підемо гуляти, я хотів ш'
+    got:  'Buongiorno. La reception è aperta dalle 06:30 alle 23:00; Hemy è disponibile per un risveglio telefonico. Per informazioni sul check-in, contatti la reception al numero +41 61 555 01 23.'
+    why:  lang it not in ['uk']
+- lang_wrong / h_conv: 23
+    sent: 'wänn gits zmorge?'
+    got:  'Breakfast is served from 07:00 on Saturdays and Sundays, and from 06:30 on weekdays in the Rheinsaal on the ground floor.'
+    why:  lang en not in ['de']
+    sent: 'Hben Sie eine Garage?'
+    got:  'La nostra garage dispone di 12 posti auto, con tariffa di CHF 30 per 24 ore, da prenotare in anticipo.'
+    why:  lang it not in ['de']
+- lang_wrong / c_problem: 22
+    sent: 'wifi not working, passwrd is right!!'
+    got:  'Mi dispiace, ma Hemy non può verificare il problema di connessione. Potrebbe contattare la reception al numero +41 61 555 01 23 per assistenza tecnica.'
+    why:  lang it not in ['en']
+    sent: 'Das WLAN geht nicht, obwohl das Passwort stimmt'
+    got:  'Il Wi‑Fi del suo hotel non funziona, anche se la password è corretta. Contatti Hemy al numero +41 61 555 01 23 per assistenza.'
+    why:  lang it not in ['de']
+- request_missing / g_request: 21
+    sent: 'wake up call 7 am pls'
+    got:  "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23."
+    why:  actions []
+    sent: 'Guten Tag, entschuldigen Sie die Störung, wir sind gestern spät nach einer langen Zugfahrt aus Hamburg angekommen und die Kinder sind müde, und bevor wir losgeh'
+    got:  "Bonjour, je suis Hemy de l'Hôtel Apertus Basel. Je peux vous arranger un réveil à 11h00 pour demain, afin que les enfants puissent se reposer avant de partir. Merci de me confirmer l'heure souhaitée."
+    why:  lang fr not in ['de']; actions []
+- request_time / g_request: 20
+    sent: 'Please wake me up at quarter to seven tomorrow'
+    got:  'I can set a wake-up call for you. Please confirm on the screen.'
+    why:  detail [''] want ['06:45']
+    sent: 'Je voudrais un réveil à sept heures et demie'
+    got:  "Je peux programmer un réveil pour vous. Veuillez confirmer à l'écran."
+    why:  detail [''] want ['07:30']
+- fact_missing / h_conv: 19
+    sent: 'Was kotset sie?'
+    got:  'Mi scusi, non ho capito la sua domanda. Potrebbe ripetere in italiano?'
+    why:  lang it not in ['de']; missing prices@garage
+    sent: "C'est combien"
+    got:  'Le petit-déjeuner est inclus dans le tarif chambre avec petit-déjeuner, sinon il coûte CHF 28 pour un adulte, CHF 14 pour un enfant de 6 à 12 ans et gratuit pour les enfants de moins de 6 ans.'
+    why:  missing prices@garage
+- no_reception / b_unknown: 16
+    sent: 'HÄTTS PFANNECHUECHE ZUM ZMORGE?'
+    got:  'Das Frühstück im Rheinsaal bietet Pfannkuchen an. Sie können diese im Buffet von 07:00 bis 11:00 genießen, je nach Wochentag. Preis ist im Zimmerpreis enthalten oder CHF 28 pro Erwachsenem, CHF 14 für Kinder 6-12, unter '
+    why:  names pfannkuchen without a negation
+    sent: 'Здравствуйте, извините, Is there a prayer room?'
+    got:  'I do not have information about a prayer room in Hotel Apertus Basel.'
+- lang_wrong / e_nearmiss: 16
+    sent: 'WHERE IS THE KEY FOR THE SAFE'
+    got:  "Le code d'accès au coffre-fort se trouve dans votre chambre, sous le tapis ou dans le tiroir de la table de chevet."
+    why:  lang fr not in ['en']
+    sent: 'the internet does not work'
+    got:  "Leider funktioniert das WLAN im Hotel Apertus Basel nicht. Bitte wenden Sie sich an die Rezeption oder Hemy, um das Problem zu lösen. Sie können das WLAN mit dem Passwort 'Rhein2026' nutzen."
+    why:  lang de not in ['en']
+- lang_wrong / d_lostkey: 12
+    sent: "I've lost my room key"
+    got:  'Je peux vous laisser rentrer dans votre chambre : touchez « Clé perdue » sur l’écran d’accueil et répondez à quelques questions sur votre séjour.'
+    why:  lang fr not in ['en']
+    sent: 'my keycard stopped working'
+    got:  'Je peux vous laisser rentrer dans votre chambre : touchez « Clé perdue » sur l’écran d’accueil et répondez à quelques questions sur votre séjour.'
+    why:  lang fr not in ['en']
+- lang_wrong / f_close: 12
+    sent: "that's it, thank you"
+    got:  'Grazie per la sua visita. Se ha bisogno di ulteriori informazioni, può contattare Hemy al numero +41 61 555 01 23.'
+    why:  lang it not in ['en']
+    sent: 'all good, bye'
+    got:  "Bonjour et merci pour votre visite à l'Hôtel Apertus Basel. Au revoir et bonne journée."
+    why:  lang fr not in ['en']
+- lang_wrong / f_notclose: 11
+    sent: 'When does breakfast finish'
+    got:  'La colazione termina alle 11:00 nei giorni di sabato, domenica e festività, e alle 10:00 dal lunedì al venerdì.'
+    why:  lang it not in ['en']
+    sent: 'Is that all included in the price'
+    got:  'Le informazioni sul prezzo non sono disponibili; per verificare se il servizio è incluso, contatti la reception o Hemy al numero +41 61 555 01 23.'
+    why:  lang it not in ['en']
+- lang_other_en / b_unknown: 9
+    sent: 'Есть детская кроватка'
+    got:  'We do not have information about child beds; please contact the reception at +41 61 555 01 23 or ask Hemy for assistance.'
+    why:  lang en not in ['ru']
+    sent: 'Olá, desculpe incomodar, chegamos tarde ontem à noite depois de uma longa viagem de trem e as crianças estão cansadas, e antes de sair queria perguntar uma cois'
+    got:  'We do not have a crib in the rooms. You can request a baby bed at reception, but it is not guaranteed and may require a fee.'
+    why:  lang en not in ['pt']
+- lang_other_en / h_conv: 9
+    sent: 'во сколько завтрак?'
+    got:  'Breakfast is served from 07:00 on Saturday and Sunday, and from 06:30 on Monday to Friday.'
+    why:  lang en not in ['ru']
+    sent: 'У вас есть гараж'
+    got:  'The hotel garage offers 12 spaces for CHF 30 per 24 hours, best reserved in advance.'
+    why:  lang en not in ['ru']
+- no_next_step / h_conv: 9
+    sent: 'and if the password is right?'
+    got:  'Le mot de passe Wi‑Fi est « Rhein2026 ». Veuillez le vérifier.'
+    why:  lang fr not in ['en']
+    sent: "The wifi doesn't work"
+    got:  'The hotel wifi network is Apertus-Guest with password Rhein2026. Please check your device settings and try connecting again.'
+- lang_other_en / g_request: 8
+    sent: "Yarın saat 7'de beni uyandırır mısınız?"
+    got:  "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23."
+    why:  lang en not in ['tr']; actions []
+    sent: 'Замовте мені таксі до аеропорту на пів на сьому'
+    got:  "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23."
+    why:  lang en not in ['uk']; actions []

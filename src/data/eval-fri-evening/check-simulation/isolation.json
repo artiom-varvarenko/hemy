@@ -1,0 +1,128 @@
+{
+ "src/hotel": [
+  {
+   "file": "src/hotel/catalog.yaml",
+   "mtime": "2026-12-04T17:07:45+01:00",
+   "after_sim_start": false,
+   "sha12": "bb59334281ea"
+  },
+  {
+   "file": "src/hotel/hemy_checkin.jsonl",
+   "mtime": "2026-12-04T17:41:16+01:00",
+   "after_sim_start": false,
+   "sha12": "5d75230ac5af"
+  },
+  {
+   "file": "src/hotel/info.yaml",
+   "mtime": "2026-12-04T17:26:00+01:00",
+   "after_sim_start": false,
+   "sha12": "1b9f5798424c"
+  },
+  {
+   "file": "src/hotel/minibar.jsonl",
+   "mtime": "2026-12-04T17:41:16+01:00",
+   "after_sim_start": false,
+   "sha12": "13c961a44baa"
+  },
+  {
+   "file": "src/hotel/pms.json",
+   "mtime": "2026-12-04T17:41:16+01:00",
+   "after_sim_start": false,
+   "sha12": "e0dbea431b9d"
+  },
+  {
+   "file": "src/hotel/pos.jsonl",
+   "mtime": "2026-12-04T17:41:16+01:00",
+   "after_sim_start": false,
+   "sha12": "ba06541c4f77"
+  },
+  {
+   "file": "src/hotel/requests.jsonl",
+   "mtime": "2026-12-04T17:41:16+01:00",
+   "after_sim_start": false,
+   "sha12": "4d36ed990a2a"
+  }
+ ],
+ "state": [
+  {
+   "file": "state/live/hemy.sqlite",
+   "mtime": "2026-12-04T18:55:05+01:00",
+   "after_sim_start": true,
+   "sha12": "0ab48b25cba6"
+  },
+  {
+   "file": "state/live/hemy.sqlite-shm",
+   "mtime": "2026-12-04T19:02:54+01:00",
+   "after_sim_start": true,
+   "sha12": "931c66f4b95b"
+  },
+  {
+   "file": "state/live/hemy.sqlite-wal",
+   "mtime": "2026-12-04T19:02:56+01:00",
+   "after_sim_start": true,
+   "sha12": "a2eaa1343ce5"
+  },
+  {
+   "file": "state/live/server.log",
+   "mtime": "2026-12-04T19:04:32+01:00",
+   "after_sim_start": true,
+   "sha12": "2bd9870bdfd2"
+  },
+  {
+   "file": "state/live/server.pid",
+   "mtime": "2026-12-04T18:55:02+01:00",
+   "after_sim_start": true,
+   "sha12": "4e8dc04a0b66"
+  },
+  {
+   "file": "state/live-hotel/catalog.yaml",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "bb59334281ea"
+  },
+  {
+   "file": "state/live-hotel/hemy_checkin.jsonl",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "5d75230ac5af"
+  },
+  {
+   "file": "state/live-hotel/info.yaml",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "1b9f5798424c"
+  },
+  {
+   "file": "state/live-hotel/minibar.jsonl",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "13c961a44baa"
+  },
+  {
+   "file": "state/live-hotel/pms.json",
+   "mtime": "2026-12-04T19:02:54+01:00",
+   "after_sim_start": true,
+   "sha12": "26876666283d"
+  },
+  {
+   "file": "state/live-hotel/pos.jsonl",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "ba06541c4f77"
+  },
+  {
+   "file": "state/live-hotel/requests.jsonl",
+   "mtime": "2026-12-04T18:54:57+01:00",
+   "after_sim_start": true,
+   "sha12": "4d36ed990a2a"
+  }
+ ],
+ "simulate_py_mentions_src_hotel_writes": [
+  "shutil.copy(SRC / \"hotel\" / f, d / f)"
+ ],
+ "simulate_py_mentions_repo_state": [],
+ "state_live_server_pid": "1239302",
+ "state_live_server_cmd": "/home/user/projects/hack-apertus-basel/hemy/.venv/bin/python ../.venv/bin/uvicorn hemy.api:app --host 127.0.0.1 --port 8080 ",
+ "sim_http_server_pid_1248878_running": false,
+ "port_8031_listening": false
+}

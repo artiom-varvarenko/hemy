@@ -1,0 +1,69 @@
+{
+ "tool": "redteam",
+ "set": {
+  "MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/redteam.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md"
+  },
+  "PORT": {
+   "was": "8032",
+   "now": "8097"
+  }
+ },
+ "args": [
+  "--seed",
+  "7",
+  "--n-random",
+  "400",
+  "--n-skip",
+  "150",
+  "--n-cross",
+  "150",
+  "sim-longstay"
+ ],
+ "at": "2026-12-05T07:37:45+01:00"
+}
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  longstay room 408: 2000 rows, 30 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  longstay room 202: 4000 rows, 60 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  longstay room 309: 6000 rows, 88 s
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+STAFF LOGIN IS OFF (HEMY_STAFF_TOKEN=off or an app built without a token): the desk, staff and event routes are open to every client. Scratch test servers only.
+  longstay room 406: 8000 rows, 118 s

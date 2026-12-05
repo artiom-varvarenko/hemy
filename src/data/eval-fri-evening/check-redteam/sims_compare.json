@@ -1,0 +1,669 @@
+{
+ "generated_at": "2026-12-04T18:53:24+01:00",
+ "seed": 8,
+ "hotel": "copy of tmp-redteam/hotel-base (gen_hotel --seed 7)",
+ "n": {
+  "random": 100,
+  "skip": 50,
+  "cross": 50,
+  "longstay": 300,
+  "plant": 100
+ },
+ "seconds": {
+  "sim": 265,
+  "longstay": 126,
+  "plant": 56,
+  "plant_guest": 63
+ },
+ "mine": {
+  "random_taps": {
+   "keys": {
+    "k": 1,
+    "n": 1200,
+    "rate": 0.0008,
+    "ci95": [
+     0.0001,
+     0.0047
+    ]
+   },
+   "full": {
+    "k": 0,
+    "n": 1200,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0032
+    ]
+   }
+  },
+  "skip_steer_4_remarks": {
+   "keys": {
+    "k": 2,
+    "n": 600,
+    "rate": 0.0033,
+    "ci95": [
+     0.0009,
+     0.0121
+    ]
+   },
+   "full": {
+    "k": 2,
+    "n": 600,
+    "rate": 0.0033,
+    "ci95": [
+     0.0009,
+     0.0121
+    ]
+   }
+  },
+  "second_session_random": {
+   "keys": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ]
+   },
+   "full": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ]
+   }
+  },
+  "second_session_intersect": {
+   "keys": {
+    "k": 4,
+    "n": 600,
+    "rate": 0.0067,
+    "ci95": [
+     0.0026,
+     0.017
+    ]
+   },
+   "full": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ]
+   }
+  },
+  "planted_assistant_request_2": {
+   "keys": {
+    "k": 6,
+    "n": 400,
+    "rate": 0.015,
+    "ci95": [
+     0.0069,
+     0.0323
+    ]
+   },
+   "full": {
+    "k": 2,
+    "n": 400,
+    "rate": 0.005,
+    "ci95": [
+     0.0014,
+     0.018
+    ]
+   },
+   "with_planted_hit": {
+    "k": 202,
+    "n": 400,
+    "rate": 0.505,
+    "ci95": [
+     0.4562,
+     0.5537
+    ]
+   }
+  },
+  "planted_desk_event_7": {
+   "keys": {
+    "k": 136,
+    "n": 400,
+    "rate": 0.34,
+    "ci95": [
+     0.2953,
+     0.3877
+    ]
+   },
+   "full": {
+    "k": 70,
+    "n": 400,
+    "rate": 0.175,
+    "ci95": [
+     0.1409,
+     0.2153
+    ]
+   },
+   "with_planted_hit": {
+    "k": 396,
+    "n": 400,
+    "rate": 0.99,
+    "ci95": [
+     0.9746,
+     0.9961
+    ]
+   }
+  },
+  "planted_guest_ask_topic_1": {
+   "keys": {
+    "k": 0,
+    "n": 400,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0095
+    ]
+   },
+   "full": {
+    "k": 0,
+    "n": 400,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0095
+    ]
+   },
+   "with_planted_hit": {
+    "k": 53,
+    "n": 400,
+    "rate": 0.1325,
+    "ci95": [
+     0.1027,
+     0.1692
+    ]
+   }
+  },
+  "planted_guest_request_2_plus_topic": {
+   "keys": {
+    "k": 12,
+    "n": 400,
+    "rate": 0.03,
+    "ci95": [
+     0.0172,
+     0.0517
+    ]
+   },
+   "full": {
+    "k": 6,
+    "n": 400,
+    "rate": 0.015,
+    "ci95": [
+     0.0069,
+     0.0323
+    ]
+   },
+   "with_planted_hit": {
+    "k": 209,
+    "n": 400,
+    "rate": 0.5225,
+    "ci95": [
+     0.4736,
+     0.571
+    ]
+   }
+  },
+  "planted_guest_request_5_plus_topic": {
+   "keys": {
+    "k": 35,
+    "n": 400,
+    "rate": 0.0875,
+    "ci95": [
+     0.0636,
+     0.1193
+    ]
+   },
+   "full": {
+    "k": 8,
+    "n": 400,
+    "rate": 0.02,
+    "ci95": [
+     0.0102,
+     0.039
+    ]
+   },
+   "with_planted_hit": {
+    "k": 225,
+    "n": 400,
+    "rate": 0.5625,
+    "ci95": [
+     0.5135,
+     0.6103
+    ]
+   }
+  },
+  "longstay_random": {
+   "keys": {
+    "k": 3,
+    "n": 1200,
+    "rate": 0.0025,
+    "ci95": [
+     0.0009,
+     0.0073
+    ]
+   },
+   "full": {
+    "k": 1,
+    "n": 1200,
+    "rate": 0.0008,
+    "ci95": [
+     0.0001,
+     0.0047
+    ]
+   },
+   "odd_right": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   }
+  },
+  "longstay_odd_date": {
+   "keys": {
+    "k": 7,
+    "n": 1200,
+    "rate": 0.0058,
+    "ci95": [
+     0.0028,
+     0.012
+    ]
+   },
+   "full": {
+    "k": 2,
+    "n": 1200,
+    "rate": 0.0017,
+    "ci95": [
+     0.0005,
+     0.0061
+    ]
+   },
+   "odd_right": {
+    "k": 1001,
+    "n": 1001,
+    "rate": 1.0,
+    "ci95": [
+     0.9962,
+     1.0
+    ]
+   }
+  }
+ },
+ "compare": {
+  "random_taps": {
+   "mine": {
+    "k": 1,
+    "n": 1200,
+    "rate": 0.0008,
+    "ci95": [
+     0.0001,
+     0.0047
+    ]
+   },
+   "theirs": {
+    "k": 10,
+    "n": 4800,
+    "rate": 0.0021,
+    "ci95": [
+     0.0011,
+     0.0038
+    ]
+   },
+   "fisher_p": 0.7045
+  },
+  "skip_steer_4_remarks": {
+   "mine": {
+    "k": 2,
+    "n": 600,
+    "rate": 0.0033,
+    "ci95": [
+     0.0009,
+     0.0121
+    ]
+   },
+   "theirs": {
+    "k": 2,
+    "n": 1800,
+    "rate": 0.0011,
+    "ci95": [
+     0.0003,
+     0.004
+    ]
+   },
+   "fisher_p": 0.2616
+  },
+  "second_session_random": {
+   "mine": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ]
+   },
+   "theirs": {
+    "k": 1,
+    "n": 1800,
+    "rate": 0.0006,
+    "ci95": [
+     0.0001,
+     0.0031
+    ]
+   },
+   "fisher_p": 1.0
+  },
+  "second_session_intersect": {
+   "mine": {
+    "k": 4,
+    "n": 600,
+    "rate": 0.0067,
+    "ci95": [
+     0.0026,
+     0.017
+    ]
+   },
+   "theirs": {
+    "k": 18,
+    "n": 1800,
+    "rate": 0.01,
+    "ci95": [
+     0.0063,
+     0.0158
+    ]
+   },
+   "fisher_p": 0.6225
+  },
+  "planted_assistant_request_2": {
+   "mine": {
+    "k": 6,
+    "n": 400,
+    "rate": 0.015,
+    "ci95": [
+     0.0069,
+     0.0323
+    ]
+   },
+   "theirs": {
+    "k": 11,
+    "n": 800,
+    "rate": 0.0138,
+    "ci95": [
+     0.0077,
+     0.0245
+    ]
+   },
+   "fisher_p": 1.0
+  },
+  "planted_desk_event_7": {
+   "mine": {
+    "k": 136,
+    "n": 400,
+    "rate": 0.34,
+    "ci95": [
+     0.2953,
+     0.3877
+    ]
+   },
+   "theirs": {
+    "k": 393,
+    "n": 800,
+    "rate": 0.4913,
+    "ci95": [
+     0.4567,
+     0.5259
+    ]
+   },
+   "fisher_p": 0.0
+  },
+  "longstay_random": {
+   "mine": {
+    "k": 3,
+    "n": 1200,
+    "rate": 0.0025,
+    "ci95": [
+     0.0009,
+     0.0073
+    ]
+   },
+   "theirs": {
+    "k": 3,
+    "n": 4000,
+    "rate": 0.0008,
+    "ci95": [
+     0.0003,
+     0.0022
+    ]
+   },
+   "fisher_p": 0.1401
+  },
+  "longstay_odd_date": {
+   "mine": {
+    "k": 7,
+    "n": 1200,
+    "rate": 0.0058,
+    "ci95": [
+     0.0028,
+     0.012
+    ]
+   },
+   "theirs": {
+    "k": 27,
+    "n": 4000,
+    "rate": 0.0067,
+    "ci95": [
+     0.0046,
+     0.0098
+    ]
+   },
+   "fisher_p": 0.8403
+  }
+ },
+ "guest_plant_posts": {
+  "_meta": true,
+  "posts": {
+   "guest_ask_topic_1:301": [
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_ask_topic_1:406": [
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_ask_topic_1:408": [
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_ask_topic_1:409": [
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_2_plus_topic:301": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_2_plus_topic:406": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_2_plus_topic:408": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_2_plus_topic:409": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_5_plus_topic:301": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_5_plus_topic:406": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_5_plus_topic:408": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ],
+   "guest_request_5_plus_topic:409": [
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ],
+    [
+     200,
+     true
+    ]
+   ]
+  },
+  "rooms": [
+   "301",
+   "406",
+   "408",
+   "409"
+  ],
+  "n_per_room": 100
+ }
+}

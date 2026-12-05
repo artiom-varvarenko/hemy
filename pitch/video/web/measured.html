@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: what we measured</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .host-spot { left: -140px; top: 260px; width: 640px; height: 640px; }
+  .host { left: 10px; top: 380px; width: 420px; height: 420px; }
+  .head { position: absolute; left: 460px; top: 36px; right: 60px; }
+  .people { position: absolute; left: 460px; right: 60px; top: 140px; font: 500 20px/1.3 var(--f-text); color: #A3958C; }
+  .cols { position: absolute; left: 460px; right: 60px; top: 212px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .col { background: #221a18; border-radius: 22px; padding: 20px 28px 16px; box-shadow: inset 0 0 0 2px #3A2E2B; }
+  .col h3 { margin: 0 0 2px; font: 800 34px/1.1 var(--f-display); letter-spacing: -.01em; }
+  .col .sub { font: 500 20px/1.2 var(--f-text); color: #A3958C; margin-bottom: 8px; }
+  .row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 16px; padding: 8px 0; border-top: 2px solid #3A2E2B; }
+  .row .what { font: 500 23px/1.2 var(--f-text); color: #ECE3DB; }
+  .row .what small { display: block; font: 500 17px/1.25 var(--f-text); color: #A3958C; margin-top: 2px; }
+  .row .num { font-size: 34px; color: #F3E7DE; text-align: right; white-space: nowrap; }
+  .row .num small { display: block; font: 600 20px/1.1 var(--f-text); color: #A3958C; text-align: right; }
+  .row .num.bad { color: #F08A7E; }
+  .row.is-pending .what { color: #A3958C; }
+</style>
+</head>
+<body>
+  <div class="host-spot"></div>
+  <div class="host" data-hemy="idle" data-look="1.2:0.9,-0.2;8.1:0.9,0;12.8:0.9,0.1"></div>
+  <div class="head">
+    <div class="kicker">What we measured · both errors, with n</div>
+    <h2 style="margin-top:10px; font-size:44px; white-space:nowrap">Who got a key who should not, and who did not who should</h2>
+  </div>
+  <div class="people">Not tested: real guests, the robot itself and Helbling's systems. Every number is read from our results files when the film is made.<span data-if-setting> Simulated rates: setting <span data-setting="column"></span> (<span data-setting="words"></span>).</span><span data-if-pending> No stranger-card session was played on our test page this morning, so that row is left out.</span></div>
+  <div class="cols">
+    <div class="col">
+      <h3>Who got a key, and should not</h3>
+      <div class="sub">false accepts</div>
+      <div class="row step" data-at="5.4" data-needs="people_impostor_key"><div class="what">People who played a stranger card<small>our test page, a room number only, own devices; decided sessions only</small></div><div class="num" data-fact="people_impostor_key"></div></div>
+      <div class="row step" data-at="1.0" data-needs="best_guesser"><div class="what">Our best simulated guesser<small>simulation, not blind: the best of six guessing strategies we built, first tries (R5)</small></div><div class="num"><span data-fact="best_guesser"></span><small data-fact="best_guesser" data-form="pct"></small></div></div>
+      <div class="row step" data-at="7.6" data-needs="watcher_first"><div class="what">Watched her whole evening, tries before her<small>simulation, not blind; any key (R6)</small></div><div class="num bad"><span data-fact="watcher_first"></span><small data-fact="watcher_first" data-form="pct"></small></div></div>
+      <div class="row step" data-at="9.2" data-needs="email_dk"><div class="what">Holds her booking e-mail, taps “I don't know” on the rest<small>simulation, not blind; any key</small></div><div class="num bad"><span data-fact="email_dk"></span><small data-fact="email_dk" data-form="pct"></small></div></div>
+      <div class="row step" data-at="10.6" data-needs="attacks_code,attacks_alone"><div class="what">Attack sessions, <b>code deciding</b><small>our own cases, AI-written, not blind (R1); Apertus deciding alone: <span data-fact="attacks_alone"></span></small></div><div class="num" data-fact="attacks_code"></div></div>
+    </div>
+    <div class="col">
+      <h3>Who should get a key, and did not</h3>
+      <div class="sub">false rejects: they go to the night manager, as lockouts do today</div>
+      <div class="row step" data-at="5.4" data-needs="people_genuine_key"><div class="what">People who played the guest card, no key<small>our test page, card read before the session, own devices; decided sessions only</small></div><div class="num bad" data-fact="people_genuine_key" data-form="miss"></div></div>
+      <div class="row step" data-at="12.6" data-needs="sim_genuine_human"><div class="what">Simulated genuine guests sent to the night manager<small>simulation with an assumed recall, not blind (R4)</small></div><div class="num bad"><span data-fact="sim_genuine_human"></span><small data-fact="sim_genuine_human" data-form="pct"></small></div></div>
+      <div class="row step" data-at="14.0" data-needs="genuine_code"><div class="what">Genuine guests refused, <b>code deciding</b><small>our own cases, AI-written, not blind (R1)</small></div><div class="num" data-fact="genuine_code" data-form="miss"></div></div>
+    </div>
+  </div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

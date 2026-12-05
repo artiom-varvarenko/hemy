@@ -1,0 +1,30 @@
+{
+ "live": {
+  "texts": 135,
+  "flags": 1,
+  "flags_not_in_fixed_text": [
+   [
+    "confirm-it-01",
+    "confirm",
+    "Toblerone",
+    "Intendeva «Toblerone»?"
+   ]
+  ],
+  "flags_in_fixed_text_examples": []
+ },
+ "replay": {
+  "texts": 1529,
+  "flags": 2,
+  "flags_not_in_fixed_text": [],
+  "flags_in_fixed_text_examples": [
+   [
+    "wake_up",
+    "appel de reveil"
+   ],
+   [
+    "wake_up",
+    "wake up call"
+   ]
+  ]
+ }
+}

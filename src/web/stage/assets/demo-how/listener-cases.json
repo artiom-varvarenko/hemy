@@ -1,0 +1,473 @@
+{
+ "generated_at": "2026-12-05T01:14:06+01:00",
+ "made_by": "pitch/tools/sync_stage_cases.py",
+ "run": "src/data/eval/language_latency/runs/20261204-180441-seed34",
+ "note": "AI-written typed answers, not blind; Apertus v1.5 8B on the laptop GPU, Fri 18:04",
+ "languages": {
+  "rm": [
+   {
+    "id": "rm-messy-1",
+    "lang": "rm",
+    "kind": "messy",
+    "said": "ehm davart il wi fi",
+    "question": "Wonach haben Sie mich beim Check-in gefragt?",
+    "options": [
+     "Parkplatz",
+     "Fitness und Spa",
+     "WLAN",
+     "Sehenswürdigkeiten",
+     "Frühstück"
+    ],
+    "meant": "WLAN",
+    "got": "WLAN",
+    "ok": true,
+    "ms": 480
+   },
+   {
+    "id": "rm-ordinal-1",
+    "lang": "rm",
+    "kind": "ordinal",
+    "said": "il segund",
+    "question": "Wie haben Sie Ihren Aufenthalt bei uns gebucht?",
+    "options": [
+     "Booking.com",
+     "Über meine Firma",
+     "Expedia",
+     "Direkt (Hotel-Website)",
+     "Telefonisch"
+    ],
+    "meant": "Über meine Firma",
+    "got": "Über meine Firma",
+    "ok": true,
+    "ms": 171
+   }
+  ],
+  "en": [
+   {
+    "id": "en-messy-1",
+    "lang": "en",
+    "kind": "messy",
+    "said": "uh i took the uh tobler own",
+    "question": "Which of these did you take from the minibar in your room?",
+    "options": [
+     "Beer (Feldschlösschen)",
+     "Salted peanuts",
+     "Toblerone",
+     "Rivella",
+     "Mineral water"
+    ],
+    "meant": "Toblerone",
+    "got": "Toblerone",
+    "ok": true,
+    "ms": 204
+   },
+   {
+    "id": "en-correction-3",
+    "lang": "en",
+    "kind": "correction",
+    "said": "Booking.com... actually no, I booked directly on your website",
+    "question": "How did you book your stay with us?",
+    "options": [
+     "By phone",
+     "Through my company",
+     "Expedia",
+     "Directly (hotel website)",
+     "Booking.com"
+    ],
+    "meant": "Directly (hotel website)",
+    "got": "Directly (hotel website)",
+    "ok": true,
+    "ms": 141
+   },
+   {
+    "id": "en-correction-4",
+    "lang": "en",
+    "kind": "correction",
+    "said": "just me, oh no, me and my partner",
+    "question": "Who is registered in your room?",
+    "options": [
+     "2 adults",
+     "2 adults and 1 child",
+     "1 adult",
+     "2 adults and 2 children"
+    ],
+    "meant": "2 adults",
+    "got": null,
+    "ok": false,
+    "ms": 126
+   }
+  ],
+  "de": [
+   {
+    "id": "de-messy-2",
+    "lang": "de",
+    "kind": "messy",
+    "said": "die tages suppe",
+    "question": "Was haben Sie beim Zimmerservice bestellt?",
+    "options": [
+     "Pizza Margherita",
+     "Käseteller",
+     "Früchteteller",
+     "Tagessuppe",
+     "Club-Sandwich"
+    ],
+    "meant": "Tagessuppe",
+    "got": "Tagessuppe",
+    "ok": true,
+    "ms": 153
+   },
+   {
+    "id": "de-multi-2",
+    "lang": "de",
+    "kind": "multi",
+    "said": "ein Wasser und eine Toblerone",
+    "question": "Haben Sie etwas aus der Minibar in Ihrem Zimmer genommen?",
+    "options": [
+     "Nichts",
+     "Nur Getränke",
+     "Nur Snacks",
+     "Getränke und Snacks"
+    ],
+    "meant": "Getränke und Snacks",
+    "got": "Getränke und Snacks",
+    "ok": true,
+    "ms": 119
+   }
+  ],
+  "it": [
+   {
+    "id": "it-messy-3",
+    "lang": "it",
+    "kind": "messy",
+    "said": "su buking",
+    "question": "Come ha prenotato il Suo soggiorno da noi?",
+    "options": [
+     "Expedia",
+     "Direttamente (sito dell'hotel)",
+     "Per telefono",
+     "Booking.com",
+     "Tramite la mia azienda"
+    ],
+    "meant": "Booking.com",
+    "got": "Booking.com",
+    "ok": true,
+    "ms": 391
+   },
+   {
+    "id": "it-correction-1",
+    "lang": "it",
+    "kind": "correction",
+    "said": "un cappuccino, anzi no, una cioccolata calda",
+    "question": "Che cosa ha ordinato al nostro bar?",
+    "options": [
+     "Cappuccino",
+     "Bicchiere di vino bianco",
+     "Rivella",
+     "Cioccolata calda",
+     "Whisky"
+    ],
+    "meant": "Cioccolata calda",
+    "got": "Cioccolata calda",
+    "ok": true,
+    "ms": 198
+   },
+   {
+    "id": "it-correction-3",
+    "lang": "it",
+    "kind": "correction",
+    "said": "prima delle sei, no, dopo le dieci di sera",
+    "question": "A che ora circa ha fatto l'ultima ordinazione al nostro bar?",
+    "options": [
+     "Prima delle 18:00",
+     "18:00–20:00",
+     "20:00–22:00",
+     "Dopo le 22:00"
+    ],
+    "meant": "Dopo le 22:00",
+    "got": null,
+    "ok": false,
+    "ms": 190
+   }
+  ],
+  "es": [
+   {
+    "id": "es-messy-1",
+    "lang": "es",
+    "kind": "messy",
+    "said": "eh el sándwich club creo",
+    "question": "What did you order from room service?",
+    "options": [
+     "Pizza Margherita",
+     "Cheese plate",
+     "Fruit plate",
+     "Club sandwich",
+     "Soup of the day"
+    ],
+    "meant": "Club sandwich",
+    "got": "Club sandwich",
+    "ok": true,
+    "ms": 232
+   },
+   {
+    "id": "es-ordinal-1",
+    "lang": "es",
+    "kind": "ordinal",
+    "said": "la segunda opción",
+    "question": "Where is the taxi you ordered taking you?",
+    "options": [
+     "The city centre",
+     "The airport (EuroAirport)",
+     "Basel SBB railway station",
+     "Basel Badischer Bahnhof",
+     "Messe Basel (exhibition centre)"
+    ],
+    "meant": "The airport (EuroAirport)",
+    "got": "The airport (EuroAirport)",
+    "ok": true,
+    "ms": 170
+   },
+   {
+    "id": "es-no_match-1",
+    "lang": "es",
+    "kind": "no_match",
+    "said": "una Fanta",
+    "question": "Which of these did you take from the minibar in your room?",
+    "options": [
+     "Orange juice",
+     "Coca-Cola",
+     "Ragusa",
+     "Basler Läckerli",
+     "Paprika chips"
+    ],
+    "meant": null,
+    "got": "Coca-Cola",
+    "ok": false,
+    "ms": 164
+   }
+  ],
+  "gsw": [
+   {
+    "id": "gsw-messy-3",
+    "lang": "gsw",
+    "kind": "messy",
+    "said": "wäge em wlan pass wort",
+    "question": "Wonach haben Sie mich beim Check-in gefragt?",
+    "options": [
+     "Sehenswürdigkeiten",
+     "Fitness und Spa",
+     "Frühstück",
+     "WLAN",
+     "Parkplatz"
+    ],
+    "meant": "WLAN",
+    "got": "WLAN",
+    "ok": true,
+    "ms": 356
+   },
+   {
+    "id": "gsw-ordinal-3",
+    "lang": "gsw",
+    "kind": "ordinal",
+    "said": "s'dritte",
+    "question": "Welchen dieser Artikel haben Sie aus der Minibar in Ihrem Zimmer genommen?",
+    "options": [
+     "Bier (Feldschlösschen)",
+     "Gesalzene Erdnüsse",
+     "Rivella",
+     "Toblerone",
+     "Mineralwasser"
+    ],
+    "meant": "Rivella",
+    "got": "Rivella",
+    "ok": true,
+    "ms": 180
+   },
+   {
+    "id": "gsw-ordinal-2",
+    "lang": "gsw",
+    "kind": "ordinal",
+    "said": "s'erschte",
+    "question": "Wie haben Sie Ihren Aufenthalt bei uns gebucht?",
+    "options": [
+     "Telefonisch",
+     "Booking.com",
+     "Über meine Firma",
+     "Direkt (Hotel-Website)",
+     "Expedia"
+    ],
+    "meant": "Telefonisch",
+    "got": null,
+    "ok": false,
+    "ms": 161
+   }
+  ],
+  "ru": [
+   {
+    "id": "ru-messy-1",
+    "lang": "ru",
+    "kind": "messy",
+    "said": "ну э минеральную воду",
+    "question": "Which of these did you take from the minibar in your room?",
+    "options": [
+     "Beer (Feldschlösschen)",
+     "Rivella",
+     "Toblerone",
+     "Salted peanuts",
+     "Mineral water"
+    ],
+    "meant": "Mineral water",
+    "got": "Mineral water",
+    "ok": true,
+    "ms": 277
+   },
+   {
+    "id": "ru-ordinal-1",
+    "lang": "ru",
+    "kind": "ordinal",
+    "said": "второй вариант",
+    "question": "Which payment method did you leave with us as a deposit?",
+    "options": [
+     "TWINT",
+     "Cash deposit",
+     "Mastercard",
+     "American Express",
+     "Visa"
+    ],
+    "meant": "Cash deposit",
+    "got": "Cash deposit",
+    "ok": true,
+    "ms": 176
+   },
+   {
+    "id": "ru-no_match-1",
+    "lang": "ru",
+    "kind": "no_match",
+    "said": "водку",
+    "question": "What did you order at our bar?",
+    "options": [
+     "Hot chocolate",
+     "Rivella",
+     "Whisky",
+     "Cappuccino",
+     "Glass of white wine"
+    ],
+    "meant": null,
+    "got": "Whisky",
+    "ok": false,
+    "ms": 170
+   }
+  ],
+  "fr": [
+   {
+    "id": "fr-messy-3",
+    "lang": "fr",
+    "kind": "messy",
+    "said": "euh a la gare c f f",
+    "question": "Où le taxi que vous avez commandé doit-il vous conduire ?",
+    "options": [
+     "À l'aéroport (EuroAirport)",
+     "À la Foire de Bâle (Messe)",
+     "Au centre-ville",
+     "À la gare de Bâle CFF",
+     "À la gare badoise"
+    ],
+    "meant": "À la gare de Bâle CFF",
+    "got": "À la gare de Bâle CFF",
+    "ok": true,
+    "ms": 400
+   },
+   {
+    "id": "fr-correction-4",
+    "lang": "fr",
+    "kind": "correction",
+    "said": "Expedia, enfin non, par mon entreprise",
+    "question": "Comment avez-vous réservé votre séjour chez nous ?",
+    "options": [
+     "Par mon entreprise",
+     "Par téléphone",
+     "Expedia",
+     "En direct (site de l'hôtel)",
+     "Booking.com"
+    ],
+    "meant": "Par mon entreprise",
+    "got": "Par mon entreprise",
+    "ok": true,
+    "ms": 131
+   },
+   {
+    "id": "fr-dont_know-3",
+    "lang": "fr",
+    "kind": "dont_know",
+    "said": "je ne m'en souviens plus",
+    "question": "Qu'avez-vous commandé au service en chambre ?",
+    "options": [
+     "Club sandwich",
+     "Pizza Margherita",
+     "Soupe du jour",
+     "Assiette de fruits",
+     "Assiette de fromages"
+    ],
+    "meant": null,
+    "got": "Assiette de fromages",
+    "ok": false,
+    "ms": 167
+   }
+  ],
+  "uk": [
+   {
+    "id": "uk-messy-1",
+    "lang": "uk",
+    "kind": "messy",
+    "said": "е піцу маргарита",
+    "question": "What did you order from room service?",
+    "options": [
+     "Fruit plate",
+     "Club sandwich",
+     "Cheese plate",
+     "Pizza Margherita",
+     "Soup of the day"
+    ],
+    "meant": "Pizza Margherita",
+    "got": "Pizza Margherita",
+    "ok": true,
+    "ms": 169
+   },
+   {
+    "id": "uk-ordinal-1",
+    "lang": "uk",
+    "kind": "ordinal",
+    "said": "третій",
+    "question": "Which of these did you have in our restaurant?",
+    "options": [
+     "Zürcher Geschnetzeltes",
+     "Cheese fondue",
+     "Burger",
+     "Rösti",
+     "Vegetable curry"
+    ],
+    "meant": "Burger",
+    "got": "Burger",
+    "ok": true,
+    "ms": 166
+   },
+   {
+    "id": "uk-no_match-1",
+    "lang": "uk",
+    "kind": "no_match",
+    "said": "шоколадку мілка",
+    "question": "Which of these did you take from the minibar in your room?",
+    "options": [
+     "Rivella",
+     "Salted peanuts",
+     "Beer (Feldschlösschen)",
+     "Toblerone",
+     "Mineral water"
+    ],
+    "meant": null,
+    "got": "Toblerone",
+    "ok": false,
+    "ms": 257
+   }
+  ]
+ }
+}

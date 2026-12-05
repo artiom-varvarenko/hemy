@@ -1,0 +1,1233 @@
+{
+ "generated_at": "2026-12-04T21:28:49+0100",
+ "data": "DEV only: bench_lidpipe_clips.jsonl + bench_lidpipe_asgdts_clips.jsonl (iGPU, whisper.cpp FP16) and bench_clips.jsonl (CPU, faster-whisper int8); crops 1/2/3/5 s and whole clip",
+ "selection_rule": "0 wrong first-turn decisions on DEV pooled over both engines; then most decided turns; ties to the higher p gate, then the longer minimum speech",
+ "selected": {
+  "min_speech_s": 2.0,
+  "p_act": 0.7,
+  "slavic_rule": true,
+  "decided": 1367,
+  "wrong": 0
+ },
+ "selected_p_strong": {
+  "p_strong": 0.7,
+  "one_turn_switches": 713,
+  "wrong": 0,
+  "wrong_rate": {
+   "k": 0,
+   "n": 713,
+   "p": 0.0,
+   "lo": 0.0,
+   "hi": 0.0054
+  }
+ },
+ "binding": {
+  "min_speech_act_s": 2.0,
+  "p_act": 0.7,
+  "p_strong": 0.9,
+  "slavic_min_s": 3.0
+ },
+ "binding_on_dev": {
+  "decided": 1367,
+  "wrong": 0,
+  "igpu": {
+   "crops": 1103,
+   "decided": 831,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 831,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0046
+   }
+  },
+  "cpu": {
+   "crops": 676,
+   "decided": 536,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 536,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0071
+   }
+  }
+ },
+ "frozen_for_test": {
+  "min_speech_act_s": 2.0,
+  "p_act": 0.7,
+  "p_strong": 0.9,
+  "slavic_min_s": 3.0
+ },
+ "grid": [
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.5,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 1032,
+    "wrong": 25,
+    "wrong_rate": {
+     "k": 25,
+     "n": 1032,
+     "p": 0.0242,
+     "lo": 0.0165,
+     "hi": 0.0355
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 656,
+    "wrong": 10,
+    "wrong_rate": {
+     "k": 10,
+     "n": 656,
+     "p": 0.0152,
+     "lo": 0.0083,
+     "hi": 0.0278
+    }
+   },
+   "decided": 1688,
+   "wrong": 35
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.5,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 1019,
+    "wrong": 20,
+    "wrong_rate": {
+     "k": 20,
+     "n": 1019,
+     "p": 0.0196,
+     "lo": 0.0127,
+     "hi": 0.0301
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 650,
+    "wrong": 5,
+    "wrong_rate": {
+     "k": 5,
+     "n": 650,
+     "p": 0.0077,
+     "lo": 0.0033,
+     "hi": 0.0179
+    }
+   },
+   "decided": 1669,
+   "wrong": 25
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.6,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 1010,
+    "wrong": 16,
+    "wrong_rate": {
+     "k": 16,
+     "n": 1010,
+     "p": 0.0158,
+     "lo": 0.0098,
+     "hi": 0.0256
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 652,
+    "wrong": 8,
+    "wrong_rate": {
+     "k": 8,
+     "n": 652,
+     "p": 0.0123,
+     "lo": 0.0062,
+     "hi": 0.024
+    }
+   },
+   "decided": 1662,
+   "wrong": 24
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.6,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 999,
+    "wrong": 12,
+    "wrong_rate": {
+     "k": 12,
+     "n": 999,
+     "p": 0.012,
+     "lo": 0.0069,
+     "hi": 0.0209
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 646,
+    "wrong": 3,
+    "wrong_rate": {
+     "k": 3,
+     "n": 646,
+     "p": 0.0046,
+     "lo": 0.0016,
+     "hi": 0.0136
+    }
+   },
+   "decided": 1645,
+   "wrong": 15
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.7,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 995,
+    "wrong": 13,
+    "wrong_rate": {
+     "k": 13,
+     "n": 995,
+     "p": 0.0131,
+     "lo": 0.0077,
+     "hi": 0.0222
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 647,
+    "wrong": 5,
+    "wrong_rate": {
+     "k": 5,
+     "n": 647,
+     "p": 0.0077,
+     "lo": 0.0033,
+     "hi": 0.018
+    }
+   },
+   "decided": 1642,
+   "wrong": 18
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.7,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 984,
+    "wrong": 9,
+    "wrong_rate": {
+     "k": 9,
+     "n": 984,
+     "p": 0.0091,
+     "lo": 0.0048,
+     "hi": 0.0173
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 644,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 644,
+     "p": 0.0031,
+     "lo": 0.0009,
+     "hi": 0.0113
+    }
+   },
+   "decided": 1628,
+   "wrong": 11
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.8,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 958,
+    "wrong": 5,
+    "wrong_rate": {
+     "k": 5,
+     "n": 958,
+     "p": 0.0052,
+     "lo": 0.0022,
+     "hi": 0.0122
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 638,
+    "wrong": 5,
+    "wrong_rate": {
+     "k": 5,
+     "n": 638,
+     "p": 0.0078,
+     "lo": 0.0034,
+     "hi": 0.0182
+    }
+   },
+   "decided": 1596,
+   "wrong": 10
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.8,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 953,
+    "wrong": 5,
+    "wrong_rate": {
+     "k": 5,
+     "n": 953,
+     "p": 0.0052,
+     "lo": 0.0022,
+     "hi": 0.0122
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 635,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 635,
+     "p": 0.0031,
+     "lo": 0.0009,
+     "hi": 0.0114
+    }
+   },
+   "decided": 1588,
+   "wrong": 7
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.9,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 903,
+    "wrong": 3,
+    "wrong_rate": {
+     "k": 3,
+     "n": 903,
+     "p": 0.0033,
+     "lo": 0.0011,
+     "hi": 0.0097
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 621,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 621,
+     "p": 0.0016,
+     "lo": 0.0003,
+     "hi": 0.0091
+    }
+   },
+   "decided": 1524,
+   "wrong": 4
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.9,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 903,
+    "wrong": 3,
+    "wrong_rate": {
+     "k": 3,
+     "n": 903,
+     "p": 0.0033,
+     "lo": 0.0011,
+     "hi": 0.0097
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 621,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 621,
+     "p": 0.0016,
+     "lo": 0.0003,
+     "hi": 0.0091
+    }
+   },
+   "decided": 1524,
+   "wrong": 4
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.95,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 845,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 845,
+     "p": 0.0024,
+     "lo": 0.0006,
+     "hi": 0.0086
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 600,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 600,
+     "p": 0.0017,
+     "lo": 0.0003,
+     "hi": 0.0094
+    }
+   },
+   "decided": 1445,
+   "wrong": 3
+  },
+  {
+   "min_speech_s": 1.0,
+   "p_act": 0.95,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 845,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 845,
+     "p": 0.0024,
+     "lo": 0.0006,
+     "hi": 0.0086
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 600,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 600,
+     "p": 0.0017,
+     "lo": 0.0003,
+     "hi": 0.0094
+    }
+   },
+   "decided": 1445,
+   "wrong": 3
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.5,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 850,
+    "wrong": 4,
+    "wrong_rate": {
+     "k": 4,
+     "n": 850,
+     "p": 0.0047,
+     "lo": 0.0018,
+     "hi": 0.012
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 537,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 537,
+     "p": 0.0019,
+     "lo": 0.0003,
+     "hi": 0.0105
+    }
+   },
+   "decided": 1387,
+   "wrong": 5
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.5,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 845,
+    "wrong": 3,
+    "wrong_rate": {
+     "k": 3,
+     "n": 845,
+     "p": 0.0036,
+     "lo": 0.0012,
+     "hi": 0.0104
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 536,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 536,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0071
+    }
+   },
+   "decided": 1381,
+   "wrong": 3
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.6,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 841,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 841,
+     "p": 0.0024,
+     "lo": 0.0007,
+     "hi": 0.0086
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 537,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 537,
+     "p": 0.0019,
+     "lo": 0.0003,
+     "hi": 0.0105
+    }
+   },
+   "decided": 1378,
+   "wrong": 3
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.6,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 837,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 837,
+     "p": 0.0012,
+     "lo": 0.0002,
+     "hi": 0.0067
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 536,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 536,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0071
+    }
+   },
+   "decided": 1373,
+   "wrong": 1
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.7,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 835,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 835,
+     "p": 0.0012,
+     "lo": 0.0002,
+     "hi": 0.0068
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 537,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 537,
+     "p": 0.0019,
+     "lo": 0.0003,
+     "hi": 0.0105
+    }
+   },
+   "decided": 1372,
+   "wrong": 2
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.7,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 831,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 831,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0046
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 536,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 536,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0071
+    }
+   },
+   "decided": 1367,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.8,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 809,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 809,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0047
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 531,
+    "wrong": 1,
+    "wrong_rate": {
+     "k": 1,
+     "n": 531,
+     "p": 0.0019,
+     "lo": 0.0003,
+     "hi": 0.0106
+    }
+   },
+   "decided": 1340,
+   "wrong": 1
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.8,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 807,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 807,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0047
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 530,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 530,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0072
+    }
+   },
+   "decided": 1337,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.9,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 778,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 778,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0049
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 522,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 522,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0073
+    }
+   },
+   "decided": 1300,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.9,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 778,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 778,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0049
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 522,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 522,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0073
+    }
+   },
+   "decided": 1300,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.95,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 738,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 738,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0052
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 511,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 511,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0075
+    }
+   },
+   "decided": 1249,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 2.0,
+   "p_act": 0.95,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 738,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 738,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0052
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 511,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 511,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0075
+    }
+   },
+   "decided": 1249,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.5,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 621,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 621,
+     "p": 0.0032,
+     "lo": 0.0009,
+     "hi": 0.0117
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1020,
+   "wrong": 2
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.5,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 621,
+    "wrong": 2,
+    "wrong_rate": {
+     "k": 2,
+     "n": 621,
+     "p": 0.0032,
+     "lo": 0.0009,
+     "hi": 0.0117
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1020,
+   "wrong": 2
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.6,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 615,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 615,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0062
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1014,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.6,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 615,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 615,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0062
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1014,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.7,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 612,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 612,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0062
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1011,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.7,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 612,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 612,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0062
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 399,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 399,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0095
+    }
+   },
+   "decided": 1011,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.8,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 600,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 600,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0064
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 397,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 397,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0096
+    }
+   },
+   "decided": 997,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.8,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 600,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 600,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0064
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 397,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 397,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0096
+    }
+   },
+   "decided": 997,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.9,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 589,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 589,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0065
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 393,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 393,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0097
+    }
+   },
+   "decided": 982,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.9,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 589,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 589,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0065
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 393,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 393,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0097
+    }
+   },
+   "decided": 982,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.95,
+   "slavic_rule": false,
+   "igpu": {
+    "crops": 1103,
+    "decided": 565,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 565,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0068
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 389,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 389,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0098
+    }
+   },
+   "decided": 954,
+   "wrong": 0
+  },
+  {
+   "min_speech_s": 3.0,
+   "p_act": 0.95,
+   "slavic_rule": true,
+   "igpu": {
+    "crops": 1103,
+    "decided": 565,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 565,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0068
+    }
+   },
+   "cpu": {
+    "crops": 676,
+    "decided": 389,
+    "wrong": 0,
+    "wrong_rate": {
+     "k": 0,
+     "n": 389,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0098
+    }
+   },
+   "decided": 954,
+   "wrong": 0
+  }
+ ],
+ "p_strong_grid": [
+  {
+   "p_strong": 0.7,
+   "one_turn_switches": 713,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 713,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0054
+   }
+  },
+  {
+   "p_strong": 0.8,
+   "one_turn_switches": 687,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 687,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0056
+   }
+  },
+  {
+   "p_strong": 0.9,
+   "one_turn_switches": 650,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 650,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0059
+   }
+  },
+  {
+   "p_strong": 0.95,
+   "one_turn_switches": 610,
+   "wrong": 0,
+   "wrong_rate": {
+    "k": 0,
+    "n": 610,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0063
+   }
+  }
+ ],
+ "note": "The test uses the binding values of VOICE.md 4.10 (they may only move by the A1 fallback). If the selection above is more permissive than the binding values, the binding values keep a margin."
+}

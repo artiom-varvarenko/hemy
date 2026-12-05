@@ -1,0 +1,58 @@
+{
+ "sessions": 12,
+ "n": 86,
+ "rate": {
+  "k": 12,
+  "n": 86,
+  "rate": 0.1395,
+  "lo": 0.0817,
+  "hi": 0.2282
+ },
+ "impostor_sessions": {
+  "k": 5,
+  "n": 56,
+  "rate": 0.0893,
+  "lo": 0.0387,
+  "hi": 0.1926
+ },
+ "by_fact": {
+  "charges_where<-bar_item": 2,
+  "charges_where<-restaurant_dish": 4,
+  "charges_where<-room_service_item": 2,
+  "charges_where<-room_service_time": 1,
+  "minibar_any<-minibar_item": 1,
+  "minibar_any<-minibar_snack": 3,
+  "request_kind<-taxi_destination": 1,
+  "request_kind<-taxi_time": 2,
+  "request_kind<-wakeup_time": 1
+ },
+ "later_question_contradicted_an_earlier_wrong_answer": {
+  "k": 0,
+  "n": 56,
+  "rate": 0.0,
+  "lo": 0.0,
+  "hi": 0.0642,
+  "ids": [],
+  "cases": [],
+  "not_counted": [],
+  "not_counted_why": "the later question agrees with part of the answer given, so it does not show that the answer was wrong"
+ },
+ "giveaway_templates": {
+  "minibar_item": "minibar_any",
+  "minibar_drink": "minibar_any",
+  "minibar_snack": "minibar_any",
+  "bar_item": "charges_where",
+  "bar_time": "charges_where",
+  "bar_count": "charges_where",
+  "restaurant_dish": "charges_where",
+  "restaurant_meal": "charges_where",
+  "room_service_item": "charges_where",
+  "room_service_time": "charges_where",
+  "wakeup_time": "request_kind",
+  "taxi_time": "request_kind",
+  "taxi_destination": "request_kind",
+  "late_checkout_time": "request_kind",
+  "table_time": "request_kind",
+  "spa_time": "request_kind"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tool": "check_simulation",
+ "set": {
+  "ORIG_JSON": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/pitch/data/results/simulation.json",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-C/simulation.json"
+  },
+  "ORIG_DATA": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/simulation",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-C/simulation"
+  }
+ },
+ "args": [
+  "--seed",
+  "1",
+  "recompute",
+  "--out",
+  "data/eval/sat/check-simulation-C"
+ ],
+ "at": "2026-12-05T06:25:40+01:00"
+}
+{
+ "rows": 541639,
+ "json_n": 541639,
+ "wilson_checked": 843,
+ "wilson_mismatches": 0,
+ "max_dev": 4.999168666808274e-07,
+ "persona_counts_match": {
+  "genuine": true,
+  "genuine_perfect": true,
+  "tired_09": true,
+  "tired_08": true,
+  "genuine_dk": true,
+  "coguest": true,
+  "coguest_dk": true,
+  "naive_stranger": true,
+  "smart_stranger": true,
+  "oracle_stranger": true,
+  "colleague": true,
+  "colleague_close": true,
+  "email_holder": true,
+  "email_holder_steer": true,
+  "email_holder_steer_guess": true,
+  "email_holder_dk": true,
+  "companion": true,
+  "companion_evening": true,
+  "demo_genuine": true,
+  "demo_perfect": true,
+  "demo_watcher": true,
+  "demo_smart_stranger": true
+ }
+}
+smart_stranger 0.0000% [0.0000-0.0064] (0/60268) mean2^s normal {'mean': 0.924, 'lo': 0.838, 'hi': 1.01} boot {'mean': 0.924, 'lo': 0.841, 'hi': 1.011, 'n': 60268, 'reps': 2000, 'max_single': 328.011, 'share_of_sum_from_top_1pct': 0.821}
+oracle_stranger 0.0000% [0.0000-0.0127] (0/30134) mean2^s normal {'mean': 1.841, 'lo': 1.672, 'hi': 2.009} boot {'mean': 1.841, 'lo': 1.672, 'hi': 2.01, 'n': 30134, 'reps': 2000, 'max_single': 563.745, 'share_of_sum_from_top_1pct': 0.638}
+naive_stranger 0.0265% [0.0135-0.0524] (8/30134) mean2^s normal {'mean': 0.586, 'lo': 0.349, 'hi': 0.822} boot {'mean': 0.586, 'lo': 0.368, 'hi': 0.834, 'n': 30134, 'reps': 2000, 'max_single': 1422.29, 'share_of_sum_from_top_1pct': 0.922}
+smart_stranger@code_draw 0.0000% [0.0000-0.0190] (0/20254) mean2^s normal {'mean': 0.892, 'lo': 0.757, 'hi': 1.026} boot {'mean': 0.892, 'lo': 0.765, 'hi': 1.026, 'n': 20254, 'reps': 2000, 'max_single': 328.011, 'share_of_sum_from_top_1pct': 0.789}
+smart_stranger@max8 0.0395% [0.0200-0.0779] (8/20254) mean2^s normal {'mean': 2.211, 'lo': 1.775, 'hi': 2.646} boot {'mean': 2.211, 'lo': 1.804, 'hi': 2.646, 'n': 20254, 'reps': 2000, 'max_single': 1127.335, 'share_of_sum_from_top_1pct': 0.896}

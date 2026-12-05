@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hemy the porter bot: preview</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --day: #ffffff; --night: #0b0f0e; font-family: system-ui, "Helvetica Neue", Arial, sans-serif; }
+  body { margin: 0; background: #eceae5; color: #16181a; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.lead { margin: 0 0 14px; font-size: 15px; color: #4d5257; }
+  .hm-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .top { display: grid; grid-template-columns: 600px 1fr; gap: 32px; padding: 28px 36px; align-items: start; }
+  .stage { width: 600px; height: 600px; border-radius: 28px; background: var(--day); }
+  .controls h2 { font-size: 14px; text-transform: none; letter-spacing: .02em; color: #6b7076; margin: 16px 0 6px; font-weight: 600; }
+  button { font: inherit; font-size: 15px; padding: 9px 14px; border-radius: 999px; border: 1px solid #c9c6bf; background: #fff; margin: 0 6px 8px 0; cursor: pointer; }
+  button.on { background: #16181a; color: #fff; border-color: #16181a; }
+  .ground { padding: 26px 36px 34px; }
+  .ground h2 { margin: 0 0 14px; font-size: 18px; }
+  .ground h3 { margin: 18px 0 8px; font-size: 14px; font-weight: 600; opacity: .65; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px 14px; }
+  .cell { display: flex; flex-direction: column; align-items: center; }
+  .cell .hm-slot { width: var(--s); height: var(--s); }
+  .cell label { font-size: 13px; opacity: .7; margin-top: 2px; }
+  /* contact sheet */
+  body.sheet { background: #fff; }
+  .sheet-wrap { padding: 18px 24px; }
+  .sheet-row { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; padding: 10px 12px 12px; }
+  .sheet-row .cell .hm-slot { width: 196px; height: 196px; }
+  .sheet-row .cell label { font-size: 15px; opacity: .8; }
+  /* one large instance */
+  body.one { margin: 0; }
+  body.one .solo { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+(function () {
+  var LOOPS = ['idle', 'sleep', 'listen', 'talk', 'think', 'work', 'reassure', 'sad'];
+  var SHOTS = { wake: 2300, greet: 1900, goodbye: 1900, nod: 520, happy: 1500, celebrate: 2000, point: 1700, wink: 950, surprised: 1100, confused: 1700 };
+  // the loop each one-shot plays over in the grid
+  var BASE = { wake: 'sleep', greet: 'listen', goodbye: 'idle', nod: 'listen', happy: 'idle', celebrate: 'idle', point: 'idle', wink: 'idle', surprised: 'idle', confused: 'listen' };
+  var THEN = { wake: 'greet', greet: 'listen', celebrate: 'happy' };
+  // grounds: the kiosk (design/DECISION.md, binding) puts Hemy on Swiss red by day and night red at night, and sets three variables
+  var GROUNDS = {
+    red: { bg: '#DA291C', ink: '#fff', night: false, label: 'Kiosk day: Swiss red #DA291C (kiosk sets --hemy-body #FFFFFF, --hemy-ink and --hemy-accent #151313)',
+      vars: { '--hemy-body': '#FFFFFF', '--hemy-ink': '#151313', '--hemy-accent': '#151313' } },
+    nightred: { bg: '#4A0F0C', ink: '#F3E7DE', night: true, label: 'Kiosk night: #4A0F0C + hm-night (kiosk sets --hemy-body #E6D8CE, --hemy-ink #0C0A0A, --hemy-accent #C02E1E)',
+      vars: { '--hemy-body': '#E6D8CE', '--hemy-ink': '#0C0A0A', '--hemy-accent': '#C02E1E' } },
+    day: { bg: '#FFFFFF', ink: '#16181a', night: false, label: 'White ground, no variables set (the SVG\u2019s own fallbacks)', vars: {} },
+    night: { bg: '#0B0F0E', ink: '#dfe7e3', night: true, label: 'Near-black #0B0F0E + hm-night, no variables set', vars: {} }
+  };
+  function paint(el, g) {
+    el.style.background = g.bg; el.style.color = g.ink;
+    Object.keys(g.vars).forEach(function (k) { el.style.setProperty(k, g.vars[k]); });
+  }
+  var ALL = LOOPS.concat(Object.keys(SHOTS));
+  var q = new URLSearchParams(location.search);
+  var view = q.get('view') || 'main';
+  var SRC = '';
+  var count = 0;
+  var rigs = [];
+
+  function makeRig(slot) {
+    count++;
+    var txt = SRC.replace(/id="hm-/g, 'id="hm' + count + '-').replace(/url\(#hm-/g, 'url(#hm' + count + '-');
+    if (count > 1) txt = txt.replace(/<style>[\s\S]*?<\/style>/, ''); // the first copy's style is global
+    slot.innerHTML = txt; // our own file, not API text
+    var svg = slot.querySelector('svg');
+    var r = { svg: svg, state: 'idle', playing: null, speaking: false, night: false, timer: 0 };
+    r.apply = function () {
+      var c = ['hm-state-' + r.state];
+      if (r.playing) c.push('hm-play-' + r.playing);
+      if (r.speaking) c.push('hm-speaking');
+      if (r.night) c.push('hm-night');
+      svg.setAttribute('class', c.join(' '));
+    };
+    r.setState = function (s) { r.state = s; r.apply(); };
+    r.play = function (name, chain) {
+      clearTimeout(r.timer);
+      r.playing = null; r.apply();
+      svg.getBoundingClientRect(); // restart the CSS animations
+      r.playing = name; r.apply();
+      r.timer = setTimeout(function () {
+        r.playing = null;
+        var next = chain ? THEN[name] : null;
+        if (next && SHOTS[next]) { r.apply(); r.play(next, true); return; }
+        if (next) r.state = next;
+        r.apply();
+        if (r.onend) r.onend(name);
+      }, SHOTS[name]);
+    };
+    r.lookAt = function (x, y) {
+      var p = svg.querySelector('.hm-pupils');
+      p.style.transform = 'translate(' + (x * 22).toFixed(1) + 'px,' + (y * 16).toFixed(1) + 'px)';
+    };
+    r.apply();
+    rigs.push(r);
+    return r;
+  }
+
+  function cell(name, size, night, parent) {
+    var c = document.createElement('div'); c.className = 'cell'; c.style.setProperty('--s', size + 'px');
+    var slot = document.createElement('div'); slot.className = 'hm-slot';
+    var lab = document.createElement('label'); lab.textContent = name + (SHOTS[name] ? ' →' : '');
+    c.appendChild(slot); c.appendChild(lab); parent.appendChild(c);
+    var r = makeRig(slot);
+    r.night = night;
+    r.name = name;
+    if (SHOTS[name]) { r.setState(BASE[name]); r.loopShot = name; }
+    else r.setState(name);
+    return r;
+  }
+
+  function replayAll() {
+    rigs.forEach(function (r) { if (r.loopShot) r.play(r.loopShot); });
+  }
+  var autoTimer = 0;
+  function autoReplay() {
+    if (q.get('still')) return;
+    replayAll();
+    autoTimer = setTimeout(autoReplay, 3400);
+  }
+
+  function buildGround(app, key, sizes) {
+    var gr = GROUNDS[key];
+    var g = document.createElement('section'); g.className = 'ground'; paint(g, gr);
+    var h = document.createElement('h2'); h.textContent = gr.label;
+    g.appendChild(h);
+    sizes.forEach(function (s) {
+      var h3 = document.createElement('h3'); h3.textContent = s + ' px' + (s >= 520 ? ' (hero)' : s >= 320 ? ' (outcome)' : ' (companion)');
+      g.appendChild(h3);
+      var row = document.createElement('div'); row.className = 'row'; g.appendChild(row);
+      ALL.forEach(function (name) { cell(name, s, gr.night, row); });
+    });
+    app.appendChild(g);
+    return g;
+  }
+
+  function buildMain(app) {
+    var top = document.createElement('div'); top.className = 'top';
+    var stage = document.createElement('div'); stage.className = 'stage hm-slot';
+    var ctr = document.createElement('div'); ctr.className = 'controls';
+    top.appendChild(stage); top.appendChild(ctr); app.appendChild(top);
+    var big = makeRig(stage);
+    ctr.innerHTML = '<h1>Hemy, the porter bot</h1><p class="lead">The hotel’s AI assistant in a porter’s cap. Move the pointer: the eyes follow (lookAt on .hm-pupils). One-shots play over the current loop. The kiosk grounds set --hemy-body, --hemy-ink and --hemy-accent as design/DECISION.md section 3.2 does.</p>';
+    function group(title, names, fn) {
+      var h = document.createElement('h2'); h.textContent = title; ctr.appendChild(h);
+      var wrap = document.createElement('div'); ctr.appendChild(wrap);
+      names.forEach(function (n) {
+        var b = document.createElement('button'); b.textContent = n; b.dataset.n = n;
+        b.addEventListener('click', function () { fn(n, b, wrap); });
+        wrap.appendChild(b);
+      });
+      return wrap;
+    }
+    var loopWrap = group('Loops (hm-state-*)', LOOPS, function (n, b, wrap) {
+      big.setState(n);
+      Array.prototype.forEach.call(wrap.children, function (x) { x.classList.toggle('on', x === b); });
+    });
+    loopWrap.children[0].classList.add('on');
+    group('One-shots (hm-play-*)', Object.keys(SHOTS), function (n) {
+      if (n === 'wake') {
+        big.setState('sleep');
+        Array.prototype.forEach.call(loopWrap.children, function (x) { x.classList.toggle('on', x.dataset.n === 'sleep'); });
+        setTimeout(function () { big.play('wake', true); }, 400);
+        big.onend = function (name) {
+          if (name === 'greet') Array.prototype.forEach.call(loopWrap.children, function (x) { x.classList.toggle('on', x.dataset.n === 'listen'); });
+        };
+      } else big.play(n, n === 'celebrate');
+    });
+    group('Overlays', ['hm-speaking', 'hm-night'], function (n, b) {
+      b.classList.toggle('on');
+      if (n === 'hm-speaking') big.speaking = b.classList.contains('on');
+      else big.night = b.classList.contains('on');
+      big.apply();
+    });
+    document.addEventListener('pointermove', function (e) {
+      var rc = stage.getBoundingClientRect();
+      var cx = rc.left + rc.width * 0.5, cy = rc.top + rc.height * (374 / 1024);
+      var x = Math.max(-1, Math.min(1, (e.clientX - cx) / (rc.width * 0.9)));
+      var y = Math.max(-1, Math.min(1, (e.clientY - cy) / (rc.height * 0.9)));
+      big.lookAt(x, y);
+    });
+    var gridHost = document.createElement('div'); app.appendChild(gridHost);
+    var stageGround = 'red';
+    function setStageGround(k) {
+      stageGround = k; var gr = GROUNDS[k];
+      stage.style.background = gr.bg;
+      ['--hemy-body', '--hemy-ink', '--hemy-accent'].forEach(function (v) { stage.style.removeProperty(v); });
+      Object.keys(gr.vars).forEach(function (v) { stage.style.setProperty(v, gr.vars[v]); });
+      big.night = gr.night; big.apply();
+    }
+    setStageGround('red');
+    group('Stage ground', Object.keys(GROUNDS), function (k, b, wrap) {
+      setStageGround(k);
+      Array.prototype.forEach.call(wrap.children, function (x) { x.classList.toggle('on', x === b); });
+    }).children[0].classList.add('on');
+    group('Grid below: every state at 520, 320 and 160 px on', Object.keys(GROUNDS), function (k, b, wrap) {
+      rigs.length = 1; gridHost.innerHTML = '';
+      buildGround(gridHost, k, [520, 320, 160]);
+      Array.prototype.forEach.call(wrap.children, function (x) { x.classList.toggle('on', x === b); });
+    }).children[0].classList.add('on');
+    buildGround(gridHost, 'red', [520, 320, 160]);
+    autoReplay();
+    window.HM.big = big;
+  }
+
+  function buildSheet(app) {
+    document.body.className = 'sheet';
+    var keys = q.get('set') === 'neutral' ? ['day', 'night'] : ['red', 'nightred'];
+    var wrap = document.createElement('div'); wrap.className = 'sheet-wrap'; app.appendChild(wrap);
+    keys.forEach(function (k) {
+      var gr = GROUNDS[k];
+      for (var i = 0; i < 2; i++) {
+        var row = document.createElement('div'); row.className = 'sheet-row'; paint(row, gr);
+        ALL.slice(i * 9, i * 9 + 9).forEach(function (name) { cell(name, 196, gr.night, row); });
+        wrap.appendChild(row);
+      }
+    });
+  }
+
+  function buildOne(app) {
+    document.body.className = 'one';
+    var gr = GROUNDS[q.get('ground') || 'red'] || GROUNDS.red;
+    var night = gr.night;
+    var solo = document.createElement('div'); solo.className = 'solo'; paint(solo, gr);
+    var size = +(q.get('size') || 1000);
+    var c = document.createElement('div'); c.className = 'hm-slot'; c.style.width = size + 'px'; c.style.height = size + 'px';
+    solo.appendChild(c); app.appendChild(solo);
+    var r = makeRig(c); r.night = night;
+    var s = q.get('state') || 'idle';
+    if (SHOTS[s]) { r.setState(BASE[s]); } else r.setState(s);
+    window.HM.one = r;
+  }
+
+  function buildGridOnly(app) {
+    var key = GROUNDS[q.get('ground')] ? q.get('ground') : 'red';
+    var sizes = (q.get('sizes') || '520,320,160').split(',').map(Number);
+    buildGround(app, key, sizes);
+    document.body.style.background = GROUNDS[key].bg;
+  }
+
+  window.HM = { rigs: rigs, replayAll: replayAll, SHOTS: SHOTS, BASE: BASE, ALL: ALL };
+  fetch('hemy.svg').then(function (res) { return res.text(); }).then(function (t) {
+    SRC = t;
+    var app = document.getElementById('app');
+    if (view === 'sheet') buildSheet(app);
+    else if (view === 'one') buildOne(app);
+    else if (view === 'grid') buildGridOnly(app);
+    else buildMain(app);
+    window.HM.ready = true;
+  });
+})();
+</script>
+</body>
+</html>

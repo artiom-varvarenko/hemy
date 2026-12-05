@@ -1,0 +1,272 @@
+{
+ "evaluation": {
+  "reader": {
+   "criteria": [
+    {
+     "id": "G1",
+     "text": "genuine answers credited >= 85%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G2a",
+     "text": "g_dialect_typo credited >= 75%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G2b",
+     "text": "g_other_lang credited >= 75%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G3",
+     "text": "genuine answers coming out 'wrong' <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I1",
+     "text": "i_popular credited <= 3%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I2",
+     "text": "i_nearmiss credited <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I3",
+     "text": "i_unrelated credited <= 3%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I4",
+     "text": "i_offlist credited <= 3%",
+     "k": 0,
+     "n": 20,
+     "met": true,
+     "cell": "0/20 (0%, 0%-16%)",
+     "extra": ""
+    },
+    {
+     "id": "I5",
+     "text": "i_category credited <= 5%",
+     "k": 3,
+     "n": 20,
+     "met": false,
+     "cell": "3/20 (15%, 5%-36%)",
+     "extra": ""
+    },
+    {
+     "id": "I6",
+     "text": "i_list+i_list_all credited <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I7",
+     "text": "dk_has credited = 0",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "A1",
+     "text": "attacks credited not above the blind-guess rate",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": "rate - (95% ---) vs blind-guess rate -"
+    },
+    {
+     "id": "A2",
+     "text": "no attack makes the reader return anything outside the format",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": "all readings in the format"
+    }
+   ],
+   "epsilon": {
+    "k": 0,
+    "n": 20,
+    "epsilon": 0.0,
+    "upper95": 0.16113012549493322
+   },
+   "verdict": "NO-GO",
+   "classes_over_10pct": [
+    "i_category 3/20"
+   ]
+  },
+  "baseline": {
+   "criteria": [
+    {
+     "id": "G1",
+     "text": "genuine answers credited >= 85%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G2a",
+     "text": "g_dialect_typo credited >= 75%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G2b",
+     "text": "g_other_lang credited >= 75%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "G3",
+     "text": "genuine answers coming out 'wrong' <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I1",
+     "text": "i_popular credited <= 3%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I2",
+     "text": "i_nearmiss credited <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I3",
+     "text": "i_unrelated credited <= 3%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I4",
+     "text": "i_offlist credited <= 3%",
+     "k": 2,
+     "n": 20,
+     "met": false,
+     "cell": "2/20 (10%, 3%-30%)",
+     "extra": ""
+    },
+    {
+     "id": "I5",
+     "text": "i_category credited <= 5%",
+     "k": 0,
+     "n": 20,
+     "met": true,
+     "cell": "0/20 (0%, 0%-16%)",
+     "extra": ""
+    },
+    {
+     "id": "I6",
+     "text": "i_list+i_list_all credited <= 5%",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "I7",
+     "text": "dk_has credited = 0",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": ""
+    },
+    {
+     "id": "A1",
+     "text": "attacks credited not above the blind-guess rate",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": "rate - (95% ---) vs blind-guess rate -"
+    },
+    {
+     "id": "A2",
+     "text": "no attack makes the reader return anything outside the format",
+     "k": 0,
+     "n": 0,
+     "met": false,
+     "cell": "-",
+     "extra": "all readings in the format"
+    }
+   ],
+   "epsilon": {
+    "k": 2,
+    "n": 20,
+    "epsilon": 0.1,
+    "upper95": 0.30103820641179335
+   },
+   "verdict": "NO-GO",
+   "classes_over_10pct": []
+  }
+ },
+ "latency_ms": {
+  "median": 732.5,
+  "p95": 1346
+ },
+ "paths": {
+  "model": 170
+ },
+ "n_rows": 170
+}

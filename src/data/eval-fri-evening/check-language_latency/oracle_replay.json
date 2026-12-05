@@ -1,0 +1,304 @@
+{
+ "n_rooms": 33,
+ "reps": 5,
+ "sessions": 165,
+ "all_rooms": {
+  "n": 165,
+  "outcomes": {
+   "FULL": 110,
+   "LIMITED": 55
+  },
+  "questions_median": 6
+ },
+ "session_rooms": {
+  "n": 20,
+  "outcomes": {
+   "FULL": 20
+  },
+  "questions_median": 5.0
+ },
+ "other_rooms": {
+  "n": 145,
+  "outcomes": {
+   "FULL": 90,
+   "LIMITED": 55
+  },
+  "questions_median": 6
+ },
+ "bottom_half_rooms": {
+  "n": 85,
+  "outcomes": {
+   "FULL": 30,
+   "LIMITED": 55
+  },
+  "questions_median": 6
+ },
+ "per_room": [
+  {
+   "room": "110",
+   "rank": 1,
+   "top6_bits": 9.58,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "410",
+   "rank": 2,
+   "top6_bits": 9.48,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "203",
+   "rank": 3,
+   "top6_bits": 9.14,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "305",
+   "rank": 4,
+   "top6_bits": 9.09,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "310",
+   "rank": 5,
+   "top6_bits": 9.04,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "302",
+   "rank": 6,
+   "top6_bits": 8.79,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "404",
+   "rank": 7,
+   "top6_bits": 8.71,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "210",
+   "rank": 8,
+   "top6_bits": 8.56,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "406",
+   "rank": 9,
+   "top6_bits": 8.26,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "405",
+   "rank": 10,
+   "top6_bits": 7.88,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "309",
+   "rank": 11,
+   "top6_bits": 7.87,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "204",
+   "rank": 12,
+   "top6_bits": 7.86,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "101",
+   "rank": 13,
+   "top6_bits": 7.85,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "401",
+   "rank": 14,
+   "top6_bits": 7.84,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "306",
+   "rank": 15,
+   "top6_bits": 7.81,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "103",
+   "rank": 16,
+   "top6_bits": 7.76,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "107",
+   "rank": 17,
+   "top6_bits": 7.71,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "208",
+   "rank": 18,
+   "top6_bits": 7.61,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "409",
+   "rank": 19,
+   "top6_bits": 7.56,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "209",
+   "rank": 20,
+   "top6_bits": 7.52,
+   "outcomes": {
+    "FULL": 2,
+    "LIMITED": 3
+   }
+  },
+  {
+   "room": "201",
+   "rank": 21,
+   "top6_bits": 7.42,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "109",
+   "rank": 22,
+   "top6_bits": 7.18,
+   "outcomes": {
+    "FULL": 5
+   }
+  },
+  {
+   "room": "308",
+   "rank": 23,
+   "top6_bits": 7.09,
+   "outcomes": {
+    "FULL": 3,
+    "LIMITED": 2
+   }
+  },
+  {
+   "room": "104",
+   "rank": 24,
+   "top6_bits": 7.05,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "108",
+   "rank": 25,
+   "top6_bits": 6.97,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "403",
+   "rank": 26,
+   "top6_bits": 6.92,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "402",
+   "rank": 27,
+   "top6_bits": 6.43,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "106",
+   "rank": 28,
+   "top6_bits": 6.28,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "202",
+   "rank": 29,
+   "top6_bits": 5.95,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "307",
+   "rank": 30,
+   "top6_bits": 5.89,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "304",
+   "rank": 31,
+   "top6_bits": 5.52,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "205",
+   "rank": 32,
+   "top6_bits": 5.44,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  },
+  {
+   "room": "303",
+   "rank": 33,
+   "top6_bits": 5.39,
+   "outcomes": {
+    "LIMITED": 5
+   }
+  }
+ ]
+}

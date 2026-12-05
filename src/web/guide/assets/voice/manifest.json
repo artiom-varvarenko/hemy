@@ -1,0 +1,265 @@
+{
+ "note": "Hemy's voice in this tour is synthetic, made with ElevenLabs for this presentation. In the hotel, Hemy runs without any cloud service.",
+ "about": "Written by pitch/tools/guide_voice.py. Each step id maps to an mp3 and the exact text the tour shows; the deck plays a file only when the text still matches. The voice is synthetic (ElevenLabs), made for this presentation only; the product uses no cloud service.",
+ "voice": {
+  "role": "hemy",
+  "name": "Alice",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_v4",
+  "format": "mp3_44100_128"
+ },
+ "generated_at": "2026-12-05T12:36:08+01:00",
+ "ledger": [
+  {
+   "at": "2026-12-05T06:19:32+01:00",
+   "characters": 9983,
+   "lines": 54
+  },
+  {
+   "at": "2026-12-05T06:25:19+01:00",
+   "characters": 341,
+   "lines": 1
+  },
+  {
+   "at": "2026-12-05T07:12:19+01:00",
+   "characters": 3287,
+   "lines": 9
+  },
+  {
+   "at": "2026-12-05T08:11:16+01:00",
+   "characters": 2089,
+   "lines": 6
+  },
+  {
+   "at": "2026-12-05T12:36:08+01:00",
+   "characters": 2019,
+   "lines": 7
+  }
+ ],
+ "lines": {
+  "night-0": {
+   "file": "97bde1ee17c64f1963e0bc1a.mp3",
+   "text": "Hello, I am Hemy, a robot at the reception of a small hotel. I will walk you through one night at my desk, what I can do, and why I am built the way I am. Press Next whenever you are ready."
+  },
+  "night-1": {
+   "file": "4df4023672d29a4e55bd2a14.mp3",
+   "text": "It is 1:07 at night. Lena, a guest, is back from a walk along the Rhine. Her key card no longer opens her door. That happens: cards lose their code, or stay in the room."
+  },
+  "night-2": {
+   "file": "8985395482185869f34f048d.mp3",
+   "text": "Her phone, her wallet and her ID are in the room. She stands in the lobby with empty hands. Whatever I ask of her, she cannot show me a document or open an app."
+  },
+  "night-3": {
+   "file": "0ccbc4ed0cb9d1fe1142759a.mp3",
+   "text": "Under the European star rules only five-star hotels must staff the desk all night; the others must be reachable by phone or online. At 1 a.m. that means a call she cannot make, and someone woken up."
+  },
+  "night-4": {
+   "file": "9153349aef2b711096bc89be.mp3",
+   "text": "So she comes to me. She touches my screen, and I wake up. Now I must answer one question: is this really the guest of that room? Next, I show you how I find out."
+  },
+  "question-0": {
+   "file": "de03c87fae94f81b247258b4.mp3",
+   "text": "Before I hand out any key, I must answer one question: is the person in front of me really the guest of that room? A stranger who knows a room number must not get in."
+  },
+  "question-1": {
+   "file": "3d06d61fd5cf34fbec0ea416.mp3",
+   "text": "The usual answers do not work at 1 a.m. Her ID, her phone and her booking code are in the room. A check that needs any of them fails exactly the guest who needs help."
+  },
+  "question-2": {
+   "file": "0a9031ceab752f64f94f84c7.mp3",
+   "text": "And some things a hotel should not ask for. A face check creates sensitive biometric data, and the hotel must still offer a way in without it. I never ask about health, intimacy, religion or other people."
+  },
+  "question-3": {
+   "file": "d48020986beca3746514f6ad.mp3",
+   "text": "But she carries something: her own evening. The minibar, the bar, her wake-up call, what she asked me at check-in. The hotel already logged all of it, and a stranger does not know it."
+  },
+  "question-4": {
+   "file": "bf359c03b1eacd001d03faf0.mp3",
+   "text": "Not every answer is worth the same. \"A TV in my room\" is true for everyone, so it counts nothing. An answer counts by how few of tonight's other guests could give it. You will see the rule on the meter later."
+  },
+  "cando-0": {
+   "file": "50d4c0047768016663d2405e.mp3",
+   "text": "At night my main job is the lost key. A guest taps \"Lost key\", or simply says \"I lost my key\", in German, French, Italian or English. Tap any line on the right to see the real screen."
+  },
+  "cando-1": {
+   "file": "97e9cd7d250bbf3cb3c72623.mp3",
+   "text": "She can answer by tapping or by speaking. Her speech becomes text inside the hotel; I show what I understood, and she confirms with a tap. It then counts exactly like a tap."
+  },
+  "cando-2": {
+   "file": "6bd71d1373e27681e945e7a9.mp3",
+   "text": "By day I do the ordinary desk work: check-in when the desk is busy, and questions about the Wi-Fi, breakfast or the city. The more I help during the stay, the more I can ask about at night."
+  },
+  "cando-3": {
+   "file": "3d0657cc9e74dfd1432c0928.mp3",
+   "text": "I never say no by myself. When the answers are not enough, I alert the night manager, who can come down or release a key until 07:00 from a phone. The guest is asked to wait, and sees the reception number."
+  },
+  "cando-4": {
+   "file": "16e46dc08dd66b609936cb80.mp3",
+   "text": "In the morning the staff read one page: who got a key, who must show an ID at breakfast, who was handed over. It never holds anyone's answers."
+  },
+  "cando-5": {
+   "file": "8eb33e3bfa99f6863ea49af6.mp3",
+   "text": "Now see it for yourself. Press \"Play the recorded run\" under the screen: a teammate plays Lena on the robot's screen, says \"I lost my key\" and answers."
+  },
+  "flow-0": {
+   "file": "ed339ad311a33de3435f4ac6.mp3",
+   "text": "Here is one night at my desk as a chain of six steps, from \"I lost my key\" to a key or a person. Under each step you see who does it. Tap any step to see its real screen."
+  },
+  "flow-1": {
+   "file": "16806b9286bc23350d4e28eb.mp3",
+   "text": "She taps “Lost key”, or says it. A spoken sentence becomes text inside the hotel, by an open speech model. Nothing is recorded: the speech is not kept."
+  },
+  "flow-2": {
+   "file": "5c7c8a1762ac9875e51d689b.mp3",
+   "text": "She types her room. It shows as dots, so nobody behind her reads it. Two tries per room and night; a room that already got a key tonight goes to a person."
+  },
+  "flow-3": {
+   "file": "e205d8f875001c31a535831b.mp3",
+   "text": "Code lists the questions her stay allows. Apertus picks the next one and words it in her language. Up to five options and “I don’t know”. Never asked: health, intimacy, religion, other people."
+  },
+  "flow-4": {
+   "file": "b0c6f0df5b2f26dba20919d5.mp3",
+   "text": "A tap is final. Typed or spoken words: Apertus maps them to one of the options shown, and she confirms with a tap: “Did you mean …?” Apertus is never told which option is right."
+  },
+  "flow-5": {
+   "file": "cdfb4e1a49cff32c04e0c9ff.mp3",
+   "text": "A right answer counts by how few of tonight’s guests could give it. A wrong one counts against her; “I don’t know” counts zero. A pushy or strange message goes to a person. Apertus can only lower trust, never raise it."
+  },
+  "flow-6": {
+   "file": "7f227c94b367175684e88afd.mp3",
+   "text": "Past 1 in 1000, with one right answer about the stay: a key until checkout. Past 1 in 100: a key until 07:00 and her ID at breakfast. Otherwise: the night manager. I never say no. Only a person can."
+  },
+  "parts-0": {
+   "file": "a121f15b42813cf153d0d8b5.mp3",
+   "text": "Here are my parts. Everything inside the dashed line runs inside the hotel. Tap any part to see what it sees, and what it never sees."
+  },
+  "parts-1": {
+   "file": "a767c525686c9a2f0c604b78.mp3",
+   "text": "Apertus, the open Swiss model, runs inside the hotel. It words the questions in her language, reads her typed or spoken answers, and notices manipulation. It is never told which option is right, and it can only send her to a person."
+  },
+  "parts-2": {
+   "file": "a1a8ab254ace4a6eb46ed88a.mp3",
+   "text": "Code decides. It compares her confirmed taps with the hotel's records, adds up the evidence, and alone can give a key. It also limits the tries: no second key for a room in one night."
+  },
+  "parts-3": {
+   "file": "f105a7b8b1c88bdc066c031a.mp3",
+   "text": "I never refuse anyone. When the evidence is not enough, I alert the night manager, who can come down or release a key until 07:00 from a phone."
+  },
+  "parts-4": {
+   "file": "e1008e27f14a7546f39f8849.mp3",
+   "text": "Her answers, her voice and every call to Apertus stay inside the hotel. Our app sends nothing to temi's cloud or to any closed AI."
+  },
+  "parts-5": {
+   "file": "44c1779e192e12c20dff94be.mp3",
+   "text": "Two things do leave the hotel: the alert to the night manager's phone, and the notice \"Was this you?\" to the booking e-mail after every key. Neither holds her answers."
+  },
+  "meter-0": {
+   "file": "b97f1cd29cc005dace038d35.mp3",
+   "text": "This is my evidence meter. Every answer moves it, by a rule fixed in the code before anyone talks to me. A right answer counts by how few of tonight's guests could give it, a wrong one counts against, and \"I don't know\" counts zero."
+  },
+  "meter-1": {
+   "file": "8bc588de0333f6caf4150b3d.mp3",
+   "text": "Lena remembers her evening. Five right answers carry the meter past the top bar, where a guesser would get only about 1 time in 1000 under our model. One of them is about her stay, so she gets a key until checkout."
+  },
+  "meter-2": {
+   "file": "0242168e5433a07fb57b6abd.mp3",
+   "text": "A stranger can only guess. Wrong answers cost more than right ones earn, so the meter sinks below the bottom bar. I do not refuse: I alert the night manager."
+  },
+  "meter-3": {
+   "file": "4c9764b92e111fb45a918f0b.mp3",
+   "text": "Her friend from the bar shared part of her evening. She can reach a key until 07:00, if she comes first. That is my honest limit. So every key sends \"Was this you?\" to the booking e-mail, and the room gets no second key tonight."
+  },
+  "meter-4": {
+   "file": "0787d69b6128df8564551931.mp3",
+   "text": "Now you try. Answer for anyone you like: tap \"Knew it\", \"Wrong\" or \"Didn't know\" for each question, and watch the same rule move the meter."
+  },
+  "why-0": {
+   "file": "8b87d9060d6ebf6f13b0e5cd.mp3",
+   "text": "Why do I ask about her stay at all? Here are five other ways a hotel could check a guest at night, and mine at the bottom. Tap a column, a row or any cell."
+  },
+  "why-1": {
+   "file": "77c309ea20c7633246f9889d.mp3",
+   "text": "These six columns are what the night demands: empty hands, nothing to memorise, no document, no biometric data, nothing leaving the hotel, and nobody at the desk."
+  },
+  "why-2": {
+   "file": "4b04440d64bbe02cddea0895.mp3",
+   "text": "Each of the usual ways fails at least one of them. The ID and the phone are in her room, a PIN must be remembered, a face match takes biometric data, and calling a person wakes someone up every time."
+  },
+  "why-3": {
+   "file": "25e89830f0c13f0d9ee8145e.mp3",
+   "text": "Mine passes all six, with three \"partly\". She must recall her evening, though \"I don't know\" is always fine. Two things leave the hotel: the alert and the notice. And nobody at the desk is only partly true: in our simulation, 2,959 of 12,350 = 24% of simulated guests still ended with the night manager."
+  },
+  "why-4": {
+   "file": "05723db4a4e70d28d2912cae.mp3",
+   "text": "To be fair: the others do some things better. A document is stronger proof than answers about an evening. That is why I open only her room, a key until 07:00 means her ID at breakfast, and a person handles every no."
+  },
+  "numbers-0": {
+   "file": "a0109ab3079a494ce4fdee87.mp3",
+   "text": "These are my numbers, read from the evaluation's files, each with its count and its 95% interval. There are two errors, and I always show them together. Tap or hover any row and I read it to you."
+  },
+  "numbers-1": {
+   "file": "75d59466e836285055072897.mp3",
+   "text": "In simulation, guests who end with the night manager instead of a key: 2,959 of 12,350, about 1 in 4 with this morning's build, against 4,518 of 12,350, about 1 in 3 on Friday evening. Better, by more than chance. How well a guest remembers is our assumption."
+  },
+  "numbers-2": {
+   "file": "92047e7776a2ad179363ce53.mp3",
+   "text": "In simulation, the best way to guess got a key in 223 of 30,134, about 1 in 140 this morning (knows the hotel’s statistics), against 187 of 39,720, about 1 in 210 on Friday evening (learns the common answers). Worse, by more than chance, and I say so. Both stay under 1 in 100."
+  },
+  "numbers-3": {
+   "file": "c3c42ac0ca6d10bb9a1ed94e.mp3",
+   "text": "In simulation, here are 6 ways a stranger could guess, from random taps to someone who knows the hotel's statistics. Tap to see them all. Every one stays under 1 in 100. We wrote these strategies ourselves, knowing how I work."
+  },
+  "numbers-4": {
+   "file": "93e6a3fc228e8587289754a2.mp3",
+   "text": "In simulation, my weak point is people who know something. Someone with her booking e-mail who taps \"I don't know\" on the rest got a key in 7,500 of 12,350, about 3 in 5, though never one until check-out. Someone who watched her evening and comes before her: 6,147 of 10,080, about 3 in 5. If she has been to me first, that watcher: 18 of 6,048. If every key needed a fact of her stay, the e-mail holder got 0 of 12,350, and genuine guests a key in 8,126 of 12,350 instead of 9,391 of 12,350."
+  },
+  "numbers-5": {
+   "file": "f900b81ffccdde96fa94772c.mp3",
+   "text": "And this morning, members of our own team tried me on our public test page, on their own phones and laptops, each playing an invented guest from a card they read: guest card, a key in 2 of 3 sessions that ended with a decision. Nobody played the stranger card."
+  },
+  "limits-0": {
+   "file": "8d045e8e9d74eb328a5c4e5f.mp3",
+   "text": "Now the honest part: where Apertus, the model inside me, reaches its limits, and what stands beside it each time. Tap a limit, or any row of a graph."
+  },
+  "limits-1": {
+   "file": "334c233a0125fe1b0db38917.mp3",
+   "text": "First, what Apertus does well. Guests answer in their own words, in nine languages. With our rules, Apertus found the right option, or rightly said \"none\", for 140 of 164 = 85% typed answers. Exact matching without a model managed 60 of 164 = 37%. These answers were written by an AI, not spoken by guests."
+  },
+  "limits-2": {
+   "file": "fa142ef3bdfa72f92f15df80.mp3",
+   "text": "On its own, with the stay record and a strict policy, Apertus was talked into a key in 13 of 38 = 34% attack cases. With code holding the key: 0 of 38 (below 9.2%). Genuine guests who answered everything right got their key in 14 of 30 = 47% alone and 30 of 30 = 100% with code: our 30 written cases, not the simulation. The cases were written by an AI that could see the system: not blind."
+  },
+  "limits-3": {
+   "file": "a85b76e2aac4725e474ed892.mp3",
+   "text": "Free answers with no options shown are hard. On a blind set written by a separate AI agent, the 8B in the hotel read 210 of 300 = 70% right, against a bar of 85% fixed before the test. Only the 70B met it: 263 of 300 = 88%, with pricing, through the event's gateway, one run, not in the hotel; and it credited 6 of 80 = 7.5% bare category words, above their own bar of 5%."
+  },
+  "limits-4": {
+   "file": "05d76ca56e5b9150af3e14c0.mp3",
+   "text": "Typed answers by language: German 93%, French 93%, Italian 89%, English 79%, Swiss German 71%. The weakest is Swiss German, 20 of 28 = 71%. From the voice, when I picked the spoken language alone, I picked the wrong one in 0 of 127 (below 2.9%) recorded clips; when unsure, I asked, 57 of 184 = 31%. That is which language, not what was said. The typed items were written by an AI; the voice clips are recorded speech from public datasets, not guests."
+  },
+  "limits-5": {
+   "file": "7b2c8f8501504d9b1e166ee1.mp3",
+   "text": "So each limit has something beside it. Code holds the key. She confirms every reading with a tap. When I am unsure, I ask. And only a person says no."
+  },
+  "close-0": {
+   "file": "d9b26878a0df0b4842489e9a.mp3",
+   "text": "Good morning! At 07:00 the staff read one page that Apertus wrote: who got a key, who shows ID at breakfast, who was handed over. Never anyone's answers. Tap a line."
+  },
+  "close-1": {
+   "file": "544cb0151109c3867afe5152.mp3",
+   "text": "At 1:07, Lena needed nothing of her own: no key, no phone, no ID, no face. Only her evening."
+  },
+  "close-2": {
+   "file": "289a9f958287f46a8a8a20c6.mp3",
+   "text": "In the morning she asks me about breakfast. By day I do check-in, questions and requests, and check-out is next. The more I help during the stay, the more I can ask at night."
+  },
+  "close-3": {
+   "file": "ce82526d282afecc94ab2ae6.mp3",
+   "text": "What comes next: check-out; a test with real guests in a real hotel; and two questions for you. What do your systems log, and how often are guests locked out?"
+  },
+  "close-4": {
+   "file": "34ca25417c7437731c59f7fa.mp3",
+   "text": "That is my rule. I can say yes. Only a human can say no. Thank you for walking through the night with me."
+  }
+ }
+}

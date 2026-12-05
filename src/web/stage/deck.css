@@ -1,0 +1,394 @@
+/* Hemy stage deck: the design system of the pitch slides. One 1920 x 1080 canvas, scaled to fit any screen.
+   Colours mirror src/web/shared/tokens.css (design/DECISION.md, keycard; values of 17:55). Night for slides 1-9,
+   day for slide 10 (pitch/STORY.md section 3). Chrome 106 rules (docs/CONTRACT.md section 10): no nesting,
+   no :has() for layout, no color-mix/oklch, no dvh, no text-wrap: balance. Animate transform and opacity only.
+   Fonts are self-hosted copies in ./fonts (SIL OFL 1.1), so the deck also works from a plain static server. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/Archivo-var-latin.woff2") format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-var-latin.woff2") format("woff2");
+  font-weight: 400 700; font-stretch: 75% 100%; font-style: normal; font-display: block;
+}
+
+:root {
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;   /* headlines and every numeral */
+  --f-text: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  /* four sizes. Nothing on a slide is smaller than S. */
+  --fs-s: 26px;    /* S: source lines, labels, small print, badges, the mark */
+  --fs-m: 36px;    /* M: sublines, body lines, lists, the corner clock */
+  --fs-l: 72px;    /* L: headlines, rule lines */
+  --fs-xl: 216px;  /* XL: Archivo numerals only (the clock, a big number) */
+  /* the grid of the canvas */
+  --m: 72px;       /* outer margin */
+  --g: 24px;       /* gutter */
+  --split: 864px;  /* width of the field: 45% of the canvas */
+  --rail: 56px;    /* top of the mark and the corner */
+  --top: 168px;    /* top of the headline */
+  --foot: 136px;   /* band kept free for the footer */
+  --r: 12px;       /* corner radius: echoes the key card corner */
+  --measure-l: 960px;  /* longest headline line */
+  --measure-m: 900px;  /* longest body line */
+  /* motion (DECISION section 7) */
+  --e-out: cubic-bezier(.16, 1, .3, 1);
+  --e-in-out: cubic-bezier(.65, 0, .35, 1);
+  --e-spring: cubic-bezier(.3, 1.5, .5, 1);
+  --d-fast: 180ms; --d-mid: 320ms; --d-slow: 640ms;
+}
+
+/* ---------------------------------------------------------------- palettes, set per slide (data-palette) */
+/* night (slides 1-9): the kiosk's night tokens. No white anywhere; the one lit thing is the accent. */
+.slide, .palette-night {
+  --c-ground: #171211;     /* warm black: the work column */
+  --c-ink: #ECE3DB;
+  --c-ink-soft: #A3958C;   /* 6.4:1 on ground */
+  --c-line: #3A2E2B;
+  --c-surface: #2B2220;
+  --c-field: #4A0F0C;      /* night red: the field */
+  --c-field-ink: #F3E7DE;  /* 12.7:1 on the field */
+  --c-field-ink-soft: #C4AAA3;  /* field-ink at 72% on the field, 7.3:1 */
+  --c-support: #F3E7DE;
+  --c-accent: #C02E1E;     /* the one lit accent. Never on the night field (2.7:1) */
+  --c-ok: #5FBF86; --c-warn: #E0A64A; --c-stop: #F08A7E;   /* text only, ops pages; avoid on slides */
+  --c-focus: #ECE3DB;
+  --k-card: #0C0A0A; --k-card-ink: #E8DDD4; --k-card-mark: #C02E1E; --k-card-edge: rgba(243,231,222,.14);
+  --k-slot: #1A0504; --k-sheen: rgba(243,231,222,.10);
+  --hemy-body: #E6D8CE; --hemy-ink: #0C0A0A; --hemy-accent: #C02E1E;
+}
+/* day (slide 10, from 07:00): Swiss red field, warm paper, black key card. The switch is instant, never animated. */
+.slide[data-palette="day"], .palette-day {
+  --c-ground: #F2F1EE;
+  --c-ink: #151313;
+  --c-ink-soft: #5C5653;   /* 6.4:1 on ground */
+  --c-line: #D3CFC9;
+  --c-surface: #E2DFDA;
+  --c-field: #DA291C;      /* Swiss red */
+  --c-field-ink: #FFFFFF;  /* 4.9:1 on red; every text on red is 26 px or more */
+  --c-field-ink-soft: #FFE6E3;
+  --c-support: #FFFFFF;
+  --c-accent: #151313;     /* by day the accent is the black of the key card */
+  --c-ok: #1E7144; --c-warn: #8A5300; --c-stop: #A3190F;
+  --c-focus: #151313;
+  --k-card: #151313; --k-card-ink: #FFFFFF; --k-card-mark: #DA291C; --k-card-edge: rgba(255,255,255,0);
+  --k-slot: #8E1A11; --k-sheen: rgba(255,255,255,.16);
+  --hemy-body: #FFFFFF; --hemy-ink: #151313; --hemy-accent: #151313;
+}
+
+/* ---------------------------------------------------------------- page, viewport, stage (letterboxed) */
+html, body { margin: 0; padding: 0; background: #000; }
+html, body { height: 100%; overflow: hidden; }
+body {
+  font-family: var(--f-text); font-weight: 450; color: #ECE3DB;
+  -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision;
+  -webkit-tap-highlight-color: transparent;
+}
+#viewport { position: fixed; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; background: #000; }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+body.cursor-idle, body.cursor-idle * { cursor: none !important; }
+
+/* ---------------------------------------------------------------- a slide */
+.slide {
+  position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden;
+  background: var(--c-ground); color: var(--c-ink);
+  font-family: var(--f-text); font-size: var(--fs-m); font-weight: 450; line-height: 1.3;
+  -webkit-user-select: none; user-select: none;
+}
+.slide[hidden] { display: none; }
+.slide-body { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.slide h1, .slide h2, .slide h3, .slide p, .slide ul, .slide ol, .slide dl, .slide dd, .slide dt, .slide figure { margin: 0; }
+.slide ul, .slide ol { padding: 0; list-style: none; }
+.slide button { font: inherit; color: inherit; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; -webkit-appearance: none; appearance: none; touch-action: manipulation; }
+.slide button:focus { outline: none; }
+.slide button:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 4px; }
+
+/* layouts. split: the field left (the one working thing), the work column right (a few words) */
+.lay-split { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: grid; grid-template-columns: var(--split) minmax(0, 1fr); }
+.lay-split > .field { position: relative; min-width: 0; background: var(--c-field); color: var(--c-field-ink); overflow: hidden; }
+.lay-split > .work { position: relative; min-width: 0; box-sizing: border-box; padding: var(--top) var(--m) var(--foot); display: flex; flex-direction: column; }
+.lay-full { position: absolute; left: 0; top: 0; width: 100%; height: 100%; box-sizing: border-box; padding: var(--top) var(--m) var(--foot); display: flex; flex-direction: column; }
+.field-pic { position: absolute; left: var(--m); right: var(--m); top: calc(var(--rail) + 96px); bottom: var(--m); }  /* the picture area under the mark */
+.push { margin-top: auto; }
+
+/* ---------------------------------------------------------------- type: four sizes, two faces */
+.t-xl { font-family: var(--f-display); font-stretch: 110%; font-weight: 770; font-size: var(--fs-xl); line-height: .86; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-l { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-l); line-height: 1.05; letter-spacing: -0.02em; }
+.t-m { font-family: var(--f-text); font-size: var(--fs-m); line-height: 1.3; }
+.t-s { font-family: var(--f-text); font-size: var(--fs-s); line-height: 1.3; }
+.n { font-family: var(--f-display); font-stretch: 100%; font-variant-numeric: tabular-nums; letter-spacing: 0; }  /* numerals are always Archivo */
+.soft { color: var(--c-ink-soft); }
+.strong { font-weight: 600; }
+.on-field { color: var(--c-field-ink); }
+.on-field .soft, .field .soft { color: var(--c-field-ink-soft); }
+.accent { color: var(--c-accent); }   /* marks and large numerals only: never words in a headline */
+.struck { text-decoration: line-through; text-decoration-thickness: 3px; }
+
+/* ---------------------------------------------------------------- the shell's chrome: mark, corner, footer */
+.chrome { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; z-index: 30; }
+.chrome-mark {
+  position: absolute; left: var(--m); top: var(--rail);
+  display: flex; align-items: center; gap: 12px; white-space: nowrap;
+  font-size: var(--fs-s); line-height: 1; letter-spacing: -0.01em; color: var(--c-field-ink);
+}
+.chrome-mark i { display: block; flex: none; width: .8em; height: .8em; background: currentColor; }
+.chrome-mark b { font-family: var(--f-display); font-stretch: 125%; font-weight: 700; }
+.slide[data-layout="full"] .chrome-mark { color: var(--c-ink); }
+.chrome-corner {
+  position: absolute; right: var(--m); top: calc(var(--rail) - 6px); max-width: 860px; text-align: right;
+  font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-m); line-height: 1.1;
+  letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--c-ink); white-space: nowrap;
+}
+.chrome-foot {
+  position: absolute; left: calc(var(--split) + var(--m)); right: var(--m); bottom: 44px;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: var(--g);
+}
+.slide[data-layout="full"] .chrome-foot { left: var(--m); }
+.chrome-src { min-width: 0; flex: 1 1 auto; }
+.chrome-num { flex: none; font-family: var(--f-display); font-size: var(--fs-s); font-weight: 600; line-height: 1.3; color: var(--c-ink-soft); font-variant-numeric: tabular-nums; display: none; }
+html[data-numbers="on"] .chrome-num { display: block; }
+.chrome [hidden] { display: none; }
+
+/* ---------------------------------------------------------------- component: headline + subline */
+.hl { max-width: var(--measure-l); }
+.hl-h { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-l); line-height: 1.05; letter-spacing: -0.02em; color: var(--c-ink); }
+.hl-sub { margin-top: 28px; max-width: var(--measure-m); font-size: var(--fs-m); line-height: 1.3; color: var(--c-ink-soft); }
+.field .hl-h, .on-field .hl-h { color: var(--c-field-ink); }
+.field .hl-sub, .on-field .hl-sub { color: var(--c-field-ink-soft); }
+
+/* ---------------------------------------------------------------- component: big number */
+.bn { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.bn-num { font-family: var(--f-display); font-stretch: 110%; font-weight: 770; font-size: var(--fs-xl); line-height: .86; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bn-num .bn-unit { font-size: var(--fs-l); font-stretch: 100%; font-weight: 640; letter-spacing: -0.02em; margin-left: .14em; }
+.bn-num .bn-pre { font-size: var(--fs-l); font-stretch: 100%; font-weight: 640; letter-spacing: -0.02em; margin-right: .18em; }
+.bn.size-l .bn-num { font-size: var(--fs-l); line-height: 1; letter-spacing: -0.02em; }
+.bn.size-l .bn-num .bn-unit, .bn.size-l .bn-num .bn-pre { font-size: var(--fs-m); }
+.bn.is-accent .bn-num { color: var(--c-accent); }
+.bn-label { font-size: var(--fs-m); line-height: 1.25; max-width: 640px; }
+.bn-status { font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+.field .bn-status, .on-field .bn-status { color: var(--c-field-ink-soft); }
+.bn.is-pending .bn-num { font-size: var(--fs-m); line-height: 1.2; letter-spacing: 0; white-space: normal; }
+
+/* "measured tonight / pending": the one look for every number that is not measured yet */
+.pending {
+  display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; padding: 8px 22px;
+  border: 2px dashed currentColor; border-radius: var(--r);
+  font-family: var(--f-text); font-size: var(--fs-s); font-weight: 600; line-height: 1.2; letter-spacing: 0;
+  color: var(--c-ink-soft); white-space: nowrap;
+}
+.field .pending, .on-field .pending { color: var(--c-field-ink-soft); }
+.bn.is-pending .pending { font-size: var(--fs-m); min-height: 96px; padding: 12px 28px; }
+.bn.size-l.is-pending .pending { font-size: var(--fs-s); min-height: 56px; padding: 8px 22px; }
+
+/* ---------------------------------------------------------------- component: source line */
+.src { margin: 0; max-width: 1120px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+.src-k { font-weight: 600; }
+.field .src, .on-field .src { color: var(--c-field-ink-soft); }
+
+/* ---------------------------------------------------------------- badge: Live / Replay / Simulation */
+.badge {
+  display: inline-flex; align-items: center; gap: 12px; box-sizing: border-box; height: 48px; padding: 0 20px;
+  border-radius: 999px; box-shadow: inset 0 0 0 2px currentColor;
+  font-family: var(--f-text); font-size: var(--fs-s); font-weight: 600; line-height: 1; white-space: nowrap; color: var(--c-ink);
+}
+.badge i { display: block; width: 14px; height: 14px; border-radius: 50%; background: currentColor; }
+.badge.is-live i { background: var(--c-accent); }
+.field .badge, .on-field .badge { color: var(--c-field-ink); }
+
+/* ---------------------------------------------------------------- the key card (ID-1 portrait): the recurring object */
+.kc {
+  --w: 400px;
+  position: relative; flex: none; box-sizing: border-box; width: var(--w); height: calc(var(--w) * 1.585);
+  padding: calc(var(--w) * .075); border-radius: calc(var(--w) * .058);
+  background: var(--k-card); color: var(--k-card-ink); box-shadow: inset 0 0 0 1px var(--k-card-edge);
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.kc-top { display: flex; justify-content: space-between; align-items: center; }
+.kc-mark { display: flex; align-items: center; gap: 10px; font-size: var(--fs-s); line-height: 1; white-space: nowrap; }
+.kc-mark i { display: block; flex: none; width: .8em; height: .8em; background: var(--k-card-mark); }
+.kc-mark b { font-family: var(--f-display); font-stretch: 125%; font-weight: 700; letter-spacing: -0.01em; }
+.kc-nfc { display: block; width: calc(var(--w) * .085); height: calc(var(--w) * .085); min-width: 26px; min-height: 26px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.kc-label { margin-top: auto; font-size: var(--fs-s); line-height: 1.2; opacity: .72; }
+/* card numerals scale with the card (an object in the picture), as on the kiosk */
+.kc-value { margin-top: calc(var(--w) * .02); font-family: var(--f-display); font-stretch: 108%; font-weight: 780; font-size: calc(var(--w) * .30); line-height: .82; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kc-value.is-room { font-size: calc(var(--w) * .44); }
+.kc-sub { margin-top: calc(var(--w) * .04); font-size: var(--fs-s); font-weight: 600; line-height: 1.2; }
+.kc-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: var(--fs-s); line-height: 1.2; }
+.kc-dots { display: flex; gap: calc(var(--w) * .022); }
+.kc-dots i { display: block; width: calc(var(--w) * .042); height: calc(var(--w) * .042); min-width: 12px; min-height: 12px; border-radius: 50%; background: currentColor; }
+.kc-slot { position: absolute; height: 20px; border-radius: 999px; background: var(--k-slot); }
+
+/* ---------------------------------------------------------------- pictograms (signage sprite in index.html, currentColor) */
+.pg { display: block; flex: none; fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: square; stroke-linejoin: miter; }
+
+/* ---------------------------------------------------------------- Hemy host (the shared adapter fills it) */
+.hemy { position: relative; pointer-events: none; }
+.hemy-ph { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.hemy-ph-card { position: relative; height: 100%; aspect-ratio: 1 / 1.585; max-width: 100%; border-radius: 6%; background: var(--k-card); box-shadow: inset 0 0 0 1px var(--k-card-edge); }
+.hemy-ph-eyes { position: absolute; left: 0; right: 0; top: 34%; height: 21%; display: flex; justify-content: center; gap: 20%; }
+.hemy-ph-eyes i { display: block; width: 13%; height: 100%; border-radius: 999px; background: var(--k-card-ink); }
+.hemy-ph[data-state="sleep"] .hemy-ph-eyes { top: 44%; height: 3%; }
+
+/* ---------------------------------------------------------------- slide placeholders and errors (rehearsal only) */
+.ph {
+  position: absolute; left: var(--m); right: var(--m); top: calc(var(--rail) + 96px); bottom: var(--m);
+  box-sizing: border-box; padding: 32px; border: 2px dashed currentColor; border-radius: var(--r);
+  display: flex; align-items: flex-end; font-size: var(--fs-s); line-height: 1.35; opacity: .6;
+}
+.deck-error {
+  position: absolute; left: var(--m); right: var(--m); bottom: 180px; z-index: 40; box-sizing: border-box;
+  padding: 24px 32px; border: 3px solid #F08A7E; border-radius: var(--r); background: #000; color: #F08A7E;
+  font-family: var(--f-text); font-size: 26px; line-height: 1.35; white-space: pre-wrap;
+}
+
+/* ---------------------------------------------------------------- builds: ctx.reveal() shows one more item per step */
+.rv { transition: opacity 360ms var(--e-out), transform 480ms var(--e-out); }
+.rv-hidden { opacity: 0; transform: translateY(16px); }
+html[data-mode="print"] .rv-hidden { opacity: 1; transform: none; }
+
+/* ---------------------------------------------------------------- motion: opt-in rise for [data-in] (mount only) */
+.slide.is-entering [data-in] { animation: deck-rise 520ms var(--e-out) both; animation-delay: calc(80ms + var(--i, 0) * 70ms); }
+@keyframes deck-rise { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+html[data-motion="off"] .slide *, html[data-motion="off"] .slide *::before, html[data-motion="off"] .slide *::after { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  :root { --d-fast: 0ms; --d-mid: 0ms; --d-slow: 0ms; }
+  .slide *, .slide *::before, .slide *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------------------------------------------------------------- presenter tools (never on a slide) */
+#black { position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 90; background: #000; display: none; }
+html.is-black #black { display: block; cursor: none; }
+#notes-overlay {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; max-height: 46vh; overflow: auto; box-sizing: border-box;
+  padding: 18px 28px 22px; background: rgba(0, 0, 0, .94); color: #ECE3DB; border-top: 2px solid #3A2E2B;
+  font-family: var(--f-text); font-size: 20px; line-height: 1.45;
+}
+#notes-overlay[hidden] { display: none; }
+.grid-overlay { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 80; pointer-events: none; }
+.grid-overlay i { position: absolute; display: block; background: rgba(95, 191, 134, .55); }
+#deck-toast {
+  position: fixed; left: 50%; top: 18px; z-index: 96; transform: translateX(-50%); padding: 10px 18px; border-radius: 8px;
+  background: rgba(0, 0, 0, .9); color: #ECE3DB; font: 600 18px/1.3 var(--f-text); pointer-events: none; opacity: 0;
+  transition: opacity 180ms ease-out;
+}
+#deck-toast.on { opacity: 1; }
+
+/* speaker notes (overlay and the notes window share these) */
+.nv { color: #ECE3DB; font-family: var(--f-text); }
+.nv-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.nv-pos { font-family: var(--f-display); font-weight: 700; font-variant-numeric: tabular-nums; }
+.nv-title { font-family: var(--f-display); font-weight: 640; letter-spacing: -0.01em; }
+.nv-meta { color: #A3958C; font-variant-numeric: tabular-nums; }
+.nv-body { margin-top: 10px; }
+.nv-line { margin: 4px 0; }
+.nv-line.lv-1 { margin-left: 1.3em; }
+.nv-line.lv-2 { margin-left: 2.6em; }
+.nv-line.is-bullet::before { content: "\2022"; display: inline-block; width: 1em; margin-left: -1em; color: #A3958C; }
+.nv-next { margin-top: 12px; color: #A3958C; }
+.nv-warn { color: #E0A64A; }
+.nv-stop { color: #F08A7E; font-weight: 700; }
+
+/* ---------------------------------------------------------------- print: one slide per page, static states */
+@page { size: 1920px 1080px; margin: 0; }
+html[data-mode="print"], html[data-mode="print"] body { height: auto; overflow: visible; background: #000; }
+html[data-mode="print"] #viewport { position: static; overflow: visible; }
+html[data-mode="print"] #stage { position: static; width: 1920px; height: auto; transform: none !important; }
+html[data-mode="print"] .slide { position: relative; display: block; break-inside: avoid; page-break-inside: avoid; }
+html[data-mode="print"] *, html[data-mode="print"] *::before, html[data-mode="print"] *::after { animation: none !important; transition: none !important; }
+html[data-mode="print"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media screen { html[data-mode="print"] .slide + .slide { margin-top: 24px; } }
+@media print {
+  html, body { width: 1920px; margin: 0; padding: 0; }
+  .slide { break-after: page; page-break-after: always; }
+  .slide:last-child { break-after: auto; page-break-after: auto; }
+  #black, #notes-overlay, #deck-toast, .grid-overlay { display: none !important; }
+}
+
+/* ---------------------------------------------------------------- the notes window (?notes=1) */
+html[data-mode="notes"], html[data-mode="notes"] body { height: auto; overflow: auto; background: #0C0A0A; }
+.nw { box-sizing: border-box; min-height: 100vh; padding: 20px 28px 28px; color: #ECE3DB; font-family: var(--f-text); font-size: 24px; line-height: 1.45; }
+.nw-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-bottom: 14px; border-bottom: 2px solid #3A2E2B; }
+.nw-clock { font-family: var(--f-display); font-stretch: 110%; font-weight: 760; font-size: 64px; line-height: 1; font-variant-numeric: tabular-nums; }
+.nw-plan { color: #A3958C; font-size: 20px; font-variant-numeric: tabular-nums; }
+.nw-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.nw-btns button { font: 600 18px/1 var(--f-text); color: #ECE3DB; background: #2B2220; border: 0; border-radius: 8px; padding: 12px 16px; cursor: pointer; }
+.nw-btns button.on { background: #C02E1E; }
+.nw-state { margin-top: 10px; color: #A3958C; font-size: 18px; }
+.nw .nv { margin-top: 16px; }
+.nw .nv-top { font-size: 30px; }
+.nw .nv-body { font-size: 26px; }
+
+/* ---------------------------------------------------------------- the component sheet (?sheet=1) */
+.sheet-swatch { display: flex; align-items: center; gap: 14px; font-size: var(--fs-s); }
+.sheet-swatch i { display: block; width: 44px; height: 44px; border-radius: 8px; box-shadow: inset 0 0 0 2px rgba(127,127,127,.35); }
+
+/* ---------------------------------------------------------------- overview (O): every slide as a tile, over the stage */
+#overview { position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 80; background: rgba(12, 10, 10, 0.96); display: flex; flex-direction: column; justify-content: center; padding: 4vh 4vw; box-sizing: border-box; font-family: var(--f-text); color: #ECE3DB; }
+#overview[hidden] { display: none; }
+.ov-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.6vw; }
+.ov-tile { position: relative; aspect-ratio: 16 / 10; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 0.45vw; padding: 1.1vw 1.2vw; border: 0; border-radius: 0.8vw; background: #4A1210; color: #ECE3DB; font: inherit; cursor: pointer; overflow: hidden; box-sizing: border-box; transition: transform var(--d-fast) var(--e-out); }
+.ov-tile[data-palette="day"] { background: #F2EFEA; color: #161112; }
+.ov-tile.is-cur { outline: 0.25vw solid rgba(236, 227, 219, 0.45); outline-offset: 0.2vw; }
+.ov-tile.is-sel { outline: 0.35vw solid #ECE3DB; outline-offset: 0.2vw; transform: scale(1.03); }
+.ov-n { font-family: var(--f-display); font-weight: 770; font-size: 2.6vw; line-height: 1; }
+.ov-corner { margin-top: -0.3vw; font-size: 0.85vw; opacity: 0.75; font-variant-numeric: tabular-nums; min-height: 1em; }
+.ov-title { font-family: var(--f-display); font-weight: 640; font-size: 1.05vw; line-height: 1.2; }
+.ov-steps { margin-top: auto; font-size: 0.9vw; opacity: 0.7; }
+.ov-help { margin: 2.4vh 0 0; color: #A3958C; font-size: 1vw; }
+html[data-motion="off"] .ov-tile { transition: none; }
+
+/* ---------------------------------------------------------------- presenter view (?notes=1, N) */
+.pv { box-sizing: border-box; min-height: 100vh; padding: 14px 22px 22px; color: #ECE3DB; font-family: var(--f-text); font-size: 20px; line-height: 1.4; display: flex; flex-direction: column; gap: 12px; }
+.pv button { font: 600 16px/1 var(--f-text); color: #ECE3DB; background: #2B2220; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+.pv button.on { background: #C02E1E; }
+.pv-top { display: flex; align-items: center; gap: 20px; }
+.pv-clockbox { display: flex; align-items: center; gap: 22px; flex: 1; min-width: 0; }
+.pv-clock { font-family: var(--f-display); font-stretch: 110%; font-weight: 760; font-size: 72px; line-height: 1; font-variant-numeric: tabular-nums; min-width: 4.2ch; }
+.pv-clock.is-warn { color: #E0A64A; }
+.pv-clock.is-late { color: #F08A7E; }
+.pv-barbox { flex: 1; min-width: 0; padding-top: 22px; }
+.pv-bar { position: relative; height: 16px; background: #2B2220; border-radius: 8px; }
+.pv-fill { position: absolute; left: 0; top: 0; bottom: 0; background: #6B2A22; border-radius: 8px; }
+.pv-needle { position: absolute; top: -6px; bottom: -6px; width: 4px; margin-left: -2px; background: #ECE3DB; border-radius: 2px; }
+.pv-plantick { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 3px dashed #A3958C; }
+.pv-mark { position: absolute; top: -24px; bottom: -4px; }
+.pv-mark i { position: absolute; left: -1px; top: 20px; bottom: 0; width: 2px; background: #A3958C; }
+.pv-mark b { position: absolute; left: 0; top: 0; transform: translateX(-50%); font: 600 14px/1 var(--f-text); color: #A3958C; white-space: nowrap; }
+.pv-plan { margin-top: 8px; color: #A3958C; font-size: 17px; font-variant-numeric: tabular-nums; }
+.pv-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.pv-btns .is-big { font-size: 20px; padding: 14px 22px; }
+.pv-btns .is-go { background: #C02E1E; }
+.pv-state { color: #A3958C; font-size: 15px; }
+.pv-main { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(320px, 1fr); gap: 22px; align-items: start; }
+.pv-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding-bottom: 8px; border-bottom: 2px solid #3A2E2B; }
+.pv-pos { font-family: var(--f-display); font-weight: 760; font-size: 30px; }
+.pv-title { font-family: var(--f-display); font-weight: 640; font-size: 24px; flex: 1; min-width: 12ch; }
+.pv-step { color: #ECE3DB; background: #6B2A22; border-radius: 6px; padding: 3px 10px; font-size: 18px; }
+.pv-budget { color: #A3958C; font-size: 18px; }
+.pv-slidenote { margin-top: 10px; padding: 8px 12px; background: #3A2410; border-radius: 8px; color: #F4D9A8; font-size: 18px; }
+.pv-slidenote[hidden] { display: none; }
+.pv-cue { margin-top: 12px; padding: 12px 16px; border-radius: 10px; background: #1E1817; }
+.pv-cue.is-now { background: #2B2220; border-left: 6px solid #C02E1E; }
+.pv-cue.is-next { opacity: 0.8; }
+.pv-cue-k { font: 700 14px/1.2 var(--f-text); color: #A3958C; margin-bottom: 6px; }
+.pv-cue-act { color: #C9B9AE; font-style: italic; font-size: 18px; margin-bottom: 4px; }
+.pv-cue-say { font-size: 24px; line-height: 1.35; margin: 4px 0; }
+.pv-cue.is-next .pv-cue-say { font-size: 19px; }
+.pv-add7 { margin-top: 12px; padding: 10px 14px; border: 2px dashed #3A2E2B; border-radius: 10px; }
+.pv-add7[hidden] { display: none; }
+.pv-add7 .pv-cue-say { font-size: 19px; }
+.pv-framecap { color: #A3958C; font-size: 15px; margin-bottom: 6px; }
+.pv-framebox { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: #000; }
+.pv-frame { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; pointer-events: none; }
+.pv-keys { margin-top: 12px; padding: 10px 14px; background: #1E1817; border-radius: 10px; font-size: 17px; }
+.pv-facts { margin-top: 6px; color: #A3958C; font-size: 14px; }
+.pv-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.pv-list .pv-li { display: flex; gap: 8px; align-items: baseline; text-align: left; font-weight: 500; font-size: 14px; line-height: 1.25; padding: 8px 10px; overflow: hidden; }
+.pv-li b { font-family: var(--f-display); font-size: 18px; }
+.pv-li span { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.pv-li.is-cur { background: #6B2A22; }
+.pv-notes { color: #C9B9AE; font-size: 16px; }
+.pv-notes summary { cursor: pointer; color: #A3958C; }
+html[data-mode="notes"] body { overflow: auto; }

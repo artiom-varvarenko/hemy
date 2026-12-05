@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy, concept keytag: preview</title>
+<style>
+  :root { --g-white: #FFFFFF; --g-dark: #0B0F0E; --g-red: #DA291C; --g-nightred: #4A0F0C; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; font: 16px/1.35 system-ui, sans-serif; color: #151313; background: #F2F1EE; }
+  body.on-dark, body.on-nightred { color: #E8DDD4; }
+  .g-white { background: var(--g-white); color: #151313; --hemy-fx: #151313; }
+  .g-dark { background: var(--g-dark); color: #E8DDD4; }
+  .g-red { background: var(--g-red); color: #FFFFFF; }
+  .g-nightred { background: var(--g-nightred); color: #E8DDD4; }
+  /* the kiosk's tint (DECISION.md 3.2) on the red grounds */
+  .g-red { --hemy-body: #FFFFFF; --hemy-ink: #151313; --hemy-accent: #151313; }
+  .g-nightred { --hemy-body: #E6D8CE; --hemy-ink: #0C0A0A; --hemy-accent: #C02E1E; }
+  .slot { position: relative; flex: none; }
+  .slot svg { display: block; width: 100%; height: 100%; }
+  .label { font-size: 15px; opacity: .8; margin-top: 2px; text-align: center; }
+  /* stage */
+  .stage { display: grid; grid-template-columns: 640px 1fr; gap: 24px; padding: 24px; min-height: 100vh; }
+  .stage .big { width: 620px; height: 620px; }
+  .controls h2 { font-size: 15px; margin: 18px 0 8px; font-weight: 600; opacity: .75; }
+  .controls button { font: inherit; font-size: 15px; padding: 10px 14px; margin: 0 6px 8px 0; border-radius: 999px; border: 1.5px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+  .controls button.on { background: currentColor; }
+  .controls button.on span { color: #888; filter: invert(1); }
+  .controls p { max-width: 60ch; opacity: .8; }
+  /* grid and sheet */
+  .sheet { padding: 28px 32px; }
+  .sheet h1 { font-size: 22px; margin: 0 0 14px; font-weight: 650; }
+  .sheet h2 { font-size: 17px; margin: 22px 0 8px; font-weight: 600; opacity: .8; }
+  .row { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: flex-end; }
+  .cell { display: flex; flex-direction: column; align-items: center; }
+  .one { display: flex; align-items: center; justify-content: center; width: 100vw; height: 100vh; }
+  .strip { display: flex; gap: 0; padding: 20px 28px; align-items: flex-end; }
+  .strip .cell .label { font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="module">
+const LOOPS = ['idle', 'sleep', 'listen', 'talk', 'think', 'work', 'reassure', 'sad'];
+const SHOTS = { wake: 2400, greet: 1600, goodbye: 1900, nod: 450, happy: 1200, celebrate: 2200, point: 1800, wink: 900, surprised: 1000, confused: 1800 };
+const THEN = { wake: 'greet', greet: 'listen', celebrate: 'happy' };
+// representative moment of each one-shot for still pictures (ms)
+const KEY = { wake: 790, greet: 450, goodbye: 690, nod: 145, happy: 410, celebrate: 640, point: 720, wink: 450, surprised: 190, confused: 760 };
+const LOOP_T = 1000;
+const ALL = [...LOOPS, ...Object.keys(SHOTS)];
+const NIGHT_GROUNDS = new Set(['dark', 'nightred']);
+
+const params = new URLSearchParams(location.search);
+const view = params.get('view') || 'stage';
+const ground = params.get('ground') || 'white';
+const freeze = params.has('freeze');
+const app = document.getElementById('app');
+
+const src = await (await fetch('hemy.svg', { cache: 'no-store' })).text();
+let serial = 0;
+
+class Hemy {
+  constructor(host, { state = 'idle', night = false } = {}) {
+    serial += 1;
+    // unique ids per instance, so several tints can share one page
+    const text = src.replace(/(id="|url\(#)hm-/g, `$1hm${serial}-`);
+    const doc = new DOMParser().parseFromString(text, 'image/svg+xml');
+    this.svg = document.importNode(doc.documentElement, true);
+    host.appendChild(this.svg);
+    this.pupils = this.svg.querySelector('.hm-pupils');
+    this.state = state; this.shot = null; this.speaking = false; this.night = night; this.timer = 0;
+    this.render();
+  }
+  render() {
+    const c = [`hm-state-${this.state}`];
+    if (this.shot) c.push(`hm-play-${this.shot}`);
+    if (this.speaking) c.push('hm-speaking');
+    if (this.night) c.push('hm-night');
+    this.svg.setAttribute('class', c.join(' '));
+  }
+  setState(name) {
+    if (name in SHOTS) {
+      if (name === 'wake' && this.state === 'sleep') { this.state = 'idle'; }
+      this.play(name, () => this.setState(THEN[name] || this.state));
+      return;
+    }
+    this.state = name; this.render();
+  }
+  play(name, then, hold = false) {
+    clearTimeout(this.timer);
+    this.shot = null; this.render();
+    void this.svg.getBoundingClientRect();     // restart the animation if the same one-shot repeats
+    this.shot = name; this.render();
+    if (hold) return;
+    this.timer = setTimeout(() => { this.shot = null; this.render(); if (then) then(); }, SHOTS[name]);
+  }
+  setSpeaking(on) { this.speaking = on; this.render(); }
+  setNight(on) { this.night = on; this.render(); }
+  lookAt(x, y) { this.pupils.style.transform = `translate(${(x * 24).toFixed(1)}px, ${(y * 20).toFixed(1)}px)`; }
+  seek(t) {
+    void getComputedStyle(this.svg).opacity;
+    for (const a of this.svg.getAnimations({ subtree: true })) { a.pause(); a.currentTime = t; }
+  }
+}
+
+function slot(parent, size) {
+  const d = document.createElement('div');
+  d.className = 'slot';
+  d.style.width = d.style.height = `${size}px`;
+  parent.appendChild(d);
+  return d;
+}
+function cell(parent, size, name, groundName, labelText) {
+  const c = document.createElement('div'); c.className = 'cell'; parent.appendChild(c);
+  const h = new Hemy(slot(c, size), { state: name in SHOTS ? 'idle' : name, night: NIGHT_GROUNDS.has(groundName) });
+  if (name in SHOTS) h.play(name, null, true);
+  const l = document.createElement('div'); l.className = 'label'; l.textContent = labelText ?? name; c.appendChild(l);
+  return h;
+}
+const instances = [];
+function poseAll() {
+  for (const { h, name } of instances) h.seek(name in SHOTS ? KEY[name] : LOOP_T);
+}
+// replay one-shots in grids so they can be watched live
+function replayLoop() {
+  for (const { h, name } of instances) if (name in SHOTS) h.play(name, null, true);
+}
+
+if (view === 'stage') {
+  document.body.className = `g-${ground}` + (NIGHT_GROUNDS.has(ground) ? ' on-' + ground : '');
+  app.innerHTML = `<div class="stage"><div><div class="slot big" id="big"></div></div><div class="controls" id="ctl"></div></div>`;
+  const h = new Hemy(document.getElementById('big'), { state: params.get('state') || 'idle', night: NIGHT_GROUNDS.has(ground) });
+  window.hemy = h;
+  const ctl = document.getElementById('ctl');
+  const add = (title, items, fn) => {
+    const h2 = document.createElement('h2'); h2.textContent = title; ctl.appendChild(h2);
+    for (const it of items) { const b = document.createElement('button'); b.innerHTML = `<span>${it}</span>`; b.onclick = () => fn(it, b); ctl.appendChild(b); }
+  };
+  add('Loops (setState)', LOOPS, (n) => h.setState(n));
+  add('One-shots (play)', Object.keys(SHOTS), (n) => h.play(n));
+  add('Chains (setState with "then")', ['wake', 'greet', 'celebrate'], (n) => h.setState(n));
+  add('Overlays', ['speaking', 'night'], (n, b) => {
+    if (n === 'speaking') { h.setSpeaking(!h.speaking); b.classList.toggle('on', h.speaking); }
+    else { h.setNight(!h.night); b.classList.toggle('on', h.night); }
+  });
+  add('Ground', ['white', 'red', 'dark', 'nightred'], (n) => { location.search = `?ground=${n}&state=${h.state}`; });
+  const p = document.createElement('p');
+  p.textContent = 'Move the pointer: the eyes follow it (lookAt on .hm-pupils). Night grounds also set hm-night. Red grounds use the kiosk tint from DECISION.md 3.2.';
+  ctl.appendChild(p);
+  addEventListener('pointermove', (e) => {
+    const r = document.getElementById('big').getBoundingClientRect();
+    const x = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 1.2)));
+    const y = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height * 0.62)) / (r.height / 1.2)));
+    h.lookAt(x, y);
+  });
+} else if (view === 'grid') {
+  // every state at 520, 320 and 160 px on one ground
+  const sizes = (params.get('sizes') || '520,320,160').split(',').map(Number);
+  document.body.className = `g-${ground}`;
+  const wrap = document.createElement('div'); wrap.className = 'sheet'; app.appendChild(wrap);
+  const h1 = document.createElement('h1'); h1.textContent = `Hemy, concept keytag: every state on ${ground}`; wrap.appendChild(h1);
+  for (const s of sizes) {
+    const h2 = document.createElement('h2'); h2.textContent = `${s} px`; wrap.appendChild(h2);
+    const row = document.createElement('div'); row.className = 'row'; wrap.appendChild(row);
+    for (const name of ALL) instances.push({ h: cell(row, s, name, ground), name });
+  }
+  if (freeze) requestAnimationFrame(() => requestAnimationFrame(poseAll));
+  else setInterval(replayLoop, 3600);
+} else if (view === 'sheet') {
+  const s = Number(params.get('size') || 300);
+  document.body.className = `g-${ground}`;
+  const wrap = document.createElement('div'); wrap.className = 'sheet'; app.appendChild(wrap);
+  const row = document.createElement('div'); row.className = 'row'; wrap.appendChild(row);
+  const list = (params.get('states') || ALL.join(',')).split(',');
+  for (const name of list) instances.push({ h: cell(row, s, name, ground), name });
+  if (freeze) requestAnimationFrame(() => requestAnimationFrame(poseAll));
+  else setInterval(replayLoop, 3600);
+} else if (view === 'one') {
+  const s = Number(params.get('size') || 900);
+  const name = params.get('state') || 'idle';
+  document.body.className = `g-${ground}`;
+  const wrap = document.createElement('div'); wrap.className = 'one'; app.appendChild(wrap);
+  const h = new Hemy(slot(wrap, s), { state: name in SHOTS ? 'idle' : name, night: NIGHT_GROUNDS.has(ground) });
+  if (name in SHOTS) h.play(name, null, true);
+  instances.push({ h, name });
+  if (params.has('speaking')) h.setSpeaking(true);
+  if (freeze) requestAnimationFrame(() => requestAnimationFrame(poseAll));
+} else if (view === 'strip') {
+  // the same change at several moments: from -> to, seeked to each time (ms)
+  const s = Number(params.get('size') || 600);
+  const from = params.get('from') || 'idle';
+  const to = params.get('to') || 'greet';
+  const times = (params.get('times') || '0,300,900').split(',').map(Number);
+  document.body.className = `g-${ground}`;
+  const wrap = document.createElement('div'); wrap.className = 'strip'; app.appendChild(wrap);
+  const hs = times.map((t) => cell(wrap, s, from, ground, `${from} → ${to}, ${t} ms`));
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  hs.forEach((h, i) => {
+    h.seek(LOOP_T);
+    if (to in SHOTS) h.play(to, null, true); else h.setState(to);
+    h.seek(times[i]);
+  });
+}
+window.hmReady = true;
+</script>
+</body>
+</html>

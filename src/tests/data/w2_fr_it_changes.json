@@ -1,0 +1,27 @@
+[
+ {
+  "lang": "it",
+  "key": "granted_limited",
+  "old": "è pronta ed è valida fino a ",
+  "new": "è pronta ed è valida stanotte fino alle "
+ },
+ {
+  "lang": "fr",
+  "key": "checkin_done",
+  "old_template": "Votre chambre est la {room}, au {floor}e étage.",
+  "new_template": "Votre chambre est la {room}, à l'étage {floor}.",
+  "note": "slots inside: not applied to the baseline (no baseline reply has a check-in)"
+ },
+ {
+  "lang": "it",
+  "key": "checkin_welcome",
+  "old": "Benvenuto all'Hotel Apertus Basel! Sono Hemy.",
+  "new": "Le do il benvenuto all'Hotel Apertus Basel! Sono Hemy."
+ },
+ {
+  "lang": "it",
+  "key": "explain",
+  "old": "Se non è sicuro, tocchi «Non lo so».",
+  "new": "In caso di dubbio, tocchi «Non lo so»."
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "tool": "redteam",
+ "set": {
+  "PORT": {
+   "was": "8032",
+   "now": "8097"
+  },
+  "MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/redteam.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md"
+  }
+ },
+ "args": [
+  "--seed",
+  "7",
+  "--n-random",
+  "400",
+  "--n-skip",
+  "150",
+  "--n-cross",
+  "150",
+  "e2e",
+  "--mode",
+  "live"
+ ],
+ "at": "2026-12-05T06:19:57+01:00"
+}
+server live up: pid 2490125, health {'voice_answers': True, 'ok': True, 'mode': 'live', 'model': 'apertus', 'llm_ok': True, 'clock': '2026-12-05T06:19:58+01:00', 'night': True, 'porter': 'module', 'version': '0.1.0', 'staff_auth': True, 'test_switches': True, 'night_call': True, 'kiosk_key_idle_s': 20, 'kiosk_dk_hint': True, 'kiosk_close_cancels': True}
+  e2e live: 20/81, model calls so far 321, 47 s
+  e2e live: 40/81, model calls so far 321, 83 s
+  e2e live: 60/81, model calls so far 321, 119 s
+  e2e live: 80/81, model calls so far 321, 154 s
+e2e live: 81 sessions, server pid 2490125 stopped=True

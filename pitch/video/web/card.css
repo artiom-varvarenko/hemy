@@ -1,0 +1,30 @@
+/* Title and explanation cards: the night look of the product (design/DECISION.md, tokens.css night values). */
+body { background: #171211; }
+.field { position: absolute; left: 0; top: 0; bottom: 0; width: 760px; background: #4A0F0C; }
+.brand { position: absolute; left: 80px; top: 64px; font: 500 30px/1 var(--f-text); color: #F3E7DE; display: flex; align-items: center; gap: 14px; }
+.brand i { width: 22px; height: 22px; background: #F3E7DE; display: inline-block; }
+.brand b { font-family: var(--f-display); font-weight: 800; }
+.kicker { font: 600 24px/1.2 var(--f-text); color: #A3958C; letter-spacing: .08em; text-transform: uppercase; }
+h1, h2 { font-family: var(--f-display); font-weight: 800; letter-spacing: -.02em; margin: 0; color: #ECE3DB; }
+h1 { font-size: 120px; line-height: .95; }
+h2 { font-size: 64px; line-height: 1.02; }
+p { margin: 0; }
+.soft { color: #A3958C; }
+.src { font: 500 19px/1.3 var(--f-text); color: #A3958C; }
+.step { opacity: .18; transform: translateY(14px); transition: opacity .6s var(--e-out), transform .6s var(--e-out); }
+.step.lit { opacity: 1; transform: none; }
+.fade { opacity: 0; transition: opacity .8s var(--e-out); }
+.fade.lit { opacity: 1; }
+.num { font-family: var(--f-display); font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.is-pending .num, .num.pending { color: #E0A64A; }
+.hemy { position: absolute; }
+
+/* second film (Sat 5 Dec): Hemy hosts. The character is large on every card; content sits to its right. */
+.host { position: absolute; z-index: 5; }
+.host-spot { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(218,41,28,.34), rgba(74,15,12,.55) 55%, rgba(23,18,17,0) 100%); }
+.voicenote { position: absolute; z-index: 30; padding: 12px 22px; border-radius: 12px; background: #2B2220; color: #F3E7DE;
+             font: 600 28px/1.25 var(--f-text); box-shadow: inset 0 0 0 2px #3A2E2B; }
+.voicenote small { display: block; font: 500 20px/1.3 var(--f-text); color: #C9B8AD; margin-top: 2px; }
+
+/* film fix (Sat 5 Dec, 08:00): a number that is not measured yet is left out of the film (no "pending" on screen) */
+[data-needs].is-pending { display: none !important; }

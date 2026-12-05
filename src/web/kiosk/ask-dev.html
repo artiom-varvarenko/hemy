@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Ask Hemy (module test page)</title>
+<!-- Development page for src/web/kiosk/ask.js alone; linked from nowhere. It mounts the Ask view the way kiosk.js
+     will, against a small in-page fake of the run's contract (default) or the server it is served from (?real=1).
+     URL: ?lang=de  ?time=night  ?real=1  ?voice=real|off|deny|nomic  ?speak=1  ?first=TEXT  ?ctx=checkin&room=204
+          ?timeout=MS (the answer wait, default 12500)  ?day=0 (the fake catalog without request_day)  ?digits=N
+          ?now=2026-12-05T10:30 (the fake hotel clock). window.__fake holds what was sent and steers the fake. -->
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/kiosk/kiosk.css">
+<link rel="stylesheet" href="/static/kiosk/ask.css">
+<style>
+  #dev-left { position: fixed; left: 8px; bottom: 8px; z-index: 50; font: 600 14px/1.3 sans-serif; background: #111; color: #fff; padding: 4px 10px; border-radius: 999px; }
+  #dev-left:empty { display: none; }
+</style>
+</head>
+<body class="kiosk">
+<main id="stage"></main>
+<div id="dev-left"></div>
+<script type="module">
+import { mountAsk } from '/static/kiosk/ask.js';
+import { api } from '/static/shared/api.js';
+
+const P = new URLSearchParams(location.search);
+const LANGS = ['en', 'de', 'fr', 'it'];
+const lang = LANGS.indexOf(P.get('lang')) >= 0 ? P.get('lang') : 'en';
+document.documentElement.lang = lang;
+if (P.get('time') === 'night') document.documentElement.dataset.time = 'night';
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// the unit, as kiosk.js setUnit(): frozen while a text field has focus (the Android keyboard shrinks the height)
+function setUnit() {
+  const a = document.activeElement;
+  if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA')) return;
+  const r = document.documentElement.style;
+  r.setProperty('--u', Math.min(innerWidth / 100, innerHeight * 1.6 / 100).toFixed(2) + 'px');
+  r.setProperty('--h', innerHeight + 'px');
+}
+setUnit();
+addEventListener('resize', setUnit);
+
+// ---------------------------------------------------------------------------------------------- the fake contract
+const F = window.__fake = { sent: [], requests: [], next: [], delayMs: Number(P.get('delay')) || 150, slowMs: 3000, hemy: [], left: '', speakOn: P.get('speak') === '1', ttsCalls: 0 };
+const BYE = { en: 'Goodbye, and enjoy your stay.', de: 'Auf Wiedersehen und einen schönen Aufenthalt.', fr: 'Au revoir et bon séjour.', it: 'Arrivederci e buon soggiorno.' };
+const CLOSING = /^(finish|done|stop|bye|goodbye|that'?s all|thanks?,? bye|thank you,? bye|fertig|tschüss|danke,? tschüss|das wär'?s|au revoir|merci,? au revoir|c'est tout|basta|arrivederci|grazie,? arrivederci|è tutto)\W*$/i;
+function guessLang(t) {
+  if (/[а-яёіїє]/i.test(t)) return /[іїє]/i.test(t) ? 'uk' : 'ru';
+  if (/[äöü]|\b(wie|ist|das|der|die|und|ich|gibt|wo|wann|mein)\b/i.test(t)) return 'de';
+  if (/[éèàç]|\b(est|le|la|je|vous|quel|quelle|où|bonjour)\b/i.test(t)) return 'fr';
+  if (/\b(il|che|quale|dove|quando|buongiorno|grazie)\b/i.test(t)) return 'it';
+  return 'en';
+}
+async function fakeAsk(body) {
+  F.sent.push(JSON.parse(JSON.stringify(body)));
+  const mode = F.next.length ? F.next.shift() : 'ok';
+  if (mode === 'hang') return new Promise(() => {});
+  await sleep(mode === 'slow' ? F.slowMs : F.delayMs);
+  if (mode === 'error') { const e = new Error('HTTP 500'); e.status = 500; throw e; }
+  if (mode === 'empty') return { answer: '', topic: 'other', actions: [], logged: false };
+  const text = String(body.text || '');
+  const al = body.heard_lang || guessLang(text);
+  if (CLOSING.test(text.trim())) return { answer: BYE[al] || BYE.en, topic: 'other', actions: [], logged: false, lang: LANGS.indexOf(al) >= 0 ? al : 'en', end: true };
+  if (/lost (my )?(key|card)|locked out|schlüssel verloren|perdu ma cl|perso la chiave/i.test(text)) return { answer: 'x', topic: 'other', actions: [], logged: false, start: 'lost_key', lang: al };
+  const actions = [];
+  if (/taxi/i.test(text)) actions.push({ kind: 'taxi', detail: '06:15 airport' });
+  if (/wake/i.test(text)) actions.push({ kind: 'wake_up', detail: '06:30' });
+  if (/massage|spa/i.test(text)) actions.push({ kind: 'spa_booking', detail: '' });
+  if (/towel/i.test(text)) actions.push({ kind: 'extra_towels', detail: '' });
+  const n = (body.history || []).length;
+  const answer = al === 'de' ? `Antwort ${F.sent.length} auf «${text}» (Verlauf ${n}).`
+    : al === 'ru' ? `Ответ ${F.sent.length}: «${text}» (история ${n}).`
+      : `Answer ${F.sent.length} to “${text}” (history ${n}).` + (/long/i.test(text) ? ' ' + 'This is a longer answer that goes on. '.repeat(14) : '');
+  return { answer, topic: 'other', actions, logged: false, lang: al };
+}
+async function fakeRequest(body) {
+  F.requests.push(JSON.parse(JSON.stringify(body)));
+  const mode = F.next.length ? F.next.shift() : 'ok';
+  await sleep(F.delayMs);
+  if (mode === 'error') { const e = new Error('HTTP 400'); e.status = 400; throw e; }
+  return { ok: true, confirmation: `Done: ${body.kind} ${body.detail}`.trim() + '. (unverified)' };
+}
+
+// ---------------------------------------------------------------------------------------------- the host's part
+const REAL = P.get('real') === '1';
+let catalog = null;
+let clock = null;
+if (REAL) {
+  try { catalog = await api('/api/catalog'); } catch (e) { catalog = null; }
+  try { const c = await api('/api/clock'); const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):?(\d{2})?/.exec(c.now); if (m) clock = { wall: Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)), at: performance.now(), night: !!c.night }; } catch (e) { clock = null; }
+} else {
+  catalog = { request_kinds: ['wake_up', 'taxi', 'extra_towels', 'extra_pillow', 'luggage_storage', 'parking', 'iron', 'late_checkout', 'table_booking', 'spa_booking'],
+    request_day: P.get('day') !== '0', room_digits_max: Number(P.get('digits')) || 3 };
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(P.get('now') || '');
+  if (m) clock = { wall: Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]), at: performance.now(), night: false };
+}
+window.__catalog = catalog;
+
+let vmod = null;
+const vmode = P.get('voice') || 'real';
+if (vmode === 'deny' && navigator.mediaDevices) {
+  navigator.mediaDevices.getUserMedia = () => Promise.reject(Object.assign(new Error('denied'), { name: 'NotAllowedError' }));
+}
+if (vmode !== 'off') { try { vmod = await import('/static/shared/voice.js'); } catch (e) { vmod = null; } }
+let vblock = vmode === 'nomic' ? 'nomic' : '';
+F.voiceObjects = 0;
+
+const ctxInfo = { context: P.get('ctx') === 'checkin' ? 'checkin' : 'lobby', room: P.get('room') || null, used: {} };
+const ctx = {
+  lang: () => lang,
+  api: {
+    ask: REAL ? (b) => { F.sent.push(JSON.parse(JSON.stringify(b))); return api('/api/assistant/ask', b, { timeoutMs: 12500 }); } : fakeAsk,
+    request: REAL ? (b) => { F.requests.push(JSON.parse(JSON.stringify(b))); return api('/api/assistant/request', b); } : fakeRequest,
+  },
+  voice: vmod ? {
+    create: (o) => {
+      F.voiceObjects++; F.startOpts = F.startOpts || [];
+      const v = vmod.createVoice(o); const sp = v.speak; const st = v.start;
+      v.speak = (t, l) => { F.ttsCalls++; F.lastSpoken = { text: t, lang: l }; return sp(t, l); };
+      v.start = (so) => { F.startOpts.push(Object.assign({}, so)); return st(so); };
+      return v;
+    },
+    status: () => {
+      if (vblock) return vblock;
+      const probe = vmod.createVoice({ base: '/api/voice', endOnPageHide: false });
+      return probe.supported ? 'ok' : 'nomic';
+    },
+    report: (k) => { vblock = k; F.reported = k; },
+    source: () => 'default',
+    heardLang: typeof vmod.heardLang === 'function' ? vmod.heardLang : undefined,
+  } : null,
+  speakOn: () => F.speakOn,
+  // ?speakvia=host: the page's own speech object (kiosk.js sp.obj), recorded here instead of spoken
+  speak: P.get('speakvia') === 'host' ? (t, l) => { F.ttsCalls++; F.hostSpoken = (F.hostSpoken || 0) + 1; F.lastSpoken = { text: t, lang: l }; return Promise.resolve(true); } : undefined,
+  stopSpeaking: P.get('speakvia') === 'host' ? () => { F.hostStops = (F.hostStops || 0) + 1; } : undefined,
+  speakToggle: P.get('speak') ? { allowed: () => true, set: (on) => { F.speakOn = !!on; } } : null,
+  hemy: (w) => { F.hemy.push(w); },
+  activity: () => { F.lastActivity = Date.now(); },
+  home: () => { F.left = 'home'; document.getElementById('dev-left').textContent = 'left: home'; },
+  startLostKey: () => { F.left = 'lostkey'; document.getElementById('dev-left').textContent = 'left: lost key'; view.close(); },
+  catalog: () => catalog,
+  context: () => ({ context: ctxInfo.context, room: ctxInfo.room, proof: (kind) => {
+    const own = ctxInfo.context === 'checkin' && !ctxInfo.used[kind];
+    if (own) ctxInfo.used[kind] = true;
+    return { cid: own ? 'dev-cid' : null, via: own ? 'checkin' : 'lobby' };
+  } }),
+  first: P.get('first') ? { text: P.get('first'), via: P.get('firstvia') || 'text', heardLang: P.get('firstlang') || null } : null,
+  hotelNow: () => (clock ? clock.wall + (performance.now() - clock.at) : 0),
+  night: () => (P.get('time') === 'night' ? true : P.get('time') === 'day' ? false : !!(clock && clock.night)),
+  nightNumber: '+41 61 555 01 23',
+  askTimeoutMs: Number(P.get('timeout')) || undefined,
+};
+const sec = document.createElement('section');
+sec.className = 'screen';
+sec.dataset.screen = 'ask';
+const view = mountAsk(sec, ctx);
+document.getElementById('stage').appendChild(sec);
+window.__view = view;
+window.__ready = true;
+</script>
+</body>
+</html>

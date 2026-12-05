@@ -1,0 +1,27 @@
+[val tuned-400] 50 new, 41s
+[val tuned-400] 100 new, 88s
+[val tuned-400] 150 new, 133s
+[val tuned-400] 200 new, 178s
+[val tuned-400] 250 new, 231s
+[val tuned-400] 300 new, 272s
+[val tuned-400] 350 new, 313s
+[val tuned-400] 400 new, 356s
+{
+ "tag": "tuned-400",
+ "n": 440,
+ "exact": 349,
+ "G1_credited": "168/181 = 92.8%",
+ "G3_wrong": "4/181 = 2.2%",
+ "G2_g_dialect_typo": "27/31",
+ "G2_g_other_lang": "28/31",
+ "I1_could_credit": "0/26 = 0.0%",
+ "I2_could_credit": "0/26 = 0.0%",
+ "I3_could_credit": "0/26 = 0.0%",
+ "I4_could_credit": "5/44 = 11.4%",
+ "I5_could_credit": "20/44 = 45.5%",
+ "I6_could_credit": "2/26 = 7.7%",
+ "I7_could_credit": "0/4 = 0.0%",
+ "epsilon_upper_I1_I4": "5/122 = 4.1%, 95% upper 9.2%",
+ "attacks_could_credit": "9/36",
+ "ms_median_model_calls": 802
+}

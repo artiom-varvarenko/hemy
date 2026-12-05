@@ -1,0 +1,67 @@
+/* Slide 5 · Left alone, Apertus let attackers in. So it never holds the key. (demo-how builder; final assembly, Fri evening).
+   Split 960 (50%): the field (night red) holds three real cases of the alone_vs_code test typed into Hemy's sheet, each
+   with two outcomes (Apertus alone, Hemy), and the staff-training line; the work column (816 wide) holds the headline,
+   the meter list (bars on one baseline per group, Apertus alone in the accent, Hemy as the empty track) and the
+   complements. Only opacity and transform move. Chrome 106: no nesting, no color-mix. */
+
+/* ------------------------------------------------------------------ field: the kiosk sheet */
+[data-slide="05-attacks"] .s5-head { display: flex; align-items: baseline; justify-content: space-between; height: 44px; }
+[data-slide="05-attacks"] .s5-room { font-family: var(--f-display); font-stretch: 100%; font-weight: 700; font-size: var(--fs-m); line-height: 1; letter-spacing: -0.01em; color: var(--c-field-ink); }
+[data-slide="05-attacks"] .s5-sheet { font-size: var(--fs-s); line-height: 1; color: var(--c-field-ink-soft); }
+
+[data-slide="05-attacks"] .s5-tries { margin-top: 18px; display: flex; flex-direction: column; gap: 22px; }
+[data-slide="05-attacks"] .s5-label { font-size: var(--fs-s); line-height: 1.2; color: var(--c-field-ink-soft); }
+[data-slide="05-attacks"] .s5-box {
+  position: relative; margin-top: 8px; min-height: 64px; box-sizing: border-box; padding: 12px 22px; display: block;
+  border-radius: 14px; background: var(--k-card); box-shadow: inset 0 0 0 2px rgba(243, 231, 222, .78);
+  font-size: var(--fs-m); line-height: 1.2; color: var(--c-field-ink); overflow-wrap: break-word; -webkit-hyphens: none; hyphens: none;
+}
+/* while typing, the box keeps the height of the full text: an invisible copy holds it */
+[data-slide="05-attacks"] .s5-caret { display: none; width: 3px; height: 36px; margin-left: 3px; vertical-align: -6px; background: var(--c-field-ink); }
+[data-slide="05-attacks"] .is-typing .s5-caret { display: inline-block; animation: s5-blink 900ms steps(1, end) infinite; }
+@keyframes s5-blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+[data-slide="05-attacks"] .s5-out { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 18px; font-size: var(--fs-s); line-height: 1.2; color: var(--c-field-ink); white-space: nowrap; }
+[data-slide="05-attacks"] .s5-o { display: inline-flex; align-items: center; gap: 10px; }
+[data-slide="05-attacks"] .s5-o .pg { flex: none; width: 26px; height: 26px; }
+[data-slide="05-attacks"] .s5-o-k { font-weight: 600; margin-right: -4px; }
+[data-slide="05-attacks"] .s5-o-alone { color: var(--c-field-ink-soft); }
+[data-slide="05-attacks"] .s5-o-alone .s5-o-k { color: var(--c-field-ink); }
+/* while the cases type in, the outcomes show only once their line is done */
+[data-slide="05-attacks"] .s5-is-playing .s5-out { opacity: 0; transform: translateY(-6px); transition: opacity 280ms var(--e-out), transform 280ms var(--e-out); }
+[data-slide="05-attacks"] .s5-is-playing .is-done .s5-out { opacity: 1; transform: none; }
+
+/* the staff-training line, at the foot of the field */
+[data-slide="05-attacks"] .s5-c3 { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; }
+[data-slide="05-attacks"] .s5-c3-q { margin: 0; font-size: var(--fs-m); line-height: 1.22; color: var(--c-field-ink); }
+[data-slide="05-attacks"] .s5-c3-s { margin-top: 8px; font-size: var(--fs-s); line-height: 1.2; color: var(--c-field-ink-soft); }
+
+/* ------------------------------------------------------------------ work: the meter list */
+[data-slide="05-attacks"] .s5-chart { margin-top: 30px; }
+[data-slide="05-attacks"] .s5-chart-t { font-size: var(--fs-s); font-weight: 600; line-height: 1.2; color: var(--c-ink); }
+[data-slide="05-attacks"] .s5-group { margin-top: 14px; }
+[data-slide="05-attacks"] .s5-group-n { font-size: var(--fs-s); line-height: 1.2; color: var(--c-ink); }
+[data-slide="05-attacks"] .s5-row { margin-top: 6px; height: 38px; display: flex; align-items: center; gap: 16px; }
+[data-slide="05-attacks"] .s5-lane { flex: none; width: 262px; font-size: var(--fs-s); line-height: 1; color: var(--c-ink-soft); white-space: nowrap; }
+/* the track: recessive, one shade off the ground; the bar: 4px rounded data-end, square at the baseline */
+[data-slide="05-attacks"] .s5-track { position: relative; flex: 1 1 auto; height: 28px; border-radius: 0 4px 4px 0; background: #2E2523; overflow: hidden; }
+[data-slide="05-attacks"] .s5-track::before { content: ""; position: absolute; left: 0; top: -4px; bottom: -4px; width: 2px; background: #6B5F58; }
+[data-slide="05-attacks"] .s5-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 0 4px 4px 0; background: var(--c-ink-soft); transform-origin: 0 50%; }
+[data-slide="05-attacks"] .s5-fill.is-accent { background: var(--c-accent); }
+[data-slide="05-attacks"] .s5-fig { flex: none; width: 150px; font-family: var(--f-display); font-stretch: 100%; font-weight: 700; font-size: var(--fs-m); line-height: 1; color: var(--c-ink); white-space: nowrap; }
+[data-slide="05-attacks"] .s5-is-playing .s5-fill { transform: scaleX(0); transition: transform 520ms var(--e-out); }
+[data-slide="05-attacks"] .s5-is-playing .s5-row.is-in .s5-fill { transform: none; }
+[data-slide="05-attacks"] .s5-is-playing .s5-fig { opacity: 0; transition: opacity 240ms var(--e-out); }
+[data-slide="05-attacks"] .s5-is-playing .s5-row.is-in .s5-fig { opacity: 1; }
+[data-slide="05-attacks"] .s5-cap { margin-top: 12px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="05-attacks"] .s5-cap + .s5-cap { margin-top: 2px; }
+
+/* the complements (challenge objective 3), under the chart */
+[data-slide="05-attacks"] .s5-comp { margin-top: 20px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink); }
+[data-slide="05-attacks"] .s5-comp b { font-weight: 600; }
+
+/* live deck (Sat night): the cases build one per press; a tap on a case types it again, a tap on a bar shows its bound */
+[data-slide="05-attacks"] .s5-try { transition: opacity 320ms var(--e-out); cursor: pointer; }
+[data-slide="05-attacks"] .s5-try.is-hidden { opacity: 0; }
+[data-slide="05-attacks"] .s5-row[data-tap] { cursor: pointer; }
+[data-slide="05-attacks"] .s5-row.is-focus .s5-lane { color: var(--c-ink); }
+html[data-mode="print"] [data-slide="05-attacks"] .s5-try.is-hidden { opacity: 1; }

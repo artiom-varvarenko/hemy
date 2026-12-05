@@ -1,0 +1,91 @@
+# Hand spot-read of 20 Apertus phrasings (5 per language) from the live phrase run of Sat 5 Dec 2026 (05:38).
+# Read by the evaluation role (author_tool: claude), not by a native speaker; the agent reads EN/DE/FR/IT.
+# The rows are the ones in phrase_spot_selection.json of the run below: what the guest would see.
+# Friday evening's reading of Friday's run is kept as spot_read-fri-evening.yaml.
+author_tool: claude
+read_at: "2026-12-05T05:53:00+01:00"
+run: src/data/eval/language_latency/runs/20261205-053834-seed34
+verdicts: {ok: "fluent, polite, same meaning as the template", minor: "understandable and polite, but awkward or a calque", wrong: "wrong language, informal, changed meaning or hints at an answer"}
+summary:
+  n: 20
+  ok: 18
+  minor: 2
+  wrong: 0
+  text: >-
+    All 20 are in the asked language, all use the polite form (Sie, vous, Lei), none names an option or adds a
+    number, and none changes what is asked. 12 of the 20 are the template text word for word. Two rewordings are
+    awkward but clear: German "Wohin fährt das bestellte Taxi Sie hin?" doubles "wohin ... hin" (as on Friday),
+    and Italian "Con quale metodo di pagamento ci ha lasciato la garanzia?" turns "which payment method did you
+    leave as a guarantee" into "with which payment method did you leave us the guarantee". German "zu sich
+    genommen" (restaurant) is formal but correct; "Kaution" replaces the Swiss hotel word "Depot".
+rows:
+  - {template: room_service_time, lang: en, text: "At about what time did you order room service?", verdict: ok, issue: null}
+  - {template: party, lang: en, text: "Who is registered in your room?", verdict: ok, issue: null}
+  - {template: restaurant_dish, lang: en, text: "Which of these did you have in our restaurant?", verdict: ok, issue: null}
+  - {template: minibar_drink, lang: en, text: "Which drink did you take from the minibar?", verdict: ok, issue: null}
+  - {template: checkout_day, lang: en, text: "On which day do you check out?", verdict: ok, issue: null}
+  - {template: taxi_destination, lang: de, text: "Wohin fährt das bestellte Taxi Sie hin?", verdict: minor,
+     issue: "'wohin ... hin' doubled and the pronoun comes late; the template 'Wohin fährt Sie das bestellte Taxi?' reads better. Polite and clear."}
+  - {template: restaurant_dish, lang: de, text: "Welches dieser Gerichte haben Sie in unserem Restaurant zu sich genommen?", verdict: ok,
+     issue: "'zu sich genommen' is formal and a little stiff where the template has 'gegessen'; correct and polite."}
+  - {template: card_type, lang: de, text: "Welches Zahlungsmittel haben Sie bei uns als Kaution hinterlegt?", verdict: ok,
+     issue: "'Kaution' instead of the Swiss hotel word 'Depot' from the template: standard German, less Swiss."}
+  - {template: room_service_time, lang: de, text: "Um wie viel Uhr etwa haben Sie beim Zimmerservice bestellt?", verdict: ok, issue: null}
+  - {template: party, lang: de, text: "Wer ist in Ihrem Zimmer angemeldet?", verdict: ok, issue: null}
+  - {template: card_type, lang: fr, text: "Quel moyen de paiement avez-vous laissé en garantie ?", verdict: ok,
+     issue: "drops 'nous' from the template ('nous avez-vous laissé'); still natural."}
+  - {template: checkout_day, lang: fr, text: "Quel jour prévoyez-vous de partir ?", verdict: ok,
+     issue: "'which day do you plan to leave' instead of 'which day do you leave'; same answer expected."}
+  - {template: room_service_time, lang: fr, text: "Vers quelle heure avez-vous commandé au service en chambre ?", verdict: ok, issue: null}
+  - {template: hemy_topic, lang: fr, text: "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?", verdict: ok,
+     issue: "long, but this is the template text."}
+  - {template: bar_count, lang: fr, text: "Combien d'articles figuraient sur votre dernière note au bar ?", verdict: ok, issue: null}
+  - {template: restaurant_dish, lang: it, text: "Quale di questi piatti ha ordinato nel nostro ristorante?", verdict: ok,
+     issue: "'ordinato' (ordered) instead of 'preso' (had); same answer expected."}
+  - {template: card_type, lang: it, text: "Con quale metodo di pagamento ci ha lasciato la garanzia?", verdict: minor,
+     issue: "'with which payment method did you leave us the guarantee': the template 'Quale metodo di pagamento ci ha lasciato come garanzia?' is clearer. Polite and understandable."}
+  - {template: minibar_drink, lang: it, text: "Che bevanda ha preso dal minibar?", verdict: ok,
+     issue: "'Che bevanda' instead of 'Quale bevanda'; colloquial but fine."}
+  - {template: party, lang: it, text: "Chi è registrato nella Sua camera?", verdict: ok, issue: null}
+  - {template: taxi_destination, lang: it, text: "Dove La porta il taxi che ha prenotato?", verdict: ok, issue: null}
+# ---------------------------------------------------------------------------------------------------------------
+# Beyond the 20 question phrasings: every say() text where Apertus's wording reached the guest in this run (7 of
+# 20: calm de/fr/it and granted_limited en/de/fr/it). Greetings, explanations and granted_full kept the template
+# in all four languages (HEMY_SAY=night), so Friday's Italian greeting and explanation problems are gone.
+say_read_at: "2026-12-05T05:53:00+01:00"
+say_run: src/data/eval/language_latency/runs/20261205-053834-seed34
+say_summary:
+  n_used: 7
+  ok: 6
+  minor: 1
+  wrong: 0
+  text: >-
+    The seven texts Apertus reworded are fluent and polite and keep what the guest must know (key until 07:00, the
+    note to the booking e-mail, the ID in the morning). One Italian calming line assumes a woman ("stia
+    tranquilla"; on Friday it assumed a man); the template "faccia con calma" fits any guest. French and German
+    calming lines drop "this happens to many guests", which is harmless. Not a language matter but a fact: every
+    explanation (template text, all four languages) says "up to 6 questions", while with HEMY_EXTRA_QUESTIONS=2 a
+    guest can be asked 8.
+say_rows:
+  - {kind: calm, lang: de, verdict: ok,
+     text: "Kein Problem, nehmen Sie sich die Zeit, die Sie benötigen. Das ist völlig normal, und ich stehe Ihnen gerne zur Verfügung.",
+     issue: null}
+  - {kind: calm, lang: fr, verdict: ok, text: "Pas de souci, prenez votre temps. Je suis là pour vous aider.",
+     issue: "drops 'this happens to many guests'; harmless."}
+  - {kind: calm, lang: it, verdict: minor, text: "Nessun problema, stia tranquilla. Sono qui per assisterLa.",
+     issue: "'stia tranquilla' is feminine: it assumes a woman; the template 'faccia con calma' fits any guest."}
+  - {kind: granted_limited, lang: en, verdict: ok,
+     text: "Thank you. Your key for room 214 is valid tonight until 07:00. A note has been sent to your booking email for security, and the front desk will request your ID in the morning.",
+     issue: null}
+  - {kind: granted_limited, lang: de, verdict: ok,
+     text: "Vielen Dank. Ihr Schlüssel für Zimmer 214 ist für heute Nacht gültig bis 07:00 Uhr. Zur Sicherheit wurde eine Nachricht an Ihre Buchungs-E-Mail gesendet, und die Rezeption bittet Sie am Morgen um Ihren Ausweis.",
+     issue: null}
+  - {kind: granted_limited, lang: fr, verdict: ok,
+     text: "Merci. Votre clé pour la chambre 214 est valable cette nuit jusqu'à 07:00. Pour votre sécurité, un message a été envoyé à l'adresse e-mail de la réservation, et la réception vous demandera votre pièce d'identité demain matin.",
+     issue: null}
+  - {kind: granted_limited, lang: it, verdict: ok,
+     text: "Grazie. La Sua chiave per la camera 214 è valida per stanotte fino alle 07:00. Per la Sua sicurezza, Le è stato inviato un breve messaggio all'indirizzo e-mail della prenotazione, e domattina la reception Le richiederà un documento d'identità.",
+     issue: null}
+session_notes:
+  - "Template text, not Apertus, all four languages: the explanation says 'up to 6 questions' ('bis zu 6 Fragen', 'jusqu'à 6 questions', 'al massimo 6 domande'); with HEMY_EXTRA_QUESTIONS=2 the engine asks up to 8 when the score sits between the two bars. For the product's text, not this evaluation."
+  - "The live session texts of this run were not read by hand."

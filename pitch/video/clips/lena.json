@@ -1,0 +1,551 @@
+{
+ "ok": true,
+ "clip": "lena",
+ "marks": {
+  "s2-lostkey": 1.389,
+  "s3-questions": 16.877,
+  "s4-key": 48.191
+ },
+ "end": 54.991,
+ "notes": [
+  "voice: \"I lost my key\" started the flow",
+  "question 1: spoken \"The gummy bears, I think.\", heard and confirmed",
+  "Lena (voice): 6 questions, 1 spoken, outcome screen lk-key"
+ ],
+ "errors": [],
+ "shot_at": "2026-12-05T05:58:36.810Z",
+ "anim": [
+  {
+   "t": 0.18,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 2.08,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-wake"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 3.68,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 3.68,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-greet"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.28,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.28,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 6.8,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 10.33,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 10.97,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 11.87,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 12.11,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 12.56,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 12.96,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 13.41,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 13.68,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 13.87,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 14.13,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 14.43,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 15.53,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 16.36,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 17.26,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 25.16,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 29.6,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 30.51,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 30.81,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 31.25,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 31.26,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 32.5,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 33.4,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 33.94,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 34.38,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 34.39,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 35.78,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 36.68,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 37.2,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 37.65,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 37.65,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 38.84,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 39.74,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 40.29,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 40.73,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 40.74,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 41.99,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 42.89,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 43.42,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 43.87,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 43.87,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 44.99,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 45.89,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 46.41,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 46.85,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 46.86,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 48.1,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 50.04,
+   "on": [
+    "hm-state-listen",
+    "hm-play-celebrate"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 52.24,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 52.34,
+   "on": [
+    "hm-state-listen",
+    "hm-play-point"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 54.14,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  }
+ ],
+ "apertus": [
+  {
+   "t": 15.93,
+   "job": "choose",
+   "ms": 1469
+  },
+  {
+   "t": 16.35,
+   "job": "phrase",
+   "ms": 418
+  },
+  {
+   "t": 28.87,
+   "job": "screen",
+   "ms": 188
+  },
+  {
+   "t": 29.17,
+   "job": "label",
+   "ms": 298
+  },
+  {
+   "t": 32.13,
+   "job": "choose",
+   "ms": 1312
+  },
+  {
+   "t": 32.5,
+   "job": "phrase",
+   "ms": 373
+  },
+  {
+   "t": 35.27,
+   "job": "choose",
+   "ms": 1326
+  },
+  {
+   "t": 35.78,
+   "job": "phrase",
+   "ms": 503
+  },
+  {
+   "t": 38.37,
+   "job": "choose",
+   "ms": 1157
+  },
+  {
+   "t": 38.84,
+   "job": "phrase",
+   "ms": 468
+  },
+  {
+   "t": 41.64,
+   "job": "choose",
+   "ms": 1347
+  },
+  {
+   "t": 41.99,
+   "job": "phrase",
+   "ms": 343
+  },
+  {
+   "t": 44.59,
+   "job": "choose",
+   "ms": 1160
+  },
+  {
+   "t": 44.99,
+   "job": "phrase",
+   "ms": 396
+  },
+  {
+   "t": 47.91,
+   "job": "say",
+   "ms": 1496
+  }
+ ],
+ "variant": "voice",
+ "outcome": "lk-key",
+ "questions": 6,
+ "spoken": 1,
+ "room": "608",
+ "net": [
+  "/api/voice/listen 200 {\"lang\":\"en\",\"lang_name\":\"English\",\"confidence\":0.992,\"dialect\":null,\"alternatives\":[{\"lang\":\"es\",\"p\":0.0012},{\"lang\":\"ru\",\"p\":0.0008},{\"lang\":\"zh\",\"p\":0.0008}]",
+  "/api/assistant/ask 200 {\"answer\":\"I can let you back into your room: tap \u201cLost key\u201d on the start screen and answer a few questions about your stay.\",\"topic\":\"other\",\"actions\":[],\"logg",
+  "/api/voice/listen 200 {\"lang\":\"en\",\"lang_name\":\"English\",\"confidence\":1.0,\"dialect\":null,\"alternatives\":[{\"lang\":\"es\",\"p\":0.0},{\"lang\":\"de\",\"p\":0.0},{\"lang\":\"ja\",\"p\":0.0}],\"decision\"",
+  "/api/lostkey/{sid}/spoken 200 {\"heard\":{\"option_id\":\"e\",\"label\":\"Gummy bears\"},\"text\":\"I understood: \u201cGummy bears\u201d.\",\"taps_only\":false}"
+ ],
+ "utters": [
+  {
+   "at": 4.53,
+   "wav": "/tmp/hemy-video/work2/voice/u1.wav",
+   "text": "I lost my key.",
+   "who": "lena",
+   "voice": "Sarah (eleven_v4)"
+  },
+  {
+   "at": 22.21,
+   "wav": "/tmp/hemy-video/work2/voice/u2.wav",
+   "text": "The gummy bears, I think.",
+   "who": "lena",
+   "voice": "Sarah (eleven_v4)"
+  }
+ ]
+}

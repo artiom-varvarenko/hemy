@@ -1,0 +1,33 @@
+{
+  "name": "Hemy",
+  "format": "svg-rig",
+  "src": "hemy.svg",
+  "canvas": [1024, 1024],
+  "states": ["idle", "sleep", "listen", "talk", "think", "work", "reassure", "sad"],
+  "oneshots": ["wake", "greet", "goodbye", "nod", "happy", "celebrate", "point", "wink", "surprised", "confused", "point-right"],
+  "oneshot_ms": {
+    "wake": 1600, "greet": 1600, "goodbye": 1900, "nod": 450, "happy": 1200, "celebrate": 2200,
+    "point": 1800, "wink": 900, "surprised": 1000, "confused": 1800, "point-right": 1800
+  },
+  "then": { "wake": "greet", "greet": "listen", "celebrate": null },
+  "fallbacks": {
+    "celebrate": "happy", "wake": "greet", "goodbye": "greet", "work": "think", "sad": "reassure",
+    "confused": "think", "point-right": "point"
+  },
+  "look_range": 22,
+  "lookAt": { "selector": ".hm-pupils", "max_units": 22 },
+  "theme": {
+    "day": {
+      "--hemy-body": "#FFFFFF", "--hemy-ink": "#151313", "--hemy-card-mark": "#DA291C", "--hemy-eye": "#FFFFFF",
+      "--hemy-brass": "#D2A145", "--hemy-cheek": "#FF8E7A", "--hemy-fx": "#FFFFFF", "--hemy-shade": "#3A0A06",
+      "--hemy-shadow": "#000000", "--hemy-shadow-opacity": ".18"
+    },
+    "night": {
+      "--hemy-body": "#E6D8CE", "--hemy-ink": "#0C0A0A", "--hemy-card-mark-night": "#C02E1E", "--hemy-eye-night": "#E8DDD4",
+      "--hemy-brass-night": "#A98443", "--hemy-cheek-night": "#D9786B", "--hemy-fx-night": "#F3E7DE", "--hemy-shade-night": "#2A0705",
+      "--hemy-shadow-night": "#000000", "--hemy-shadow-opacity-night": ".28"
+    }
+  },
+  "grounds": { "day": "#DA291C", "night": "#4A0F0C" },
+  "license": "CC-BY-4.0, team SPARK, Hack Apertus Basel 2026"
+}

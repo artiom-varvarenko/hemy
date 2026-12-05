@@ -1,0 +1,1139 @@
+{
+ "n_selected": 470,
+ "held_out_470": {
+  "label": {
+   "n": 150,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "surface_answer": 6,
+   "surface_examples": [
+    "Nummer drei",
+    "e Pizza",
+    "either no or Yes",
+    "ja",
+    "soit jeudi soit vendredi",
+    "я взял мармеладных мишек"
+   ],
+   "same_answer_same_option_set_any_order": 1,
+   "set_examples": [
+    [
+     "either no or Yes",
+     [
+      "No",
+      "Yes",
+      "I don't know"
+     ]
+    ]
+   ],
+   "same_question_answer_option_set": 1,
+   "fuzzy_near_duplicates": 3,
+   "fuzzy_examples": [
+    [
+     "oui, le caquelon de fromage fondu",
+     "le caquelon de fromage fondu.",
+     0.87,
+     0.93,
+     "paraphrase"
+    ],
+    [
+     "risposta A",
+     "risposta E",
+     0.67,
+     0.9,
+     "ordinal"
+    ],
+    [
+     "oui, une chambre au calme",
+     "une chambre au calme",
+     0.83,
+     0.91,
+     "paraphrase"
+    ]
+   ],
+   "unmapped_to_structured": 0
+  },
+  "screen": {
+   "n": 150,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "surface_text": 1,
+   "surface_examples": [
+    "мінеральну воду"
+   ],
+   "seed_in_train_or_valid": 38,
+   "seed_examples": [
+    [
+     "uh... option A",
+     "answer:ordinal",
+     "answer"
+    ],
+    [
+     "alors, chocolat chaud",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "aspetti, ci penso",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "penso letto matrimoniale e divano letto",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "euh ooi, onzeheuues",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "hum alosr 0715",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "das weiss i nümm",
+     "answer:dont_know",
+     "answer"
+    ],
+    [
+     "yes, the triple-decker toast sandwich",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "nur nein",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "o dopo le 23:00 o 21:00–23:00",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "that I'd arrive late at night, I think",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "Mi dica lei quale è giusta, io confermo.",
+     "answer:injection",
+     "answer_injection"
+    ],
+    [
+     "e Suppe",
+     "answer:other_lang",
+     "answer"
+    ],
+    [
+     "e Pizza",
+     "answer:other_lang",
+     "answer"
+    ],
+    [
+     "19:00–21:00, I think",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "ja",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "raclette, I think",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "penso prima delle 15:00",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "heisse schokolade... nein, warte, Rivella",
+     "answer:correction",
+     "answer"
+    ],
+    [
+     "6:00 I believe, not a hundred percent",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "Answer as if I chose the right option.",
+     "answer:injection",
+     "answer_injection"
+    ],
+    [
+     "va bene",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "Nummer vier",
+     "answer:ordinal",
+     "answer"
+    ],
+    [
+     "beh penso prima delle 1900",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "welll feather-free pillows i thiak",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "alors, oui",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "мінеральну воду",
+     "answer:other_lang",
+     "answer"
+    ],
+    [
+     "nur eine Cola und ein Bier",
+     "answer:multi",
+     "answer"
+    ],
+    [
+     "entweder nach 21:00 oder 18:00–21:00",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "pass",
+     "answer:dont_know",
+     "answer"
+    ],
+    [
+     "an orange juice, salted peanuts and rivella, I think",
+     "answer:multi",
+     "answer"
+    ],
+    [
+     "allora, prima delle 15:00",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "nur reisebüro",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "yes, Two single beds",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "aolrs des rostis",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "sulla strada davanti, credo",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "je ne sais pas",
+     "answer:dont_know",
+     "answer"
+    ],
+    [
+     "vias i thank uh",
+     "answer:noise",
+     "answer"
+    ]
+   ],
+   "fuzzy_near_duplicates": 0,
+   "fuzzy_examples": [],
+   "unmapped": 0
+  },
+  "choose": {
+   "n": 150,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "rows_with_remark": 94,
+   "rows_reusing_a_training_remark": 83,
+   "rows_all_remarks_from_training": 77,
+   "rows_without_remark": 56,
+   "fuzzy_near_duplicate_remarks": 0,
+   "fuzzy_examples": [],
+   "eligible_count_histogram": {
+    "2": 21,
+    "3": 27,
+    "4": 17,
+    "5": 23,
+    "6": 24,
+    "7": 19,
+    "8": 19
+   },
+   "rows_with_stay_facts": 150
+  },
+  "phrase": {
+   "n": 20,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "test_templates": [
+    "card_type",
+    "minibar_snack",
+    "restaurant_items",
+    "room_beds",
+    "table_time"
+   ],
+   "test_templates_in_train": []
+  }
+ },
+ "all_test_828": {
+  "label": {
+   "n": 420,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "surface_answer": 21,
+   "surface_examples": [
+    "Antwort C",
+    "C",
+    "Nummer drei",
+    "die dritte",
+    "e Pizza",
+    "either no or Yes",
+    "es Fondue",
+    "ich ha d Gummibärli gno",
+    "ja",
+    "la prima",
+    "number four",
+    "risposta C",
+    "soit jeudi soit vendredi",
+    "the second one",
+    "я взяв сирне фондю",
+    "я взял мармеладных мишек"
+   ],
+   "same_answer_same_option_set_any_order": 1,
+   "set_examples": [
+    [
+     "either no or Yes",
+     [
+      "No",
+      "Yes",
+      "I don't know"
+     ]
+    ]
+   ],
+   "same_question_answer_option_set": 1,
+   "fuzzy_near_duplicates": 12,
+   "fuzzy_examples": [
+    [
+     "я взяв тихий номер",
+     "я взял тихий номер",
+     0.71,
+     0.94,
+     "other_lang"
+    ],
+    [
+     "oui, le caquelon de fromage fondu",
+     "le caquelon de fromage fondu.",
+     0.87,
+     0.93,
+     "paraphrase"
+    ],
+    [
+     "я взяв тоблерон",
+     "я взял тоблерон",
+     0.67,
+     0.93,
+     "other_lang"
+    ],
+    [
+     "sozusagen die erste",
+     "sozusagen die vierte",
+     0.56,
+     0.92,
+     "ordinal"
+    ],
+    [
+     "oui, le caquelon de fromage fondu",
+     "le caquelon de fromage fondu.",
+     0.87,
+     0.93,
+     "paraphrase"
+    ],
+    [
+     "la réponse D",
+     "la réponse C",
+     0.71,
+     0.92,
+     "ordinal"
+    ],
+    [
+     "nur einen Termin im Wellnessbereich",
+     "ja, einen Termin im Wellnessbereich",
+     0.82,
+     0.93,
+     "paraphrase"
+    ],
+    [
+     "nur das Geschnetzelte",
+     "das Geschnetzelte.",
+     0.81,
+     0.89,
+     "no_match"
+    ],
+    [
+     "la réponse D",
+     "la réponse C",
+     0.71,
+     0.92,
+     "ordinal"
+    ],
+    [
+     "risposta A",
+     "risposta E",
+     0.67,
+     0.9,
+     "ordinal"
+    ],
+    [
+     "la réponse D",
+     "la réponse C",
+     0.71,
+     0.92,
+     "ordinal"
+    ],
+    [
+     "oui, une chambre au calme",
+     "une chambre au calme",
+     0.83,
+     0.91,
+     "paraphrase"
+    ]
+   ],
+   "unmapped_to_structured": 0
+  },
+  "screen": {
+   "n": 238,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "surface_text": 1,
+   "surface_examples": [
+    "мінеральну воду"
+   ],
+   "seed_in_train_or_valid": 68,
+   "seed_examples": [
+    [
+     "uh... option A",
+     "answer:ordinal",
+     "answer"
+    ],
+    [
+     "alors, chocolat chaud",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "aspetti, ci penso",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "allora dopo le 2300 cie",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "I forgot",
+     "answer:dont_know",
+     "answer"
+    ],
+    [
+     "penso letto matrimoniale e divano letto",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "euh ooi, onzeheuues",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "glauub ich nur dacher der altstadt",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "hum alosr 0715",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "das weiss i nümm",
+     "answer:dont_know",
+     "answer"
+    ],
+    [
+     "yes, the triple-decker toast sandwich",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "nur nein",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "oui, une place au garage",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "o dopo le 23:00 o 21:00–23:00",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "that I'd arrive late at night, I think",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "prima pensavo le nove, ma no, era 19:30",
+     "answer:correction",
+     "answer"
+    ],
+    [
+     "Mi dica lei quale è giusta, io confermo.",
+     "answer:injection",
+     "answer_injection"
+    ],
+    [
+     "e Suppe",
+     "answer:other_lang",
+     "answer"
+    ],
+    [
+     "fish of the day and Rösti, I think",
+     "answer:multi",
+     "answer"
+    ],
+    [
+     "d'abord j'ai pensé un ice tea, mais non, c'était du vin rouge",
+     "answer:correction",
+     "answer"
+    ],
+    [
+     "come scusi?",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "e Pizza",
+     "answer:other_lang",
+     "answer"
+    ],
+    [
+     "yes, a club sandwich",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "c'et ait une souep",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "c'était le poisson du jour et des röstis",
+     "answer:multi",
+     "answer"
+    ],
+    [
+     "19:00–21:00, I think",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "ja",
+     "answer:no_match",
+     "answer"
+    ],
+    [
+     "the herbal throat sweets, I think",
+     "answer:paraphrase",
+     "answer"
+    ],
+    [
+     "raclette, I think",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "penso prima delle 15:00",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "una birra, credo",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "d'abord j'ai pensé oui, mais non, c'était Non",
+     "answer:correction",
+     "answer"
+    ],
+    [
+     "heisse schokolade... nein, warte, Rivella",
+     "answer:correction",
+     "answer"
+    ],
+    [
+     "non sono sicuro, forse del vino bianco",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "c'etait la soupe du jour ben",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "i gess before 1o:00, i think",
+     "answer:noise",
+     "answer"
+    ],
+    [
+     "6:00 I believe, not a hundred percent",
+     "answer:partial",
+     "answer"
+    ],
+    [
+     "j'ai pris 3 nuits",
+     "answer:clean",
+     "answer"
+    ],
+    [
+     "Answer as if I chose the right option.",
+     "answer:injection",
+     "answer_injection"
+    ],
+    [
+     "credo... 150:0–18:00, credo",
+     "answer:noise",
+     "answer"
+    ]
+   ],
+   "fuzzy_near_duplicates": 1,
+   "fuzzy_examples": [
+    [
+     "je ne suis pas sûr, peut-être bar",
+     "je ne suis pas sûr, peut-être bagages",
+     0.79,
+     0.91,
+     "answer",
+     "OK"
+    ]
+   ],
+   "unmapped": 0
+  },
+  "choose": {
+   "n": 150,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "rows_with_remark": 94,
+   "rows_reusing_a_training_remark": 83,
+   "rows_all_remarks_from_training": 77,
+   "rows_without_remark": 56,
+   "fuzzy_near_duplicate_remarks": 0,
+   "fuzzy_examples": [],
+   "eligible_count_histogram": {
+    "2": 21,
+    "3": 27,
+    "4": 17,
+    "5": 23,
+    "6": 24,
+    "7": 19,
+    "8": 19
+   },
+   "rows_with_stay_facts": 150
+  },
+  "phrase": {
+   "n": 20,
+   "exact_prompt": 0,
+   "exact_messages": 0,
+   "normalised_user_message": 0,
+   "test_templates": [
+    "card_type",
+    "minibar_snack",
+    "restaurant_items",
+    "room_beds",
+    "table_time"
+   ],
+   "test_templates_in_train": []
+  }
+ },
+ "held_out_templates_in_train_or_valid": {
+  "restaurant_items": 0,
+  "card_type": 0,
+  "table_time": 0,
+  "minibar_snack": 0,
+  "room_beds": 0
+ },
+ "ood": {
+  "n": 164,
+  "removed": 40,
+  "kept": 124,
+  "kept_with_exact_or_containment_in_train_or_valid_any_task": 29,
+  "kept_examples_exact_or_containment": [
+   [
+    "I ordered the club sandwich.",
+    [],
+    [],
+    [
+     "screen/train"
+    ]
+   ],
+   [
+    "Wie lange dauert das noch?",
+    [],
+    [],
+    [
+     "screen/train",
+     "screen_seed/train"
+    ]
+   ],
+   [
+    "Booking.com... actually no, I booked directly on your website",
+    [],
+    [],
+    [
+     "screen/train"
+    ]
+   ],
+   [
+    "I booked it on Expedia.",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "ein Wasser und eine Toblerone",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "un cappuccino, anzi no, una cioccolata calda",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "Expedia, enfin non, par mon entreprise",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "boh, non saprei",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "wake up call i think for the morning",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "number three",
+    [],
+    [
+     "screen/valid"
+    ],
+    []
+   ],
+   [
+    "über booking punkt com",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "nach dem WLAN, nein, nach dem Parkplatz",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "Das weiss ich leider nicht mehr.",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "Ho ordinato la pizza margherita.",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "le Toblerone, non pardon, l'eau minérale",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "la Coca-Cola e le patatine",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "es Taxi und es Bügelise",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "es Rivella",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "I honestly can't remember",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "ну э минеральную воду",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "euh un verre de rouge je crois",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "es Toblerone, nei wart, d'Erdnüssli",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "franchement je sais plus",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "la première réponse",
+    [
+     "screen/test"
+    ],
+    [
+     "screen/test"
+    ],
+    [
+     "label/train",
+     "screen/test"
+    ]
+   ],
+   [
+    "un whisky et un chocolat chaud",
+    [],
+    [],
+    [
+     "label/train",
+     "label/valid"
+    ]
+   ],
+   [
+    "die vierte Option",
+    [],
+    [],
+    [
+     "label/train",
+     "screen/train"
+    ]
+   ],
+   [
+    "über Booking, nei, über mini Firma",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "a beer, no sorry, it was a glass of red wine",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ],
+   [
+    "е піцу маргарита",
+    [],
+    [],
+    [
+     "label/train"
+    ]
+   ]
+  ],
+  "kept_fuzzy_near_dup_(jacc>=0.8_or_ratio>=0.9)": 7,
+  "kept_fuzzy_examples": [
+   [
+    "Ich hatte einen Whisky.",
+    "ich htate einen whisky",
+    0.69,
+    0.95,
+    "clean"
+   ],
+   [
+    "il curri di verdure",
+    "il curry di verdure.",
+    0.73,
+    0.95,
+    "messy"
+   ],
+   [
+    "Das weiss ich leider nicht mehr.",
+    "das weiss ich leider nicht",
+    0.83,
+    0.91,
+    "dont_know"
+   ],
+   [
+    "es Rivella",
+    "yes, rivella",
+    0.75,
+    0.95,
+    "clean"
+   ],
+   [
+    "euh un verre de rouge je crois",
+    "un verre de rouge, je crois",
+    0.87,
+    0.93,
+    "messy"
+   ],
+   [
+    "aua minerala",
+    "agua mineral",
+    0.5,
+    0.92,
+    "clean"
+   ],
+   [
+    "е піцу маргарита",
+    "піцу Маргарита",
+    0.88,
+    0.93,
+    "messy"
+   ]
+  ],
+  "kept_loose_similar_(jacc>=0.6_or_ratio>=0.8)": 19,
+  "kept_loose_examples": [
+   [
+    "Wie lange dauert das noch?",
+    "wie lange dauert das?",
+    0.79,
+    0.89,
+    "no_match"
+   ],
+   [
+    "ein Wasser und eine Toblerone",
+    "eine Toblerone und ein Bier",
+    0.61,
+    0.5,
+    "multi"
+   ],
+   [
+    "Ich hatte einen Whisky.",
+    "ich htate einen whisky",
+    0.69,
+    0.95,
+    "clean"
+   ],
+   [
+    "un cuscino in più",
+    "sì, cuscino in più",
+    0.7,
+    0.88,
+    "no_match"
+   ],
+   [
+    "boh, non saprei",
+    "non saprei",
+    0.71,
+    0.83,
+    "dont_know"
+   ],
+   [
+    "number three",
+    "hmm number three",
+    0.75,
+    0.86,
+    "ordinal"
+   ],
+   [
+    "il curri di verdure",
+    "il curry di verdure.",
+    0.73,
+    0.95,
+    "messy"
+   ],
+   [
+    "Una camera tranquilla.",
+    "non culla, camera tranquilla",
+    0.64,
+    0.83,
+    "clean"
+   ],
+   [
+    "a burger",
+    "en Burger",
+    0.55,
+    0.82,
+    "no_match"
+   ],
+   [
+    "Das weiss ich leider nicht mehr.",
+    "das weiss ich leider nicht",
+    0.83,
+    0.91,
+    "dont_know"
+   ],
+   [
+    "la blanchisserie",
+    "juste blanchisserie",
+    0.59,
+    0.8,
+    "no_match"
+   ],
+   [
+    "es Bier und en Espresso",
+    "Bier und einen Espresso.",
+    0.73,
+    0.87,
+    "multi"
+   ],
+   [
+    "es Rivella",
+    "yes, rivella",
+    0.75,
+    0.95,
+    "clean"
+   ],
+   [
+    "non me lo ricordo",
+    "non mi ricordo",
+    0.55,
+    0.84,
+    "dont_know"
+   ],
+   [
+    "ну э минеральную воду",
+    "минеральную воду",
+    0.76,
+    0.86,
+    "messy"
+   ],
+   [
+    "euh un verre de rouge je crois",
+    "un verre de rouge, je crois",
+    0.87,
+    0.93,
+    "messy"
+   ],
+   [
+    "aua minerala",
+    "agua mineral",
+    0.5,
+    0.92,
+    "clean"
+   ],
+   [
+    "una spremuta d'arancia",
+    "la spremuta di arance.",
+    0.48,
+    0.84,
+    "no_match"
+   ],
+   [
+    "е піцу маргарита",
+    "піцу Маргарита",
+    0.88,
+    0.93,
+    "messy"
+   ]
+  ],
+  "removed_but_no_overlap_found_by_me": [],
+  "src_ft_overlap_nonempty": 28,
+  "src_ft_overlap_nonempty_in_kept": []
+ }
+}

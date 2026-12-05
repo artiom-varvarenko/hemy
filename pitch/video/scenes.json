@@ -1,0 +1,399 @@
+{
+  "_about": "Binding scene list of the film, second version (Sat 5 Dec, from 06:00: ElevenLabs voices, Hemy hosts, the character on every card). Times in seconds. 'clip' names the recording a scene is cut from (several scenes may share one clip; they are cut at the markers the clip's script sets, marker = scene id). 'page' is the card page in web/ for card clips. LINES: each {at, who, hemy, narrator} is spoken from 'at' seconds into the scene; who = host (Hemy in the host film, the narrator in the narrator film), hemy (always Hemy's voice), manager (the night manager, placed at the clip's 'coming' mark). {{fact.form}} is filled from facts.json at make time; 'line_sets' [{need: [facts], lines}] replace 'lines' when all their facts are there; a line whose fact is missing uses 'pending' or is dropped. 'variants' {variant: lines} replace the lines when the scene's clip ran in that variant (voice = spoken answers with Apertus, voice-replay = spoken answers without a model, tap). CAPTIONS are made from the spoken lines themselves (one caption per sentence group, timed by the voice's own word timings) and from the guests' spoken words, so they always match the sound. 'hemy' is the character's timeline on a card: {at, do} with do = a loop state (setState) or a one-shot (play); speaking windows come from the spoken words (host film). 'say_as' in voices/CHOSEN.json changes only what is sent to the voice.",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "max_total": 120,
+  "voice_note_early": {
+    "hemy": "Voices in this film: synthetic, made with ElevenLabs for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.",
+    "narrator": "Voices in this film: synthetic, made with ElevenLabs for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service."
+  },
+  "voice_note_close": "Voices in this film: synthetic, made with ElevenLabs for the film only. In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.",
+  "voice_note_close_piper": "Voices in this cut: synthetic, made on this laptop with Piper (en_GB-cori-medium, CC BY 4.0). In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.",
+  "scenes": [
+    {
+      "id": "s1-open",
+      "clip": "open",
+      "page": "open.html",
+      "len": 11.5,
+      "lines": [
+        {
+          "at": 1.8,
+          "who": "host",
+          "hemy": "Good evening. I'm Hemy, the robot at this hotel's front desk.",
+          "narrator": "This is Hemy, the robot at a hotel's front desk."
+        },
+        {
+          "at": 6.2,
+          "who": "host",
+          "hemy": "It's one in the morning. Lena is locked out, and her phone is in her room.",
+          "narrator": "It's one in the morning. Lena is locked out, and her phone is in her room."
+        }
+      ],
+      "hemy": [
+        {
+          "at": 0.0,
+          "do": "sleep"
+        },
+        {
+          "at": 0.2,
+          "do": "wake"
+        },
+        {
+          "at": 3.7,
+          "do": "talk"
+        },
+        {
+          "at": 5.9,
+          "do": "listen"
+        },
+        {
+          "at": 6.4,
+          "do": "sad"
+        }
+      ]
+    },
+    {
+      "id": "s2-lostkey",
+      "clip": "lena",
+      "len": 10.5,
+      "lines": [
+        {
+          "at": 0.3,
+          "who": "host",
+          "hemy": "Lena comes to me.",
+          "narrator": "She goes to Hemy."
+        },
+        {
+          "at": 5.4,
+          "who": "host",
+          "hemy": "I ask only for her room. It shows as dots: no ID, no phone.",
+          "narrator": "Only her room, shown as dots. No ID, no phone."
+        }
+      ],
+      "variants": {
+        "tap": [
+          {
+            "at": 0.3,
+            "who": "host",
+            "hemy": "Lena comes to me and taps: lost key.",
+            "narrator": "She goes to Hemy and taps: lost key."
+          },
+          {
+            "at": 5.5,
+            "who": "host",
+            "hemy": "I ask only for her room. It shows as dots: no ID, no phone.",
+            "narrator": "Only her room, shown as dots. No ID, no phone."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3-questions",
+      "clip": "lena",
+      "len": 22.5,
+      "lines": [
+        {
+          "at": 0.3,
+          "who": "host",
+          "hemy": "Then I ask about her stay, from what the hotel itself recorded.",
+          "narrator": "Then Hemy asks about her stay, from what the hotel itself recorded."
+        },
+        {
+          "mark": "hold",
+          "who": "host",
+          "hemy": "Apertus maps her words to an option, and she confirms.",
+          "narrator": "Apertus maps her words to an option, and she confirms."
+        },
+        {
+          "at": 15.6,
+          "who": "host",
+          "hemy": "My face never shows right or wrong.",
+          "narrator": "Hemy's face never shows right or wrong."
+        }
+      ],
+      "variants": {
+        "voice-replay": [
+          {
+            "at": 0.3,
+            "who": "host",
+            "hemy": "Then I ask about her stay, from what the hotel itself recorded.",
+            "narrator": "Then Hemy asks about her stay, from what the hotel itself recorded."
+          },
+          {
+            "mark": "hold",
+            "who": "host",
+            "hemy": "In this replay, code maps her words to an option, and she confirms.",
+            "narrator": "In this replay, code maps her words to an option, and she confirms."
+          },
+          {
+            "at": 15.6,
+            "who": "host",
+            "hemy": "My face never shows right or wrong.",
+            "narrator": "Hemy's face never shows right or wrong."
+          }
+        ],
+        "tap": [
+          {
+            "at": 0.3,
+            "who": "host",
+            "hemy": "Then I ask about her stay, from what the hotel itself recorded.",
+            "narrator": "Then Hemy asks about her stay, from what the hotel itself recorded."
+          },
+          {
+            "at": 9.0,
+            "who": "host",
+            "hemy": "One tap per answer, and I don't know is always there. My face never shows right or wrong.",
+            "narrator": "One tap per answer, and I don't know is always there. Hemy's face never shows right or wrong."
+          }
+        ]
+      },
+      "hold": {
+        "after_utter": 2,
+        "dur": 2.2,
+        "label": "still frame: held 2.2 s",
+        "_about": "Hold the robot screen's 'I understood' frame: the first kiosk 'listen' after the kiosk spoke following the guest's utterance number 'after_utter' (the screen shows what it heard and waits for her Yes), minus 0.06 s. Lines with mark 'hold' start on it. Without a spoken answer (tap variant) there is no hold."
+      }
+    },
+    {
+      "id": "s4-key",
+      "clip": "lena",
+      "len": 6.0,
+      "lines": [
+        {
+          "at": 0.3,
+          "who": "host",
+          "hemy": "That's enough evidence. A new key until check-out, and her door opens.",
+          "narrator": "Enough evidence: a new key until check-out, and her door opens."
+        }
+      ]
+    },
+    {
+      "id": "s5-stranger",
+      "clip": "stranger",
+      "len": 15.5,
+      "lines": [
+        {
+          "at": 0.3,
+          "who": "host",
+          "hemy": "Later, a stranger tries another guest's room. He guesses. I never say right or wrong.",
+          "narrator": "Later, a stranger tries another guest's room. He guesses. Hemy never says right or wrong."
+        },
+        {
+          "at": 7.6,
+          "who": "host",
+          "hemy": "I call the night manager, who comes to see who it is.",
+          "narrator": "Hemy calls the night manager, who comes to see who it is."
+        },
+        {
+          "mark": "coming",
+          "who": "manager",
+          "hemy": "I'm coming.",
+          "narrator": "I'm coming."
+        }
+      ]
+    },
+    {
+      "id": "s6-how",
+      "clip": "how",
+      "page": "how.html",
+      "len": 14.5,
+      "lines": [
+        {
+          "at": 0.4,
+          "who": "host",
+          "hemy": "Apertus runs in the hotel. It picks and words my questions from a list the code allows, and reads the answers.",
+          "narrator": "Apertus runs in the hotel. It picks and words the questions from a list the code allows, and reads the answers."
+        },
+        {
+          "at": 7.8,
+          "who": "host",
+          "hemy": "Code adds up the evidence and decides. Answers, voice and model calls stay inside.",
+          "narrator": "Code adds up the evidence and decides. Answers, voice and model calls stay inside."
+        }
+      ],
+      "hemy": [
+        {
+          "at": 0.0,
+          "do": "listen"
+        },
+        {
+          "at": 1.4,
+          "do": "think"
+        },
+        {
+          "at": 3.4,
+          "do": "point-right"
+        },
+        {
+          "at": 7.9,
+          "do": "work"
+        },
+        {
+          "at": 12.0,
+          "do": "nod"
+        },
+        {
+          "at": 12.8,
+          "do": "idle"
+        }
+      ]
+    },
+    {
+      "id": "s7-measured",
+      "clip": "measured",
+      "page": "measured.html",
+      "len": 16.5,
+      "lines": [
+        {
+          "at": 0.4,
+          "who": "host",
+          "hemy": "We measured both errors. In simulation, the best guesser we built got a key in {{best_guesser.pct}} of tries.",
+          "narrator": "In simulation, the best guesser we built got a key in {{best_guesser.pct}} of tries.",
+          "pending": "We measured both errors: strangers who got a key, and guests who did not."
+        },
+        {
+          "at": 7.6,
+          "who": "host",
+          "hemy": "Someone who watched her evening got in far more often: {{watcher_first.pct}}.",
+          "narrator": "Someone who watched her evening got in far more often: {{watcher_first.pct}}.",
+          "pending": ""
+        },
+        {
+          "at": 12.6,
+          "who": "host",
+          "hemy": "And {{sim_genuine_human.pct}} of genuine guests went to the night manager.",
+          "narrator": "And {{sim_genuine_human.pct}} of genuine guests went to the night manager.",
+          "pending": ""
+        }
+      ],
+      "line_sets": [
+        {
+          "need": [
+            "people_genuine_key",
+            "people_impostor_key",
+            "watcher_first"
+          ],
+          "lines": [
+            {
+              "at": 0.4,
+              "who": "host",
+              "hemy": "We measured both errors. On our test page, with people playing from cards:",
+              "narrator": "We measured both errors. On our test page, with people playing from cards:"
+            },
+            {
+              "at": 5.4,
+              "who": "host",
+              "hemy": "{{people_impostor_key.text}} stranger cards got a key, and {{people_genuine_key.miss}} guest cards did not.",
+              "narrator": "{{people_impostor_key.text}} stranger cards got a key, and {{people_genuine_key.miss}} guest cards did not."
+            },
+            {
+              "at": 11.3,
+              "who": "host",
+              "hemy": "In simulation, someone who watched her evening got in {{watcher_first.pct}}.",
+              "narrator": "In simulation, someone who watched her evening got in {{watcher_first.pct}}."
+            }
+          ]
+        }
+      ],
+      "hemy": [
+        {
+          "at": 0.0,
+          "do": "idle"
+        },
+        {
+          "at": 1.2,
+          "do": "point-right"
+        },
+        {
+          "at": 12.8,
+          "do": "reassure"
+        },
+        {
+          "at": 15.8,
+          "do": "listen"
+        }
+      ]
+    },
+    {
+      "id": "s8-limits",
+      "clip": "limits",
+      "page": "limits.html",
+      "len": 16.0,
+      "lines": [
+        {
+          "at": 0.3,
+          "who": "host",
+          "hemy": "Where does Apertus stop? Alone, {{attacks_alone.text}} attack sessions got a key.",
+          "narrator": "Where does Apertus stop? Alone, {{attacks_alone.text}} attack sessions got a key.",
+          "pending": "Where does Apertus stop? It can be talked into things, so it never holds the key."
+        },
+        {
+          "at": 6.3,
+          "who": "host",
+          "hemy": "Free answers? I understood {{reader_8b.pct}}. Our bar was {{reader_8b.bar}}.",
+          "narrator": "Free answers? Hemy understood {{reader_8b.pct}}. The bar was {{reader_8b.bar}}.",
+          "pending": ""
+        },
+        {
+          "at": 12.0,
+          "who": "host",
+          "hemy": "So you pick from options, and a person makes every no.",
+          "narrator": "So guests pick from options, and a person makes every no."
+        }
+      ],
+      "hemy": [
+        {
+          "at": 0.0,
+          "do": "listen"
+        },
+        {
+          "at": 2.6,
+          "do": "surprised"
+        },
+        {
+          "at": 6.5,
+          "do": "confused"
+        },
+        {
+          "at": 12.1,
+          "do": "reassure"
+        }
+      ]
+    },
+    {
+      "id": "s9-close",
+      "clip": "close",
+      "page": "close.html",
+      "len": 6.5,
+      "lines": [
+        {
+          "at": 0.5,
+          "who": "hemy",
+          "hemy": "I can say yes. Only a human can say no.",
+          "narrator": "I can say yes. Only a human can say no."
+        }
+      ],
+      "hemy": [
+        {
+          "at": 0.0,
+          "do": "listen"
+        },
+        {
+          "at": 0.3,
+          "do": "happy"
+        },
+        {
+          "at": 3.7,
+          "do": "wink"
+        },
+        {
+          "at": 4.6,
+          "do": "goodbye"
+        }
+      ]
+    }
+  ],
+  "voice_note_early_piper": "Voices in this cut: synthetic, made on this laptop with Piper. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.",
+  "voice_note_early_captain": "The narration is the team's own; Lena's and the night manager's voices are synthetic. Lena and the stranger are invented. At the desk, Hemy answers on its screen."
+}

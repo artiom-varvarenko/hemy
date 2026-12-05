@@ -1,0 +1,1016 @@
+{
+ "what": "Fresh pictures of the robot screen (kiosk page) for the guided deck, slides 3 and 4, replacing the Friday 19:44 set in ../stage/assets/demo-how/.",
+ "made": "Sat 5 Dec 2026, 09:40-09:43 CET, by the screens agent (script: /tmp/claude-1000/s/965696757333/scratchpad/guidefix/screens/shoot.mjs, headless Chromium /usr/bin/chromium via Playwright 1.65.1).",
+ "source": "http://127.0.0.1:8200/ only (test copy, live mode, Apertus on the Mac Studio). Every request to any other address was aborted by the script. The copy serves kiosk.js, kiosk.css and strings.js byte-identical to src/web/kiosk/ (checked 09:42).",
+ "session": "One lost-key session, room 405 = synthetic stay S0030 of the seed src/hotel (solo guest, arrived Thu 3 Dec, leaves Mon 7 Dec; not one of the 12 tester-card rooms). Question 1 answered by typing \"am Montag\" and confirming with Ja; questions 2-6 tapped from the stay's seed facts (Frühstück, 1 erwachsene Person, Das Restaurant, Bardepot, Booking.com); the open test question skipped; outcome FULL. The home and keypad pictures were re-taken at 09:43 without a session (keypad left with Zurück, Weiter never pressed). Nothing pressed on any staff page.",
+ "privacy": "No name on any picture (party and dates only; the room number appears nowhere: dots on the keypad and the key card, no room in the result message). The stays of the test copy are synthetic.",
+ "viewport": "1920 x 1200 CSS px, device scale 1 (the temi screen, 16:10); Friday's set was 1280 x 800 at 1.5x, same 1920 x 1200 pixels and the same layout grid.",
+ "box_format": "box = [x, y, w, h] in percent of the picture (left, top, width, height), from getBoundingClientRect() of the page element at the moment of the picture, measured before and after the screenshot (identical). px = the same in picture pixels.",
+ "pictures": [
+  {
+   "file": "kiosk-home.png",
+   "path_from_guide_index": "assets/screens/kiosk-home.png",
+   "replaces": "../stage/assets/demo-how/kiosk-home.png (Fri 4 Dec 19:44)",
+   "shows": "Home screen at night, German: \"Wie kann ich helfen?\" and six tiles, \"Schlüssel verloren\" first (lit red), then Einchecken, Hemy fragen, Frühstück, Auschecken, Buchen; on the left Hemy holding a large key, the microphone line \"Tippen Sie und sagen Sie mir, was Sie brauchen.\" and the four language buttons (Deutsch selected).",
+   "taken_at": "2026-12-05T09:43:09+01:00",
+   "from": "http://127.0.0.1:8200/ (the team's test copy, kiosk page; hotel clock about 02:40 Sat 5 Dec, night look)",
+   "size": {
+    "width": 1920,
+    "height": 1200,
+    "aspect": "16:10",
+    "device_scale": 1
+   },
+   "kiosk_screen": "home",
+   "slide_use": [
+    {
+     "slide": "03-cando.js",
+     "entry": "CAPS id 'lost'",
+     "old_ring": [
+      44,
+      18,
+      25.6,
+      24
+     ],
+     "mark": "tile_lost_key"
+    },
+    {
+     "slide": "03-cando.js",
+     "entry": "CAPS id 'checkin'",
+     "old_ring": [
+      70.4,
+      18,
+      27.5,
+      24
+     ],
+     "mark": "tile_checkin"
+    },
+    {
+     "slide": "03-cando.js",
+     "entry": "CAPS id 'ask'",
+     "old_ring": [
+      44,
+      44,
+      25.6,
+      24
+     ],
+     "mark": "tile_ask_hemy"
+    },
+    {
+     "slide": "03-cando.js",
+     "entry": "mount(): the first picture (img src)",
+     "old_ring": null,
+     "mark": null
+    },
+    {
+     "slide": "04-flow.js",
+     "entry": "NODES id 'lost' (img, no ring); also mount()'s first picture",
+     "old_ring": null,
+     "mark": null
+    }
+   ],
+   "marks": {
+    "tile_lost_key": {
+     "box": [
+      44,
+      17.92,
+      25.5,
+      24.16
+     ],
+     "px": [
+      845,
+      215,
+      490,
+      290
+     ],
+     "text": "Schlüssel verloren Zurück ins Zimmer"
+    },
+    "tile_checkin": {
+     "box": [
+      70.5,
+      17.92,
+      25.5,
+      24.16
+     ],
+     "px": [
+      1354,
+      215,
+      490,
+      290
+     ],
+     "text": "Einchecken Ihr Schlüssel in etwa 2 Minuten"
+    },
+    "tile_ask_hemy": {
+     "box": [
+      44,
+      43.68,
+      25.5,
+      24.16
+     ],
+     "px": [
+      845,
+      524,
+      490,
+      290
+     ],
+     "text": "Hemy fragen WLAN, Parkplatz, die Stadt"
+    },
+    "tile_breakfast": {
+     "box": [
+      70.5,
+      43.68,
+      25.5,
+      24.16
+     ],
+     "px": [
+      1354,
+      524,
+      490,
+      290
+     ],
+     "text": "Frühstück 07:00–11:00, Rheinsaal"
+    },
+    "tile_checkout": {
+     "box": [
+      44,
+      69.44,
+      25.5,
+      24.16
+     ],
+     "px": [
+      845,
+      833,
+      490,
+      290
+     ],
+     "text": "Auschecken Jederzeit bis 11:00"
+    },
+    "tile_book": {
+     "box": [
+      70.5,
+      69.44,
+      25.5,
+      24.16
+     ],
+     "px": [
+      1354,
+      833,
+      490,
+      290
+     ],
+     "text": "Buchen Tisch, Spa oder Taxi"
+    },
+    "tiles_all": {
+     "box": [
+      44,
+      17.92,
+      52,
+      75.68
+     ],
+     "px": [
+      845,
+      215,
+      998,
+      908
+     ],
+     "text": "Schlüssel verloren Zurück ins Zimmer Einchecken Ihr Schlüssel in etwa 2 Minuten Hemy fragen WLAN, Parkplatz, die Stadt F"
+    },
+    "headline": {
+     "box": [
+      44,
+      6.4,
+      52,
+      6.72
+     ],
+     "px": [
+      845,
+      77,
+      998,
+      81
+     ],
+     "text": "Wie kann ich helfen?"
+    },
+    "mic_line": {
+     "box": [
+      4,
+      56.96,
+      32,
+      11.04
+     ],
+     "px": [
+      77,
+      684,
+      614,
+      132
+     ],
+     "text": "Tippen Sie und sagen Sie mir, was Sie brauchen."
+    },
+    "mic_button": {
+     "box": [
+      4,
+      56.96,
+      6.9,
+      11.04
+     ],
+     "px": [
+      77,
+      684,
+      132,
+      132
+     ]
+    },
+    "languages": {
+     "box": [
+      4,
+      69.92,
+      32,
+      23.68
+     ],
+     "px": [
+      77,
+      839,
+      614,
+      284
+     ],
+     "text": "English Deutsch Français Italiano"
+    },
+    "hemy": {
+     "box": [
+      4.01,
+      12.83,
+      28.02,
+      44.83
+     ],
+     "px": [
+      77,
+      154,
+      538,
+      538
+     ]
+    }
+   },
+   "checks": {
+    "boxes_moved_during_shot": [],
+    "automatic_defect_check": "none: no child outside its tile/button/option, no cut text, nothing off screen",
+    "looked_at_full_size": true
+   }
+  },
+  {
+   "file": "kiosk-room.png",
+   "path_from_guide_index": "assets/screens/kiosk-room.png",
+   "replaces": "../stage/assets/demo-how/kiosk-room.png (Fri 4 Dec 19:44)",
+   "shows": "Room number pad after the guest typed three digits: \"Welches Zimmer ist Ihres?\", the keypad (1-9, Löschen, 0, Weiter), the microphone row \"Tippen und sprechen\"; on the left \"Zimmer\" with three dots (no number shown), \"Als Punkte gezeigt, damit niemand hinter Ihnen mitliest.\" and the buttons Zurück and Nachtleitung. Taken in the off half of the blinking caret after the dots, so no cursor shows.",
+   "taken_at": "2026-12-05T09:43:14+01:00",
+   "from": "http://127.0.0.1:8200/ (the team's test copy, kiosk page; hotel clock about 02:40 Sat 5 Dec, night look)",
+   "size": {
+    "width": 1920,
+    "height": 1200,
+    "aspect": "16:10",
+    "device_scale": 1
+   },
+   "kiosk_screen": "lk-room",
+   "slide_use": [
+    {
+     "slide": "04-flow.js",
+     "entry": "NODES id 'room' (img, no ring)",
+     "old_ring": null,
+     "mark": null
+    }
+   ],
+   "marks": {
+    "headline": {
+     "box": [
+      44,
+      6.4,
+      52,
+      6.72
+     ],
+     "px": [
+      845,
+      77,
+      998,
+      81
+     ],
+     "text": "Welches Zimmer ist Ihres?"
+    },
+    "lead": {
+     "box": [
+      44,
+      15.36,
+      52,
+      7.9
+     ],
+     "px": [
+      845,
+      184,
+      998,
+      95
+     ],
+     "text": "Tippen Sie die Nummer Ihrer Zimmertür ein. Dann stelle ich ein paar Fragen zu Ihrem Aufenthalt."
+    },
+    "keypad": {
+     "box": [
+      44,
+      28.06,
+      52,
+      50.66
+     ],
+     "px": [
+      845,
+      337,
+      998,
+      608
+     ],
+     "text": "1 2 3 4 5 6 7 8 9 Löschen 0 Weiter"
+    },
+    "key_continue": {
+     "box": [
+      79.33,
+      67.26,
+      16.67,
+      11.47
+     ],
+     "px": [
+      1523,
+      807,
+      320,
+      138
+     ],
+     "text": "Weiter"
+    },
+    "room_label": {
+     "box": [
+      4,
+      35.2,
+      13.86,
+      6.72
+     ],
+     "px": [
+      77,
+      422,
+      266,
+      81
+     ],
+     "text": "Zimmer"
+    },
+    "room_dots": {
+     "box": [
+      4,
+      45.6,
+      22.8,
+      9.6
+     ],
+     "px": [
+      77,
+      547,
+      438,
+      115
+     ]
+    },
+    "room_dots_row": {
+     "box": [
+      4,
+      44,
+      25.8,
+      12.8
+     ],
+     "px": [
+      77,
+      528,
+      495,
+      154
+     ]
+    },
+    "dots_note": {
+     "box": [
+      4,
+      60.8,
+      31,
+      6.03
+     ],
+     "px": [
+      77,
+      730,
+      595,
+      72
+     ],
+     "text": "Als Punkte gezeigt, damit niemand hinter Ihnen mitliest."
+    },
+    "button_back": {
+     "box": [
+      4,
+      82.56,
+      10.65,
+      11.04
+     ],
+     "px": [
+      77,
+      991,
+      205,
+      132
+     ],
+     "text": "Zurück"
+    },
+    "button_night_manager": {
+     "box": [
+      15.65,
+      82.56,
+      16.06,
+      11.04
+     ],
+     "px": [
+      301,
+      991,
+      308,
+      132
+     ],
+     "text": "Nachtleitung"
+    },
+    "mic_row": {
+     "box": [
+      44,
+      82.56,
+      52,
+      11.04
+     ],
+     "px": [
+      845,
+      991,
+      998,
+      132
+     ],
+     "text": "Tippen und sprechen Oder tippen Sie aufs Mikrofon und sagen Sie die Nummer."
+    }
+   },
+   "checks": {
+    "boxes_moved_during_shot": [],
+    "automatic_defect_check": "none: no child outside its tile/button/option, no cut text, nothing off screen",
+    "looked_at_full_size": true
+   }
+  },
+  {
+   "file": "kiosk-q1.png",
+   "path_from_guide_index": "assets/screens/kiosk-q1.png",
+   "replaces": "../stage/assets/demo-how/kiosk-q1.png (Fri 4 Dec 19:44)",
+   "shows": "Question 1, worded by Apertus: \"An welchem Tag reisen Sie ab?\", the hint line \"Unsicher? Tippen Sie auf «Ich weiss es nicht», statt zu raten.\", four day options and \"Ich weiss es nicht\", the microphone row \"Tippen und sprechen\", and the buttons \"Antwort tippen\" and \"Nachtleitung benachrichtigen\" (the night-manager way out; on Friday it read \"Mit der Nachtleitung sprechen\"); on the left \"Frage 1\", the greeting, six progress ticks.",
+   "taken_at": "2026-12-05T09:40:45+01:00",
+   "from": "http://127.0.0.1:8200/ (the team's test copy, kiosk page; hotel clock about 02:40 Sat 5 Dec, night look)",
+   "size": {
+    "width": 1920,
+    "height": 1200,
+    "aspect": "16:10",
+    "device_scale": 1
+   },
+   "kiosk_screen": "lk-question",
+   "slide_use": [
+    {
+     "slide": "03-cando.js",
+     "entry": "CAPS id 'manager'",
+     "old_ring": [
+      63.5,
+      82.7,
+      31.5,
+      10.7
+     ],
+     "mark": "button_night_manager"
+    },
+    {
+     "slide": "04-flow.js",
+     "entry": "NODES id 'ask' (img, no ring)",
+     "old_ring": null,
+     "mark": null
+    }
+   ],
+   "marks": {
+    "question_count": {
+     "box": [
+      4,
+      62.4,
+      32,
+      17.36
+     ],
+     "px": [
+      77,
+      749,
+      614,
+      208
+     ],
+     "text": "Frage 1 Das mit Ihrem Schlüssel tut mir leid. Ein paar Fragen zu Ihrem Aufenthalt, dann helfe ich Ihnen."
+    },
+    "greeting_note": {
+     "box": [
+      4,
+      70.72,
+      32,
+      9.05
+     ],
+     "px": [
+      77,
+      849,
+      614,
+      109
+     ],
+     "text": "Das mit Ihrem Schlüssel tut mir leid. Ein paar Fragen zu Ihrem Aufenthalt, dann helfe ich Ihnen."
+    },
+    "progress_ticks": {
+     "box": [
+      4,
+      91.68,
+      23.2,
+      1.92
+     ],
+     "px": [
+      77,
+      1100,
+      445,
+      23
+     ]
+    },
+    "question_text": {
+     "box": [
+      44,
+      6.4,
+      52,
+      13.44
+     ],
+     "px": [
+      845,
+      77,
+      998,
+      161
+     ],
+     "text": "An welchem Tag reisen Sie ab?"
+    },
+    "dont_know_hint": {
+     "box": [
+      44,
+      21.44,
+      52,
+      3.02
+     ],
+     "px": [
+      845,
+      257,
+      998,
+      36
+     ],
+     "text": "Unsicher? Tippen Sie auf «Ich weiss es nicht», statt zu raten."
+    },
+    "options_all": {
+     "box": [
+      44,
+      29.25,
+      52,
+      36.51
+     ],
+     "px": [
+      845,
+      351,
+      998,
+      438
+     ],
+     "text": "Samstag, 5. Dezember Sonntag, 6. Dezember Montag, 7. Dezember Dienstag, 8. Dezember Ich weiss es nicht"
+    },
+    "option_1": {
+     "box": [
+      44,
+      29.25,
+      25.5,
+      11.1
+     ],
+     "px": [
+      845,
+      351,
+      490,
+      133
+     ],
+     "text": "Samstag, 5. Dezember"
+    },
+    "option_2": {
+     "box": [
+      70.5,
+      29.25,
+      25.5,
+      11.1
+     ],
+     "px": [
+      1354,
+      351,
+      490,
+      133
+     ],
+     "text": "Sonntag, 6. Dezember"
+    },
+    "option_3": {
+     "box": [
+      44,
+      41.95,
+      25.5,
+      11.1
+     ],
+     "px": [
+      845,
+      503,
+      490,
+      133
+     ],
+     "text": "Montag, 7. Dezember"
+    },
+    "option_4": {
+     "box": [
+      70.5,
+      41.95,
+      25.5,
+      11.1
+     ],
+     "px": [
+      1354,
+      503,
+      490,
+      133
+     ],
+     "text": "Dienstag, 8. Dezember"
+    },
+    "option_5": {
+     "box": [
+      44,
+      54.66,
+      25.5,
+      11.1
+     ],
+     "px": [
+      845,
+      656,
+      490,
+      133
+     ],
+     "text": "Ich weiss es nicht"
+    },
+    "option_dont_know": {
+     "box": [
+      44,
+      54.66,
+      25.5,
+      11.1
+     ],
+     "px": [
+      845,
+      656,
+      490,
+      133
+     ],
+     "text": "Ich weiss es nicht"
+    },
+    "mic_row": {
+     "box": [
+      44,
+      68.32,
+      52,
+      11.04
+     ],
+     "px": [
+      845,
+      820,
+      998,
+      132
+     ],
+     "text": "Tippen und sprechen Sie können auch aufs Mikrofon tippen und Ihre Antwort sagen."
+    },
+    "button_type_answer": {
+     "box": [
+      44,
+      82.56,
+      18.1,
+      11.04
+     ],
+     "px": [
+      845,
+      991,
+      347,
+      132
+     ],
+     "text": "Antwort tippen"
+    },
+    "button_night_manager": {
+     "box": [
+      63.1,
+      82.56,
+      31.17,
+      11.04
+     ],
+     "px": [
+      1211,
+      991,
+      599,
+      132
+     ],
+     "text": "Nachtleitung benachrichtigen"
+    },
+    "actions_row": {
+     "box": [
+      44,
+      82.56,
+      52,
+      11.04
+     ],
+     "px": [
+      845,
+      991,
+      998,
+      132
+     ],
+     "text": "Antwort tippen Nachtleitung benachrichtigen"
+    }
+   },
+   "checks": {
+    "boxes_moved_during_shot": [],
+    "automatic_defect_check": "none: no child outside its tile/button/option, no cut text, nothing off screen",
+    "looked_at_full_size": true
+   }
+  },
+  {
+   "file": "kiosk-q1-confirm.png",
+   "path_from_guide_index": "assets/screens/kiosk-q1-confirm.png",
+   "replaces": "../stage/assets/demo-how/kiosk-q1-confirm.png (Fri 4 Dec 19:44)",
+   "shows": "The confirmation after a TYPED answer to question 1 (she typed \"am Montag\"): \"Meinten Sie „Montag, 7. Dezember“?\" with \"Nein, Antworten zeigen\" and \"Ja\". Reached by the typed way; the spoken way shows the same headline plus a hint line, a \"say again\" microphone and an auto-confirm ring on Ja (kiosk.js, heard sheet), which this picture does not show.",
+   "taken_at": "2026-12-05T09:40:50+01:00",
+   "from": "http://127.0.0.1:8200/ (the team's test copy, kiosk page; hotel clock about 02:40 Sat 5 Dec, night look)",
+   "size": {
+    "width": 1920,
+    "height": 1200,
+    "aspect": "16:10",
+    "device_scale": 1
+   },
+   "kiosk_screen": "lk-question",
+   "slide_use": [
+    {
+     "slide": "03-cando.js",
+     "entry": "CAPS id 'voice'",
+     "old_ring": [
+      0,
+      0,
+      100,
+      18
+     ],
+     "mark": "confirmation_line"
+    },
+    {
+     "slide": "04-flow.js",
+     "entry": "NODES id 'answer' (img, no ring)",
+     "old_ring": null,
+     "mark": null
+    }
+   ],
+   "marks": {
+    "confirmation_line": {
+     "box": [
+      44,
+      6.4,
+      52,
+      13.44
+     ],
+     "px": [
+      845,
+      77,
+      998,
+      161
+     ],
+     "text": "Meinten Sie „Montag, 7. Dezember“?"
+    },
+    "button_no_show_answers": {
+     "box": [
+      44,
+      82.56,
+      25.3,
+      11.04
+     ],
+     "px": [
+      845,
+      991,
+      486,
+      132
+     ],
+     "text": "Nein, Antworten zeigen"
+    },
+    "button_yes": {
+     "box": [
+      89.1,
+      82.56,
+      6.9,
+      11.04
+     ],
+     "px": [
+      1711,
+      991,
+      132,
+      132
+     ],
+     "text": "Ja"
+    },
+    "sheet": {
+     "box": [
+      40,
+      0,
+      60,
+      100
+     ],
+     "px": [
+      768,
+      0,
+      1152,
+      1200
+     ],
+     "text": "Meinten Sie „Montag, 7. Dezember“? Nein, Antworten zeigen Ja"
+    },
+    "question_count": {
+     "box": [
+      4,
+      62.4,
+      32,
+      17.36
+     ],
+     "px": [
+      77,
+      749,
+      614,
+      208
+     ],
+     "text": "Frage 1 Das mit Ihrem Schlüssel tut mir leid. Ein paar Fragen zu Ihrem Aufenthalt, dann helfe ich Ihnen."
+    },
+    "progress_ticks": {
+     "box": [
+      4,
+      91.68,
+      23.2,
+      1.92
+     ],
+     "px": [
+      77,
+      1100,
+      445,
+      23
+     ]
+    }
+   },
+   "checks": {
+    "boxes_moved_during_shot": [],
+    "automatic_defect_check": "none: no child outside its tile/button/option, no cut text, nothing off screen",
+    "looked_at_full_size": true
+   }
+  },
+  {
+   "file": "kiosk-result.png",
+   "path_from_guide_index": "assets/screens/kiosk-result.png",
+   "replaces": "../stage/assets/demo-how/kiosk-result.png (Fri 4 Dec 19:44)",
+   "shows": "Result FULL: \"Ihr Schlüssel ist bereit\", the message \"Vielen Dank, das genügt mir. Ihr neuer Schlüssel ist bereit und gilt bis Montag, 7. Dezember, 11:00 Uhr. Gute Nacht.\", three rows (Ihre Tür, Ihre alte Karte, Check-out Montag, 7. Dezember, bis 11:00), the line \"Dies ist eine Demo: Es kommt keine echte Karte heraus.\", the key card (Neuer Schlüssel, gültig bis 11:00, Montag, 7. Dezember, Zimmer as three dots) and \"Gute Nacht\"; Hemy small at the top of the field.",
+   "taken_at": "2026-12-05T09:41:34+01:00",
+   "from": "http://127.0.0.1:8200/ (the team's test copy, kiosk page; hotel clock about 02:40 Sat 5 Dec, night look)",
+   "size": {
+    "width": 1920,
+    "height": 1200,
+    "aspect": "16:10",
+    "device_scale": 1
+   },
+   "kiosk_screen": "lk-key",
+   "slide_use": [
+    {
+     "slide": "04-flow.js",
+     "entry": "NODES id 'out' (img, no ring); the print page shows this one",
+     "old_ring": null,
+     "mark": null
+    }
+   ],
+   "marks": {
+    "headline": {
+     "box": [
+      44,
+      6.4,
+      52,
+      6.72
+     ],
+     "px": [
+      845,
+      77,
+      998,
+      81
+     ],
+     "text": "Ihr Schlüssel ist bereit"
+    },
+    "message": {
+     "box": [
+      44,
+      15.36,
+      52,
+      7.99
+     ],
+     "px": [
+      845,
+      184,
+      998,
+      96
+     ],
+     "text": "Vielen Dank, das genügt mir. Ihr neuer Schlüssel ist bereit und gilt bis Montag, 7. Dezember, 11:00 Uhr. Gute Nacht."
+    },
+    "facts": {
+     "box": [
+      44,
+      28.14,
+      52,
+      28.07
+     ],
+     "px": [
+      845,
+      338,
+      998,
+      337
+     ],
+     "text": "Ihre Tür Halten Sie die Karte ans Schloss, bis das Licht grün wird. Ihre alte Karte Sie funktioniert nicht mehr. Check-o"
+    },
+    "fact_1": {
+     "box": [
+      44,
+      28.14,
+      52,
+      11.91
+     ],
+     "px": [
+      845,
+      338,
+      998,
+      143
+     ],
+     "text": "Ihre Tür Halten Sie die Karte ans Schloss, bis das Licht grün wird."
+    },
+    "fact_2": {
+     "box": [
+      44,
+      40.05,
+      52,
+      7.96
+     ],
+     "px": [
+      845,
+      481,
+      998,
+      95
+     ],
+     "text": "Ihre alte Karte Sie funktioniert nicht mehr."
+    },
+    "fact_3": {
+     "box": [
+      44,
+      48.01,
+      52,
+      8.21
+     ],
+     "px": [
+      845,
+      576,
+      998,
+      98
+     ],
+     "text": "Check-out Montag, 7. Dezember, bis 11:00"
+    },
+    "demo_note": {
+     "box": [
+      44,
+      58.46,
+      52,
+      3.02
+     ],
+     "px": [
+      845,
+      701,
+      998,
+      36
+     ],
+     "text": "Dies ist eine Demo: Es kommt keine echte Karte heraus."
+    },
+    "button_good_night": {
+     "box": [
+      81.47,
+      82.56,
+      14.53,
+      11.04
+     ],
+     "px": [
+      1564,
+      991,
+      279,
+      132
+     ],
+     "text": "Gute Nacht"
+    }
+   },
+   "checks": {
+    "boxes_moved_during_shot": [],
+    "automatic_defect_check": "none: no child outside its tile/button/option, no cut text, nothing off screen",
+    "looked_at_full_size": true
+   }
+  }
+ ],
+ "captions_naming_friday": [
+  "03-cando.js mount(): capText \"The robot screen (temi, 16:10). Screens of Fri 19:44, in German.\"",
+  "04-flow.js mount(): ctx.setSource \"Screens: the robot page, Fri 19:44, German. ...\"",
+  "the header comments of 03-cando.js and 04-flow.js"
+ ]
+}

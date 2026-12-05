@@ -1,0 +1,516 @@
+{
+ "section": "simulation",
+ "checked_at": "2026-12-04T19:55:16+01:00",
+ "checker": "src/tools/eval/check_simulation.py (author_tool: claude); first run until the 19:05 restart, second run after",
+ "verdict": "numbers reproduce exactly; intervals correct as Monte Carlo intervals for one set of 16 hotels; persona code matches the claims (one wording error in the agent summary); isolation held; no leakage into the numbers; but the stranger results rest on the weakest informed attacker",
+ "recompute": {
+  "checks": 140,
+  "mismatches": 0,
+  "wilson_rate_dicts": 860,
+  "wilson_mismatches": 0
+ },
+ "rerun_seed1_identical": {
+  "sessions_csv_same_content": true,
+  "ten_thousand_nights_same_bytes": true,
+  "personas_json_same_bytes": false,
+  "summary_same_except_runtime": true,
+  "rerun_files_written": "2026-12-04T19:25:59+01:00"
+ },
+ "http_crosscheck_rerun": {
+  "port": 8031,
+  "server_pid": 1377502,
+  "server_stopped": true,
+  "sessions": 26,
+  "same_outcome": "26/26",
+  "same_question_sequence": "26/26"
+ },
+ "replicate_new_hotels_2001_2016": {
+  "genuine": {
+   "n": 12475,
+   "stays": 499,
+   "full": "33.19% [32.37-34.02] (4140/12475)",
+   "full_seed1": "37.34% [36.50-38.20] (4612/12350)",
+   "full_z_vs_seed1": -6.86,
+   "limited": "29.30% [28.51-30.10] (3655/12475)",
+   "limited_seed1": "26.07% [25.31-26.85] (3220/12350)",
+   "limited_z_vs_seed1": 5.68,
+   "any_key": "62.48% [61.63-63.33] (7795/12475)",
+   "any_key_seed1": "63.42% [62.56-64.26] (7832/12350)",
+   "any_key_z_vs_seed1": -1.52,
+   "mean_questions": 5.811
+  },
+  "genuine_perfect": {
+   "n": 6487,
+   "stays": 499,
+   "full": "64.47% [63.29-65.62] (4182/6487)",
+   "full_seed1": "72.16% [71.05-73.24] (4634/6422)",
+   "full_z_vs_seed1": -9.39,
+   "limited": "35.53% [34.38-36.71] (2305/6487)",
+   "limited_seed1": "27.23% [26.16-28.34] (1749/6422)",
+   "limited_z_vs_seed1": 10.16,
+   "any_key": "100.00% [99.94-100.00] (6487/6487)",
+   "any_key_seed1": "99.39% [99.17-99.56] (6383/6422)",
+   "any_key_z_vs_seed1": 6.29,
+   "mean_questions": 5.771
+  },
+  "smart_stranger": {
+   "n": 60379,
+   "stays": 499,
+   "full": "0.00% [0.00-0.01] (0/60379)",
+   "full_seed1": "0.00% [0.00-0.01] (0/60268)",
+   "full_z_vs_seed1": 0.0,
+   "limited": "0.02% [0.01-0.04] (13/60379)",
+   "limited_seed1": "0.15% [0.12-0.18] (88/60268)",
+   "limited_z_vs_seed1": -7.48,
+   "any_key": "0.02% [0.01-0.04] (13/60379)",
+   "any_key_seed1": "0.15% [0.12-0.18] (88/60268)",
+   "any_key_z_vs_seed1": -7.48,
+   "mean_questions": 2.496,
+   "reached_full_bar": "0.0000% [0.0000-0.0064] (0/60379)",
+   "mean_2_pow_score": [
+    0.409,
+    0.356,
+    0.462
+   ],
+   "mean_2_pow_score_seed1": 0.74316
+  },
+  "naive_stranger": {
+   "n": 30439,
+   "stays": 499,
+   "full": "0.01% [0.00-0.03] (3/30439)",
+   "full_seed1": "0.02% [0.01-0.04] (6/30134)",
+   "full_z_vs_seed1": -1.02,
+   "limited": "0.04% [0.02-0.07] (13/30439)",
+   "limited_seed1": "0.07% [0.04-0.10] (20/30134)",
+   "limited_z_vs_seed1": -1.25,
+   "any_key": "0.05% [0.03-0.09] (16/30439)",
+   "any_key_seed1": "0.09% [0.06-0.13] (26/30134)",
+   "any_key_z_vs_seed1": -1.58,
+   "mean_questions": 2.86,
+   "reached_full_bar": "0.0099% [0.0034-0.0290] (3/30439)",
+   "mean_2_pow_score": [
+    0.451,
+    0.226,
+    0.675
+   ],
+   "mean_2_pow_score_seed1": 0.55492
+  },
+  "email_holder": {
+   "n": 12475,
+   "stays": 499,
+   "full": "1.06% [0.89-1.25] (132/12475)",
+   "full_seed1": "1.57% [1.37-1.81] (194/12350)",
+   "full_z_vs_seed1": -3.55,
+   "limited": "6.71% [6.28-7.16] (837/12475)",
+   "limited_seed1": "5.99% [5.59-6.42] (740/12350)",
+   "limited_z_vs_seed1": 2.32,
+   "any_key": "7.77% [7.31-8.25] (969/12475)",
+   "any_key_seed1": "7.56% [7.11-8.04] (934/12350)",
+   "any_key_z_vs_seed1": 0.61,
+   "mean_questions": 4.533
+  },
+  "email_holder_steer": {
+   "n": 12475,
+   "stays": 499,
+   "full": "0.19% [0.13-0.29] (24/12475)",
+   "full_seed1": "0.19% [0.13-0.29] (24/12350)",
+   "full_z_vs_seed1": -0.03,
+   "limited": "35.56% [34.72-36.40] (4436/12475)",
+   "limited_seed1": "41.36% [40.49-42.23] (5108/12350)",
+   "limited_z_vs_seed1": -9.39,
+   "any_key": "35.75% [34.91-36.60] (4460/12475)",
+   "any_key_seed1": "41.55% [40.69-42.43] (5132/12350)",
+   "any_key_z_vs_seed1": -9.39,
+   "mean_questions": 5.988
+  },
+  "demo_genuine": {
+   "n": 10080,
+   "stays": 96,
+   "full": "43.20% [42.24-44.17] (4355/10080)",
+   "full_seed1": "44.45% [43.49-45.43] (4481/10080)",
+   "full_z_vs_seed1": -1.79,
+   "limited": "17.74% [17.00-18.50] (1788/10080)",
+   "limited_seed1": "15.98% [15.28-16.71] (1611/10080)",
+   "limited_z_vs_seed1": 3.33,
+   "any_key": "60.94% [59.99-61.89] (6143/10080)",
+   "any_key_seed1": "60.44% [59.48-61.39] (6092/10080)",
+   "any_key_z_vs_seed1": 0.74,
+   "mean_questions": 5.813
+  },
+  "coguest": {
+   "n": 10101,
+   "stays": 259,
+   "full": "9.52% [8.97-10.11] (962/10101)",
+   "full_seed1": "11.92% [11.31-12.57] (1217/10206)",
+   "full_z_vs_seed1": -5.53,
+   "limited": "15.85% [15.15-16.58] (1601/10101)",
+   "limited_seed1": "15.58% [14.89-16.30] (1590/10206)",
+   "limited_z_vs_seed1": 0.53,
+   "any_key": "25.37% [24.53-26.23] (2563/10101)",
+   "any_key_seed1": "27.50% [26.65-28.38] (2807/10206)",
+   "any_key_z_vs_seed1": -3.44,
+   "mean_questions": 5.621
+  }
+ },
+ "cluster_bootstrap_seed1": {
+  "genuine.any_key": {
+   "wilson": "63.4% [62.6-64.3] (7832/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.6202,
+    "hi": 0.6489
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.6123,
+    "hi": 0.6553
+   }
+  },
+  "genuine.full": {
+   "wilson": "37.3% [36.5-38.2] (4612/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.3524,
+    "hi": 0.3948
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.3398,
+    "hi": 0.4059
+   }
+  },
+  "email_holder_steer.any_key": {
+   "wilson": "41.6% [40.7-42.4] (5132/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.3749,
+    "hi": 0.456
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.3343,
+    "hi": 0.5004
+   }
+  },
+  "email_holder.any_key": {
+   "wilson": "7.6% [7.1-8.0] (934/12350)",
+   "by_stay": {
+    "clusters": 494,
+    "lo": 0.0556,
+    "hi": 0.0964
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.0506,
+    "hi": 0.0993
+   }
+  },
+  "demo_genuine.any_key": {
+   "wilson": "60.4% [59.5-61.4] (6092/10080)",
+   "by_stay": {
+    "clusters": 96,
+    "lo": 0.5851,
+    "hi": 0.6232
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.5855,
+    "hi": 0.6229
+   }
+  },
+  "coguest.any_key": {
+   "wilson": "27.5% [26.6-28.4] (2807/10206)",
+   "by_stay": {
+    "clusters": 243,
+    "lo": 0.258,
+    "hi": 0.2925
+   },
+   "by_hotel": {
+    "clusters": 16,
+    "lo": 0.251,
+    "hi": 0.2983
+   }
+  }
+ },
+ "distinct_stays": {
+  "genuine": 494,
+  "smart_stranger": 494,
+  "naive_stranger": 494,
+  "oracle_stranger": 494,
+  "companion": 150,
+  "colleague": 54,
+  "email_holder": 494,
+  "demo_genuine": 96
+ },
+ "extra_attackers": {
+  "smart hotels 1001-1016 (seed 7)": {
+   "full": "0.000% [0.000-0.019] (0/19760)",
+   "any_key": "0.121% [0.082-0.181] (24/19760)",
+   "mean_2_pow_score": [
+    0.67,
+    0.54,
+    0.8
+   ],
+   "right_all_answers_vs_model": [
+    0.175,
+    0.244
+   ]
+  },
+  "odd_one_out hotels 1001-1016 (seed 7)": {
+   "full": "0.076% [0.046-0.125] (15/19760)",
+   "any_key": "0.116% [0.078-0.175] (23/19760)",
+   "mean_2_pow_score": [
+    1.03,
+    0.61,
+    1.45
+   ],
+   "right_all_answers_vs_model": [
+    0.245,
+    0.243
+   ]
+  },
+  "rank_learner hotels 1001-1016 (seed 7)": {
+   "full": "0.066% [0.038-0.113] (13/19760)",
+   "any_key": "0.501% [0.412-0.610] (99/19760)",
+   "mean_2_pow_score": [
+    2.69,
+    2.09,
+    3.28
+   ],
+   "right_all_answers_vs_model": [
+    0.322,
+    0.254
+   ]
+  },
+  "smart hotels 2001-2016 (seed 2)": {
+   "full": "0.000% [0.000-0.019] (0/19960)",
+   "any_key": "0.010% [0.003-0.037] (2/19960)",
+   "mean_2_pow_score": [
+    0.38,
+    0.31,
+    0.46
+   ],
+   "right_all_answers_vs_model": [
+    0.179,
+    0.249
+   ]
+  },
+  "odd_one_out hotels 2001-2016 (seed 2)": {
+   "full": "0.050% [0.027-0.092] (10/19960)",
+   "any_key": "0.160% [0.114-0.226] (32/19960)",
+   "mean_2_pow_score": [
+    0.93,
+    0.52,
+    1.34
+   ],
+   "right_all_answers_vs_model": [
+    0.233,
+    0.247
+   ]
+  },
+  "rank_learner hotels 2001-2016 (seed 2)": {
+   "full": "0.015% [0.005-0.044] (3/19960)",
+   "any_key": "0.441% [0.358-0.543] (88/19960)",
+   "mean_2_pow_score": [
+    2.79,
+    2.27,
+    3.3
+   ],
+   "right_all_answers_vs_model": [
+    0.292,
+    0.259
+   ]
+  },
+  "pooled odd_one_out full": "0.063% [0.043-0.093] (25/39720)",
+  "pooled rank_learner any_key": "0.471% [0.408-0.543] (187/39720)",
+  "pooled rank_learner full": "0.040% [0.025-0.065] (16/39720)",
+  "pooled smart full": "0.000% [0.000-0.010] (0/39720)"
+ },
+ "isolation": {
+  "src_hotel_same_as_19_05_snapshot": true,
+  "src_hotel_newest_mtime": "2026-12-04T17:41:16+01:00",
+  "state_folders": [
+   "hotel",
+   "live",
+   "live-hotel",
+   "prod",
+   "release",
+   "release-8001",
+   "server-8001.log",
+   "server.log",
+   "server.pid"
+  ]
+ },
+ "section_json_edits": "two text corrections (see checker_corrections in the section JSON); originals in simulation.json.orig / simulation.md.orig",
+ "first_question_right_vs_model": {
+  "note": "first question only (before any adaptation): the template the engine picks first is most informative when this guest's answer is rare, so the least common option is right far more often than the model's p_stranger and the most common one far less",
+  "odd_one_out seed 7": {
+   "request_kind": {
+    "n": 4080,
+    "right": 0.337,
+    "model_p_stranger": 0.202
+   },
+   "checkout_day": {
+    "n": 2840,
+    "right": 0.232,
+    "model_p_stranger": 0.254
+   },
+   "party": {
+    "n": 2080,
+    "right": 0.237,
+    "model_p_stranger": 0.262
+   },
+   "wakeup_time": {
+    "n": 1840,
+    "right": 0.208,
+    "model_p_stranger": 0.201
+   },
+   "checkin_time": {
+    "n": 1440,
+    "right": 0.583,
+    "model_p_stranger": 0.253
+   },
+   "restaurant_dish": {
+    "n": 1360,
+    "right": 0.355,
+    "model_p_stranger": 0.205
+   },
+   "taxi_destination": {
+    "n": 1200,
+    "right": 0.256,
+    "model_p_stranger": 0.2
+   },
+   "channel": {
+    "n": 800,
+    "right": 0.294,
+    "model_p_stranger": 0.2
+   }
+  },
+  "smart seed 7": {
+   "request_kind": {
+    "n": 4080,
+    "right": 0.077,
+    "model_p_stranger": 0.202
+   },
+   "checkout_day": {
+    "n": 2840,
+    "right": 0.05,
+    "model_p_stranger": 0.254
+   },
+   "party": {
+    "n": 2080,
+    "right": 0.482,
+    "model_p_stranger": 0.262
+   },
+   "wakeup_time": {
+    "n": 1840,
+    "right": 0.185,
+    "model_p_stranger": 0.201
+   },
+   "checkin_time": {
+    "n": 1440,
+    "right": 0.028,
+    "model_p_stranger": 0.253
+   },
+   "restaurant_dish": {
+    "n": 1360,
+    "right": 0.021,
+    "model_p_stranger": 0.204
+   },
+   "taxi_destination": {
+    "n": 1200,
+    "right": 0.01,
+    "model_p_stranger": 0.2
+   },
+   "channel": {
+    "n": 800,
+    "right": 0.065,
+    "model_p_stranger": 0.2
+   }
+  },
+  "odd_one_out seed 2-base2000": {
+   "request_kind": {
+    "n": 4560,
+    "right": 0.232,
+    "model_p_stranger": 0.201
+   },
+   "checkout_day": {
+    "n": 2840,
+    "right": 0.243,
+    "model_p_stranger": 0.256
+   },
+   "wakeup_time": {
+    "n": 2280,
+    "right": 0.19,
+    "model_p_stranger": 0.202
+   },
+   "checkin_time": {
+    "n": 2080,
+    "right": 0.367,
+    "model_p_stranger": 0.259
+   },
+   "party": {
+    "n": 1760,
+    "right": 0.423,
+    "model_p_stranger": 0.26
+   },
+   "restaurant_dish": {
+    "n": 1120,
+    "right": 0.234,
+    "model_p_stranger": 0.203
+   },
+   "channel": {
+    "n": 1040,
+    "right": 0.324,
+    "model_p_stranger": 0.202
+   },
+   "minibar_item": {
+    "n": 920,
+    "right": 0.257,
+    "model_p_stranger": 0.201
+   }
+  },
+  "smart seed 2-base2000": {
+   "request_kind": {
+    "n": 4560,
+    "right": 0.113,
+    "model_p_stranger": 0.201
+   },
+   "checkout_day": {
+    "n": 2840,
+    "right": 0.022,
+    "model_p_stranger": 0.256
+   },
+   "wakeup_time": {
+    "n": 2280,
+    "right": 0.229,
+    "model_p_stranger": 0.202
+   },
+   "checkin_time": {
+    "n": 2080,
+    "right": 0.174,
+    "model_p_stranger": 0.259
+   },
+   "party": {
+    "n": 1760,
+    "right": 0.136,
+    "model_p_stranger": 0.26
+   },
+   "restaurant_dish": {
+    "n": 1120,
+    "right": 0.041,
+    "model_p_stranger": 0.203
+   },
+   "channel": {
+    "n": 1040,
+    "right": 0.001,
+    "model_p_stranger": 0.202
+   },
+   "minibar_item": {
+    "n": 920,
+    "right": 0.075,
+    "model_p_stranger": 0.201
+   }
+  }
+ }
+}

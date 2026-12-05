@@ -1,0 +1,38 @@
+[data-slide="03-cando"] .g3-fieldbox { position: absolute; left: 72px; right: 64px; top: 176px; }
+[data-slide="03-cando"] .g3-frame { position: relative; width: 852px; height: 532px; padding: 14px; box-sizing: content-box; border-radius: 28px; background: #0C0A0A; box-shadow: inset 0 0 0 2px rgba(243,231,222,.14); }
+[data-slide="03-cando"] .g3-screen { position: relative; width: 852px; height: 532px; overflow: hidden; border-radius: 14px; background: #171211; }
+[data-slide="03-cando"] .g3-screen[hidden] { display: none; }
+[data-slide="03-cando"] .g3-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* the marks on the robot screen: one per part the step names; they change with the step, without a slide (opacity and
+   transform only are animated in this deck) */
+[data-slide="03-cando"] .g3-ring { position: absolute; box-sizing: border-box; border: 5px solid #F3E7DE; border-radius: 12px; }
+[data-slide="03-cando"] .g3-ring[hidden] { display: none; }
+/* the morning report: one page, the entries at the top, the footnote at the foot of the page */
+[data-slide="03-cando"] .g3-report { position: absolute; inset: 0; box-sizing: border-box; display: flex; flex-direction: column; padding: 40px 48px; background: #F2F1EE; color: #151313; font-size: 28px; line-height: 1.5; }
+[data-slide="03-cando"] .g3-report[hidden] { display: none; }
+[data-slide="03-cando"] .g3-rep-h { font-family: var(--f-display); font-weight: 640; font-size: 32px; margin-bottom: 18px; }
+[data-slide="03-cando"] .g3-rep-f { margin-top: auto; font-size: var(--fs-s); color: #5C5653; }
+[data-slide="03-cando"] .g3-capt { margin-top: 18px; font-size: var(--fs-s); color: var(--c-field-ink-soft); max-width: 860px; }
+[data-slide="03-cando"] .g3-run { margin-top: 18px; height: 60px; padding: 0 28px; border-radius: 999px; background: var(--c-field-ink); color: #171211; font-size: 26px; font-weight: 600; }
+[data-slide="03-cando"] .g3-over { position: absolute; left: 14px; top: 14px; width: 852px; height: 532px; border-radius: 14px; overflow: hidden; background: #000; }
+[data-slide="03-cando"] .g3-live { position: absolute; left: 0; top: 0; width: 1280px; height: 800px; border: 0; transform: scale(.665625); transform-origin: 0 0; }
+[data-slide="03-cando"] .g3-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+/* six rows: compact enough that the last one stays clear of Hemy, his bubble and the tour's long lines */
+[data-slide="03-cando"] .g3-caps { margin-top: 24px; display: flex; flex-direction: column; gap: 2px; }
+[data-slide="03-cando"] .g3-cap { display: flex; align-items: center; gap: 24px; padding: 7px 18px; margin-left: -18px; border-radius: 14px; cursor: pointer; }
+[data-slide="03-cando"] .g3-cap .pg { color: var(--c-ink-soft); }
+[data-slide="03-cando"] .g3-cap:hover { background: var(--c-surface); }
+[data-slide="03-cando"] .g3-cap.is-on { background: var(--c-surface); }
+/* a mouse left resting on the list must not light a row once the deck has hidden the cursor */
+body.cursor-idle [data-slide="03-cando"] .g3-cap:not(.is-on):hover { background: none; }
+[data-slide="03-cando"] .g3-cap.is-on .pg { color: var(--c-ink); }
+[data-slide="03-cando"] .g3-cap-tx { display: flex; flex-direction: column; }
+[data-slide="03-cando"] .g3-cap-tx b { font-family: var(--f-display); font-weight: 640; font-size: 34px; line-height: 1.15; }
+[data-slide="03-cando"] .g3-cap-tx span { font-size: var(--fs-s); color: var(--c-ink-soft); line-height: 1.25; }
+[data-slide="03-cando"] .g3-cap:focus-visible { outline: 3px solid var(--c-focus); }
+[data-slide="03-cando"] .g3-livewrap { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 20; background: var(--c-ground); --split: 864px; }
+[data-slide="03-cando"] .g3-livewrap[hidden] { display: none; }
+/* while the live demo view is open (Hemy steps aside), its source line (the meter's marks) stands where the stage deck
+   has it: under the work column, not over the meter in the field */
+.slide[data-slide="03-cando"].g3-is-live .chrome-foot { left: 936px !important; width: 912px; }
+.slide[data-slide="03-cando"].g3-is-live .chrome-foot .src { max-width: 912px; color: var(--c-ink-soft); }

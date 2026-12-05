@@ -1,0 +1,106 @@
+# Hotel Apertus Basel: catalog of the mock hotel systems (synthetic). Names fixed by docs/CONTRACT.md section 5.
+# Every role uses these exact names. Served as JSON at GET /api/catalog.
+minibar:
+  - Rivella
+  - Coca-Cola
+  - Mineral water
+  - Orange juice
+  - Beer (Feldschlösschen)
+  - White wine (Chasselas)
+  - Toblerone
+  - Ragusa
+  - Lindt chocolate
+  - Salted peanuts
+  - Paprika chips
+  - Gummy bears
+  - Ricola drops
+  - Basler Läckerli
+bar:
+  - Espresso
+  - Cappuccino
+  - Hot chocolate
+  - Beer
+  - Glass of red wine
+  - Glass of white wine
+  - Aperol Spritz
+  - Gin tonic
+  - Whisky
+  - Mineral water
+  - Apple juice
+  - Ice tea
+  - Rivella
+restaurant:
+  - Zürcher Geschnetzeltes
+  - Rösti
+  - Cheese fondue
+  - Raclette
+  - Caesar salad
+  - Burger
+  - Pasta al pomodoro
+  - Fish of the day
+  - Vegetable curry
+  - Tiramisu
+room_service:
+  - Club sandwich
+  - Pizza Margherita
+  - Soup of the day
+  - Fruit plate
+  - Cheese plate
+request_kinds:            # detail: wake_up = time; taxi = time + destination type; late_checkout, table_booking, spa_booking = time
+  - wake_up
+  - taxi
+  - extra_towels
+  - extra_pillow
+  - luggage_storage
+  - parking
+  - iron
+  - late_checkout
+  - table_booking
+  - spa_booking
+hemy_topics:
+  - breakfast
+  - wifi
+  - parking
+  - gym_spa
+  - restaurant
+  - bar
+  - checkout
+  - late_checkout
+  - taxi_transport
+  - sightseeing
+  - laundry
+  - luggage
+  - other
+price_bands:
+  - "under CHF 150"
+  - "CHF 150–200"
+  - "CHF 200–260"
+  - "over CHF 260"
+channels:
+  - "direct (hotel website)"
+  - Booking.com
+  - Expedia
+  - phone
+  - travel agent
+  - company booking
+card_types:
+  - Visa
+  - Mastercard
+  - American Express
+  - TWINT
+  - Maestro/debit
+  - cash deposit
+arrival_windows:
+  - "before 15:00"
+  - "15:00–18:00"
+  - "18:00–21:00"
+  - "after 21:00"
+special_requests:         # never health, diet, religion or intimate requests
+  - quiet room
+  - high floor
+  - baby cot
+  - extra bed
+  - early check-in
+  - late arrival
+  - feather-free pillows
+  - parking space

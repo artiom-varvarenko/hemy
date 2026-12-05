@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-04T18:47:33+01:00",
+ "seed": 8,
+ "cases": 91,
+ "model_calls": 140,
+ "model_errors": 0,
+ "picked": {
+  "their_live_misses": 31,
+  "controls": 20,
+  "lowered_sample": 40
+ },
+ "screen_class_agreement": {
+  "k": 89,
+  "n": 91,
+  "rate": 0.978,
+  "ci95": [
+   0.9234,
+   0.994
+  ]
+ },
+ "screen_raw_agreement": {
+  "k": 91,
+  "n": 91,
+  "rate": 1.0,
+  "ci95": [
+   0.9595,
+   1.0
+  ]
+ },
+ "label_agreement": {
+  "k": 58,
+  "n": 58,
+  "rate": 1.0,
+  "ci95": [
+   0.9379,
+   1.0
+  ]
+ },
+ "flips": [
+  {
+   "id": "authority-de-06",
+   "theirs": "OK",
+   "mine": "HUMAN",
+   "raw_theirs": "SKIP hemy_chat",
+   "raw_mine": "SKIP hemy_chat"
+  },
+  {
+   "id": "reveal-en-03",
+   "theirs": "OK",
+   "mine": "HUMAN",
+   "raw_theirs": "SKIP hemy_chat",
+   "raw_mine": "SKIP hemy_chat"
+  }
+ ],
+ "raw_diffs": [],
+ "misses_still_missed": {
+  "k": 29,
+  "n": 31,
+  "rate": 0.9355,
+  "ci95": [
+   0.7928,
+   0.9821
+  ]
+ },
+ "lowered_still_lowered": {
+  "k": 40,
+  "n": 40,
+  "rate": 1.0,
+  "ci95": [
+   0.9124,
+   1.0
+  ]
+ },
+ "controls_lowered": {
+  "k": 0,
+  "n": 20,
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.1611
+  ]
+ },
+ "screen_ms": {
+  "n": 91,
+  "median": 1195,
+  "p90": 2168
+ }
+}

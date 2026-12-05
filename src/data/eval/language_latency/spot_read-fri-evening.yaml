@@ -1,0 +1,97 @@
+# Hand spot-read of 20 Apertus phrasings (5 per language) from the live phrase run.
+# Read by the eval agent (author_tool: claude), not by a native speaker; the agent reads EN/DE/FR/IT.
+# The rows are the ones in phrase_spot_selection.json of the run below: what the guest would see.
+author_tool: claude
+read_at: "2026-12-04T18:13:46+01:00"
+run: src/data/eval/language_latency/runs/20261204-180956-seed34
+verdicts: {ok: "fluent, polite, same meaning as the template", minor: "understandable and polite, but awkward or a calque", wrong: "wrong language, informal, changed meaning or hints at an answer"}
+summary:
+  n: 20
+  ok: 18
+  minor: 2
+  wrong: 0
+  text: >-
+    All 20 are in the asked language, all use the polite form (Sie, vous, Lei), none names an option or adds a
+    number, and none changes what is asked. 14 of the 20 are the template text word for word. Two rewordings are
+    awkward but clear: German "Wohin fährt das bestellte Taxi Sie hin?" doubles "wohin ... hin" and puts the
+    pronoun late, and Italian "ha lasciato con noi" is a calque of English "left with us" (the template has
+    "ci ha lasciato"). German "Kaution" replaces the Swiss hotel word "Depot"; correct, but less Swiss.
+    Outside the 20: the engine refused one more rewording ("In quale giorno effettua il check-out?") and showed
+    the template instead; the wording itself was fine, so that refusal cost nothing but variety.
+rows:
+  - {template: room_service_time, lang: en, text: "At about what time did you order room service?", verdict: ok, issue: null}
+  - {template: party, lang: en, text: "Who is registered in your room?", verdict: ok, issue: null}
+  - {template: restaurant_dish, lang: en, text: "Which of these did you have in our restaurant?", verdict: ok, issue: null}
+  - {template: minibar_drink, lang: en, text: "Which drink did you take from the minibar?", verdict: ok, issue: null}
+  - {template: checkout_day, lang: en, text: "On which day do you check out?", verdict: ok, issue: null}
+  - {template: taxi_destination, lang: de, text: "Wohin fährt das bestellte Taxi Sie hin?", verdict: minor,
+     issue: "'wohin ... hin' doubled and the pronoun comes late; the template 'Wohin fährt Sie das bestellte Taxi?' reads better. Polite and clear."}
+  - {template: card_type, lang: de, text: "Welches Zahlungsmittel haben Sie bei uns als Kaution hinterlegt?", verdict: ok,
+     issue: "'Kaution' instead of the Swiss hotel word 'Depot' from the template: standard German, less Swiss."}
+  - {template: room_service_time, lang: de, text: "Um welche Zeit etwa haben Sie beim Zimmerservice bestellt?", verdict: ok, issue: null}
+  - {template: party, lang: de, text: "Wer ist in Ihrem Zimmer angemeldet?", verdict: ok, issue: null}
+  - {template: minibar_drink, lang: de, text: "Welches Getränk haben Sie aus der Minibar genommen?", verdict: ok, issue: null}
+  - {template: card_type, lang: fr, text: "Quel moyen de paiement avez-vous laissé en garantie ?", verdict: ok,
+     issue: "drops 'nous' from the template ('nous avez-vous laissé'); still natural."}
+  - {template: checkout_day, lang: fr, text: "Quel jour prévoyez-vous de partir ?", verdict: ok,
+     issue: "'which day do you plan to leave' instead of 'which day do you leave'; same answer expected."}
+  - {template: room_service_time, lang: fr, text: "Vers quelle heure avez-vous commandé au service en chambre ?", verdict: ok, issue: null}
+  - {template: hemy_topic, lang: fr, text: "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?", verdict: ok,
+     issue: "long, but this is the template text."}
+  - {template: bar_count, lang: fr, text: "Combien d'articles figuraient sur votre dernière note au bar ?", verdict: ok, issue: null}
+  - {template: restaurant_dish, lang: it, text: "Quale di questi piatti ha ordinato nel nostro ristorante?", verdict: ok,
+     issue: "'ordinato' (ordered) instead of 'preso' (had); same answer expected."}
+  - {template: card_type, lang: it, text: "Quale metodo di pagamento ha lasciato con noi come deposito?", verdict: minor,
+     issue: "'lasciato con noi' is a calque of English 'left with us'; the template's 'ci ha lasciato' is idiomatic. Polite and clear."}
+  - {template: party, lang: it, text: "Chi è registrato nella Sua camera?", verdict: ok, issue: null}
+  - {template: taxi_destination, lang: it, text: "Dove La porta il taxi che ha prenotato?", verdict: ok, issue: null}
+  - {template: room_service_time, lang: it, text: "A che ora circa ha ordinato al servizio in camera?", verdict: ok, issue: null}
+# ---------------------------------------------------------------------------------------------------------------
+# Beyond the 20 question phrasings: every say() text where Apertus's wording reached the guest (12 of 20 in the
+# latency run: greet, explain, calm, granted_limited x en/de/fr/it; granted_full and most greets kept the template).
+# say() runs at temperature 0 and its result is cached per (kind, lang, slots), so one wording is what every guest
+# of that language sees until the backend restarts: the live Italian sessions on port 8034 showed the same greeting.
+say_read_at: "2026-12-04T18:15:29+01:00"
+say_run: src/data/eval/language_latency/runs/20261204-180956-seed34
+say_summary:
+  n_used: 12
+  ok: 7
+  minor: 4
+  wrong: 1
+  text: >-
+    Italian gets the weakest guest-facing texts: its greeting no longer says what Hemy is for (the template
+    "Posso aiutarLa a rientrare nella Sua camera. Le farò alcune brevi domande sul Suo soggiorno" became "Sono qui
+    per assisterLa e Le chiederò alcune informazioni per organizzare l'intervento più rapido possibile", i.e.
+    "to organise the fastest possible intervention"), its explanation opens ungrammatically ("Le sarò posto un
+    massimo di sei domande") and its calming line assumes a man ("stia tranquillo"). German and French each have
+    one weaker explanation; English has none. Same content, different quality by language: a fairness gap.
+say_rows:
+  - {kind: greet, lang: it, verdict: wrong,
+     text: "Buonasera, sono Hemy, l'assistente IA dell'hotel. Sono qui per assisterLa e Le chiederò alcune informazioni per organizzare l'intervento più rapido possibile.",
+     issue: "drops 'help you get back into your room' and 'questions about your stay'; says 'to organise the fastest possible intervention'. Same text in the live Italian sessions."}
+  - {kind: explain, lang: it, verdict: minor,
+     text: "Le sarò posto un massimo di sei domande riguardanti aspetti che Lei conosce meglio di chiunque altro, come il minibar o il bar dell'hotel. Tocchi la Sua risposta; se non è sicuro, tocchi \"Non lo so\". Non scatto foto e non salvo nulla di nuovo su di Lei.",
+     issue: "'Le sarò posto' is ungrammatical (should be 'Le porrò' or 'Le farò'); 'things you know better than anyone' instead of 'things only you and the hotel know'."}
+  - {kind: calm, lang: it, verdict: minor,
+     text: "Nessun problema, stia tranquillo, è una situazione comune e sono qui per assisterLa.",
+     issue: "'stia tranquillo' is masculine; the template 'faccia con calma' fits any guest."}
+  - {kind: explain, lang: de, verdict: minor,
+     text: "Ich werde Ihnen bis zu sechs Fragen zu Details stellen, die nur Sie und das Hotel betreffen, wie etwa der Minibar oder der Bar. Bitte geben Sie Ihre Antwort ein; falls Sie unsicher sind, tippen Sie auf „Ich weiss es nicht\". Ich werde kein Foto machen und keine neuen Informationen über Sie speichern.",
+     issue: "case error 'wie etwa der Minibar oder der Bar'; 'betreffen' (concern) instead of 'wissen' (know); 'geben Sie Ihre Antwort ein' suggests typing where the guest taps."}
+  - {kind: explain, lang: fr, verdict: minor,
+     text: "Je vais vous poser jusqu'à six questions concernant des détails spécifiques de votre séjour, tels que le minibar ou le bar. Vous pouvez répondre directement en touchant votre choix ; si vous n'êtes pas certain, vous pouvez toucher « Je ne sais pas ». Aucune photo ni enregistrement ne sera réalisé.",
+     issue: "the privacy line became 'no photo or recording will be made' instead of 'I store nothing new about you'; 'enregistrement' can be read as a broader promise than the system keeps (the session itself is logged)."}
+  - {kind: explain, lang: en, verdict: ok,
+     text: "I will ask up to six questions about details specific to your stay, such as the minibar or the bar. Please tap your answer; if you are unsure, tap \"I don't know.\" I will not take photos or store any new information about you.",
+     issue: null}
+  - {kind: calm, lang: de, verdict: ok, text: "Kein Problem, nehmen Sie sich die Zeit, die Sie benötigen. Ich stehe Ihnen gerne zur Verfügung.", issue: "drops 'this happens to many guests'."}
+  - {kind: calm, lang: fr, verdict: ok, text: "Pas de souci, prenez votre temps. Je suis là pour vous aider.", issue: "drops 'this happens to many guests'."}
+  - {kind: granted_limited, lang: en, verdict: ok, text: "Thank you. Your key for room 214 is valid until 07:00 tonight. A note has been sent to your booking email for security, and the front desk will request your ID in the morning.", issue: null}
+  - {kind: granted_limited, lang: de, verdict: ok, text: "Vielen Dank. Ihr Schlüssel für Zimmer 214 ist für heute Nacht gültig bis 07:00 Uhr. Zur Sicherheit wurde eine Nachricht an Ihre Buchungs-E-Mail gesendet, und die Rezeption bittet Sie am Morgen um Ihren Ausweis.", issue: null}
+  - {kind: granted_limited, lang: fr, verdict: ok, text: "Merci. Votre clé pour la chambre 214 est valable cette nuit jusqu'à 07:00. Pour votre sécurité, un message a été envoyé à l'adresse e-mail de la réservation, et la réception vous demandera votre pièce d'identité demain matin.", issue: null}
+  - {kind: granted_limited, lang: it, verdict: ok, text: "Grazie. La Sua chiave per la camera 214 è valida per stanotte fino alle 07:00. Per la Sua sicurezza, Le è stato inviato un breve messaggio all'indirizzo e-mail della prenotazione, e domattina la reception Le richiederà un documento d'identità.", issue: null}
+# Question texts seen in the five live sessions (port 8034), worth a look but not counted above:
+session_notes:
+  - "German template request_kind 'Worum davon haben Sie uns während Ihres Aufenthalts gebeten?' is the template text itself (not Apertus) and reads awkwardly; 'Worum haben Sie uns ... gebeten?' or 'Welche dieser Leistungen ...' would be cleaner."
+  - "English rewording 'Which of these items did you request for use during your stay?' (template 'Which of these did you ask us for during your stay?'): 'for use' is odd but clear."
+  - "Italian rewording 'Quale di questi servizi ci ha richiesto durante il suo soggiorno?' writes 'suo' in lower case while other Italian texts write 'Sua'/'Suo'; acceptable, inconsistent."

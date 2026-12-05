@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Door · Hotel Apertus Basel</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/shared/ops.css">
+<link rel="stylesheet" href="/static/door/door.css">
+<script type="module" src="/static/door/door.js"></script>
+</head>
+<body>
+<main class="door" id="door" data-state="locked">
+  <div class="dr-flood" aria-hidden="true"></div>
+  <header class="dr-head">
+    <p class="dr-room o-display" id="room">Room</p>
+    <p class="dr-hotel">Hotel Apertus Basel</p>
+  </header>
+
+  <div class="dr-stage">
+    <div class="dr-plate-wrap" id="platewrap">
+      <svg class="dr-lock" viewBox="0 0 220 470" role="img" aria-labelledby="lock-title">
+        <title id="lock-title">Door lock</title>
+        <rect class="dr-plate" x="20" y="10" width="180" height="450" rx="34"/>
+        <rect class="dr-reader" x="48" y="42" width="124" height="148" rx="20"/>
+        <g class="dr-waves" fill="none" stroke-width="7" stroke-linecap="round">
+          <path d="M104 96a26 26 0 0 1 0 38"/>
+          <path d="M118 84a44 44 0 0 1 0 62"/>
+          <path d="M132 72a62 62 0 0 1 0 86"/>
+          <circle cx="88" cy="115" r="7" class="dr-wave-dot"/>
+        </g>
+        <circle class="dr-led-off" cx="110" cy="226" r="13"/>
+        <circle class="dr-led-on" cx="110" cy="226" r="13"/>
+        <circle class="dr-led-ring" cx="110" cy="226" r="13"/>
+        <g class="dr-handle" id="handle">
+          <rect class="dr-lever" x="102" y="296" width="170" height="30" rx="15"/>
+          <circle class="dr-rose" cx="110" cy="311" r="38"/>
+          <circle class="dr-rose-in" cx="110" cy="311" r="16"/>
+        </g>
+        <circle class="dr-cyl" cx="110" cy="412" r="17"/>
+        <rect class="dr-cyl-slot" x="106" y="401" width="8" height="22" rx="4"/>
+      </svg>
+    </div>
+  </div>
+
+  <footer class="dr-foot">
+    <p class="dr-state o-display" id="state" aria-live="polite">Locked</p>
+    <p class="dr-detail" id="detail">Waiting for Hemy</p>
+    <button class="dr-sound" id="sound" type="button" aria-pressed="false">Sound off</button>
+  </footer>
+</main>
+</body>
+</html>

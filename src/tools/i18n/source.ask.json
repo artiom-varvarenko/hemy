@@ -1,0 +1,122 @@
+{
+ "askLog": {
+  "en": "Conversation with Hemy",
+  "de": "Gespräch mit Hemy"
+ },
+ "askYou": {
+  "en": "You",
+  "de": "Sie"
+ },
+ "askHemy": {
+  "en": "Hemy",
+  "de": "Hemy"
+ },
+ "askSlow": {
+  "en": "Still thinking. One more moment.",
+  "de": "Ich überlege noch. Einen Moment, bitte."
+ },
+ "askFailDay": {
+  "en": "I can’t answer that right now. Please ask at the reception, right next to me.",
+  "de": "Darauf kann ich gerade nicht antworten. Bitte fragen Sie an der Rezeption gleich neben mir."
+ },
+ "askFailNight": {
+  "en": "I can’t answer that right now. Our manager is on call: {num}.",
+  "de": "Darauf kann ich gerade nicht antworten. Unsere Hotelleitung ist erreichbar unter {num}."
+ },
+ "askRetry": {
+  "en": "Ask again",
+  "de": "Nochmals fragen"
+ },
+ "askBye": {
+  "en": "Goodbye, and enjoy your stay.",
+  "de": "Auf Wiedersehen und einen schönen Aufenthalt."
+ },
+ "askHeardNone": {
+  "en": "I didn’t catch that. Please tap the microphone and try again, or type.",
+  "de": "Das habe ich nicht verstanden. Bitte tippen Sie nochmals aufs Mikrofon oder schreiben Sie."
+ },
+ "askHeardFix": {
+  "en": "Not what you said? Just ask again.",
+  "de": "Nicht richtig verstanden? Fragen Sie einfach nochmals."
+ },
+ "askVoiceDown": {
+  "en": "Speech is not available right now. Please type your question.",
+  "de": "Die Spracheingabe ist gerade nicht verfügbar. Bitte tippen Sie Ihre Frage."
+ },
+ "askVoiceDenied": {
+  "en": "The microphone is off. Please type your question.",
+  "de": "Das Mikrofon ist aus. Bitte tippen Sie Ihre Frage."
+ },
+ "askNoMic": {
+  "en": "There is no microphone here. Please type your question.",
+  "de": "Hier gibt es kein Mikrofon. Bitte tippen Sie Ihre Frage."
+ },
+ "askTooLong": {
+  "en": "That was too long for me. Please say it more briefly, or type it.",
+  "de": "Das war zu lang für mich. Bitte sagen Sie es kürzer oder tippen Sie es."
+ },
+ "askSoundOn": {
+  "en": "Sound on",
+  "de": "Ton an"
+ },
+ "askSoundOff": {
+  "en": "Sound off",
+  "de": "Ton aus"
+ },
+ "reqWhenH": {
+  "en": "When would you like it?",
+  "de": "Wann möchten Sie es?"
+ },
+ "reqDayL": {
+  "en": "Day",
+  "de": "Tag"
+ },
+ "reqTimeL": {
+  "en": "Time",
+  "de": "Uhrzeit"
+ },
+ "reqToday": {
+  "en": "Today",
+  "de": "Heute"
+ },
+ "reqTomorrow": {
+  "en": "Tomorrow",
+  "de": "Morgen"
+ },
+ "reqNoTimes": {
+  "en": "No more times today. Please choose another day.",
+  "de": "Heute ist keine Zeit mehr frei. Bitte wählen Sie einen anderen Tag."
+ },
+ "reqRoomH": {
+  "en": "Which room is it for?",
+  "de": "Für welches Zimmer?"
+ },
+ "reqRoomP": {
+  "en": "Type the number on your door.",
+  "de": "Tippen Sie die Nummer Ihrer Zimmertür ein."
+ },
+ "reqWhen": {
+  "en": "{day}, {time}",
+  "de": "{day}, {time}"
+ },
+ "offLostKey": {
+  "en": "Answer the questions",
+  "de": "Fragen beantworten"
+ },
+ "offCall": {
+  "en": "Call the manager",
+  "de": "Hotelleitung rufen"
+ },
+ "callSent": {
+  "en": "I have alerted the manager. Please wait here.",
+  "de": "Ich habe die Hotelleitung benachrichtigt. Bitte warten Sie hier."
+ },
+ "callLater": {
+  "en": "If nobody has come yet, the manager’s number is {num}.",
+  "de": "Falls noch niemand gekommen ist: Die Hotelleitung erreichen Sie unter {num}."
+ },
+ "callFail": {
+  "en": "Please call the manager: {num}.",
+  "de": "Bitte rufen Sie die Hotelleitung an: {num}."
+ }
+}

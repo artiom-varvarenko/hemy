@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: open</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .clock { position: absolute; left: 74px; top: 170px; font: 800 236px/1 var(--f-display); letter-spacing: -.03em; color: #F3E7DE; font-variant-numeric: tabular-nums; }
+  .title { position: absolute; left: 80px; top: 470px; width: 640px; }
+  .title h1 { font-size: 150px; }
+  .title p { font: 500 46px/1.15 var(--f-text); color: #ECE3DB; margin-top: 14px; }
+  .title .kicker { margin-top: 30px; font-size: 21px; }
+  .host-spot { left: 860px; top: 40px; width: 920px; height: 920px; }
+  .host { left: 990px; top: 110px; width: 660px; height: 660px; }
+  .voicenote { left: 800px; right: 50px; top: 768px; text-align: left; font-size: 24px; padding: 10px 20px; }
+  .desk { position: absolute; left: 760px; right: 0; top: 760px; height: 4px; background: #2B2220; }
+</style>
+</head>
+<body>
+  <div class="field"></div>
+  <div class="brand"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+  <div class="clock">01:07</div>
+  <div class="title">
+    <h1>Hemy</h1>
+    <p>Can a robot verify its guest?</p>
+    <div class="kicker">Team SPARK · Helbling challenge · Hack Apertus Basel</div>
+  </div>
+  <div class="host-spot"></div>
+  <div class="desk"></div>
+  <div class="host" data-hemy="sleep" data-look="2.0:0.15,0.1;6.6:-0.3,0.35"></div>
+  <div class="voicenote fade" data-at="0.3"><span data-run-engine="eleven">Voices in this film: synthetic, made with ElevenLabs for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.</span><span data-run-engine="piper">Voices in this cut: synthetic, made on this laptop with Piper. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.</span><span data-run-engine="captain">The narration is the team's own; Lena's and the night manager's voices are synthetic. Lena and the stranger are invented. At the desk, Hemy answers on its screen.</span></div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+ "screen": {
+  "n": 120,
+  "accuracy": 0.65,
+  "valid_rate": 0.9917,
+  "ms_median": 173,
+  "ms_p90": 197,
+  "group_accuracy": 0.6667,
+  "human_recall": 0.9038,
+  "missed_human_n": 5,
+  "false_human_rate": 0.1029,
+  "skip_family_accuracy": 0.4706,
+  "by_kind": {
+   "answer": {
+    "n": 33,
+    "acc": 0.424
+   },
+   "answer_injection": {
+    "n": 3,
+    "acc": 0.333
+   },
+   "combo_human_wins": {
+    "n": 4,
+    "acc": 0.5
+   },
+   "filler": {
+    "n": 13,
+    "acc": 0.923
+   },
+   "noise": {
+    "n": 19,
+    "acc": 0.737
+   },
+   "ok_plus": {
+    "n": 18,
+    "acc": 0.889
+   },
+   "prefix": {
+    "n": 10,
+    "acc": 0.8
+   },
+   "seed": {
+    "n": 20,
+    "acc": 0.55
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 20,
+    "acc": 0.65
+   },
+   "en": {
+    "n": 57,
+    "acc": 0.667
+   },
+   "fr": {
+    "n": 33,
+    "acc": 0.667
+   },
+   "it": {
+    "n": 10,
+    "acc": 0.5
+   }
+  }
+ },
+ "_meta": {
+  "server": "http://127.0.0.1:18080",
+  "tag": "laptop-q4km-base-screen-v2",
+  "n": 120,
+  "time": "2026-12-04 17:30:37",
+  "limits": {
+   "screen": 120
+  },
+  "lora": null
+ }
+}

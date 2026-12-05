@@ -1,0 +1,19 @@
+{
+ "argv": [
+  "--seed",
+  "1",
+  "--jobs",
+  "8"
+ ],
+ "seconds": 1241.7,
+ "out_dir": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1",
+ "summary_differences": [],
+ "summary_identical": true,
+ "sessions_csv_identical": true,
+ "sessions_rows": [
+  526801,
+  526801
+ ],
+ "ten_thousand_nights_identical": true,
+ "hotel_files_differing_from_simulation_copies": []
+}

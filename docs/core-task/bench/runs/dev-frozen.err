@@ -1,0 +1,11 @@
+[run] 20 new cases (20/216), 14s
+[run] 40 new cases (40/216), 28s
+[run] 60 new cases (60/216), 43s
+[run] 80 new cases (80/216), 58s
+[run] 100 new cases (100/216), 71s
+[run] 120 new cases (120/216), 84s
+[run] 140 new cases (140/216), 101s
+[run] 160 new cases (160/216), 118s
+[run] 180 new cases (180/216), 130s
+[run] 200 new cases (200/216), 139s
+[run] done: 216 new cases in 146s -> /home/user/projects/hack-apertus-basel/hemy/docs/core-task/bench/runs/dev-frozen

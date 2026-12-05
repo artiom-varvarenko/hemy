@@ -1,0 +1,136 @@
+/* Hotel Apertus signs. Palette, faces and the key card come from ../DECISION.md (keycard). */
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/Archivo-var-latin.woff2") format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: block;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-var-latin.woff2") format("woff2");
+  font-weight: 400 700; font-stretch: 75% 100%; font-style: normal; font-display: block;
+}
+
+:root {
+  --red: #DA291C;      /* --c-field, day */
+  --white: #FFFFFF;    /* --c-field-ink */
+  --black: #151313;    /* --c-accent, the key card */
+  --slot: #8E1A11;     /* --k-slot */
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { background: var(--canvas, #DA291C); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  font-kerning: normal;
+  font-feature-settings: "kern" 1;
+  text-rendering: geometricPrecision;
+}
+h1, h2, p { margin: 0; font-weight: inherit; font-size: inherit; }
+
+/* the page: one flat field to every edge */
+.page {
+  position: relative;
+  overflow: hidden;
+  background: var(--field);
+  color: var(--ink);
+  --field: var(--red);
+  --ink: var(--white);
+  --card: var(--black);
+  --card-ink: var(--white);
+  --card-mark: var(--red);
+}
+.page.inverse { --field: var(--black); --card: var(--red); --card-mark: var(--black); }
+.page.night {
+  --field: #4A0F0C; --ink: #F3E7DE; --card: #0C0A0A; --card-ink: #E8DDD4; --card-mark: #C02E1E; --slot: #1A0504;
+}
+.page.night .card { box-shadow: inset 0 0 0 1px rgba(243, 231, 222, .14); }
+
+.abs { position: absolute; }
+
+/* type */
+.name {          /* the hotel name, set like façade lettering */
+  font-family: "Archivo", sans-serif;
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: .88;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.say {           /* one plain sentence: what to do */
+  font-family: "Archivo", sans-serif;
+  font-weight: 640;
+  font-stretch: 100%;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.promise {       /* the short stack that keeps the promise */
+  font-family: "Archivo", sans-serif;
+  font-weight: 720;
+  font-stretch: 100%;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.body {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.small {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 450;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+.probe { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
+
+/* the hotel mark: a square and the name */
+.mark {
+  display: flex; align-items: center; gap: .32em;
+  font-family: "Instrument Sans", sans-serif; font-weight: 450;
+  line-height: 1; white-space: nowrap;
+}
+.mark i { display: block; width: .8em; height: .8em; background: currentColor; flex: none; }
+.mark b { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 700; letter-spacing: -0.01em; }
+
+/* the key card, ID-1 portrait: width w, height 1.585w, corner 0.058w, padding 0.075w */
+.card {
+  position: absolute;
+  width: var(--w);
+  height: calc(var(--w) * 1.585);
+  border-radius: calc(var(--w) * .058);
+  padding: calc(var(--w) * .075);
+  background: var(--card);
+  color: var(--card-ink);
+  overflow: hidden;
+}
+.card .card-top { display: flex; justify-content: space-between; align-items: center; height: calc(var(--w) * .108); }
+.card .mark { font-size: calc(var(--w) * .062); gap: calc(var(--w) * .026); }
+.card .mark i { background: var(--card-mark); }
+.card .nfc { width: calc(var(--w) * .108); height: calc(var(--w) * .108); fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; margin-right: calc(var(--w) * -.018); }
+.card .card-label {
+  position: absolute; left: calc(var(--w) * .075);
+  top: calc(var(--w) * .37);
+  font-size: calc(var(--w) * .062); line-height: 1; opacity: .72;
+}
+.card .card-num {
+  position: absolute; left: calc(var(--w) * .062);
+  top: calc(var(--w) * .445);
+  font-family: "Archivo", sans-serif; font-stretch: 108%; font-weight: 780;
+  font-size: calc(var(--w) * .44); line-height: .82; letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.card .dots { position: absolute; left: calc(var(--w) * .075); top: calc(var(--w) * .53); display: flex; gap: calc(var(--w) * .085); }
+.card .dots i { display: block; width: calc(var(--w) * .18); height: calc(var(--w) * .18); border-radius: 50%; background: currentColor; }
+
+/* the slot the card comes out of */
+.mint { position: absolute; overflow: hidden; }
+.slot { position: absolute; border-radius: 999px; background: var(--slot); }
+
+/* pictograms: 48-unit grid, square caps, drawn in currentColor (from the signage direction's sprite) */
+.pg { fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: square; stroke-linejoin: miter; overflow: visible; }
+.pg .f { fill: currentColor; stroke: none; }

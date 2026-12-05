@@ -1,0 +1,57 @@
+=== language_latency start 2026-12-05T05:37:54+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== (stopped 05:38: port 8096 is Jellyfin's; restarted on 8097)
+=== language_latency start 2026-12-05T05:38:34+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== language_latency end 2026-12-05T05:42:36+01:00 rc=0
+=== check_language_latency start 2026-12-05T05:42:36+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== check_language_latency end 2026-12-05T05:43:49+01:00 rc=0
+=== check_language_latency_oracle start 2026-12-05T05:43:49+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== check_language_latency_oracle end 2026-12-05T05:43:55+01:00 rc=0
+=== alone_vs_code start 2026-12-05T05:43:55+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== (stopped 05:45:10: alone_vs_code's HybridPorter.screen_remark has the old signature; the engine's call failed)
+=== (chain restarted 05:50:32 with the memory rule: wait, then a light stage starts at >= 3.5 GiB after a minute)
+memory: 3897 MB available after 60 s of waiting; starting alone_vs_code (light stage)
+=== alone_vs_code start 2026-12-05T05:51:32+01:00 llm http://127.0.0.1:18080/v1 settings []
+=== (chain bash stopped 05:54:14: LIVE-COUNT.md says HEMY_EXTRA_QUESTIONS=0 (05:52); alone_vs_code at column A settings left to finish as a side run; the live sections run again at column C)
+=== (live2 restarted 05:56:58: a light stage now starts at >= 3 GiB after a minute of waiting; MemAvailable was 3.3 GB)
+memory: 3628 MB available after 60 s of waiting; starting alone_vs_code (light stage)
+=== alone_vs_code start 2026-12-05T05:57:58+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== alone_vs_code end 2026-12-05T06:01:29+01:00 rc=0
+=== avc_verify start 2026-12-05T06:01:29+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_verify end 2026-12-05T06:01:30+01:00 rc=1
+=== avc_giveaways start 2026-12-05T06:01:30+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_giveaways end 2026-12-05T06:01:30+01:00 rc=0
+=== avc_rerun_replay start 2026-12-05T06:01:30+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_rerun_replay end 2026-12-05T06:01:33+01:00 rc=1
+=== avc_rerun_live start 2026-12-05T06:01:33+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_rerun_live end 2026-12-05T06:02:25+01:00 rc=0
+=== avc_recall start 2026-12-05T06:02:25+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_recall end 2026-12-05T06:03:25+01:00 rc=0
+memory: 3902 MB available after 60 s of waiting; starting avc_match (light stage)
+=== avc_match start 2026-12-05T06:04:25+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_match end 2026-12-05T06:04:44+01:00 rc=0
+=== avc_newseed start 2026-12-05T06:04:44+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== alone_vs_code_replay start 2026-12-05T06:04:56+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== alone_vs_code_replay end 2026-12-05T06:04:59+01:00 rc=0
+=== alone_vs_code_one_message start 2026-12-05T06:04:59+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== alone_vs_code_one_message end 2026-12-05T06:08:28+01:00 rc=0
+=== avc_verify_2 start 2026-12-05T06:08:28+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_verify_2 end 2026-12-05T06:08:34+01:00 rc=0
+=== avc_rerun_replay_2 start 2026-12-05T06:08:34+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_rerun_replay_2 end 2026-12-05T06:08:40+01:00 rc=0
+=== alone vs code completion done 2026-12-05T06:08:40+01:00
+=== avc_newseed end 2026-12-05T06:09:40+01:00 rc=0
+=== language_latency_sessions start 2026-12-05T06:09:40+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== language_latency_sessions end 2026-12-05T06:10:32+01:00 rc=0
+=== language_latency_publish start 2026-12-05T06:10:32+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== language_latency_publish end 2026-12-05T06:10:32+01:00 rc=0
+=== redteam_e2e_replay start 2026-12-05T06:10:32+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_e2e_replay end 2026-12-05T06:18:42+01:00 rc=0
+=== redteam_unit_live start 2026-12-05T06:18:42+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_unit_live end 2026-12-05T06:19:57+01:00 rc=0
+=== redteam_e2e_live start 2026-12-05T06:19:57+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_e2e_live end 2026-12-05T06:22:34+01:00 rc=0
+=== redteam_report start 2026-12-05T06:22:34+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_report end 2026-12-05T06:22:35+01:00 rc=0
+=== check_redteam start 2026-12-05T06:22:35+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== check_redteam end 2026-12-05T06:27:54+01:00 rc=0
+=== chain (column C) done 2026-12-05T06:27:54+01:00

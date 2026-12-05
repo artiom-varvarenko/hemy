@@ -1,0 +1,85 @@
+rerun simulate.py ['--seed', '1', '--jobs', '8'] -> /home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1
+hotels 1001..1016, reference 1501..1540, lockout at 2026-12-04T23:30:00+01:00
+1492 tasks on 8 processes
+  25/1492 tasks, 34038 sessions, 56 s
+  50/1492 tasks, 61732 sessions, 103 s
+  75/1492 tasks, 79361 sessions, 134 s
+  100/1492 tasks, 95526 sessions, 170 s
+  125/1492 tasks, 110620 sessions, 203 s
+  150/1492 tasks, 123784 sessions, 228 s
+  175/1492 tasks, 135601 sessions, 251 s
+  200/1492 tasks, 146546 sessions, 271 s
+  225/1492 tasks, 156996 sessions, 286 s
+  250/1492 tasks, 167350 sessions, 302 s
+  275/1492 tasks, 177410 sessions, 321 s
+  300/1492 tasks, 186707 sessions, 344 s
+  325/1492 tasks, 195894 sessions, 364 s
+  350/1492 tasks, 203890 sessions, 393 s
+  375/1492 tasks, 211390 sessions, 418 s
+  400/1492 tasks, 218890 sessions, 445 s
+  425/1492 tasks, 226390 sessions, 469 s
+  450/1492 tasks, 234291 sessions, 496 s
+  475/1492 tasks, 241166 sessions, 518 s
+  500/1492 tasks, 248041 sessions, 539 s
+  525/1492 tasks, 254916 sessions, 563 s
+  550/1492 tasks, 261791 sessions, 583 s
+  575/1492 tasks, 268666 sessions, 601 s
+  600/1492 tasks, 275394 sessions, 612 s
+  625/1492 tasks, 282399 sessions, 630 s
+  650/1492 tasks, 288697 sessions, 647 s
+  675/1492 tasks, 294949 sessions, 665 s
+  700/1492 tasks, 301199 sessions, 683 s
+  725/1492 tasks, 307449 sessions, 697 s
+  750/1492 tasks, 313699 sessions, 721 s
+  775/1492 tasks, 319949 sessions, 741 s
+  800/1492 tasks, 326199 sessions, 761 s
+  825/1492 tasks, 332170 sessions, 778 s
+  850/1492 tasks, 337795 sessions, 797 s
+  875/1492 tasks, 343420 sessions, 820 s
+  900/1492 tasks, 348805 sessions, 835 s
+  925/1492 tasks, 354055 sessions, 851 s
+  950/1492 tasks, 359305 sessions, 870 s
+  975/1492 tasks, 364555 sessions, 887 s
+  1000/1492 tasks, 369805 sessions, 904 s
+  1025/1492 tasks, 374902 sessions, 915 s
+  1050/1492 tasks, 379925 sessions, 926 s
+  1075/1492 tasks, 384925 sessions, 942 s
+  1100/1492 tasks, 389757 sessions, 955 s
+  1125/1492 tasks, 394317 sessions, 972 s
+  1150/1492 tasks, 398469 sessions, 985 s
+  1175/1492 tasks, 404696 sessions, 998 s
+  1200/1492 tasks, 411881 sessions, 1009 s
+  1225/1492 tasks, 417275 sessions, 1021 s
+  1250/1492 tasks, 424661 sessions, 1036 s
+  1275/1492 tasks, 434111 sessions, 1061 s
+  1300/1492 tasks, 443531 sessions, 1080 s
+  1325/1492 tasks, 450779 sessions, 1091 s
+  1350/1492 tasks, 458026 sessions, 1099 s
+  1375/1492 tasks, 462139 sessions, 1105 s
+  1400/1492 tasks, 464239 sessions, 1112 s
+  1425/1492 tasks, 475529 sessions, 1135 s
+  1450/1492 tasks, 494488 sessions, 1171 s
+  1475/1492 tasks, 513748 sessions, 1208 s
+  1492/1492 tasks, 526800 sessions, 1231 s
+wrote /home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1/simulation.json
+wrote /home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1/simulation.md
+wrote /home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1/
+done in 1241 s
+{
+ "argv": [
+  "--seed",
+  "1",
+  "--jobs",
+  "8"
+ ],
+ "seconds": 1241.7,
+ "out_dir": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/check-simulation/rerun-seed1",
+ "summary_identical": true,
+ "sessions_csv_identical": true,
+ "sessions_rows": [
+  526801,
+  526801
+ ],
+ "ten_thousand_nights_identical": true,
+ "hotel_files_differing_from_simulation_copies": []
+}

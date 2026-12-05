@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy · character preview</title>
+<!--
+  Standalone preview of the svg-rig in this folder (README.md). It loads character.json and hemy.svg from its own folder,
+  so it works as /static/shared/character/preview.html on the backend and from any static server.
+  Its tiny loader copies the kiosk adapter (src/web/shared/character.js, CONTRACT section 11): root classes
+  hm-state-<loop>, hm-play-<one-shot> for oneshot_ms, hm-speaking, hm-night, hm-place-*, lookAt on .hm-pupils, the "then" chain,
+  and its timing rules: one gesture at a time (a nod may overlap any of them), a nod still playing is not restarted,
+  a loop asked for while a one-shot chain is about to end in it does not cut the chain, and a cut animation blends
+  over 180 ms instead of jumping.
+  Views (?view=):
+    stage   (default) one Hemy, a button for every state, talk, night, placement, reduced motion, "Play the story".
+            Tap the stage: a sleeping Hemy wakes (wake -> greet -> listen), an awake one nods. The eyes follow the pointer.
+    sheet   every state at once (contact sheet).  &ground=day|night|white|black|both  &size=240  &freeze=0 to keep it live
+    grid    every state at the three kiosk sizes (hero 520, outcome 360, companion 180).  &states=idle,sad  &freeze=0
+    strip   one change at several moments.  &from=listen&to=celebrate@listen&times=0,300,900&size=300
+  Tokens: "listen" = a loop; "greet@sleep" = a one-shot over a loop (a bare one-shot plays over listen, wake over sleep);
+  "+speak" adds hm-speaking.  &reduced=1 forces the reduced-motion stills (hm-reduced).
+-->
+<style>
+:root{--ui-bg:#F2F1EE;--ui-ink:#151313;--ui-soft:#5C5653;--ui-btn:#E2DFDA;--ui-on:#151313;--ui-on-ink:#FFFFFF}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--ui-bg);color:var(--ui-ink);font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding:14px 20px 10px}
+header h1{margin:0;font-size:22px;font-weight:750;letter-spacing:-.01em}
+header .meta{color:var(--ui-soft);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+nav a{color:var(--ui-ink);text-decoration:none;padding:6px 10px;border-radius:6px;background:var(--ui-btn);font-size:14px;font-weight:600}
+nav a.on{background:var(--ui-on);color:var(--ui-on-ink)}
+.wrap{display:flex;flex-wrap:wrap;gap:20px;padding:0 20px 20px;align-items:flex-start}
+.stage{position:relative;width:600px;height:600px;max-width:100%;border-radius:10px;overflow:hidden;flex:none;touch-action:none;cursor:pointer;transition:background-color .4s}
+.stage .host{position:absolute;left:50%;bottom:28px;transform:translateX(-50%)}
+.stage .hint{position:absolute;left:14px;top:12px;font-size:13px;font-weight:600;opacity:.8;pointer-events:none}
+.host svg{display:block;width:100%;height:100%;overflow:visible}
+.panel{flex:1;min-width:300px;max-width:660px;display:flex;flex-direction:column;gap:12px}
+.group h2{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--ui-soft)}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-size:15px;font-weight:600;padding:8px 12px;border-radius:7px;border:0;background:var(--ui-btn);color:var(--ui-ink);cursor:pointer;min-height:40px}
+button.on{background:var(--ui-on);color:var(--ui-on-ink)}
+button.go{background:#DA291C;color:#FFFFFF}
+.caption{min-height:46px;font-size:17px;font-weight:650;line-height:1.3}
+.readout{font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#FFFFFF;border-radius:7px;padding:8px 10px;color:var(--ui-soft);word-break:break-word}
+.sheet{display:grid;gap:12px 10px;padding:14px 20px 20px}
+.cell{display:flex;flex-direction:column;align-items:center}
+.cell .host{position:relative}
+.lab{margin-top:4px;font-size:13px;font-weight:650;opacity:.85;white-space:nowrap}
+.band h3{margin:0;padding:10px 20px 0;font-size:14px;font-weight:700}
+.row{display:flex;align-items:flex-end;gap:28px;padding:14px 20px;border-bottom:1px solid rgba(127,127,127,.25)}
+.row .name{width:120px;font-weight:750;align-self:center}
+.err{padding:20px;font-weight:650;color:#8E1A11}
+</style>
+</head>
+<body>
+<header><h1>Hemy · character preview</h1><span class="meta" id="meta">loading…</span><nav id="nav"></nav></header>
+<main id="main"></main>
+<script>
+(function () {
+  'use strict';
+  var Q = new URLSearchParams(location.search);
+  var HERE = new URL('.', location.href);
+  var MQ_REDUCED = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FORCE_REDUCED = Q.get('reduced') === '1';
+  var GROUNDS = {
+    day:   { bg: '#DA291C', ink: '#FFFFFF', night: false, theme: 'day',   extra: {}, label: 'Day: kiosk red field' },
+    night: { bg: '#4A0F0C', ink: '#F3E7DE', night: true,  theme: 'night', extra: {}, label: 'Night: kiosk night field' },
+    white: { bg: '#FFFFFF', ink: '#151313', night: false, theme: 'day',   extra: { '--hemy-fx': '#151313' }, label: 'Day on white' },
+    black: { bg: '#0B0F0E', ink: '#ECE3DB', night: true,  theme: 'night', extra: {}, label: 'Night on near-black' }
+  };
+  var PLACES = { hero: 520, outcome: 360, companion: 180 };
+  // representative moments (ms) for frozen pictures: loops after they settle, one-shots at their peak
+  var LOOP_T = { idle: 1000, sleep: 2600, listen: 1000, talk: 450, think: 1500, work: 1000, reassure: 1000, sad: 1000 };
+  var PEAK = { wake: 780, greet: 560, goodbye: 1000, nod: 180, happy: 380, celebrate: 700, point: 900, 'point-right': 900,
+    wink: 420, surprised: 200, confused: 760 };
+  var wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  var frames = function (n) { return new Promise(function (r) { var k = 0; (function f() { if (++k > n) r(); else requestAnimationFrame(f); })(); }); };
+  var clamp = function (v) { v = Number(v) || 0; return Math.max(-1, Math.min(1, v)); };
+  var el = function (tag, attrs, kids) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else if (k === 'onclick') e.onclick = attrs[k]; else e.setAttribute(k, attrs[k]); });
+    (kids || []).forEach(function (c) { if (c) e.appendChild(c); });
+    return e;
+  };
+
+  // ------------------------------------------------------------------ the loader (same behaviour as the kiosk adapter)
+  function loadRig() {
+    return fetch(new URL('character.json', HERE), { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('character.json: HTTP ' + r.status);
+      return r.json();
+    }).then(function (man) {
+      if (man.format !== 'svg-rig') throw new Error('this preview drives "svg-rig" characters; for "' + man.format + '" open /static/kiosk/character-preview.html, which uses the kiosk adapter');
+      return fetch(new URL(man.src || 'hemy.svg', HERE), { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error(man.src + ': HTTP ' + r.status);
+        return r.text();
+      }).then(function (text) { return { man: man, text: text, bytes: text.length }; });
+    });
+  }
+
+  // One Hemy. init: { state, play: [names], speaking, night, place, reduced } is applied before it is shown,
+  // so a frozen picture never starts with a transition.
+  function makeHemy(host, rig, init) {
+    init = init || {};
+    var man = rig.man;
+    var doc = new DOMParser().parseFromString(rig.text, 'image/svg+xml');
+    if (doc.getElementsByTagName('parsererror').length) throw new Error('hemy.svg does not parse');
+    var svg = document.importNode(doc.documentElement, true);
+    Array.prototype.slice.call(svg.querySelectorAll('script, foreignObject')).forEach(function (n) { n.remove(); });
+    Array.prototype.slice.call(svg.classList).forEach(function (c) { if (/^hm-(state|play)-/.test(c)) svg.classList.remove(c); });
+    svg.setAttribute('width', '100%');
+    svg.setAttribute('height', '100%');
+    if (!svg.getAttribute('preserveAspectRatio')) svg.setAttribute('preserveAspectRatio', 'xMidYMax meet');
+    svg.setAttribute('aria-hidden', 'true');
+    var loops = man.states || [];
+    var shots = man.oneshots || [];
+    var ms = man.oneshot_ms || {};
+    var thenMap = man.then || {};
+    var fb = man.fallbacks || {};
+    var range = Number(man.look_range) || 22;
+    var pupils = svg.querySelector('.hm-pupils') || svg.querySelector('.hm-eyes');
+    var loop = null;
+    var token = 0;
+    var runs = {};          // the playing run of each one-shot, so an older run's timer never ends a newer run
+    var chainEnd = null;    // the loop that the running one-shot chain ends in (wake -> greet -> listen)
+    var owed = null;        // that loop, when it was asked for while the chain still played
+    var reduced = !!init.reduced;
+    // pose blend (as in the adapter): ending or swapping a CSS animation would make a part jump; ease it over 180 ms
+    var parts = Array.prototype.slice.call(svg.querySelectorAll('.hm-float,.hm-nodder,.hm-act,.hm-arm-l-loop,.hm-arm-r-loop,.hm-arm-l-shot,.hm-arm-r-shot,.hm-look,.hm-key-shot,.hm-ring,.hm-shadow-shot'));
+    function nums(t) { return t && t !== 'none' ? t.slice(t.indexOf('(') + 1, -1).split(',').map(Number) : [1, 0, 0, 1, 0, 0]; }
+    function far(a, b) {
+      var p = nums(a); var q = nums(b);
+      return Math.abs(p[4] - q[4]) > 2 || Math.abs(p[5] - q[5]) > 2 || [0, 1, 2, 3].some(function (i) { return Math.abs(p[i] - q[i]) > 0.01; });
+    }
+    var before = null;
+    function blend() {
+      if (before || reduced || MQ_REDUCED || !svg.animate || !svg.isConnected || !parts.length) return;
+      before = parts.map(function (e) { return getComputedStyle(e).transform; });
+      requestAnimationFrame(function () {
+        var was = before;
+        before = null;
+        parts.forEach(function (e, i) {
+          if (far(was[i], getComputedStyle(e).transform)) e.animate([{ offset: 0, transform: was[i] }], { duration: 180, easing: 'cubic-bezier(.3,0,.3,1)' });
+        });
+      });
+    }
+    function known(n) { return loops.indexOf(n) >= 0 || shots.indexOf(n) >= 0; }
+    function resolve(n) {
+      var k = n;
+      for (var i = 0; i < 4 && k && !known(k); i++) k = fb[k];
+      return k && known(k) ? k : (loops.indexOf('idle') >= 0 ? 'idle' : loops[0]);
+    }
+    function showLoop(n) {
+      if (n === loop) return;
+      blend();
+      if (loop) svg.classList.remove('hm-state-' + loop);
+      loop = n;
+      svg.classList.add('hm-state-' + n);
+    }
+    // resolves true when the one-shot ran to its end, false when another one ended it first
+    function oneshot(n) {
+      var cls = 'hm-play-' + n;
+      var on = svg.classList.contains(cls);
+      if (on && n === 'nod' && runs.nod) return runs.nod.done;   // a nod still playing is not restarted
+      blend();
+      if (n !== 'nod') {   // one gesture at a time; the nod has its own wrapper and may overlap
+        Array.prototype.slice.call(svg.classList).forEach(function (c) {
+          if (c.indexOf('hm-play-') === 0 && c !== cls && c !== 'hm-play-nod') { svg.classList.remove(c); runs[c.slice(8)] = null; }
+        });
+      }
+      // a reflow restarts the same one-shot; between two different ones it would show the bare state for a frame
+      if (on) { svg.classList.remove(cls); void svg.getBoundingClientRect(); }
+      svg.classList.add(cls);
+      var my = {};
+      runs[n] = my;
+      my.done = wait(Number(ms[n]) || 900).then(function () {
+        if (runs[n] !== my) return false;
+        blend();
+        svg.classList.remove(cls);
+        runs[n] = null;
+        return true;
+      });
+      return my.done;
+    }
+    function endOf(name) {
+      var n = name;
+      for (var i = 0; i < 8 && n; i++) {
+        var r = resolve(n);
+        if (loops.indexOf(r) >= 0) return r;
+        var next = thenMap[n];
+        if (!next || resolve(next) === r) next = thenMap[r];
+        n = next;
+      }
+      return null;
+    }
+    function go(name, inChain) {
+      var r = resolve(name);
+      // asking for the loop that the running chain ends in anyway does not cut the chain short; it is only noted
+      if (!inChain && chainEnd && loops.indexOf(r) >= 0 && r === chainEnd) { owed = r; return Promise.resolve(); }
+      var my = ++token;
+      if (loops.indexOf(r) >= 0) { chainEnd = null; owed = null; showLoop(r); return Promise.resolve(); }
+      if (!inChain) chainEnd = endOf(name);
+      var next = thenMap[name];
+      if (!next || resolve(next) === r) next = thenMap[r];
+      return oneshot(r).then(function (ran) {
+        if (my !== token) return undefined;   // a newer setState took over
+        if (next && ran !== false) return go(next, true);
+        // the chain is over, or another one-shot cut it: land in the loop it was heading for, or the one asked for meanwhile
+        var land = (ran === false && chainEnd) || owed;
+        chainEnd = null;
+        owed = null;
+        if (land && land !== loop) showLoop(land);
+        return undefined;
+      });
+    }
+    var api = {
+      svg: svg,
+      man: man,
+      get state() { return loop; },
+      resolve: resolve,
+      setState: function (name) { return go(name, false); },
+      play: function (name) {
+        var r = resolve(name);
+        if (shots.indexOf(r) >= 0) return oneshot(r);
+        if (loops.indexOf(r) >= 0 && r !== loop) {
+          var back = loop;
+          var my = token;
+          showLoop(r);
+          return wait(1200).then(function () { if (my === token) showLoop(back); });
+        }
+        return Promise.resolve();
+      },
+      setSpeaking: function (on) { svg.classList.toggle('hm-speaking', !!on); },
+      setNight: function (on) { svg.classList.toggle('hm-night', !!on); },
+      setPlacement: function (p) { ['hero', 'companion', 'outcome'].forEach(function (n) { svg.classList.toggle('hm-place-' + n, n === p); }); },
+      setReduced: function (on) {
+        reduced = !!on;
+        svg.classList.toggle('hm-reduced', reduced);
+        if (pupils) pupils.style.transition = reduced || MQ_REDUCED ? 'none' : 'translate 340ms cubic-bezier(.2,.8,.2,1)';
+      },
+      lookAt: function (x, y) {
+        if (pupils) pupils.style.translate = (clamp(x) * range).toFixed(1) + 'px ' + (clamp(y) * range).toFixed(1) + 'px';
+      },
+      // hold every animation and transition of this Hemy at t ms (for screenshots)
+      freeze: function (t) {
+        void getComputedStyle(svg).opacity;
+        svg.getAnimations({ subtree: true }).forEach(function (a) { a.pause(); a.currentTime = t; });
+      },
+      destroy: function () { token++; svg.remove(); }
+    };
+    api.setReduced(reduced || MQ_REDUCED);
+    if (init.state) showLoop(resolve(init.state));
+    (init.play || []).forEach(function (n) { svg.classList.add('hm-play-' + resolve(n)); });
+    api.setSpeaking(init.speaking);
+    api.setNight(init.night);
+    api.setPlacement(init.place || 'hero');
+    host.appendChild(svg);
+    return api;
+  }
+
+  // "greet@sleep+speak" -> { loop: 'sleep', play: ['greet'], speaking: true }
+  function parseToken(tok, man) {
+    var speak = /\+speak$/.test(tok);
+    var base = tok.replace(/\+speak$/, '');
+    var parts = base.split('@');
+    var name = parts[0];
+    var isShot = (man.oneshots || []).indexOf(name) >= 0;
+    var loop = isShot ? (parts[1] || (name === 'wake' ? 'sleep' : 'listen')) : name;
+    return { tok: tok, name: name, shot: isShot, loop: loop, play: isShot ? [name] : [], speaking: speak };
+  }
+  function tokTime(p) { return p.shot ? (PEAK[p.name] || 400) : (LOOP_T[p.name] || 1000); }
+
+  function themeVars(man) {
+    var keys = {};
+    var th = man.theme || {};
+    Object.keys(th).forEach(function (k) { Object.keys(th[k] || {}).forEach(function (v) { keys[v] = 1; }); });
+    Object.keys(GROUNDS).forEach(function (g) { Object.keys(GROUNDS[g].extra).forEach(function (v) { keys[v] = 1; }); });
+    return Object.keys(keys);
+  }
+  // the page sets the --hemy-* variables, as the kiosk does (character.json "theme")
+  function paintGround(node, gname, man) {
+    var g = GROUNDS[gname] || GROUNDS.day;
+    node.style.backgroundColor = g.bg;
+    node.style.color = g.ink;
+    themeVars(man).forEach(function (k) { node.style.removeProperty(k); });
+    var th = (man.theme && man.theme[g.theme]) || {};
+    Object.keys(th).forEach(function (k) { node.style.setProperty(k, th[k]); });
+    Object.keys(g.extra).forEach(function (k) { node.style.setProperty(k, g.extra[k]); });
+    return g;
+  }
+
+  function nav(view) {
+    var n = document.getElementById('nav');
+    [['stage', 'Stage'], ['sheet', 'Contact sheet'], ['grid', 'Three sizes'], ['strip', 'Transition strip']].forEach(function (v) {
+      var q = new URLSearchParams(location.search);
+      q.set('view', v[0]);
+      n.appendChild(el('a', { href: '?' + q.toString(), class: v[0] === view ? 'on' : '', text: v[1] }));
+    });
+  }
+
+  // ------------------------------------------------------------------ stage
+  function stageView(rig) {
+    var man = rig.man;
+    var main = document.getElementById('main');
+    var stage = el('div', { class: 'stage' });
+    var host = el('div', { class: 'host' });
+    var hint = el('div', { class: 'hint', text: 'Tap: wake or nod. The eyes follow the pointer.' });
+    stage.appendChild(host);
+    stage.appendChild(hint);
+    var caption = el('div', { class: 'caption', text: '' });
+    var readout = el('div', { class: 'readout', text: '' });
+    var panel = el('div', { class: 'panel' });
+    main.appendChild(el('div', { class: 'wrap' }, [stage, panel]));
+    var s = {
+      ground: GROUNDS[Q.get('ground')] ? Q.get('ground') : 'day',
+      place: PLACES[Q.get('place')] ? Q.get('place') : 'hero',
+      speaking: Q.get('speak') === '1',
+      reduced: FORCE_REDUCED,
+      follow: true
+    };
+    var g = paintGround(stage, s.ground, man);
+    function size() { var px = PLACES[s.place]; host.style.width = px + 'px'; host.style.height = px + 'px'; }
+    size();
+    var hemy = makeHemy(host, rig, { state: Q.get('state') || (g.night ? 'sleep' : 'idle'), night: g.night, place: s.place, reduced: s.reduced, speaking: s.speaking });
+    window.hemy = hemy;
+    new MutationObserver(function () { readout.textContent = '<svg class="' + hemy.svg.getAttribute('class') + '">'; })
+      .observe(hemy.svg, { attributes: true, attributeFilter: ['class'] });
+    readout.textContent = '<svg class="' + hemy.svg.getAttribute('class') + '">';
+
+    var story = { n: 0 };
+    function stopStory() { story.n++; }
+    function user(fn) { return function () { stopStory(); caption.textContent = ''; fn.apply(this, arguments); draw(); }; }
+
+    var groups = {};
+    function group(title) { var b = el('div', { class: 'btns' }); var gEl = el('div', { class: 'group' }, [el('h2', { text: title }), b]); panel.appendChild(gEl); return b; }
+    groups.story = group('Story');
+    groups.loops = group('Loops (setState)');
+    groups.shots = group('One-shots (play, over the current loop)');
+    groups.chain = group('As the kiosk calls them (setState: the one-shot, then its "then" chain)');
+    groups.look = group('Overlays and look');
+    groups.place = group('Placement');
+    groups.ground = group('Ground');
+    panel.appendChild(caption);
+    panel.appendChild(readout);
+
+    var buttons = [];
+    function btn(parent, label, fn, isOn, cls) { var b = el('button', { type: 'button', text: label, class: cls || '' }); b.onclick = fn; b._on = isOn; parent.appendChild(b); buttons.push(b); return b; }
+    function draw() { buttons.forEach(function (b) { if (b._on) b.classList.toggle('on', !!b._on()); }); }
+
+    btn(groups.story, 'Play the story', function () { playStory(); }, null, 'go');
+    btn(groups.story, 'Stop', user(function () {}));
+    (man.states || []).forEach(function (n) { btn(groups.loops, n, user(function () { hemy.setState(n); }), function () { return hemy.state === n; }); });
+    (man.oneshots || []).forEach(function (n) { btn(groups.shots, n, user(function () { hemy.play(n); })); });
+    ['wake', 'greet', 'celebrate', 'goodbye'].forEach(function (n) {
+      btn(groups.chain, 'setState(' + n + ')', user(function () { hemy.setState(n); }));
+    });
+    btn(groups.look, 'Talk (hm-speaking)', user(function () { s.speaking = !s.speaking; hemy.setSpeaking(s.speaking); }), function () { return s.speaking; });
+    btn(groups.look, 'Night', user(function () {
+      s.ground = GROUNDS[s.ground].night ? (s.ground === 'black' ? 'white' : 'day') : (s.ground === 'white' ? 'black' : 'night');
+      var gg = paintGround(stage, s.ground, man); hemy.setNight(gg.night);
+    }), function () { return GROUNDS[s.ground].night; });
+    btn(groups.look, 'Reduced motion', user(function () { s.reduced = !s.reduced; hemy.setReduced(s.reduced); }), function () { return s.reduced || MQ_REDUCED; });
+    btn(groups.look, 'Eyes follow the pointer', user(function () { s.follow = !s.follow; if (!s.follow) hemy.lookAt(0, 0); }), function () { return s.follow; });
+    btn(groups.look, 'Look at the card slot', user(function () { s.follow = false; hemy.lookAt(-0.5, 0.8); }));
+    Object.keys(PLACES).forEach(function (p) {
+      btn(groups.place, p + ' ' + PLACES[p] + ' px', user(function () { s.place = p; size(); hemy.setPlacement(p); }), function () { return s.place === p; });
+    });
+    Object.keys(GROUNDS).forEach(function (k) {
+      btn(groups.ground, GROUNDS[k].label, user(function () { s.ground = k; var gg = paintGround(stage, k, man); hemy.setNight(gg.night); }), function () { return s.ground === k; });
+    });
+    draw();
+
+    function aim(ev) {
+      var r = host.getBoundingClientRect();
+      var cx = r.left + r.width * 0.5;
+      var cy = r.top + r.height * 0.62;
+      var k = Math.max(160, r.width * 0.9);
+      hemy.lookAt((ev.clientX - cx) / k, (ev.clientY - cy) / k);
+    }
+    stage.addEventListener('pointermove', function (ev) { if (s.follow) aim(ev); });
+    stage.addEventListener('pointerdown', function (ev) {
+      stopStory();
+      aim(ev);
+      if (hemy.state === 'sleep') { caption.textContent = 'Tap at night: wake, then greet, then listen.'; hemy.setState('wake'); }
+      else { caption.textContent = 'Tap: nod.'; hemy.play('nod'); }
+      draw();
+    });
+
+    // The kiosk sequence for a guest locked out at night (CONTRACT section 11, "states by moment").
+    var STEPS = [
+      ['Night, nobody at the robot: sleep.', function () { s.ground = 'night'; var gg = paintGround(stage, 'night', man); hemy.setNight(gg.night); hemy.setSpeaking(false); hemy.lookAt(0, 0); hemy.setState('sleep'); }, 3200],
+      ['A guest taps the screen: wake (yawn and stretch), then greet (wave hello), then listen.', function () { hemy.lookAt(0.3, 0.2); hemy.setState('wake'); }, 3500],
+      ['Hemy: "Good evening, I\'m Hemy, the hotel\'s AI assistant." (talk overlay)', function () { hemy.setSpeaking(true); }, 1800],
+      ['The guest taps "I lost my key": nod.', function () { hemy.setSpeaking(false); hemy.play('nod'); }, 700],
+      ['Waiting for the server: think (typing dots, ring spinner).', function () { hemy.setState('think'); }, 1700],
+      ['listen', function () { hemy.setState('listen'); }, 900],
+      ['"Oh no, you\'re locked out. Let\'s get you back in." sad is empathy, never "denied".', function () { hemy.setState('sad'); hemy.setSpeaking(true); }, 1700],
+      ['A few questions about the stay: listen.', function () { hemy.setSpeaking(false); hemy.setState('listen'); hemy.lookAt(0.6, 0.1); }, 1500],
+      ['Every answer gets the same nod (privacy rule).', function () { hemy.play('nod'); }, 700],
+      ['Apertus checks the answers: think, the same whatever the answer.', function () { hemy.setState('think'); }, 1700],
+      ['Making the new key card: work.', function () { hemy.lookAt(0, 0); hemy.setState('work'); }, 2600],
+      ['The key card is ready: celebrate.', function () { hemy.setState('listen'); hemy.play('celebrate'); }, 2300],
+      ['point: "Your key card comes out here."', function () { hemy.lookAt(-0.5, 0.8); hemy.play('point'); }, 1900],
+      ['happy', function () { hemy.lookAt(0, 0); hemy.play('happy'); }, 1300],
+      ['"Good night!": goodbye.', function () { hemy.play('goodbye'); }, 2000],
+      ['Back to idle.', function () { hemy.setState('idle'); }, 400]
+    ];
+    function playStory() {
+      stopStory();
+      var my = ++story.n;
+      s.follow = false;
+      var i = 0;
+      (function step() {
+        if (my !== story.n) return;
+        if (i >= STEPS.length) { caption.textContent = 'End of the story: sleep, wake, greet, listen, nod, think, listen, sad, listen, nod, think, work, celebrate, point, happy, goodbye, idle.'; draw(); return; }
+        var st = STEPS[i++];
+        caption.textContent = (i) + '/' + STEPS.length + ' · ' + st[0];
+        st[1]();
+        draw();
+        setTimeout(step, st[2]);
+      })();
+    }
+    if (Q.get('story') === '1') playStory();
+    document.body.dataset.ready = '1';
+  }
+
+  // ------------------------------------------------------------------ sheet, grid, strip
+  var ALL = function (man) {
+    var l = (man.states || []).slice();
+    (man.oneshots || []).forEach(function (n) { l.push(n === 'wake' ? 'wake@sleep' : n); });
+    return l.concat(['listen+speak', 'sad+speak']);
+  };
+  function band(main, gname, man, title) {
+    var b = el('section', { class: 'band' });
+    var g = paintGround(b, gname, man);
+    if (title) b.appendChild(el('h3', { text: title }));
+    main.appendChild(b);
+    return { node: b, g: g };
+  }
+  function cellFor(parent, rig, p, px, g, place, label) {
+    var host = el('div', { class: 'host' });
+    host.style.width = px + 'px';
+    host.style.height = px + 'px';
+    var cell = el('div', { class: 'cell' }, [host, el('div', { class: 'lab', text: label })]);
+    parent.appendChild(cell);
+    var h = makeHemy(host, rig, { state: p.loop, play: p.play, speaking: p.speaking, night: g.night, place: place, reduced: FORCE_REDUCED });
+    return h;
+  }
+  function settle(list, freeze) {
+    return frames(2).then(function () {
+      if (freeze) list.forEach(function (it) { it.h.freeze(it.t); });
+      else list.forEach(function (it) {
+        if (!it.p.shot) return;
+        var name = it.p.name;
+        var ms = Number((it.h.man.oneshot_ms || {})[name]) || 900;
+        it.h.svg.classList.remove('hm-play-' + name);
+        it.h.play(name);
+        setInterval(function () { it.h.play(name); }, ms + 1400);
+      });
+      return frames(2);
+    }).then(function () { document.body.dataset.ready = '1'; });
+  }
+
+  function sheetView(rig) {
+    var man = rig.man;
+    var main = document.getElementById('main');
+    var size = Math.max(80, Number(Q.get('size')) || 240);
+    var freeze = Q.get('freeze') !== '0';
+    var gq = Q.get('ground') || 'both';
+    var grounds = gq === 'both' ? ['day', 'night'] : [GROUNDS[gq] ? gq : 'day'];
+    var toks = (Q.get('states') || ALL(man).join(',')).split(',').filter(Boolean);
+    var list = [];
+    grounds.forEach(function (gname) {
+      var bd = band(main, gname, man, GROUNDS[gname].label + (freeze ? ' · frozen at each state\'s key moment' : ' · live, one-shots repeat'));
+      var grid = el('div', { class: 'sheet' });
+      grid.style.gridTemplateColumns = 'repeat(auto-fill,minmax(' + (size + 10) + 'px,1fr))';
+      bd.node.appendChild(grid);
+      toks.forEach(function (tok) {
+        var p = parseToken(tok, man);
+        var label = tok.replace('+speak', ' + speaking') + (p.shot ? ' (' + ((man.oneshot_ms || {})[p.name] || '?') + ' ms)' : '');
+        list.push({ h: cellFor(grid, rig, p, size, bd.g, size <= 200 ? 'companion' : 'hero', label), t: tokTime(p), p: p });
+      });
+    });
+    return settle(list, freeze);
+  }
+
+  function gridView(rig) {
+    var man = rig.man;
+    var main = document.getElementById('main');
+    var freeze = Q.get('freeze') !== '0';
+    var gname = GROUNDS[Q.get('ground')] ? Q.get('ground') : 'day';
+    var toks = (Q.get('states') || ALL(man).join(',')).split(',').filter(Boolean);
+    var bd = band(main, gname, man, GROUNDS[gname].label + ' · hero 520 px, outcome 360 px, companion 180 px');
+    var list = [];
+    toks.forEach(function (tok) {
+      var p = parseToken(tok, man);
+      var row = el('div', { class: 'row' }, [el('div', { class: 'name', text: tok.replace('+speak', ' + speaking') })]);
+      bd.node.appendChild(row);
+      Object.keys(PLACES).forEach(function (place) {
+        list.push({ h: cellFor(row, rig, p, PLACES[place], bd.g, place, place + ' ' + PLACES[place] + ' px'), t: tokTime(p), p: p });
+      });
+    });
+    return settle(list, freeze);
+  }
+
+  function stripView(rig) {
+    var man = rig.man;
+    var main = document.getElementById('main');
+    var size = Math.max(80, Number(Q.get('size')) || 300);
+    var gname = GROUNDS[Q.get('ground')] ? Q.get('ground') : 'day';
+    var from = parseToken(Q.get('from') || 'listen', man);
+    var to = parseToken(Q.get('to') || 'celebrate@listen', man);
+    var times = (Q.get('times') || '0,300,900').split(',').map(Number);
+    var bd = band(main, gname, man, from.tok + ' → ' + to.tok + ' at ' + times.join(', ') + ' ms after the change');
+    var grid = el('div', { class: 'sheet' });
+    grid.style.gridTemplateColumns = 'repeat(auto-fill,minmax(' + (size + 10) + 'px,1fr))';
+    bd.node.appendChild(grid);
+    var list = times.map(function (t) {
+      return { h: cellFor(grid, rig, from, size, bd.g, size <= 200 ? 'companion' : 'hero', t + ' ms'), t: t };
+    });
+    return frames(2).then(function () {
+      list.forEach(function (it) { it.h.freeze(tokTime(from)); });
+      list.forEach(function (it) {
+        var svg = it.h.svg;
+        Array.prototype.slice.call(svg.classList).forEach(function (c) { if (/^hm-(state|play)-/.test(c) || c === 'hm-speaking') svg.classList.remove(c); });
+        svg.classList.add('hm-state-' + to.loop);
+        to.play.forEach(function (n) { svg.classList.add('hm-play-' + n); });
+        if (to.speaking) svg.classList.add('hm-speaking');
+      });
+      list.forEach(function (it) { it.h.freeze(it.t); });
+      return frames(2);
+    }).then(function () { document.body.dataset.ready = '1'; });
+  }
+
+  var view = Q.get('view') || 'stage';
+  nav(view);
+  loadRig().then(function (rig) {
+    var m = rig.man;
+    document.getElementById('meta').textContent = m.name + ' · ' + m.format + ' · ' + m.src + ' ' + (rig.bytes / 1024).toFixed(1) + ' KB · '
+      + (m.states || []).length + ' loops, ' + (m.oneshots || []).length + ' one-shots' + (MQ_REDUCED ? ' · reduced motion (system)' : '');
+    if (view === 'sheet') return sheetView(rig);
+    if (view === 'grid') return gridView(rig);
+    if (view === 'strip') return stripView(rig);
+    return stageView(rig);
+  }).catch(function (e) {
+    document.getElementById('main').appendChild(el('p', { class: 'err', text: 'Could not load the character: ' + e.message }));
+    document.body.dataset.ready = 'error';
+  });
+})();
+</script>
+</body>
+</html>

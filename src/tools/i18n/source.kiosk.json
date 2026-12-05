@@ -1,0 +1,1030 @@
+{
+ "back": {
+  "en": "Back",
+  "de": "Zurück"
+ },
+ "continue": {
+  "en": "Continue",
+  "de": "Weiter"
+ },
+ "done": {
+  "en": "Done",
+  "de": "Fertig"
+ },
+ "goodNight": {
+  "en": "Good night",
+  "de": "Gute Nacht"
+ },
+ "nightManagerBtn": {
+  "en": "Manager",
+  "de": "Hotelleitung"
+ },
+ "oneMoment": {
+  "en": "One moment.",
+  "de": "Einen Moment."
+ },
+ "replay": {
+  "en": "Replay mode",
+  "de": "Wiedergabemodus"
+ },
+ "yes": {
+  "en": "Yes",
+  "de": "Ja"
+ },
+ "no": {
+  "en": "No",
+  "de": "Nein"
+ },
+ "room": {
+  "en": "Room",
+  "de": "Zimmer"
+ },
+ "roomDots": {
+  "en": "Room •••",
+  "de": "Zimmer •••"
+ },
+ "night1": {
+  "en": "night",
+  "de": "Nacht"
+ },
+ "nightN": {
+  "en": "nights",
+  "de": "Nächte"
+ },
+ "hello": {
+  "en": "Hello, I’m Hemy.",
+  "de": "Grüezi, ich bin Hemy."
+ },
+ "evening": {
+  "en": "Good evening, I’m Hemy.",
+  "de": "Guten Abend, ich bin Hemy."
+ },
+ "tapStart": {
+  "en": "Tap anywhere to start.",
+  "de": "Tippen Sie irgendwo, um zu beginnen."
+ },
+ "homeH": {
+  "en": "How can I help?",
+  "de": "Wie kann ich helfen?"
+ },
+ "tCheckin": {
+  "en": "Check in",
+  "de": "Einchecken"
+ },
+ "tCheckinD": {
+  "en": "Your key in about 2 minutes",
+  "de": "Ihr Schlüssel in etwa 2 Minuten"
+ },
+ "tLost": {
+  "en": "Lost key",
+  "de": "Schlüssel verloren"
+ },
+ "tLostD": {
+  "en": "Back into your room, day or night",
+  "de": "Zurück ins Zimmer"
+ },
+ "tCheckout": {
+  "en": "Check out",
+  "de": "Auschecken"
+ },
+ "tCheckoutD": {
+  "en": "Any time until 11:00",
+  "de": "Jederzeit bis 11:00"
+ },
+ "tBreakfast": {
+  "en": "Breakfast",
+  "de": "Frühstück"
+ },
+ "tBreakfastD": {
+  "en": "{hours}, Rheinsaal",
+  "de": "{hours}, Rheinsaal"
+ },
+ "tBook": {
+  "en": "Book",
+  "de": "Buchen"
+ },
+ "tBookD": {
+  "en": "A table, the spa or a taxi",
+  "de": "Tisch, Spa oder Taxi"
+ },
+ "tAsk": {
+  "en": "Ask Hemy",
+  "de": "Hemy fragen"
+ },
+ "tAskD": {
+  "en": "Wi-Fi, parking, the city",
+  "de": "WLAN, Parkplatz, die Stadt"
+ },
+ "routeBooking": {
+  "en": "Booking",
+  "de": "Buchung"
+ },
+ "routeId": {
+  "en": "ID",
+  "de": "Ausweis"
+ },
+ "routeForm": {
+  "en": "Form",
+  "de": "Formular"
+ },
+ "routeKey": {
+  "en": "Key",
+  "de": "Schlüssel"
+ },
+ "yourKey": {
+  "en": "Your key",
+  "de": "Ihr Schlüssel"
+ },
+ "findH": {
+  "en": "Let’s find your booking.",
+  "de": "Suchen wir Ihre Buchung."
+ },
+ "findPh": {
+  "en": "Surname or booking code",
+  "de": "Nachname oder Buchungscode"
+ },
+ "search": {
+  "en": "Search",
+  "de": "Suchen"
+ },
+ "findNone": {
+  "en": "I can’t find that booking.",
+  "de": "Diese Buchung finde ich nicht."
+ },
+ "findHint": {
+  "en": "For example Meier, or a code like HA7Q2K.",
+  "de": "Zum Beispiel Meier, oder ein Code wie HA7Q2K."
+ },
+ "noBooking": {
+  "en": "I have no booking",
+  "de": "Ich habe keine Buchung"
+ },
+ "walkH": {
+  "en": "Welcome.\nA few details first.",
+  "de": "Willkommen.\nZuerst ein paar Angaben."
+ },
+ "firstName": {
+  "en": "First name or nickname",
+  "de": "Vorname oder Spitzname"
+ },
+ "nights": {
+  "en": "Nights",
+  "de": "Nächte"
+ },
+ "adults": {
+  "en": "Adults",
+  "de": "Erwachsene"
+ },
+ "children": {
+  "en": "Children",
+  "de": "Kinder"
+ },
+ "breakfast": {
+  "en": "Breakfast",
+  "de": "Frühstück"
+ },
+ "docH": {
+  "en": "Which document do you have?",
+  "de": "Welches Dokument haben Sie?"
+ },
+ "passport": {
+  "en": "Passport",
+  "de": "Reisepass"
+ },
+ "idCard": {
+  "en": "ID card",
+  "de": "Identitätskarte"
+ },
+ "docNote": {
+  "en": "In this demo I read a sample document. No camera is used and no picture is kept.",
+  "de": "In dieser Demo lese ich ein Musterdokument. Es wird keine Kamera benutzt und kein Bild gespeichert."
+ },
+ "docReading": {
+  "en": "Reading the sample document.",
+  "de": "Ich lese das Musterdokument."
+ },
+ "docIsYou": {
+  "en": "Is this you?",
+  "de": "Sind Sie das?"
+ },
+ "surname": {
+  "en": "Surname",
+  "de": "Nachname"
+ },
+ "givenNames": {
+  "en": "Given names",
+  "de": "Vornamen"
+ },
+ "nationality": {
+  "en": "Nationality",
+  "de": "Nationalität"
+ },
+ "birthDate": {
+  "en": "Date of birth",
+  "de": "Geburtsdatum"
+ },
+ "document": {
+  "en": "Document",
+  "de": "Dokument"
+ },
+ "docValid": {
+  "en": "{num}, valid to {exp}",
+  "de": "{num}, gültig bis {exp}"
+ },
+ "thatsMe": {
+  "en": "That’s me",
+  "de": "Das bin ich"
+ },
+ "formH": {
+  "en": "Please check your registration.",
+  "de": "Bitte prüfen Sie Ihren Meldeschein."
+ },
+ "city": {
+  "en": "City",
+  "de": "Wohnort"
+ },
+ "cityPh": {
+  "en": "Your home town",
+  "de": "Ihr Wohnort"
+ },
+ "country": {
+  "en": "Country",
+  "de": "Land"
+ },
+ "cityCountry": {
+  "en": "City, country",
+  "de": "Wohnort, Land"
+ },
+ "purpose": {
+  "en": "Purpose",
+  "de": "Reisezweck"
+ },
+ "leisure": {
+  "en": "Leisure",
+  "de": "Freizeit"
+ },
+ "business": {
+  "en": "Business",
+  "de": "Geschäftlich"
+ },
+ "fromDoc": {
+  "en": "From your document",
+  "de": "Aus Ihrem Dokument"
+ },
+ "fromDocV": {
+  "en": "{name}, {country}, born {date}",
+  "de": "{name}, {country}, geboren am {date}"
+ },
+ "formLaw": {
+  "en": "Swiss law asks hotels to register every guest. This demo keeps neither the form nor your document.",
+  "de": "Das Schweizer Gesetz verlangt, dass Hotels jeden Gast melden. Diese Demo speichert weder Formular noch Dokument."
+ },
+ "noticeH": {
+  "en": "If you lose your key at night, I can let you back in.",
+  "de": "Wenn Sie nachts Ihren Schlüssel verlieren, lasse ich Sie wieder hinein."
+ },
+ "noticeP": {
+  "en": "I ask a few questions about your stay. I take no photo and keep one line per try.",
+  "de": "Dazu stelle ich ein paar Fragen zu Ihrem Aufenthalt. Ich mache kein Foto und speichere eine Zeile pro Versuch."
+ },
+ "noticeLink": {
+  "en": "Details",
+  "de": "Details"
+ },
+ "pvBtn": {
+  "en": "Privacy notice",
+  "de": "Datenschutz"
+ },
+ "pvH": {
+  "en": "Your data",
+  "de": "Ihre Daten"
+ },
+ "pvHero": {
+  "en": "Hemy only asks about what the hotel already knows. No photo, no recording.",
+  "de": "Hemy fragt nur, was das Hotel ohnehin weiss. Kein Foto, keine Aufnahme."
+ },
+ "pvAskL": {
+  "en": "What Hemy may ask about",
+  "de": "Wonach Hemy fragen kann"
+ },
+ "pvAskV": {
+  "en": "Your booking, what was charged to your room at the bar, restaurant or room service, the minibar, your requests (wake-up call, taxi, towels) and the topic of your question to Hemy.",
+  "de": "Ihre Buchung, was an der Bar, im Restaurant oder beim Zimmerservice auf Ihr Zimmer ging, die Minibar, Ihre Wünsche (Weckruf, Taxi, Handtücher) und das Thema Ihrer Frage an Hemy."
+ },
+ "pvWhoL": {
+  "en": "Who decides",
+  "de": "Wer entscheidet"
+ },
+ "pvWhoV": {
+  "en": "Fixed hotel software weighs your answers and decides. Apertus, the AI, words the questions and reads typed answers. It cannot issue a key.",
+  "de": "Eine feste Hotel-Software wertet Ihre Antworten aus und entscheidet. Apertus, die KI, formuliert die Fragen und liest getippte Antworten. Einen Schlüssel kann sie nicht ausgeben."
+ },
+ "pvNeverL": {
+  "en": "Never kept",
+  "de": "Nie gespeichert"
+ },
+ "pvNeverV": {
+  "en": "No photo, no face data, no voice recording, no transcript.",
+  "de": "Kein Foto, keine Gesichtsdaten, keine Sprachaufnahme, keine Mitschrift."
+ },
+ "pvStaffL": {
+  "en": "Staff see",
+  "de": "Das Personal sieht"
+ },
+ "pvStaffV": {
+  "en": "One line per try: the room, the time, the outcome, which topics were right or wrong and how long each answer took. Never your answers or your words.",
+  "de": "Eine Zeile pro Versuch: Zimmer, Uhrzeit, Ergebnis, welche Themen richtig oder falsch waren und wie lange jede Antwort dauerte. Nie Ihre Antworten oder Ihre Worte."
+ },
+ "pvHumanL": {
+  "en": "A person instead?",
+  "de": "Lieber ein Mensch?"
+ },
+ "pvHumanV": {
+  "en": "By day the reception. At night the manager, who is on call: {num}, or the phone at the reception.",
+  "de": "Tagsüber die Rezeption. Nachts die Hotelleitung auf Abruf: {num}, oder das Telefon an der Rezeption."
+ },
+ "noticeMore": {
+  "en": "The reception has the full privacy notice.",
+  "de": "Den ganzen Datenschutzhinweis erhalten Sie an der Rezeption."
+ },
+ "getKey": {
+  "en": "Get my key",
+  "de": "Schlüssel erhalten"
+ },
+ "keyH": {
+  "en": "Welcome, {first}.\nYour room is ready.",
+  "de": "Willkommen, {first}.\nIhr Zimmer ist bereit."
+ },
+ "keyHnoName": {
+  "en": "Welcome.\nYour room is ready.",
+  "de": "Willkommen.\nIhr Zimmer ist bereit."
+ },
+ "validUntil": {
+  "en": "Valid until",
+  "de": "Gültig bis"
+ },
+ "roomV": {
+  "en": "{room}, floor {floor}",
+  "de": "{room}, {floor}. Stock"
+ },
+ "wifi": {
+  "en": "Wi-Fi",
+  "de": "WLAN"
+ },
+ "wifiV": {
+  "en": "{net}, password {pw}",
+  "de": "{net}, Passwort {pw}"
+ },
+ "bfIncl": {
+  "en": "Included, {hours}, {where}",
+  "de": "Inbegriffen, {hours}, {where}"
+ },
+ "bfNot": {
+  "en": "CHF 28, {hours}, {where}",
+  "de": "CHF 28, {hours}, {where}"
+ },
+ "checkout": {
+  "en": "Check-out",
+  "de": "Check-out"
+ },
+ "checkoutV": {
+  "en": "{date}, by {time}",
+  "de": "{date}, bis {time}"
+ },
+ "keyUse": {
+  "en": "Hold it to the lock until the light turns green.",
+  "de": "Halten Sie sie ans Schloss, bis das Licht grün wird."
+ },
+ "askSomething": {
+  "en": "Ask Hemy something",
+  "de": "Hemy etwas fragen"
+ },
+ "demoCard": {
+  "en": "This is a demo: no real card comes out.",
+  "de": "Dies ist eine Demo: Es kommt keine echte Karte heraus."
+ },
+ "askH": {
+  "en": "What would you like to know?",
+  "de": "Was möchten Sie wissen?"
+ },
+ "askOneH": {
+  "en": "Ask me one thing.",
+  "de": "Fragen Sie mich etwas."
+ },
+ "askPh": {
+  "en": "Type your question",
+  "de": "Ihre Frage"
+ },
+ "ask": {
+  "en": "Ask",
+  "de": "Fragen"
+ },
+ "sgBreakfast": {
+  "en": "Breakfast",
+  "de": "Frühstück"
+ },
+ "sgWifi": {
+  "en": "Wi-Fi",
+  "de": "WLAN"
+ },
+ "sgTaxi": {
+  "en": "Taxi",
+  "de": "Taxi"
+ },
+ "sgLate": {
+  "en": "Late check-out",
+  "de": "Später auschecken"
+ },
+ "qBreakfast": {
+  "en": "When and where is breakfast?",
+  "de": "Wann und wo gibt es Frühstück?"
+ },
+ "qWifi": {
+  "en": "What is the Wi-Fi password?",
+  "de": "Wie lautet das WLAN-Passwort?"
+ },
+ "qTaxi": {
+  "en": "Can you order me a taxi?",
+  "de": "Können Sie mir ein Taxi bestellen?"
+ },
+ "qLate": {
+  "en": "Can I check out later?",
+  "de": "Kann ich später auschecken?"
+ },
+ "askTimeoutNight": {
+  "en": "I can’t answer that right now. The manager can help.",
+  "de": "Darauf kann ich gerade nicht antworten. Die Hotelleitung hilft Ihnen."
+ },
+ "askTimeoutDay": {
+  "en": "I can’t answer that right now. The reception can help.",
+  "de": "Darauf kann ich gerade nicht antworten. Die Rezeption hilft Ihnen."
+ },
+ "needRoom": {
+  "en": "For which room?",
+  "de": "Für welches Zimmer?"
+ },
+ "actionFailed": {
+  "en": "I couldn’t book that. Please ask at the reception.",
+  "de": "Das konnte ich nicht buchen. Bitte fragen Sie an der Rezeption."
+ },
+ "act_wake_up": {
+  "en": "Wake-up call {detail}",
+  "de": "Weckruf {detail}"
+ },
+ "act_taxi": {
+  "en": "Order a taxi {detail}",
+  "de": "Taxi bestellen {detail}"
+ },
+ "act_table_booking": {
+  "en": "Book a table {detail}",
+  "de": "Tisch reservieren {detail}"
+ },
+ "act_spa_booking": {
+  "en": "Book the spa {detail}",
+  "de": "Spa buchen {detail}"
+ },
+ "act_late_checkout": {
+  "en": "Late check-out {detail}",
+  "de": "Später auschecken {detail}"
+ },
+ "act_extra_towels": {
+  "en": "Extra towels",
+  "de": "Zusätzliche Handtücher"
+ },
+ "act_extra_pillow": {
+  "en": "An extra pillow",
+  "de": "Ein zusätzliches Kissen"
+ },
+ "act_luggage_storage": {
+  "en": "Store my luggage",
+  "de": "Gepäck aufbewahren"
+ },
+ "act_parking": {
+  "en": "Reserve parking",
+  "de": "Parkplatz reservieren"
+ },
+ "act_iron": {
+  "en": "An iron",
+  "de": "Ein Bügeleisen"
+ },
+ "bookH": {
+  "en": "What would you like to book?",
+  "de": "Was möchten Sie buchen?"
+ },
+ "bkTable": {
+  "en": "A table for dinner",
+  "de": "Einen Tisch zum Abendessen"
+ },
+ "bkSpa": {
+  "en": "A massage at the spa",
+  "de": "Eine Massage im Spa"
+ },
+ "bkTaxi": {
+  "en": "A taxi",
+  "de": "Ein Taxi"
+ },
+ "bkWake": {
+  "en": "A wake-up call",
+  "de": "Einen Weckruf"
+ },
+ "bkTableN": {
+  "en": "Table",
+  "de": "Tisch"
+ },
+ "bkSpaN": {
+  "en": "Massage",
+  "de": "Massage"
+ },
+ "bkTaxiN": {
+  "en": "Taxi",
+  "de": "Taxi"
+ },
+ "bkWakeN": {
+  "en": "Wake-up call",
+  "de": "Weckruf"
+ },
+ "bookTimeH": {
+  "en": "At what time?",
+  "de": "Um wie viel Uhr?"
+ },
+ "bookRoomH": {
+  "en": "Which room is it for?",
+  "de": "Für welches Zimmer?"
+ },
+ "bookRoomP": {
+  "en": "Type the number on your door.",
+  "de": "Tippen Sie die Nummer Ihrer Zimmertür ein."
+ },
+ "bookedH": {
+  "en": "Booked.",
+  "de": "Gebucht."
+ },
+ "bookedFor": {
+  "en": "Booked for",
+  "de": "Gebucht für"
+ },
+ "bkWhenL": {
+  "en": "When",
+  "de": "Wann"
+ },
+ "bookWhenH": {
+  "en": "Which day, at what time?",
+  "de": "An welchem Tag, um wie viel Uhr?"
+ },
+ "bkDayL": {
+  "en": "Day",
+  "de": "Tag"
+ },
+ "today": {
+  "en": "Today",
+  "de": "Heute"
+ },
+ "tomorrow": {
+  "en": "Tomorrow",
+  "de": "Morgen"
+ },
+ "bkWhenToday": {
+  "en": "Today, {time}",
+  "de": "Heute, {time}"
+ },
+ "bkWhenTomorrow": {
+  "en": "Tomorrow, {time}",
+  "de": "Morgen, {time}"
+ },
+ "bkChangeL": {
+  "en": "A change?",
+  "de": "Etwas ändern?"
+ },
+ "bkChangeV": {
+  "en": "Tell the reception or ask me again.",
+  "de": "Sagen Sie es der Rezeption oder fragen Sie mich nochmals."
+ },
+ "youAsked": {
+  "en": "You asked:",
+  "de": "Ihre Frage:"
+ },
+ "bookHint": {
+  "en": "Dinner 18:00–22:00 · massage 50 minutes, CHF 95",
+  "de": "Abendessen 18:00–22:00 · Massage 50 Minuten, CHF 95"
+ },
+ "coH": {
+  "en": "Leaving us today?",
+  "de": "Sie reisen heute ab?"
+ },
+ "coP": {
+  "en": "Check-out is quick: no form, no queue.",
+  "de": "Das Auschecken geht schnell: kein Formular, keine Warteschlange."
+ },
+ "coKeyL": {
+  "en": "Your key card",
+  "de": "Ihre Schlüsselkarte"
+ },
+ "coKeyV": {
+  "en": "Please leave it in the box at the reception.",
+  "de": "Bitte legen Sie sie in die Box an der Rezeption."
+ },
+ "coBillL": {
+  "en": "Your bill",
+  "de": "Ihre Rechnung"
+ },
+ "coBillV": {
+  "en": "We send it to the e-mail of your booking.",
+  "de": "Wir senden sie an die E-Mail-Adresse Ihrer Buchung."
+ },
+ "coLateL": {
+  "en": "Later?",
+  "de": "Später?"
+ },
+ "coLateV": {
+  "en": "Until 13:00 for CHF 30, if the room is free.",
+  "de": "Bis 13:00 für CHF 30, wenn das Zimmer frei ist."
+ },
+ "coLuggageL": {
+  "en": "Luggage",
+  "de": "Gepäck"
+ },
+ "coLuggageV": {
+  "en": "Free storage at the reception, also after check-out.",
+  "de": "Gratis an der Rezeption, auch nach dem Check-out."
+ },
+ "coCard": {
+  "en": "Thank you",
+  "de": "Danke"
+ },
+ "coCardFoot": {
+  "en": "See you again in Basel",
+  "de": "Bis bald in Basel"
+ },
+ "bfH": {
+  "en": "Breakfast tomorrow",
+  "de": "Frühstück morgen"
+ },
+ "bfHToday": {
+  "en": "Breakfast today",
+  "de": "Frühstück heute"
+ },
+ "bfWhereL": {
+  "en": "Where",
+  "de": "Wo"
+ },
+ "bfWhereV": {
+  "en": "Rheinsaal, ground floor, with a view of the Rhine",
+  "de": "Rheinsaal, Erdgeschoss, mit Blick auf den Rhein"
+ },
+ "bfHoursL": {
+  "en": "Hours",
+  "de": "Zeiten"
+ },
+ "bfHoursV": {
+  "en": "Weekdays 06:30–10:00, weekends 07:00–11:00",
+  "de": "Werktags 06:30–10:00, am Wochenende 07:00–11:00"
+ },
+ "bfPriceL": {
+  "en": "Price",
+  "de": "Preis"
+ },
+ "bfPriceV": {
+  "en": "In your booking, or CHF 28 per adult",
+  "de": "In Ihrer Buchung, sonst CHF 28 pro Person"
+ },
+ "bfWhatL": {
+  "en": "Buffet",
+  "de": "Buffet"
+ },
+ "bfWhatV": {
+  "en": "Birchermüesli, Zopf, Swiss cheeses, Basler Läckerli",
+  "de": "Birchermüesli, Zopf, Schweizer Käse, Basler Läckerli"
+ },
+ "bfAsk": {
+  "en": "Ask about breakfast",
+  "de": "Fragen zum Frühstück"
+ },
+ "lkRoomH": {
+  "en": "Which room is yours?",
+  "de": "Welches Zimmer ist Ihres?"
+ },
+ "lkRoomP": {
+  "en": "Type the number on your door. Then I’ll ask a few things about your stay.",
+  "de": "Tippen Sie die Nummer Ihrer Zimmertür ein. Dann stelle ich ein paar Fragen zu Ihrem Aufenthalt."
+ },
+ "dotsNote": {
+  "en": "Shown as dots, so nobody behind you can read it.",
+  "de": "Als Punkte gezeigt, damit niemand hinter Ihnen mitliest."
+ },
+ "delete": {
+  "en": "Delete",
+  "de": "Löschen"
+ },
+ "question": {
+  "en": "Question {n}",
+  "de": "Frage {n}"
+ },
+ "dkHint": {
+  "en": "Not sure? Tap “I don’t know” rather than guess.",
+  "de": "Unsicher? Tippen Sie auf «Ich weiss es nicht», statt zu raten."
+ },
+ "qNote": {
+  "en": "About your stay, never about you.",
+  "de": "Zu Ihrem Aufenthalt, nie zu Ihrer Person."
+ },
+ "greetFallback": {
+  "en": "I’m sorry about your key. A few questions about your stay, then I can help.",
+  "de": "Das mit Ihrem Schlüssel tut mir leid. Ein paar Fragen zu Ihrem Aufenthalt, dann helfe ich Ihnen."
+ },
+ "typeAnswer": {
+  "en": "Type my answer",
+  "de": "Antwort tippen"
+ },
+ "talkManager": {
+  "en": "Alert the manager",
+  "de": "Hotelleitung benachrichtigen"
+ },
+ "twoContinue": {
+  "en": "Continue with the questions",
+  "de": "Mit den Fragen weitermachen"
+ },
+ "callManager": {
+  "en": "Call the manager",
+  "de": "Hotelleitung rufen"
+ },
+ "callSentP": {
+  "en": "I have alerted the manager. Please wait here.",
+  "de": "Ich habe die Hotelleitung benachrichtigt. Bitte warten Sie hier."
+ },
+ "send": {
+  "en": "Send",
+  "de": "Senden"
+ },
+ "typeHint": {
+  "en": "Type one of the answers, or “I don’t know”.",
+  "de": "Tippen Sie eine der Antworten oder «Ich weiss es nicht»."
+ },
+ "backToAnswers": {
+  "en": "Back to the answers",
+  "de": "Zurück zu den Antworten"
+ },
+ "answerPh": {
+  "en": "Your answer",
+  "de": "Ihre Antwort"
+ },
+ "tellElse": {
+  "en": "Something else to tell Hemy?",
+  "de": "Hemy etwas anderes sagen?"
+ },
+ "sayH": {
+  "en": "What would you like to tell me?",
+  "de": "Was möchten Sie mir sagen?"
+ },
+ "sayPh": {
+  "en": "For example: I didn’t go to the bar",
+  "de": "Zum Beispiel: Ich war nicht an der Bar"
+ },
+ "sayThanks": {
+  "en": "Thank you, noted.",
+  "de": "Danke, notiert."
+ },
+ "confirmNo": {
+  "en": "No, show the answers",
+  "de": "Nein, Antworten zeigen"
+ },
+ "newKeyUntil": {
+  "en": "New key, valid until",
+  "de": "Neuer Schlüssel, gültig bis"
+ },
+ "tonightUntil": {
+  "en": "Tonight only, until",
+  "de": "Nur heute Nacht, bis"
+ },
+ "fullMsg": {
+  "en": "Your new key works until you check out. Your lost card no longer works.",
+  "de": "Ihr neuer Schlüssel gilt bis zum Check-out. Ihre verlorene Karte funktioniert nicht mehr."
+ },
+ "limitedMsg": {
+  "en": "Your key works for tonight. We sent a short note to the e-mail of your booking.",
+  "de": "Ihr Schlüssel gilt für heute Nacht. Wir haben eine kurze Nachricht an die E-Mail-Adresse Ihrer Buchung geschickt."
+ },
+ "yourDoor": {
+  "en": "Your door",
+  "de": "Ihre Tür"
+ },
+ "yourDoorV": {
+  "en": "Hold the card to the lock until the light turns green.",
+  "de": "Halten Sie die Karte ans Schloss, bis das Licht grün wird."
+ },
+ "oldCard": {
+  "en": "Your old card",
+  "de": "Ihre alte Karte"
+ },
+ "oldCardV": {
+  "en": "It no longer works.",
+  "de": "Sie funktioniert nicht mehr."
+ },
+ "limKeyV": {
+  "en": "Works until {time}.",
+  "de": "Gilt bis {time}."
+ },
+ "aMessage": {
+  "en": "A message",
+  "de": "Eine Nachricht"
+ },
+ "aMessageV": {
+  "en": "We sent “Was this you?” to the e-mail of the booking.",
+  "de": "Wir haben «Waren Sie das?» an die E-Mail-Adresse der Buchung geschickt."
+ },
+ "inMorning": {
+  "en": "In the morning",
+  "de": "Am Morgen"
+ },
+ "inMorningV": {
+  "en": "The reception will confirm your stay with you at breakfast.",
+  "de": "Die Rezeption bestätigt Ihren Aufenthalt beim Frühstück kurz mit Ihnen."
+ },
+ "humanH": {
+  "en": "The manager will help you.",
+  "de": "Die Hotelleitung hilft Ihnen."
+ },
+ "humanP": {
+  "en": "This is routine when I can’t be sure on my own. Everything is fine.",
+  "de": "Das ist üblich, wenn ich mir allein nicht sicher sein kann. Es ist alles in Ordnung."
+ },
+ "humanCallL": {
+  "en": "Please call",
+  "de": "Bitte anrufen"
+ },
+ "humanCallV": {
+  "en": "The manager is on call. Please use the phone at the reception.",
+  "de": "Die Hotelleitung ist telefonisch erreichbar. Bitte nutzen Sie das Telefon an der Rezeption."
+ },
+ "callP": {
+  "en": "Please stay here with me. This is routine when I can’t be sure on my own.",
+  "de": "Bitte bleiben Sie hier bei mir. Das ist üblich, wenn ich mir allein nicht sicher sein kann."
+ },
+ "stCalling": {
+  "en": "I have alerted the manager.",
+  "de": "Ich habe die Hotelleitung benachrichtigt."
+ },
+ "stSeen": {
+  "en": "The manager has your request.",
+  "de": "Die Hotelleitung hat Ihre Anfrage erhalten."
+ },
+ "stOpen": {
+  "en": "Your request stays open.",
+  "de": "Ihre Anfrage bleibt offen."
+ },
+ "comingH": {
+  "en": "The manager is on the way.",
+  "de": "Die Hotelleitung ist unterwegs."
+ },
+ "comingP": {
+  "en": "Please take a seat in the lobby.",
+  "de": "Bitte nehmen Sie in der Lobby Platz."
+ },
+ "fallbackP": {
+  "en": "Please call the manager from the phone at the reception.",
+  "de": "Bitte rufen Sie die Hotelleitung vom Telefon an der Rezeption aus an."
+ },
+ "relH": {
+  "en": "The manager has released your key.",
+  "de": "Die Hotelleitung hat Ihren Schlüssel freigegeben."
+ },
+ "relP": {
+  "en": "It works until {time}.",
+  "de": "Er gilt bis {time}."
+ },
+ "nightNumber": {
+  "en": "Night number",
+  "de": "Nachtnummer"
+ },
+ "backToStart": {
+  "en": "Back to start",
+  "de": "Zum Start"
+ },
+ "deskH": {
+  "en": "Please ask at the reception.",
+  "de": "Bitte fragen Sie an der Rezeption."
+ },
+ "deskP": {
+  "en": "I couldn’t finish this on my own. Everything is fine.",
+  "de": "Das konnte ich nicht allein abschliessen. Es ist alles in Ordnung."
+ },
+ "reception": {
+  "en": "Reception",
+  "de": "Rezeption"
+ },
+ "receptionV": {
+  "en": "Staffed 06:30–23:00, right next to me.",
+  "de": "Besetzt 06:30–23:00, gleich neben mir."
+ },
+ "micTap": {
+  "en": "Tap and speak",
+  "de": "Tippen und sprechen"
+ },
+ "micListening": {
+  "en": "Listening… tap to stop",
+  "de": "Ich höre zu. Zum Beenden tippen."
+ },
+ "answerSayHint": {
+  "en": "Or tap the microphone and say one of the answers shown, or “I don’t know”.",
+  "de": "Oder tippen Sie aufs Mikrofon und sagen Sie eine der gezeigten Antworten oder «Ich weiss es nicht»."
+ },
+ "heardHint": {
+  "en": "Correct? Tap Yes, or wait a moment.",
+  "de": "Stimmt das? Tippen Sie auf Ja oder warten Sie kurz."
+ },
+ "heardHintTap": {
+  "en": "Correct? Tap Yes or No.",
+  "de": "Stimmt das? Tippen Sie auf Ja oder Nein."
+ },
+ "sayAgain": {
+  "en": "Say it again",
+  "de": "Nochmals sagen"
+ },
+ "voiceDown": {
+  "en": "Speech is not available right now. Please tap your answer.",
+  "de": "Die Spracheingabe ist gerade nicht verfügbar. Bitte tippen Sie auf Ihre Antwort."
+ },
+ "voiceDenied": {
+  "en": "The microphone is off. Please tap your answer.",
+  "de": "Das Mikrofon ist aus. Bitte tippen Sie auf Ihre Antwort."
+ },
+ "roomSayHint": {
+  "en": "Or tap the microphone and say the number.",
+  "de": "Oder tippen Sie aufs Mikrofon und sagen Sie die Nummer."
+ },
+ "roomHeard": {
+  "en": "Room {room}: is that right?",
+  "de": "Zimmer {room}: Stimmt das?"
+ },
+ "roomHeardNone": {
+  "en": "Sorry, I didn’t catch the number. Please say it again or type it.",
+  "de": "Entschuldigung, die Nummer habe ich nicht verstanden. Bitte sagen Sie sie nochmals oder tippen Sie sie ein."
+ },
+ "roomTapsOnly": {
+  "en": "Please type the number on your door.",
+  "de": "Bitte tippen Sie die Nummer Ihrer Zimmertür ein."
+ },
+ "micNone": {
+  "en": "I did not hear anything. Tap and try again.",
+  "de": "Ich habe nichts gehört. Tippen Sie und versuchen Sie es nochmals."
+ },
+ "micAgain": {
+  "en": "That did not work. Tap the microphone to try again.",
+  "de": "Das hat nicht geklappt. Tippen Sie nochmals aufs Mikrofon."
+ },
+ "micBlocked": {
+  "en": "The microphone is blocked. Allow it in the browser’s site settings, then tap it again.",
+  "de": "Das Mikrofon ist blockiert. Erlauben Sie es in den Website-Einstellungen des Browsers und tippen Sie dann nochmals darauf."
+ },
+ "micBlockedShort": {
+  "en": "The microphone is blocked in this browser.",
+  "de": "Das Mikrofon ist in diesem Browser blockiert."
+ },
+ "micNoDevice": {
+  "en": "There is no microphone here. Please tap instead.",
+  "de": "Hier gibt es kein Mikrofon. Bitte tippen Sie stattdessen."
+ },
+ "micOff": {
+  "en": "Microphone off",
+  "de": "Mikrofon aus"
+ },
+ "speakOff": {
+  "en": "Turn my voice off",
+  "de": "Meine Stimme ausschalten"
+ },
+ "speakOn": {
+  "en": "Turn my voice on",
+  "de": "Meine Stimme einschalten"
+ },
+ "homeMicHint": {
+  "en": "Tap and tell me what you need.",
+  "de": "Tippen Sie und sagen Sie mir, was Sie brauchen."
+ },
+ "helloHint": {
+  "en": "Tap and say hello in your language.",
+  "de": "Tippen und Hallo sagen, in Ihrer Sprache."
+ },
+ "helloSay": {
+  "en": "Tap the microphone and say hello in your language. I will answer in it.",
+  "de": "Tippen Sie auf das Mikrofon und sagen Sie Hallo in Ihrer Sprache. Ich antworte in derselben Sprache."
+ },
+ "helloWhich": {
+  "en": "Which language shall I speak?",
+  "de": "Welche Sprache soll ich sprechen?"
+ },
+ "lkFromAsk": {
+  "en": "I’ll help you with your key.",
+  "de": "Ich helfe Ihnen mit Ihrem Schlüssel."
+ },
+ "openNote": {
+  "en": "Only for testing: your answer changes nothing here and is deleted after the test.",
+  "de": "Nur für den Test: Ihre Antwort ändert hier nichts und wird nach dem Test gelöscht."
+ },
+ "openPh": {
+  "en": "Your answer (optional)",
+  "de": "Ihre Antwort (freiwillig)"
+ },
+ "skip": {
+  "en": "Skip",
+  "de": "Überspringen"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "section": "open_answers",
+ "generated_at": "2026-12-05T12:01:52+01:00",
+ "mode": "people (shadow)",
+ "model": "Apertus v1.5 8B Q4_K_M on the laptop's llama.cpp (the real server, live mode)",
+ "n": 2,
+ "assumptions": [
+  "One open question after the last scored answer (HEMY_OPEN_ANSWERS=shadow); it changes nothing the guest gets. Apertus reads the words against the kind's whole list; code compares the reading with the stay's record.",
+  "'credited' counts the verdicts credited and credited_nothing among answers that were read; skipped, not_read and no_stay answers are listed but not in n.",
+  "Labels as in the desk section."
+ ],
+ "metrics": {
+  "credited": {
+   "k": 0,
+   "n": 2,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.65762
+  },
+  "shadow": {
+   "accuracy": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.65762
+   }
+  },
+  "impostors_credited": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "lo": null,
+   "hi": null
+  },
+  "genuine_verdicts": {
+   "skipped": 1,
+   "none": 2
+  },
+  "impostor_verdicts": {},
+  "genuine_via": {
+   "skip": 1,
+   "typed": 2
+  },
+  "impostor_via": {},
+  "unlabelled_open_answers": 35
+ },
+ "notes": [],
+ "author_tool": "claude"
+}

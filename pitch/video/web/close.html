@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy film: close</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<link rel="stylesheet" href="/video/card.css">
+<style>
+  .field { width: 100%; }
+  .line { position: absolute; left: 90px; top: 230px; width: 1180px; }
+  .line h1 { font-size: 88px; line-height: 1.04; color: #F3E7DE; white-space: nowrap; }
+  .line h1 span { display: block; }
+  .meta { position: absolute; left: 96px; top: 560px; font: 500 30px/1.4 var(--f-text); color: #F3E7DE; }
+  .meta b { font-family: var(--f-display); font-weight: 800; }
+  .voices { position: absolute; left: 96px; right: 760px; top: 730px; font: 500 24px/1.35 var(--f-text); color: #F3E7DE;
+            padding: 16px 22px; background: rgba(23,18,17,.55); border-radius: 12px; }
+  .host-spot { left: 1180px; top: 120px; width: 760px; height: 760px; background: radial-gradient(closest-side, rgba(255,255,255,.10), rgba(23,18,17,0)); }
+  .host { left: 1250px; top: 180px; width: 600px; height: 600px; }
+</style>
+</head>
+<body>
+  <div class="field"></div>
+  <div class="brand"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+  <div class="line">
+    <h1><span class="fade" data-at="0.4">I can say yes.</span><span class="fade" data-at="1.7">Only a human can say no.</span></h1>
+  </div>
+  <div class="meta fade" data-at="2.6"><b>Hemy</b> · Team SPARK<br>Apertus v1.5 8B, open weights, inside the hotel<br>Helbling challenge, Hack Apertus Basel</div>
+  <div class="host-spot"></div>
+  <div class="host" data-hemy="listen" data-look="0.3:-0.4,0;3.7:0,0"></div>
+  <div class="voices fade" data-at="0.2">
+    <span data-run-engine="eleven">Voices in this film: synthetic, made with ElevenLabs for the film only. In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.</span>
+    <span data-run-engine="piper">Voices in this cut: synthetic, made on this laptop with Piper (en_GB-cori-medium, CC BY 4.0). In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.</span>
+    <span data-run-engine="captain">Voices in this film: the narration is the team's own; Lena's and the night manager's words are synthetic. In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.</span>
+  </div>
+  <script src="/video/video.js"></script>
+  <script type="module" src="/video/card.js"></script>
+</body>
+</html>

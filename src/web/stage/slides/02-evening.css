@@ -1,0 +1,64 @@
+/* Slide 2: the till roll of Lena's evening, and Hemy's question screen. Every rule is scoped to this slide. */
+
+[data-slide="02-evening"] { --c2-paper: #ECE3DB; --c2-ink: #171211; --c2-soft: #6B5F58; }
+
+/* ---------------------------------------------------------------- field: the till roll */
+[data-slide="02-evening"] .c2-fieldpic { position: absolute; left: 60px; right: 60px; top: 128px; bottom: 40px; }
+[data-slide="02-evening"] .c2-receipt { width: 100%; }
+[data-slide="02-evening"] .c2-zig { display: block; width: 100%; height: 16px; fill: var(--c2-paper); }
+[data-slide="02-evening"] .c2-zig.top { margin-bottom: -1px; }
+[data-slide="02-evening"] .c2-zig.bottom { margin-top: -1px; }
+[data-slide="02-evening"] .c2-paper { background: var(--c2-paper); color: var(--c2-ink); padding: 20px 32px 24px; }
+[data-slide="02-evening"] .c2-hotel { font-size: var(--fs-s); line-height: 1.2; color: var(--c2-soft); }
+[data-slide="02-evening"] .c2-title { margin-top: 4px; }
+[data-slide="02-evening"] .c2-title-t { font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; }
+[data-slide="02-evening"] .c2-ill { font-size: var(--fs-s); color: var(--c2-soft); }
+[data-slide="02-evening"] .c2-legend { display: flex; align-items: center; gap: 14px; margin-top: 10px; font-size: var(--fs-s); line-height: 1.25; color: var(--c2-soft); }
+[data-slide="02-evening"] .c2-legend-bar { flex: none; width: 56px; transform: none !important; }
+
+[data-slide="02-evening"] .c2-lines { margin: 14px 0 0; padding: 6px 0 0; border-top: 2px dashed rgba(23, 18, 17, .28); }
+[data-slide="02-evening"] .c2-line { display: grid; grid-template-columns: 96px minmax(0, 1fr) 150px; column-gap: 16px; align-items: start; padding: 7px 0; }
+[data-slide="02-evening"] .c2-time { font-size: var(--fs-m); font-weight: 640; line-height: 1.15; }
+[data-slide="02-evening"] .c2-what { position: relative; display: inline-block; font-size: var(--fs-m); font-weight: 500; line-height: 1.15; }
+[data-slide="02-evening"] .c2-tag { font-size: var(--fs-s); line-height: 1.25; color: var(--c2-soft); opacity: .3; transition: opacity 420ms var(--e-out) 260ms; }
+[data-slide="02-evening"] .c2-line.is-on .c2-tag { opacity: 1; }
+
+/* the weight bar: grows from the left when its line prints; long bars stop at the cap tick */
+[data-slide="02-evening"] .c2-barcell { position: relative; height: 41px; display: flex; align-items: center; }
+[data-slide="02-evening"] .c2-bar { display: block; height: 16px; border-radius: 2px; background: var(--c2-ink); transform-origin: 0 50%; transform: scaleX(0); transition: transform 700ms var(--e-out) 160ms; }
+[data-slide="02-evening"] .c2-line.is-on .c2-bar { transform: none; }
+[data-slide="02-evening"] .c2-cap { position: absolute; right: -7px; top: 6px; width: 3px; height: 29px; background: var(--c2-ink); opacity: .45; }
+
+/* the TV line: greyed, then struck */
+[data-slide="02-evening"] .c2-line.is-struck .c2-body { grid-column: 2 / 4; }
+[data-slide="02-evening"] .c2-line.is-struck .c2-barcell { display: none; }
+[data-slide="02-evening"] .c2-line.is-struck .c2-what-t,
+[data-slide="02-evening"] .c2-line.is-struck .c2-time { color: #93857C; }
+[data-slide="02-evening"] .c2-strike { position: absolute; left: -6px; right: -6px; top: 50%; height: 4px; margin-top: -1px; background: var(--c2-ink); transform-origin: 0 50%; transform: scaleX(0); transition: transform 420ms var(--e-out) 520ms; }
+[data-slide="02-evening"] .c2-line.is-on .c2-strike { transform: none; }
+
+/* 01:07, the moment it all starts */
+[data-slide="02-evening"] .c2-line.is-now { margin-top: 4px; padding-top: 14px; border-top: 2px dashed rgba(23, 18, 17, .28); }
+[data-slide="02-evening"] .c2-line.is-now .c2-time,
+[data-slide="02-evening"] .c2-line.is-now .c2-what { font-weight: 700; }
+
+
+/* ---------------------------------------------------------------- work column: Hemy's question screen */
+[data-slide="02-evening"] .hl-sub { margin-top: 20px; color: var(--c-ink); }
+[data-slide="02-evening"] .c2-screen { margin-top: 32px; box-sizing: border-box; border: 2px solid var(--c-line); border-radius: 16px; padding: 22px 26px 26px; }
+[data-slide="02-evening"] .c2-screen.rv { transition: opacity 360ms var(--e-out), transform 460ms var(--e-out); }
+[data-slide="02-evening"] .c2-screen.rv-hidden { transform: translateX(64px); }
+html[data-mode="print"] [data-slide="02-evening"] .c2-screen.rv-hidden { transform: none; }
+[data-slide="02-evening"] .c2-screen-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+[data-slide="02-evening"] .c2-qn { display: flex; align-items: center; gap: 14px; font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1; white-space: nowrap; }
+[data-slide="02-evening"] .c2-qn-t { display: inline-block; }
+[data-slide="02-evening"] .c2-langs { display: flex; gap: 8px; }
+[data-slide="02-evening"] .c2-lang { display: inline-flex; align-items: center; height: 42px; padding: 0 14px; border-radius: 999px; font-size: var(--fs-s); line-height: 1; color: var(--c-ink-soft); box-shadow: inset 0 0 0 2px var(--c-line); white-space: nowrap; }
+[data-slide="02-evening"] .c2-lang.is-on { background: var(--c-ink); color: var(--c-ground); box-shadow: none; font-weight: 600; }
+[data-slide="02-evening"] .c2-q-text { margin-top: 16px; min-height: 2.4em; font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.2; letter-spacing: -0.01em; color: var(--c-ink); }
+[data-slide="02-evening"] .c2-gloss { margin-top: 4px; min-height: 1.3em; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="02-evening"] .c2-opts { margin-top: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+[data-slide="02-evening"] .c2-opt { display: flex; align-items: center; height: 54px; padding: 0 22px; border-radius: 12px; background: var(--c-surface); color: var(--c-ink); font-size: var(--fs-s); font-weight: 600; line-height: 1.1; white-space: nowrap; overflow: hidden; }
+[data-slide="02-evening"] .c2-opt span { display: inline-block; }
+[data-slide="02-evening"] .c2-never { margin-top: 26px; max-width: 744px; font-size: var(--fs-m); font-weight: 500; line-height: 1.25; color: var(--c-field-ink); transition: opacity 360ms var(--e-out) 300ms; }
+[data-slide="02-evening"] .c2-never.is-off { opacity: 0; }

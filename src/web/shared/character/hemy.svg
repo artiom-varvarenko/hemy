@@ -1,0 +1,543 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Hemy, the hotel's AI assistant">
+<title>Hemy</title>
+<style>
+/* Hemy, the spirit of the hotel key tag. svg-rig, docs/CONTRACT.md section 11. README.md in this folder explains it.
+   Root classes (set by the adapter; the file ships with none):
+     hm-state-LOOP   idle sleep listen talk think work reassure sad (exactly one)
+     hm-play-SHOT    wake greet goodbye nod happy celebrate point point-right wink surprised confused (for oneshot_ms)
+     hm-speaking     talking mouth over any state        hm-night   night colours
+     hm-place-hero | hm-place-outcome | hm-place-companion   hm-lite (no breathing or sways, thicker face lines, at any size)
+     hm-reduced      same as prefers-reduced-motion: no motion, every state keeps a readable still
+   Colours: --hemy-body --hemy-ink (the kiosk sets these), --hemy-eye --hemy-brass --hemy-cheek --hemy-fx --hemy-card-mark
+   --hemy-shade --hemy-shadow --hemy-shadow-opacity, and a -night variant of each, read when hm-night is set.
+   --hemy-accent is no longer read: the card prop's mark has its own colour, red like the key card on the screen.
+   Material: one light from the top left: a flat shade crescent on the enamel, the rim darker on that side, a glare on the screen.
+   Only transform and opacity animate; transform-box is fill-box for every part (view-box for the four whole-body wrappers);
+   no filters, masks, clips or SMIL.
+   lookAt belongs to the adapter: it sets `translate` on .hm-pupils. The rig never animates .hm-pupils. */
+
+/* 0. colours */
+.hm-all{--hm-body:var(--hemy-body,#FFFFFF);--hm-ink:var(--hemy-ink,#151313);--hm-mark:var(--hemy-card-mark,#DA291C);--hm-eye:var(--hemy-eye,#FFFFFF);--hm-brass:var(--hemy-brass,#D2A145);--hm-cheek:var(--hemy-cheek,#FF8E7A);--hm-fx:var(--hemy-fx,#FFFFFF);--hm-shadow:var(--hemy-shadow,#000000);--hm-shadow-o:var(--hemy-shadow-opacity,.18);--hm-shade-c:var(--hemy-shade,#3A0A06);--hm-shade-o:.08;--hm-sw:1}
+.hm-night .hm-all{--hm-body:var(--hemy-body-night,var(--hemy-body,#E6D8CE));--hm-ink:var(--hemy-ink-night,var(--hemy-ink,#0C0A0A));--hm-mark:var(--hemy-card-mark-night,#C02E1E);--hm-eye:var(--hemy-eye-night,#E8DDD4);--hm-brass:var(--hemy-brass-night,#A98443);--hm-cheek:var(--hemy-cheek-night,#D9786B);--hm-fx:var(--hemy-fx-night,#F3E7DE);--hm-shadow:var(--hemy-shadow-night,#000000);--hm-shadow-o:var(--hemy-shadow-opacity-night,.28);--hm-shade-c:var(--hemy-shade-night,#2A0705);--hm-shade-o:.13}
+.hm-place-companion .hm-all,.hm-lite .hm-all{--hm-sw:1.25}
+
+/* 1. paint */
+.hm-box{fill:none;stroke:none;visibility:hidden}
+.hm-enamel{fill:var(--hm-body)}
+.hm-rim{fill:none;stroke:var(--hm-brass);stroke-width:14px;stroke-linejoin:round}
+.hm-shade{fill:var(--hm-shade-c);opacity:var(--hm-shade-o)}
+.hm-rim-shade{fill:none;stroke:#000;stroke-width:14px;stroke-linecap:round;opacity:.13}
+.hm-glare{fill:none;stroke:#FFFFFF;stroke-width:12px;stroke-linecap:round;opacity:.13}
+.hm-mitt{fill:var(--hm-body);stroke:var(--hm-brass);stroke-width:10px;stroke-linejoin:round}
+.hm-brass{fill:var(--hm-brass)}
+.hm-brass-line{fill:none;stroke:var(--hm-brass)}
+.hm-screen,.hm-lid,.hm-card-body{fill:var(--hm-ink)}
+.hm-lit{fill:var(--hm-eye)}
+.hm-card-mark{fill:var(--hm-mark)}
+.hm-card-edge{stroke:var(--hm-brass);stroke-width:6px;stroke-linejoin:round}
+.hm-lit-line{fill:none;stroke:var(--hm-eye);stroke-linecap:round;stroke-linejoin:round}
+.hm-cheek{fill:var(--hm-cheek)}
+.hm-ring-hi{fill:none;stroke:var(--hm-body);stroke-width:6px;stroke-linecap:round;opacity:.55}
+.hm-tok{fill:var(--hm-fx)}
+.hm-q-line{fill:none;stroke:var(--hm-fx);stroke-width:calc(21px * var(--hm-sw));stroke-linecap:round}
+.hm-shadow-shot{fill:var(--hm-shadow);opacity:var(--hm-shadow-o)}
+.hm-w-eye{stroke-width:calc(17px * var(--hm-sw))}
+.hm-w-mouth{stroke-width:calc(14px * var(--hm-sw))}
+.hm-w-brow{stroke-width:calc(15px * var(--hm-sw))}
+
+/* 2. pivots. Parts use fill-box. Parts that turn hold an invisible .hm-box centred on their pivot, so 50% 50% is the pivot:
+   .hm-ring (512,284) where it passes the eyelet, .hm-key (441,236) its bow, the arms their wrists (175,746) and (850,745).
+   The four whole-body wrappers use view-box instead (the 1024 canvas), so their pivots never move with the arms' poses:
+   50% 85.547% is the base of the fob (512,876), 50% 20.703% the hook point of the ring (512,212). */
+.hm-rig,.hm-float,.hm-nodder,.hm-act{transform-box:view-box}
+.hm-ring,.hm-key,.hm-key-shot,.hm-ring-spin,.hm-shadow,.hm-shadow-loop,.hm-shadow-shot,.hm-eyes,.hm-look,.hm-blink-a,.hm-blink-b,.hm-blink-c,.hm-eye-l,.hm-eye-r,.hm-lid,.hm-brow-l,.hm-brow-r,.hm-mouth-mood>*,.hm-m-talk,.hm-dot,.hm-arm-l,.hm-arm-r,.hm-arm-l-loop,.hm-arm-r-loop,.hm-arm-l-shot,.hm-arm-r-shot,.hm-z,.hm-q,.hm-fx-bang,.hm-spark,.hm-burst-a,.hm-burst-b{transform-box:fill-box;transform-origin:50% 50%}
+.hm-rig,.hm-act,.hm-nodder{transform-origin:50% 85.547%}
+.hm-float{transform-origin:50% 20.703%}
+.hm-lid{transform-origin:50% 0}
+.hm-open-l,.hm-open-r{transform-box:fill-box;transform-origin:50% 50%}
+.hm-burst-a{transform-origin:50% 61.95%}
+.hm-burst-b{transform-origin:50% 112.8%}
+.hm-q{transform-origin:50% 100%}
+.hm-fx-bang{transform-origin:20% 80%}
+
+/* 3. transitions between states (poses sit on outer wrappers; loops run on inner ones) */
+.hm-rig,.hm-shadow,.hm-arm-l,.hm-arm-r,.hm-eyes,.hm-eye-l,.hm-eye-r,.hm-lid,.hm-brow-l,.hm-brow-r{transition:transform .32s cubic-bezier(.16,1,.3,1)}
+.hm-mouth-mood>*{transition:opacity .2s ease,transform .32s cubic-bezier(.16,1,.3,1)}
+.hm-eye-open,.hm-eye-happy,.hm-eye-shut,.hm-brows,.hm-cheek,.hm-ring-light,.hm-ring-spin,.hm-mouth-mood,.hm-mouth-talk,.hm-dots,.hm-card,.hm-fx-z,.hm-thumb{transition:opacity .2s ease}
+
+/* 4. base pose (= idle) and the micro-motion of every eyes-open state */
+.hm-eye-happy,.hm-eye-shut,.hm-brows,.hm-cheek,.hm-ring-spin,.hm-dots,.hm-mouth-talk,.hm-card,.hm-card2,.hm-finger-l,.hm-finger-r,.hm-fx-z,.hm-fx-q,.hm-fx-bang,.hm-fx-spark,.hm-fx-burst,.hm-mouth-mood>*{opacity:0}
+.hm-mouth-mood>.hm-m-smile{opacity:1}
+.hm-ring-light{opacity:.6}
+.hm-lid{transform:rotate(0deg) scaleY(0)}
+.hm-float{animation:hm-breathe 4.2s cubic-bezier(.45,0,.55,1) infinite}
+.hm-shadow-loop{animation:hm-shadow-breathe 4.2s cubic-bezier(.45,0,.55,1) infinite}
+.hm-blink-a{animation:hm-blink-a 5.3s linear infinite}
+.hm-blink-b{animation:hm-blink-b 13.7s linear infinite}
+.hm-blink-c{animation:hm-blink-c 11.3s linear infinite}
+.hm-key{animation:hm-sway 4.2s cubic-bezier(.45,0,.55,1) -1s infinite}
+.hm-arm-l-loop{animation:hm-drift 4.2s cubic-bezier(.45,0,.55,1) -.5s infinite}
+.hm-arm-r-loop{animation:hm-drift 4.2s cubic-bezier(.45,0,.55,1) -.9s infinite}
+/* companion size (and hm-lite): the sub-pixel sways stop; state gestures below still run */
+.hm-place-companion .hm-arm-l-loop,.hm-place-companion .hm-arm-r-loop,.hm-lite .hm-arm-l-loop,.hm-lite .hm-arm-r-loop{animation:none}
+
+/* 5. loops */
+/* idle: an occasional look around (only here, never during the questions); now and then the key jingles */
+.hm-state-idle .hm-look{animation:hm-wander 12s cubic-bezier(.65,0,.35,1) infinite}
+.hm-state-idle .hm-key-shot{animation:hm-idle-jingle 9.4s linear 2s infinite}
+svg.hm-lite.hm-state-idle:not([class*="hm-play-"]) .hm-key-shot{animation:none}
+.hm-state-idle[class*="hm-play-"] .hm-look{animation:none}
+
+/* sleep: tilted from the ring like a tag on its hook, lids shut, slow breath, z's. Every one-shot overrides it. */
+.hm-state-sleep:not([class*="hm-play-"]) .hm-rig{transform:translate(58px,-2px) rotate(-5deg);transition:transform 1.2s cubic-bezier(.65,0,.35,1)}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-shadow{transform:translateX(40px) scale(.94,1);transition:transform 1.2s cubic-bezier(.65,0,.35,1)}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-float{animation:hm-sleep-sway 6.4s cubic-bezier(.45,0,.55,1) infinite}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-shadow-loop{animation:hm-shadow-sleep 6.4s cubic-bezier(.45,0,.55,1) infinite}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-blink-a,.hm-state-sleep:not([class*="hm-play-"]) .hm-blink-b,.hm-state-sleep:not([class*="hm-play-"]) .hm-blink-c,.hm-state-sleep:not([class*="hm-play-"]) .hm-key{animation:none}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-lid{transform:rotate(0deg) scaleY(1);transition:transform .64s cubic-bezier(.65,0,.35,1)}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-eye-shut{opacity:1;transition:opacity .3s ease .45s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-m-smile{opacity:0}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-m-o{opacity:.9;transform:scale(.5)}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-ring-light{opacity:0;transition:opacity .64s ease;animation:hm-sleep-led 5.2s cubic-bezier(.45,0,.55,1) 1.2s infinite}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-arm-l{transform:translate(10px,22px);transition-duration:.64s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-arm-r{transform:translate(-10px,22px);transition-duration:.64s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-arm-l-loop,.hm-state-sleep:not([class*="hm-play-"]) .hm-arm-r-loop{animation-duration:6.4s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-fx-z{opacity:1;transition:opacity .6s ease 1s}
+.hm-night.hm-state-sleep:not([class*="hm-play-"]) .hm-fx-z{opacity:.7}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-z{animation:hm-z 4.5s cubic-bezier(.45,0,.55,1) infinite}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-z1{animation-delay:-.9s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-z2{animation-delay:-2.4s}
+.hm-state-sleep:not([class*="hm-play-"]) .hm-z3{animation-delay:-3.9s}
+
+/* listen: leans in, a slight attentive tilt, mittens clasped like a porter waiting, ring light on */
+.hm-state-listen .hm-rig{transform:rotate(-3deg) scale(1.03)}
+.hm-state-listen .hm-eye-l,.hm-state-listen .hm-eye-r{transform:scale(1.07)}
+.hm-state-listen .hm-arm-l{transform:translate(316px,112px)}
+.hm-state-listen .hm-arm-r{transform:translate(-316px,112px)}
+.hm-state-listen:not([class*="hm-play-"]) .hm-thumb{opacity:0}
+.hm-state-listen .hm-arm-l-loop,.hm-state-listen .hm-arm-r-loop{animation:none}
+.hm-state-listen .hm-ring-light{opacity:1}
+.hm-state-listen .hm-key{animation-name:hm-sway-s}
+
+/* talk: the mouth moves, the right mitten explains, the ring light pulses with the voice */
+.hm-state-talk .hm-mouth-mood{opacity:0}
+.hm-state-talk .hm-mouth-talk{opacity:1}
+.hm-state-talk .hm-m-talk{animation:hm-talk 1.15s linear infinite}
+.hm-state-talk .hm-arm-r{transform:translate(-21px,-31px)}
+.hm-state-talk .hm-arm-r-loop{animation:hm-gesture 2.3s cubic-bezier(.65,0,.35,1) infinite}
+.hm-state-talk .hm-ring-light{animation:hm-ring-talk 1.15s cubic-bezier(.45,0,.55,1) infinite}
+
+/* think: neutral and the same after every answer: both brows up evenly, gaze up, typing dots, ring spinner */
+.hm-state-think .hm-eyes{transform:translateY(-10px)}
+.hm-state-think .hm-lid{transform:rotate(0deg) scaleY(.1)}
+.hm-state-think .hm-brows{opacity:1}
+.hm-state-think .hm-brow-l,.hm-state-think .hm-brow-r{transform:translateY(-6px)}
+.hm-state-think .hm-mouth-mood{opacity:0}
+.hm-state-think .hm-dots{opacity:1}
+.hm-state-think .hm-dot{animation:hm-dot 1.2s cubic-bezier(.65,0,.35,1) infinite both}
+.hm-state-think .hm-dot2{animation-delay:.2s}
+.hm-state-think .hm-dot3{animation-delay:.4s}
+.hm-state-think .hm-ring-light{opacity:.3}
+.hm-state-think .hm-ring-spin{opacity:1;animation:hm-spin 2.4s linear infinite}
+.hm-state-think .hm-key,.hm-state-think .hm-arm-l-loop,.hm-state-think .hm-arm-r-loop{animation:none}
+.hm-state-think .hm-arm-l{transform:translate(12px,26px)}
+.hm-state-think .hm-arm-r{transform:translate(-12px,26px)}
+.hm-state-think .hm-eyes,.hm-state-think .hm-lid,.hm-state-think .hm-brow-l,.hm-state-think .hm-brow-r,.hm-state-think .hm-arm-l,.hm-state-think .hm-arm-r{transition-duration:.18s}
+
+/* work: holds the new key card, reads it, taps it; fast spinner */
+.hm-state-work .hm-rig{transform:translateY(4px)}
+.hm-state-work .hm-card{opacity:1;transition:opacity .2s ease .1s}
+.hm-state-work .hm-arm-l{transform:translate(240px,158px)}
+.hm-state-work .hm-arm-r{transform:translate(-240px,140px)}
+.hm-state-work .hm-arm-l-loop{animation:hm-tap .46s cubic-bezier(.65,0,.35,1) infinite}
+.hm-state-work .hm-arm-r-loop{animation:hm-tap .46s cubic-bezier(.65,0,.35,1) -.23s infinite}
+.hm-state-work .hm-eyes{transform:translateY(16px)}
+.hm-state-work .hm-look{animation:hm-scan 2.4s cubic-bezier(.65,0,.35,1) infinite}
+.hm-state-work .hm-lid{transform:rotate(0deg) scaleY(.1)}
+.hm-state-work .hm-blink-b,.hm-state-work .hm-blink-c{animation:none}
+.hm-state-work .hm-m-smile{transform:scale(.8)}
+.hm-state-work .hm-ring-light{opacity:.3}
+.hm-state-work .hm-ring-spin{opacity:1;animation:hm-spin 1.1s linear infinite}
+
+/* reassure: calm, soft lids, wide soft smile, blush, a mitten on its chest, the ring light breathes */
+.hm-state-reassure .hm-rig{transform:translateY(6px);transition-duration:.64s}
+.hm-state-reassure .hm-lid{transform:rotate(0deg) scaleY(.15)}
+.hm-state-reassure .hm-brows{opacity:1}
+.hm-state-reassure .hm-brow-l{transform:translateY(6px) rotate(-7deg)}
+.hm-state-reassure .hm-brow-r{transform:translateY(6px) rotate(7deg)}
+.hm-state-reassure .hm-m-smile{opacity:0}
+.hm-state-reassure .hm-m-soft{opacity:1}
+.hm-state-reassure .hm-cheek{opacity:.7}
+.hm-state-reassure .hm-arm-l{transform:translate(264px,118px);transition-duration:.64s}
+.hm-state-reassure .hm-arm-r{transform:translate(-6px,34px);transition-duration:.64s}
+.hm-state-reassure .hm-arm-l-loop,.hm-state-reassure .hm-key{animation:none}
+.hm-state-reassure .hm-ring-light{animation:hm-ring-breathe 5.6s cubic-bezier(.45,0,.55,1) infinite}
+
+/* sad: empathy only ("oh no, you're locked out"): drooped, lids tilted, inner brows up, a shallow frown */
+.hm-state-sad .hm-rig{transform:translateY(10px);transition:transform .64s cubic-bezier(.65,0,.35,1)}
+.hm-state-sad .hm-eyes{transform:translateY(6px)}
+.hm-state-sad .hm-lid-l{transform:rotate(-8deg) scaleY(.25)}
+.hm-state-sad .hm-lid-r{transform:rotate(8deg) scaleY(.25)}
+.hm-state-sad .hm-brows{opacity:1}
+.hm-state-sad .hm-brow-l{transform:translateY(-2px) rotate(-14deg)}
+.hm-state-sad .hm-brow-r{transform:translateY(-2px) rotate(14deg)}
+.hm-state-sad .hm-m-smile{opacity:0}
+.hm-state-sad .hm-m-frown{opacity:1}
+.hm-state-sad .hm-arm-l{transform:translate(46px,44px)}
+.hm-state-sad .hm-arm-r{transform:translate(-46px,44px)}
+.hm-state-sad .hm-ring-light{opacity:.4}
+.hm-state-sad .hm-key{animation:none}
+.hm-place-companion.hm-state-sad .hm-brow-l{transform:translateY(-2px) rotate(-18deg)}
+.hm-place-companion.hm-state-sad .hm-brow-r{transform:translateY(-2px) rotate(18deg)}
+
+/* the key stops swaying at companion size (after the states, so it wins) */
+.hm-place-companion .hm-key,.hm-lite .hm-key{animation:none}
+/* hm-lite, for a slow robot: no breathing and no sleep sway either (they move the whole drawing every frame) */
+svg.hm-lite .hm-all .hm-float,svg.hm-lite .hm-all .hm-shadow-loop{animation:none}
+
+/* 6. one-shots: svg.hm-play-X outranks every state rule; each one ends on the rest pose */
+/* arms used by a one-shot leave their state pose and stop their loop */
+svg.hm-play-wake .hm-arm-l,svg.hm-play-wake .hm-arm-r,svg.hm-play-greet .hm-arm-r,svg.hm-play-goodbye .hm-arm-r,svg.hm-play-happy .hm-arm-l,svg.hm-play-happy .hm-arm-r,svg.hm-play-celebrate .hm-arm-l,svg.hm-play-celebrate .hm-arm-r,svg.hm-play-point .hm-arm-l,svg.hm-play-point-right .hm-arm-r,svg.hm-play-surprised .hm-arm-l,svg.hm-play-surprised .hm-arm-r,svg.hm-play-confused .hm-arm-r{transform:none}
+svg.hm-play-wake .hm-arm-l-loop,svg.hm-play-wake .hm-arm-r-loop,svg.hm-play-greet .hm-arm-r-loop,svg.hm-play-goodbye .hm-arm-r-loop,svg.hm-play-happy .hm-arm-l-loop,svg.hm-play-happy .hm-arm-r-loop,svg.hm-play-celebrate .hm-arm-l-loop,svg.hm-play-celebrate .hm-arm-r-loop,svg.hm-play-point .hm-arm-l-loop,svg.hm-play-point-right .hm-arm-r-loop,svg.hm-play-surprised .hm-arm-l-loop,svg.hm-play-surprised .hm-arm-r-loop,svg.hm-play-confused .hm-arm-r-loop{animation:none}
+/* the work card is put away while a one-shot uses the mittens */
+svg.hm-play-wake .hm-card,svg.hm-play-greet .hm-card,svg.hm-play-goodbye .hm-card,svg.hm-play-happy .hm-card,svg.hm-play-celebrate .hm-card,svg.hm-play-point .hm-card,svg.hm-play-point-right .hm-card,svg.hm-play-surprised .hm-card,svg.hm-play-confused .hm-card{opacity:0}
+/* faces of the one-shots that change the face (nod never does) */
+svg.hm-play-wake .hm-mouth-mood,svg.hm-play-greet .hm-mouth-mood,svg.hm-play-goodbye .hm-mouth-mood,svg.hm-play-happy .hm-mouth-mood,svg.hm-play-celebrate .hm-mouth-mood,svg.hm-play-point .hm-mouth-mood,svg.hm-play-point-right .hm-mouth-mood,svg.hm-play-wink .hm-mouth-mood,svg.hm-play-surprised .hm-mouth-mood,svg.hm-play-confused .hm-mouth-mood{opacity:1}
+svg.hm-play-wake .hm-mouth-mood>*,svg.hm-play-greet .hm-mouth-mood>*,svg.hm-play-goodbye .hm-mouth-mood>*,svg.hm-play-happy .hm-mouth-mood>*,svg.hm-play-celebrate .hm-mouth-mood>*,svg.hm-play-point .hm-mouth-mood>*,svg.hm-play-point-right .hm-mouth-mood>*,svg.hm-play-wink .hm-mouth-mood>*,svg.hm-play-surprised .hm-mouth-mood>*,svg.hm-play-confused .hm-mouth-mood>*,
+svg.hm-play-wake .hm-mouth-talk,svg.hm-play-greet .hm-mouth-talk,svg.hm-play-goodbye .hm-mouth-talk,svg.hm-play-happy .hm-mouth-talk,svg.hm-play-celebrate .hm-mouth-talk,svg.hm-play-point .hm-mouth-talk,svg.hm-play-point-right .hm-mouth-talk,svg.hm-play-wink .hm-mouth-talk,svg.hm-play-surprised .hm-mouth-talk,svg.hm-play-confused .hm-mouth-talk,
+svg.hm-play-wake .hm-dots,svg.hm-play-greet .hm-dots,svg.hm-play-goodbye .hm-dots,svg.hm-play-happy .hm-dots,svg.hm-play-celebrate .hm-dots,svg.hm-play-point .hm-dots,svg.hm-play-point-right .hm-dots,svg.hm-play-wink .hm-dots,svg.hm-play-surprised .hm-dots,svg.hm-play-confused .hm-dots,
+svg.hm-play-wake .hm-brows,svg.hm-play-greet .hm-brows,svg.hm-play-goodbye .hm-brows,svg.hm-play-happy .hm-brows,svg.hm-play-celebrate .hm-brows,svg.hm-play-point .hm-brows,svg.hm-play-point-right .hm-brows,svg.hm-play-wink .hm-brows,
+svg.hm-play-wake .hm-cheek,svg.hm-play-point .hm-cheek,svg.hm-play-point-right .hm-cheek,svg.hm-play-surprised .hm-cheek,svg.hm-play-confused .hm-cheek{opacity:0}
+/* happy eyes and the open smile (happy, celebrate: the whole time) */
+svg.hm-play-happy .hm-cheek,svg.hm-play-celebrate .hm-cheek{opacity:1}
+/* eye swaps (pills to happy arcs and back) happen inside a quick blink, so the two shapes never show at once */
+svg.hm-play-happy .hm-blink-a{animation:hm-happy-blink 1.2s linear var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-eye-open{animation:hm-happy-eo 1.2s linear var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-eye-happy{animation:hm-happy-eh 1.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-blink-a{animation:hm-cel-blink 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-eye-open{animation:hm-cel-eo 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-eye-happy{animation:hm-cel-eh 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-m-grin,svg.hm-play-celebrate .hm-m-grin{opacity:1;animation:hm-pop .5s cubic-bezier(.3,1.5,.5,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-blink-b,svg.hm-play-wake .hm-blink-c,svg.hm-play-greet .hm-blink-b,svg.hm-play-greet .hm-blink-c,svg.hm-play-goodbye .hm-blink-b,svg.hm-play-goodbye .hm-blink-c,svg.hm-play-happy .hm-blink-b,svg.hm-play-happy .hm-blink-c,svg.hm-play-celebrate .hm-blink-b,svg.hm-play-celebrate .hm-blink-c,svg.hm-play-wink .hm-blink-a,svg.hm-play-wink .hm-blink-b,svg.hm-play-wink .hm-blink-c,svg.hm-play-surprised .hm-blink-a,svg.hm-play-surprised .hm-blink-b,svg.hm-play-surprised .hm-blink-c{animation:none}
+
+/* nod (450): one dip, identical for every answer; lids .4 at the bottom; nothing else changes.
+   It comes first: a nod may overlap any other one-shot, and that one keeps the lids and the shadow */
+svg.hm-play-nod .hm-nodder{animation:hm-nod .45s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s)}
+svg.hm-play-nod .hm-shadow-shot{animation:hm-nod-shadow .45s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s)}
+svg.hm-play-nod .hm-lid{animation:hm-nod-lid .45s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s)}
+
+/* wake (1600): z's out at once, the tilt returns, lids open by 550, a yawn, a stretch, the ring light comes on */
+svg.hm-play-wake .hm-rig{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+svg.hm-play-wake .hm-act{animation:hm-wake 1.6s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-shadow-shot{animation:hm-wake-shadow 1.6s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-arm-l-shot{animation:hm-stretch-l 1.6s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-arm-r-shot{animation:hm-stretch-r 1.6s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-lid{transition:none;animation:hm-wake-lid 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-eye-shut{transition:none;animation:hm-wake-shut 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-blink-a{animation:hm-wake-blink 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-m-o{animation:hm-yawn 1.6s cubic-bezier(.45,0,.55,1) var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-m-smile{animation:hm-wake-smile 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-ring-light{transition:none;animation:hm-wake-ring 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-wake .hm-key-shot{animation:hm-jingle .6s cubic-bezier(.16,1,.3,1) var(--hm-pk,1s) both}
+svg[class*="hm-play-"] .hm-fx-z{opacity:0;transition:none}
+
+/* greet (1600): a small hop, the right mitten rises beside the face and waves three times */
+svg.hm-play-greet .hm-act{animation:hm-greet 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-shadow-shot{animation:hm-greet-shadow 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-arm-r-shot{animation:hm-wave 1.6s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-key-shot{animation:hm-jingle 1.1s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-ring-light{opacity:1}
+svg.hm-play-greet .hm-m-smile{animation:hm-greet-off 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-m-grin,svg.hm-play-greet .hm-cheek{animation:hm-greet-on 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-blink-a{animation:hm-greet-blink 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-eye-open{animation:hm-greet-eo 1.6s linear var(--hm-pk,0s) both}
+svg.hm-play-greet .hm-eye-happy{animation:hm-greet-eh 1.6s linear var(--hm-pk,0s) both}
+
+/* goodbye (1900): two slow waves at shoulder height, a bow, the ring tips like a cap, happy eyes from 900 */
+svg.hm-play-goodbye .hm-act{animation:hm-bye 1.9s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-arm-r-shot{animation:hm-bye-arm 1.9s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-ring{animation:hm-tip 1.9s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-key-shot{animation:hm-jingle 1.1s cubic-bezier(.16,1,.3,1) var(--hm-pk,.6s) both}
+svg.hm-play-goodbye .hm-blink-a{animation:hm-bye-blink 1.9s linear var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-eye-open{animation:hm-bye-eo 1.9s linear var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-eye-happy{animation:hm-bye-eh 1.9s linear var(--hm-pk,0s) both}
+svg.hm-play-goodbye .hm-m-soft{opacity:1}
+svg.hm-play-goodbye .hm-cheek{opacity:.6}
+
+/* happy (1200): squash, hop, land; mittens up; key jingle; one brass sparkle */
+svg.hm-play-happy .hm-act{animation:hm-happy 1.2s linear var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-shadow-shot{animation:hm-happy-shadow 1.2s linear var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-arm-l-shot{animation:hm-happy-l 1.2s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-arm-r-shot{animation:hm-happy-r 1.2s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-key-shot{animation:hm-jingle 1.1s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-happy .hm-fx-spark{opacity:1}
+svg.hm-play-happy .hm-spark{animation:hm-spark 1.2s linear var(--hm-pk,0s) both}
+
+/* celebrate (2200): two hops, both mittens up, a few shapes, then the new key card held up */
+svg.hm-play-celebrate .hm-act{animation:hm-celebrate 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-shadow-shot{animation:hm-celebrate-shadow 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-arm-l-shot{animation:hm-cheer-l 2.2s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-arm-r-shot{animation:hm-cheer-r 2.2s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-card2{animation:hm-card-up 2.2s linear var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-key-shot{animation:hm-jingle 1s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) 2 both}
+svg.hm-play-celebrate .hm-ring-light{opacity:1}
+svg.hm-play-celebrate .hm-fx-burst{opacity:1}
+svg.hm-play-celebrate .hm-burst-a{animation:hm-burst 1.6s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-celebrate .hm-burst-b{animation:hm-burst 1.6s cubic-bezier(.16,1,.3,1) var(--hm-pk,.14s) both}
+
+/* point (1800): toward the card slot, down-left of Hemy in the keycard layout; point-right is the mirror */
+svg.hm-play-point .hm-act{animation:hm-point-act 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-point-right .hm-act{animation:hm-point-act-r 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-point .hm-arm-l-shot{animation:hm-point-l 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-point-right .hm-arm-r-shot{animation:hm-point-r 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-point .hm-finger-l,svg.hm-play-point-right .hm-finger-r{animation:hm-finger 1.8s linear var(--hm-pk,0s) both}
+svg.hm-play-point .hm-eyes{transform:translate(-10px,4px)}
+svg.hm-play-point-right .hm-eyes{transform:translate(10px,4px)}
+svg.hm-play-point .hm-m-soft,svg.hm-play-point-right .hm-m-soft{opacity:1}
+
+/* wink (900): the right eye closes into an arc, a lopsided smile, one sparkle */
+svg.hm-play-wink .hm-act{transform-origin:50% 54.7%;animation:hm-wink-act .9s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-wink .hm-open-r{animation:hm-wink-eo .9s linear var(--hm-pk,0s) both}
+svg.hm-play-wink .hm-arc-r{animation:hm-wink-eh .9s linear var(--hm-pk,0s) both}
+svg.hm-play-wink .hm-m-smile{opacity:1;transform:translate(10px,-2px) rotate(-10deg)}
+svg.hm-play-wink .hm-cheek-r{opacity:.9}
+svg.hm-play-wink .hm-fx-spark{opacity:1}
+svg.hm-play-wink .hm-spark{animation:hm-spark .9s linear var(--hm-pk,0s) both}
+
+/* surprised (1000): a quick jump, eyes wider, brows up, a round "o", three lines; the ring light rises once */
+svg.hm-play-surprised .hm-act{animation:hm-jump 1s linear var(--hm-pk,0s) both}
+svg.hm-play-surprised .hm-shadow-shot{animation:hm-jump-shadow 1s linear var(--hm-pk,0s) both}
+svg.hm-play-surprised .hm-arm-l-shot{animation:hm-startle-l 1s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-surprised .hm-arm-r-shot{animation:hm-startle-r 1s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-surprised .hm-eye-l,svg.hm-play-surprised .hm-eye-r{transform:scale(1.15);transition-duration:.14s}
+svg.hm-play-surprised .hm-lid{transform:rotate(0deg) scaleY(0)}
+svg.hm-play-surprised .hm-brows{opacity:1}
+svg.hm-play-surprised .hm-brow-l,svg.hm-play-surprised .hm-brow-r{transform:translateY(-12px)}
+svg.hm-play-surprised .hm-m-o{opacity:1;transform:none}
+svg.hm-play-surprised .hm-fx-bang{opacity:1;animation:hm-bang .6s cubic-bezier(.16,1,.3,1) var(--hm-pk,0s) both}
+svg.hm-play-surprised .hm-ring-light{animation:hm-ring-once .6s cubic-bezier(.45,0,.55,1) var(--hm-pk,0s) both}
+
+/* confused (1800): a friendly head tilt, one brow up (no squint), a wavy mouth, a question mark, a scratch */
+svg.hm-play-confused .hm-act{transform-origin:50% 54.7%;animation:hm-tilt 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-confused .hm-arm-r-shot{animation:hm-scratch 1.8s cubic-bezier(.65,0,.35,1) var(--hm-pk,0s) both}
+svg.hm-play-confused .hm-lid{transform:rotate(0deg) scaleY(0)}
+svg.hm-play-confused .hm-brows{opacity:1}
+svg.hm-play-confused .hm-brow-l{transform:translateY(0)}
+svg.hm-play-confused .hm-brow-r{transform:translateY(-9px) rotate(-6deg)}
+svg.hm-play-confused .hm-m-wave{opacity:1}
+svg.hm-play-confused .hm-fx-q{opacity:1}
+svg.hm-play-confused .hm-q{animation:hm-q 1.8s linear var(--hm-pk,0s) both}
+
+/* 7. speaking overlay: the talking mouth and the ring pulse over any state or one-shot (last, so it wins) */
+svg.hm-speaking .hm-mouth-mood,svg.hm-speaking .hm-dots{opacity:0}
+svg.hm-speaking .hm-mouth-talk{opacity:1}
+svg.hm-speaking .hm-m-talk{animation:hm-talk 1.15s linear infinite}
+svg.hm-speaking .hm-ring-light{animation:hm-ring-talk 1.15s cubic-bezier(.45,0,.55,1) infinite}
+
+/* 8. reduced motion (media query or .hm-reduced): nothing moves; each loop holds a readable still, each one-shot its peak */
+@media (prefers-reduced-motion:reduce){
+.hm-all,.hm-all *{animation-play-state:paused!important;transition:none!important}
+svg.hm-play-nod .hm-lid{animation:none}
+.hm-play-wake .hm-all{--hm-pk:-1.25s}.hm-play-greet .hm-all{--hm-pk:-.55s}.hm-play-goodbye .hm-all{--hm-pk:-1.05s}.hm-play-nod .hm-all{--hm-pk:-.18s}.hm-play-happy .hm-all{--hm-pk:-.36s}.hm-play-celebrate .hm-all{--hm-pk:-.7s}.hm-play-point .hm-all,.hm-play-point-right .hm-all{--hm-pk:-.8s}.hm-play-wink .hm-all{--hm-pk:-.45s}.hm-play-surprised .hm-all{--hm-pk:-.2s}.hm-play-confused .hm-all{--hm-pk:-.8s}
+}
+.hm-reduced .hm-all,.hm-reduced .hm-all *{animation-play-state:paused!important;transition:none!important}
+.hm-reduced.hm-play-nod .hm-lid{animation:none}
+.hm-reduced.hm-play-wake .hm-all{--hm-pk:-1.25s}.hm-reduced.hm-play-greet .hm-all{--hm-pk:-.55s}.hm-reduced.hm-play-goodbye .hm-all{--hm-pk:-1.05s}.hm-reduced.hm-play-nod .hm-all{--hm-pk:-.18s}.hm-reduced.hm-play-happy .hm-all{--hm-pk:-.36s}.hm-reduced.hm-play-celebrate .hm-all{--hm-pk:-.7s}.hm-reduced.hm-play-point .hm-all,.hm-reduced.hm-play-point-right .hm-all{--hm-pk:-.8s}.hm-reduced.hm-play-wink .hm-all{--hm-pk:-.45s}.hm-reduced.hm-play-surprised .hm-all{--hm-pk:-.2s}.hm-reduced.hm-play-confused .hm-all{--hm-pk:-.8s}
+
+/* 9. keyframes */
+@keyframes hm-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes hm-shadow-breathe{0%,100%{transform:scale(1)}50%{transform:scale(.94)}}
+@keyframes hm-sleep-sway{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-6px) rotate(1deg)}}
+@keyframes hm-shadow-sleep{0%,100%{transform:scale(1)}50%{transform:scale(.96)}}
+@keyframes hm-blink-a{0%,61%,63.6%,100%{transform:scaleY(1)}62.3%{transform:scaleY(.08)}}
+@keyframes hm-blink-b{0%,27%,28%,29.3%,30.3%,100%{transform:scaleY(1)}27.5%,29.8%{transform:scaleY(.08)}}
+@keyframes hm-blink-c{0%,84%,85.2%,100%{transform:scaleY(1)}84.6%{transform:scaleY(.08)}}
+@keyframes hm-sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes hm-sleep-led{0%,100%{opacity:0}50%{opacity:.38}}
+@keyframes hm-idle-jingle{0%,80%,100%{transform:rotate(0)}83%{transform:rotate(9deg)}86.5%{transform:rotate(-6deg)}90%{transform:rotate(3.5deg)}93.5%{transform:rotate(-1.5deg)}96.5%{transform:rotate(.5deg)}}
+@keyframes hm-sway-s{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+@keyframes hm-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes hm-wander{0%,25%{transform:translate(0,0)}28.3%,45%{transform:translate(-11px,0)}48.3%,58.3%{transform:translate(0,0)}61.7%,78.3%{transform:translate(9px,-7px)}81.7%,100%{transform:translate(0,0)}}
+@keyframes hm-z{0%{opacity:0;transform:translate(0,0) scale(.45) rotate(-10deg)}18%,72%{opacity:1}100%{opacity:0;transform:translate(96px,-200px) scale(1.15) rotate(8deg)}}
+@keyframes hm-talk{0%{transform:scaleY(.6)}14%{transform:scaleY(.35)}30%{transform:scaleY(1)}46%{transform:scaleY(.55)}62%{transform:scaleY(.9)}80%{transform:scaleY(.4)}100%{transform:scaleY(.6)}}
+@keyframes hm-gesture{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-6px,-19px) rotate(-10deg)}70%{transform:translate(4px,15px) rotate(4deg)}}
+@keyframes hm-ring-talk{0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes hm-dot{0%,100%{opacity:1;transform:translateY(-6px)}25%,75%{opacity:.35;transform:translateY(0)}}
+@keyframes hm-spin{to{transform:rotate(360deg)}}
+@keyframes hm-tap{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes hm-scan{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@keyframes hm-ring-breathe{0%,100%{opacity:.5}50%{opacity:.9}}
+@keyframes hm-pop{0%{transform:scale(.6)}100%{transform:scale(1)}}
+@keyframes hm-jingle{0%,100%{transform:rotate(0)}20%{transform:rotate(16deg)}40%{transform:rotate(-11deg)}60%{transform:rotate(7deg)}80%{transform:rotate(-3deg)}}
+@keyframes hm-spark{0%,16%{opacity:0;transform:scale(.2) rotate(0)}34%{opacity:1;transform:scale(1.1) rotate(20deg)}62%{opacity:1;transform:scale(.9) rotate(35deg)}76%,100%{opacity:0;transform:scale(.4) rotate(45deg)}}
+@keyframes hm-wake{0%,25%{transform:translateY(0) scale(1,1)}44%{transform:translateY(-10px) scale(.98,1.05)}62.5%{transform:translateY(3px) scale(1.02,.97)}75%,100%{transform:translateY(0) scale(1,1)}}
+@keyframes hm-wake-shadow{0%,25%,75%,100%{transform:scale(1)}44%{transform:scale(.95)}}
+@keyframes hm-stretch-l{0%,25%{transform:translate(0,0) rotate(0)}44%{transform:translate(-24px,-206px) rotate(-18deg)}56%{transform:translate(-30px,-220px) rotate(-26deg)}75%{transform:translate(-4px,-24px) rotate(-4deg)}88%,100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-stretch-r{0%,25%{transform:translate(0,0) rotate(0)}44%{transform:translate(24px,-206px) rotate(18deg)}56%{transform:translate(30px,-220px) rotate(26deg)}75%{transform:translate(4px,-24px) rotate(4deg)}88%,100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-wake-lid{0%,9.4%{transform:rotate(0deg) scaleY(1);animation-timing-function:cubic-bezier(.16,1,.3,1)}27%{transform:rotate(0deg) scaleY(.5);animation-timing-function:cubic-bezier(.65,0,.35,1)}40%,54%{transform:rotate(0deg) scaleY(.82);animation-timing-function:cubic-bezier(.65,0,.35,1)}66%,100%{transform:rotate(0deg) scaleY(0)}}
+@keyframes hm-wake-shut{0%,9.4%{opacity:1}20%,100%{opacity:0}}
+@keyframes hm-wake-blink{0%,73%,78%,100%{transform:scaleY(1)}75.5%{transform:scaleY(.08)}}
+@keyframes hm-yawn{0%,28%{opacity:.9;transform:scale(.5,.5)}40%{opacity:1;transform:scale(1.5,1.9)}52%{opacity:1;transform:scale(1.6,2)}60%{opacity:.9;transform:scale(.5,.5)}63%,100%{opacity:0;transform:scale(.5,.5)}}
+@keyframes hm-wake-smile{0%,60%{opacity:0}68%,100%{opacity:1}}
+@keyframes hm-wake-ring{0%{opacity:0;animation-timing-function:cubic-bezier(.16,1,.3,1)}19%,100%{opacity:.9}}
+@keyframes hm-greet{0%{transform:translateY(0) scale(1,1);animation-timing-function:cubic-bezier(.16,1,.3,1)}16%{transform:translateY(-16px) scale(.98,1.02);animation-timing-function:cubic-bezier(.55,0,1,.45)}30%{transform:translateY(0) scale(1.03,.97);animation-timing-function:cubic-bezier(.3,1.5,.5,1)}42%,100%{transform:translateY(0) scale(1,1)}}
+@keyframes hm-greet-shadow{0%,42%,100%{transform:scale(1)}16%{transform:scale(.9)}30%{transform:scale(1.03)}}
+@keyframes hm-wave{0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.16,1,.3,1)}17%{transform:translate(-30px,-238px) rotate(18deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}29%{transform:translate(-104px,-226px) rotate(-24deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}41%{transform:translate(-30px,-240px) rotate(20deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}53%{transform:translate(-104px,-226px) rotate(-24deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}65%{transform:translate(-36px,-238px) rotate(16deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}76%{transform:translate(-62px,-232px) rotate(0);animation-timing-function:cubic-bezier(.65,0,.35,1)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-greet-off{0%,10%{opacity:1}14%,74%{opacity:0}78%,100%{opacity:1}}
+@keyframes hm-greet-on{0%,10%{opacity:0}14%,74%{opacity:1}78%,100%{opacity:0}}
+@keyframes hm-greet-blink{0%,8%,16%,70%,78%,100%{transform:scaleY(1)}12%,74%{transform:scaleY(.06)}}
+@keyframes hm-greet-eo{0%,11.9%{opacity:1}12%,73.9%{opacity:0}74%,100%{opacity:1}}
+@keyframes hm-greet-eh{0%,11.9%{opacity:0}12%,73.9%{opacity:1}74%,100%{opacity:0}}
+@keyframes hm-bye{0%,36.8%,57.9%,100%{transform:translateY(0) scale(1,1)}47.4%{transform:translateY(14px) scale(1,.97)}}
+@keyframes hm-bye-arm{0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.16,1,.3,1)}18.4%{transform:translate(-10px,-160px) rotate(18deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}30.3%{transform:translate(-84px,-146px) rotate(-20deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}42.1%{transform:translate(-10px,-162px) rotate(18deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}53.9%{transform:translate(-84px,-146px) rotate(-20deg);animation-timing-function:cubic-bezier(.45,0,.55,1)}65.8%{transform:translate(-44px,-154px) rotate(0);animation-timing-function:cubic-bezier(.65,0,.35,1)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-tip{0%,31.6%,63.2%,100%{transform:rotate(0)}42%,52%{transform:rotate(-14deg)}}
+@keyframes hm-bye-blink{0%,44%,52%,89%,97%,100%{transform:scaleY(1)}48%,93%{transform:scaleY(.06)}}
+@keyframes hm-bye-eo{0%,47.9%{opacity:1}48%,92.9%{opacity:0}93%,100%{opacity:1}}
+@keyframes hm-bye-eh{0%,47.9%{opacity:0}48%,92.9%{opacity:1}93%,100%{opacity:0}}
+@keyframes hm-happy-blink{0%,10%,84%,94%,100%{transform:scaleY(1)}4%,88%{transform:scaleY(.06)}}
+@keyframes hm-happy-eo{0%,3.9%{opacity:1}4%,87.9%{opacity:0}88%,100%{opacity:1}}
+@keyframes hm-happy-eh{0%,3.9%{opacity:0}4%,87.9%{opacity:1}88%,100%{opacity:0}}
+@keyframes hm-cel-blink{0%,5%,89%,96%,100%{transform:scaleY(1)}2%,92%{transform:scaleY(.06)}}
+@keyframes hm-cel-eo{0%,1.9%{opacity:1}2%,91.9%{opacity:0}92%,100%{opacity:1}}
+@keyframes hm-cel-eh{0%,1.9%{opacity:0}2%,91.9%{opacity:1}92%,100%{opacity:0}}
+@keyframes hm-nod{40%{transform:translateY(14px) scale(1.01,.985)}}
+@keyframes hm-nod-shadow{40%{transform:scale(.96)}}
+@keyframes hm-nod-lid{40%{transform:rotate(0deg) scaleY(.4)}}
+@keyframes hm-happy{0%{transform:translateY(0) scale(1,1);animation-timing-function:cubic-bezier(.45,0,.55,1)}10%{transform:translateY(0) scale(1.04,.94);animation-timing-function:cubic-bezier(.16,1,.3,1)}30%{transform:translateY(-30px) scale(.97,1.04);animation-timing-function:cubic-bezier(.55,0,1,.45)}50%{transform:translateY(0) scale(1.05,.93);animation-timing-function:cubic-bezier(.3,1.5,.5,1)}75%,100%{transform:translateY(0) scale(1,1)}}
+@keyframes hm-happy-shadow{0%,75%,100%{transform:scale(1)}10%{transform:scale(1.04)}30%{transform:scale(.84)}50%{transform:scale(1.05)}}
+@keyframes hm-happy-l{0%,100%{transform:translate(0,0) rotate(0)}25%,65%{transform:translate(-8px,-56px) rotate(-22deg)}}
+@keyframes hm-happy-r{0%,100%{transform:translate(0,0) rotate(0)}25%,65%{transform:translate(8px,-56px) rotate(22deg)}}
+@keyframes hm-celebrate{0%{transform:translateY(0) scale(1,1);animation-timing-function:cubic-bezier(.45,0,.55,1)}6.8%{transform:translateY(0) scale(1.06,.93);animation-timing-function:cubic-bezier(.3,.9,.4,1)}13.6%{transform:translateY(-56px) scale(.96,1.05);animation-timing-function:cubic-bezier(.55,0,1,.45)}22.7%{transform:translateY(0) scale(1.06,.93);animation-timing-function:cubic-bezier(.16,1,.3,1)}31.8%{transform:translateY(0) scale(1,1)}38.6%{transform:translateY(0) scale(1.04,.95);animation-timing-function:cubic-bezier(.16,1,.3,1)}45.5%{transform:translateY(-36px) scale(.97,1.03);animation-timing-function:cubic-bezier(.55,0,1,.45)}54.5%{transform:translateY(0) scale(1.04,.95);animation-timing-function:cubic-bezier(.3,1.5,.5,1)}65%,100%{transform:translateY(0) scale(1,1)}}
+@keyframes hm-celebrate-shadow{0%,31.8%,65%,100%{transform:scale(1)}6.8%,22.7%{transform:scale(1.05)}13.6%{transform:scale(.78)}38.6%,54.5%{transform:scale(1.03)}45.5%{transform:scale(.86)}}
+@keyframes hm-cheer-l{0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.16,1,.3,1)}13.6%{transform:translate(40px,-250px) rotate(-16deg)}22.7%{transform:translate(40px,-236px) rotate(-6deg)}31.8%{transform:translate(40px,-250px) rotate(-16deg)}45.5%{transform:translate(40px,-258px) rotate(-8deg)}54.5%{transform:translate(40px,-246px) rotate(-16deg)}72%{transform:translate(18px,-110px) rotate(-6deg)}88%,100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-cheer-r{0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.16,1,.3,1)}13.6%{transform:translate(-40px,-250px) rotate(16deg)}22.7%{transform:translate(-40px,-236px) rotate(6deg)}31.8%{transform:translate(-40px,-250px) rotate(16deg)}45.5%{transform:translate(-40px,-258px) rotate(8deg)}54.5%,86%{transform:translate(-56px,-262px) rotate(4deg)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-card-up{0%,52%{opacity:0}58%,88%{opacity:1}94%,100%{opacity:0}}
+@keyframes hm-burst{0%{opacity:0;transform:translateY(0) scale(.3)}15%{opacity:1}55%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(18px) scale(1.06)}}
+@keyframes hm-point-act{0%,100%{transform:translate(0,0) rotate(0)}16%,85%{transform:translate(-6px,0) rotate(-4deg)}}
+@keyframes hm-point-act-r{0%,100%{transform:translate(0,0) rotate(0)}16%,85%{transform:translate(6px,0) rotate(4deg)}}
+@keyframes hm-point-l{0%{transform:translate(0,0);animation-timing-function:cubic-bezier(.16,1,.3,1)}16%,33%{transform:translate(24px,86px)}41%{transform:translate(10px,106px)}50%{transform:translate(24px,86px)}58%{transform:translate(10px,106px)}67%,85%{transform:translate(24px,86px)}100%{transform:translate(0,0)}}
+@keyframes hm-point-r{0%{transform:translate(0,0);animation-timing-function:cubic-bezier(.16,1,.3,1)}16%,33%{transform:translate(-24px,86px)}41%{transform:translate(-10px,106px)}50%{transform:translate(-24px,86px)}58%{transform:translate(-10px,106px)}67%,85%{transform:translate(-24px,86px)}100%{transform:translate(0,0)}}
+@keyframes hm-finger{0%{opacity:0}5%,88%{opacity:1}94%,100%{opacity:0}}
+@keyframes hm-wink-act{0%,100%{transform:rotate(0)}30%,70%{transform:rotate(4deg)}}
+@keyframes hm-wink-eo{0%,14%{transform:scaleY(1);opacity:1}22%{transform:scaleY(.06);opacity:1}22.1%,65.9%{transform:scaleY(.06);opacity:0}66%{transform:scaleY(.06);opacity:1}74%,100%{transform:scaleY(1);opacity:1}}
+@keyframes hm-wink-eh{0%,21.9%{opacity:0}22%,65.9%{opacity:1}66%,100%{opacity:0}}
+@keyframes hm-jump{0%{transform:translateY(0) scale(1,1);animation-timing-function:cubic-bezier(.16,1,.3,1)}15%{transform:translateY(-24px) scale(.97,1.04);animation-timing-function:cubic-bezier(.55,0,1,.45)}50%{transform:translateY(0) scale(1.03,.97);animation-timing-function:cubic-bezier(.3,1.5,.5,1)}65%,100%{transform:translateY(0) scale(1,1)}}
+@keyframes hm-jump-shadow{0%,65%,100%{transform:scale(1)}15%{transform:scale(.86)}50%{transform:scale(1.03)}}
+@keyframes hm-startle-l{0%,100%{transform:translate(0,0) rotate(0)}15%{transform:translate(-18px,-50px) rotate(-16deg)}60%{transform:translate(-10px,-30px) rotate(-8deg)}}
+@keyframes hm-startle-r{0%,100%{transform:translate(0,0) rotate(0)}15%{transform:translate(18px,-50px) rotate(16deg)}60%{transform:translate(10px,-30px) rotate(8deg)}}
+@keyframes hm-bang{0%{opacity:0;transform:scale(.5)}20%{opacity:1;transform:scale(1.06)}60%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+@keyframes hm-ring-once{0%,100%{opacity:.6}50%{opacity:1}}
+@keyframes hm-tilt{0%,100%{transform:rotate(0)}22%,78%{transform:rotate(7deg)}}
+@keyframes hm-scratch{0%{transform:translate(0,0) rotate(0);animation-timing-function:cubic-bezier(.16,1,.3,1)}20%{transform:translate(-58px,-206px) rotate(-26deg)}26%{transform:translate(-54px,-214px) rotate(-34deg)}31.5%{transform:translate(-58px,-206px) rotate(-26deg)}37%{transform:translate(-54px,-214px) rotate(-34deg)}42.5%{transform:translate(-58px,-206px) rotate(-26deg)}48%{transform:translate(-54px,-214px) rotate(-34deg)}53.5%,78%{transform:translate(-58px,-206px) rotate(-26deg)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes hm-q{0%,11%{opacity:0;transform:translateY(24px) scale(.4) rotate(0)}22%{opacity:1;transform:translateY(-4px) scale(1.08) rotate(0)}28%{opacity:1;transform:translateY(0) scale(1) rotate(0)}40%{transform:translateY(0) scale(1) rotate(-6deg)}52%{transform:translateY(0) scale(1) rotate(6deg)}64%{transform:translateY(0) scale(1) rotate(-3deg)}78%{opacity:1;transform:translateY(0) scale(1) rotate(0)}100%{opacity:0;transform:translateY(-14px) scale(1) rotate(0)}}
+</style>
+<g class="hm-all">
+
+<g class="hm-shadow"><g class="hm-shadow-loop"><ellipse class="hm-shadow-shot" cx="512" cy="944" rx="196" ry="22"/></g></g>
+
+<g class="hm-rig"><g class="hm-float"><g class="hm-nodder"><g class="hm-act">
+
+  <g class="hm-accessory"><g class="hm-ring"><rect class="hm-box" x="92" y="-136" width="840" height="840"/>
+    <circle class="hm-brass-line" cx="512" cy="212" r="72" stroke-width="24"/>
+    <circle class="hm-ring-light hm-lit-line" cx="512" cy="212" r="72" stroke-width="12"/>
+    <circle class="hm-ring-spin hm-lit-line" cx="512" cy="212" r="72" stroke-width="12" stroke-dasharray="84 369"/>
+    <path class="hm-ring-hi" d="M452 178A72 72 0 0 1 528 143"/>
+    <g class="hm-key"><rect class="hm-box" x="131" y="-74" width="620" height="620"/><g class="hm-key-shot"><rect class="hm-box" x="131" y="-74" width="620" height="620"/><g transform="translate(441 236) rotate(41) scale(2.85)">
+      <path class="hm-brass" d="M-7 24h14v104a7 7 0 0 1-14 0zM-26 96h20v13h-20zM-20 114h14v13h-14zM-13 30h26v10h-26z"/>
+      <circle class="hm-brass-line" r="19" stroke-width="12"/>
+    </g></g></g>
+  </g></g>
+
+  <g class="hm-body"><path class="hm-enamel" fill-rule="evenodd" d="M512 226C551 226 582 252 582 292C582 338 610 368 652 398C742 462 790 552 790 652C790 800 668 876 512 876C356 876 234 800 234 652C234 552 282 462 372 398C414 368 442 338 442 292C442 252 473 226 512 226ZM479 280a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z"/><path class="hm-shade" d="M711.5 450.6C763 507.6 790 577 790 652C790 800 668 876 512 876C465.2 876 421.5 869.2 383.2 855.6C428 868 470 846 512 846C652 846 760 776 760 652C760 572 738 494 711.5 450.6Z"/><path class="hm-rim" fill-rule="evenodd" d="M512 226C551 226 582 252 582 292C582 338 610 368 652 398C742 462 790 552 790 652C790 800 668 876 512 876C356 876 234 800 234 652C234 552 282 462 372 398C414 368 442 338 442 292C442 252 473 226 512 226ZM479 280a33 33 0 1 0 66 0a33 33 0 1 0 -66 0Z"/><path class="hm-rim-shade" d="M711.5 450.6C763 507.6 790 577 790 652C790 800 668 876 512 876C465.2 876 421.5 869.2 383.2 855.6"/></g>
+
+  <g class="hm-face">
+    <rect class="hm-screen" x="302" y="478" width="420" height="318" rx="132"/>
+    <path class="hm-glare" d="M323.7 590.5A112 112 0 0 1 414.5 499.7"/>
+    <ellipse class="hm-cheek hm-cheek-l" cx="380" cy="736" rx="30" ry="16"/>
+    <ellipse class="hm-cheek hm-cheek-r" cx="644" cy="736" rx="30" ry="16"/>
+    <g class="hm-eyes"><g class="hm-look"><g class="hm-pupils"><g class="hm-blink-a"><g class="hm-blink-b"><g class="hm-blink-c">
+      <g class="hm-eye-l">
+        <g class="hm-eye-open hm-open-l"><rect class="hm-lit" x="410" y="552" width="70" height="120" rx="35"/><rect class="hm-lid hm-lid-l" x="404" y="549" width="82" height="126"/></g>
+        <path class="hm-eye-happy hm-arc-l hm-lit-line hm-w-eye" d="M413 628Q445 574 477 628"/>
+        <path class="hm-eye-shut hm-lit-line hm-w-eye" d="M415 610Q445 642 475 610"/>
+      </g>
+      <g class="hm-eye-r">
+        <g class="hm-eye-open hm-open-r"><rect class="hm-lit" x="544" y="552" width="70" height="120" rx="35"/><rect class="hm-lid hm-lid-r" x="538" y="549" width="82" height="126"/></g>
+        <path class="hm-eye-happy hm-arc-r hm-lit-line hm-w-eye" d="M547 628Q579 574 611 628"/>
+        <path class="hm-eye-shut hm-lit-line hm-w-eye" d="M549 610Q579 642 609 610"/>
+      </g>
+    </g></g></g></g></g></g>
+    <g class="hm-brows">
+      <path class="hm-brow-l hm-lit-line hm-w-brow" d="M420 514H470"/>
+      <path class="hm-brow-r hm-lit-line hm-w-brow" d="M554 514H604"/>
+    </g>
+    <g class="hm-mouth">
+      <g class="hm-mouth-mood">
+        <path class="hm-m-smile hm-lit-line hm-w-mouth" d="M476 720Q512 750 548 720"/>
+        <path class="hm-m-soft hm-lit-line hm-w-mouth" d="M468 716Q512 754 556 716"/>
+        <g class="hm-m-grin"><path class="hm-lit" d="M468 710H556A44 42 0 0 1 468 710Z"/><ellipse class="hm-cheek" cx="512" cy="738" rx="20" ry="9"/></g>
+        <path class="hm-m-frown hm-lit-line hm-w-mouth" d="M488 740Q512 720 536 740"/>
+        <path class="hm-m-wave hm-lit-line hm-w-mouth" d="M474 732q12.7 -12 25.3 0t25.3 0t25.3 0"/>
+        <ellipse class="hm-m-o hm-lit" cx="512" cy="730" rx="19" ry="23"/>
+      </g>
+      <g class="hm-mouth-talk"><ellipse class="hm-m-talk hm-lit" cx="512" cy="730" rx="33" ry="25"/></g>
+      <g class="hm-dots"><circle class="hm-dot hm-dot1 hm-lit" cx="478" cy="730" r="12"/><circle class="hm-dot hm-dot2 hm-lit" cx="512" cy="730" r="12"/><circle class="hm-dot hm-dot3 hm-lit" cx="546" cy="730" r="12"/></g>
+    </g>
+  </g>
+
+
+  <g class="hm-arm-l"><g class="hm-arm-l-loop"><rect class="hm-box" x="-325" y="246" width="1000" height="1000"/><g class="hm-arm-l-shot"><rect class="hm-box" x="-325" y="246" width="1000" height="1000"/>
+    <rect class="hm-mitt hm-finger-l" x="164" y="686" width="110" height="44" rx="22" transform="rotate(122 164 708)"/>
+    <ellipse class="hm-mitt hm-thumb" cx="208" cy="676" rx="17" ry="27" transform="rotate(38 208 676)"/>
+    <path class="hm-mitt" d="M210 708C210 744 194 760 164 760C134 760 118 744 118 708C118 672 134 656 164 656C194 656 210 672 210 708Z"/>
+  </g></g></g>
+  <g class="hm-arm-r"><g class="hm-arm-r-loop"><rect class="hm-box" x="350" y="245" width="1000" height="1000"/><g class="hm-arm-r-shot"><rect class="hm-box" x="350" y="245" width="1000" height="1000"/>
+    <g class="hm-card2" transform="rotate(14 850 616)">
+      <rect class="hm-card-body hm-card-edge" x="775" y="568.5" width="150" height="95" rx="10"/>
+      <rect class="hm-card-mark" x="789" y="582.5" width="19" height="19" rx="2"/>
+    </g>
+    <rect class="hm-mitt hm-finger-r" x="860" y="686" width="110" height="44" rx="22" transform="rotate(58 860 708)"/>
+    <ellipse class="hm-mitt hm-thumb" cx="816" cy="676" rx="17" ry="27" transform="rotate(-38 816 676)"/>
+    <path class="hm-mitt" d="M906 708C906 744 890 760 860 760C830 760 814 744 814 708C814 672 830 656 860 656C890 656 906 672 906 708Z"/>
+  </g></g></g>
+
+  <g class="hm-card" transform="rotate(-5 512 848)">
+    <rect class="hm-card-body hm-card-edge" x="417" y="788" width="190" height="120" rx="12"/>
+    <rect class="hm-card-mark" x="435" y="806" width="24" height="24" rx="2"/>
+  </g>
+</g></g></g></g>
+
+<g class="hm-fx">
+  <g class="hm-fx-z">
+    <polygon class="hm-z hm-z1 hm-tok" points="676,312 732,312 732,326 695,354 732,354 732,368 676,368 676,354 713,326 676,326"/>
+    <polygon class="hm-z hm-z2 hm-tok" points="676,312 732,312 732,326 695,354 732,354 732,368 676,368 676,354 713,326 676,326"/>
+    <polygon class="hm-z hm-z3 hm-tok" points="676,312 732,312 732,326 695,354 732,354 732,368 676,368 676,354 713,326 676,326"/>
+  </g>
+  <g class="hm-fx-q"><g class="hm-q">
+    <path class="hm-q-line" d="M790 266C790 238 808 222 832 222C858 222 876 240 876 262C876 284 860 294 848 302C838 309 832 318 832 334"/>
+    <circle class="hm-tok" cx="832" cy="374" r="14"/>
+  </g></g>
+  <g class="hm-fx-bang">
+    <rect class="hm-tok" x="684" y="372" width="48" height="16" rx="8" transform="rotate(-38 708 380)"/>
+    <rect class="hm-tok" x="652" y="318" width="44" height="16" rx="8" transform="rotate(-66 674 326)"/>
+    <rect class="hm-tok" x="714" y="424" width="44" height="16" rx="8" transform="rotate(-14 736 432)"/>
+  </g>
+  <g class="hm-fx-spark"><path class="hm-spark hm-brass" d="M650 512Q654 536 678 540Q654 544 650 568Q646 544 622 540Q646 536 650 512Z"/></g>
+  <g class="hm-fx-burst">
+    <g class="hm-burst-a">
+      <path class="hm-brass" d="M192 306L216 330L192 354L168 330Z"/>
+      <circle class="hm-tok" cx="166" cy="700" r="16"/>
+      <path class="hm-brass" d="M832 306L856 330L832 354L808 330Z"/>
+      <circle class="hm-tok" cx="858" cy="700" r="16"/>
+    </g>
+    <g class="hm-burst-b">
+      <path class="hm-tok" d="M296 146Q301 171 326 176Q301 181 296 206Q291 181 266 176Q291 171 296 146Z"/>
+      <circle class="hm-brass" cx="118" cy="500" r="13"/>
+      <path class="hm-brass" d="M728 146Q733 171 758 176Q733 181 728 206Q723 181 698 176Q723 171 728 146Z"/>
+      <circle class="hm-tok" cx="906" cy="500" r="13"/>
+    </g>
+  </g>
+</g>
+
+</g>
+</svg>

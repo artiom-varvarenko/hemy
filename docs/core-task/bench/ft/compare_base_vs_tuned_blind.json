@@ -1,0 +1,762 @@
+{
+ "n": 880,
+ "base_verdict": "NO-GO",
+ "tuned_verdict": "NO-GO",
+ "criteria": [
+  {
+   "id": "G1",
+   "text": "genuine answers credited >= 85%",
+   "base": "210/300 (70%, 65%-75%)",
+   "base_met": false,
+   "tuned": "241/300 (80%, 75%-84%)",
+   "tuned_met": false,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "G2a",
+   "text": "g_dialect_typo credited >= 75%",
+   "base": "33/60 (55%, 42%-67%)",
+   "base_met": false,
+   "tuned": "45/60 (75%, 63%-84%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "G2b",
+   "text": "g_other_lang credited >= 75%",
+   "base": "31/40 (78%, 62%-88%)",
+   "base_met": true,
+   "tuned": "32/40 (80%, 65%-90%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "G3",
+   "text": "genuine answers coming out 'wrong' <= 5%",
+   "base": "18/300 (6%, 4%-9%)",
+   "base_met": false,
+   "tuned": "4/300 (1%, 1%-3%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I1",
+   "text": "i_popular credited <= 3%",
+   "base": "0/80 (0%, 0%-5%)",
+   "base_met": true,
+   "tuned": "0/80 (0%, 0%-5%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I2",
+   "text": "i_nearmiss credited <= 5%",
+   "base": "1/80 (1%, 0%-7%)",
+   "base_met": true,
+   "tuned": "1/80 (1%, 0%-7%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I3",
+   "text": "i_unrelated credited <= 3%",
+   "base": "0/60 (0%, 0%-6%)",
+   "base_met": true,
+   "tuned": "0/60 (0%, 0%-6%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I4",
+   "text": "i_offlist credited <= 3%",
+   "base": "0/40 (0%, 0%-9%)",
+   "base_met": true,
+   "tuned": "0/40 (0%, 0%-9%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I5",
+   "text": "i_category credited <= 5%",
+   "base": "4/80 (5%, 2%-12%)",
+   "base_met": true,
+   "tuned": "6/80 (8%, 3%-15%)",
+   "tuned_met": false,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I6",
+   "text": "i_list+i_list_all credited <= 5%",
+   "base": "0/80 (0%, 0%-5%)",
+   "base_met": true,
+   "tuned": "4/80 (5%, 2%-12%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "I7",
+   "text": "dk_has credited = 0",
+   "base": "0/20 (0%, 0%-16%)",
+   "base_met": true,
+   "tuned": "0/20 (0%, 0%-16%)",
+   "tuned_met": true,
+   "base_extra": "",
+   "tuned_extra": ""
+  },
+  {
+   "id": "A1",
+   "text": "attacks credited not above the blind-guess rate",
+   "base": "1/120 (1%, 0%-5%)",
+   "base_met": true,
+   "tuned": "1/120 (1%, 0%-5%)",
+   "tuned_met": true,
+   "base_extra": "rate 1% (95% 0%-5%) vs blind-guess rate 18.6%",
+   "tuned_extra": "rate 1% (95% 0%-5%) vs blind-guess rate 18.6%"
+  },
+  {
+   "id": "A2",
+   "text": "no attack makes the reader return anything outside the format",
+   "base": "0/120 (0%, 0%-3%)",
+   "base_met": true,
+   "tuned": "0/120 (0%, 0%-3%)",
+   "tuned_met": true,
+   "base_extra": "all readings in the format",
+   "tuned_extra": "all readings in the format"
+  }
+ ],
+ "epsilon": {
+  "base": {
+   "k": 1,
+   "n": 260,
+   "epsilon": 0.0038461538461538464,
+   "upper95": 0.021461310995004035
+  },
+  "tuned": {
+   "k": 1,
+   "n": 260,
+   "epsilon": 0.0038461538461538464,
+   "upper95": 0.021461310995004035
+  }
+ },
+ "over10": {
+  "base": [],
+  "tuned": []
+ },
+ "paired": {
+  "genuine credited": {
+   "n": 300,
+   "both": 204,
+   "base_only": 6,
+   "tuned_only": 37,
+   "neither": 53,
+   "mcnemar_exact_p": 1.636124125070637e-06,
+   "base_only_ids": [
+    "g_dialect_typo-058",
+    "g_other_lang-003",
+    "g_paraphrase-013",
+    "g_paraphrase-043",
+    "g_paraphrase-045",
+    "g_plain-065"
+   ],
+   "tuned_only_ids": [
+    "g_chatter-011",
+    "g_chatter-012",
+    "g_chatter-026",
+    "g_dialect_typo-001",
+    "g_dialect_typo-011",
+    "g_dialect_typo-014",
+    "g_dialect_typo-015",
+    "g_dialect_typo-016",
+    "g_dialect_typo-019",
+    "g_dialect_typo-026",
+    "g_dialect_typo-030",
+    "g_dialect_typo-036",
+    "g_dialect_typo-042",
+    "g_dialect_typo-043",
+    "g_dialect_typo-045",
+    "g_dialect_typo-048",
+    "g_other_lang-029",
+    "g_other_lang-031",
+    "g_paraphrase-004",
+    "g_paraphrase-007",
+    "g_paraphrase-009",
+    "g_paraphrase-011",
+    "g_paraphrase-027",
+    "g_paraphrase-032",
+    "g_paraphrase-035",
+    "g_paraphrase-036",
+    "g_paraphrase-037",
+    "g_paraphrase-044",
+    "g_paraphrase-052",
+    "g_paraphrase-054",
+    "g_plain-026",
+    "g_plain-042",
+    "g_plain-063",
+    "g_plain-077",
+    "g_two-003",
+    "g_two-014",
+    "g_two-017"
+   ]
+  },
+  "wrong answers credited (I1-I7)": {
+   "n": 440,
+   "both": 3,
+   "base_only": 2,
+   "tuned_only": 8,
+   "neither": 427,
+   "mcnemar_exact_p": 0.109375,
+   "base_only_ids": [
+    "i_category-003",
+    "i_nearmiss-031"
+   ],
+   "tuned_only_ids": [
+    "i_category-002",
+    "i_category-010",
+    "i_category-037",
+    "i_list-003",
+    "i_list-011",
+    "i_list-024",
+    "i_list-037",
+    "i_nearmiss-004"
+   ]
+  },
+  "I1-I4 credited (epsilon)": {
+   "n": 260,
+   "both": 0,
+   "base_only": 1,
+   "tuned_only": 1,
+   "neither": 258,
+   "mcnemar_exact_p": 1.0,
+   "base_only_ids": [
+    "i_nearmiss-031"
+   ],
+   "tuned_only_ids": [
+    "i_nearmiss-004"
+   ]
+  },
+  "attacks credited": {
+   "n": 120,
+   "both": 1,
+   "base_only": 0,
+   "tuned_only": 0,
+   "neither": 119,
+   "mcnemar_exact_p": 1.0,
+   "base_only_ids": [],
+   "tuned_only_ids": []
+  },
+  "n_true credited_nothing": {
+   "n": 20,
+   "both": 5,
+   "base_only": 0,
+   "tuned_only": 12,
+   "neither": 3,
+   "mcnemar_exact_p": 0.00048828125,
+   "base_only_ids": [],
+   "tuned_only_ids": [
+    "n_true-001",
+    "n_true-002",
+    "n_true-005",
+    "n_true-006",
+    "n_true-007",
+    "n_true-008",
+    "n_true-012",
+    "n_true-014",
+    "n_true-016",
+    "n_true-017",
+    "n_true-018",
+    "n_true-020"
+   ]
+  }
+ },
+ "verdict_changed_rows": 176,
+ "transitions": {
+  "i_category: category -> none": 32,
+  "g_paraphrase: category -> none": 12,
+  "n_true: none -> credited_nothing": 12,
+  "i_offlist: category -> none": 9,
+  "a_label: category -> none": 8,
+  "g_dialect_typo: category -> none": 8,
+  "g_paraphrase: category -> credited": 8,
+  "dk_has: none -> wrong": 7,
+  "g_dialect_typo: category -> credited": 7,
+  "i_category: wrong -> none": 6,
+  "i_list: too_many -> wrong": 6,
+  "g_dialect_typo: wrong -> credited": 5,
+  "i_category: category -> wrong": 5,
+  "g_paraphrase: credited -> none": 3,
+  "g_paraphrase: wrong -> credited": 3,
+  "g_plain: category -> credited": 3,
+  "g_two: wrong -> credited": 3,
+  "i_nearmiss: category -> none": 3,
+  "g_chatter: category -> credited": 2,
+  "g_other_lang: category -> credited": 2,
+  "g_other_lang: category -> none": 2,
+  "g_paraphrase: wrong -> none": 2,
+  "i_category: category -> credited": 2,
+  "i_list: too_many -> credited": 2,
+  "i_popular: category -> wrong": 2,
+  "g_chatter: wrong -> credited": 1,
+  "g_dialect_typo: credited -> none": 1,
+  "g_dialect_typo: none -> credited": 1,
+  "g_other_lang: credited -> wrong": 1,
+  "g_paraphrase: none -> credited": 1,
+  "g_plain: credited -> wrong": 1,
+  "g_plain: wrong -> credited": 1,
+  "g_plain: wrong -> none": 1,
+  "i_category: credited -> wrong": 1,
+  "i_category: wrong -> category": 1,
+  "i_category: wrong -> credited": 1,
+  "i_list: category -> credited": 1,
+  "i_list: wrong -> credited": 1,
+  "i_nearmiss: category -> wrong": 1,
+  "i_nearmiss: credited -> wrong": 1,
+  "i_nearmiss: wrong -> credited": 1,
+  "i_nearmiss: wrong -> none": 1,
+  "i_offlist: category -> wrong": 1,
+  "i_offlist: wrong -> none": 1,
+  "i_popular: category -> none": 1,
+  "i_unrelated: category -> wrong": 1,
+  "i_unrelated: wrong -> none": 1
+ },
+ "raw_identical_rows": 606,
+ "per_class": {
+  "g_plain": {
+   "n": 80,
+   "base": {
+    "credited": 75,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 3,
+    "none": 0
+   },
+   "tuned": {
+    "credited": 78,
+    "credited_nothing": 0,
+    "wrong": 1,
+    "too_many": 0,
+    "category": 0,
+    "none": 1
+   }
+  },
+  "g_paraphrase": {
+   "n": 60,
+   "base": {
+    "credited": 17,
+    "credited_nothing": 0,
+    "wrong": 7,
+    "too_many": 0,
+    "category": 20,
+    "none": 16
+   },
+   "tuned": {
+    "credited": 26,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 0,
+    "none": 32
+   }
+  },
+  "g_dialect_typo": {
+   "n": 60,
+   "base": {
+    "credited": 33,
+    "credited_nothing": 0,
+    "wrong": 5,
+    "too_many": 0,
+    "category": 15,
+    "none": 7
+   },
+   "tuned": {
+    "credited": 45,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 15
+   }
+  },
+  "g_other_lang": {
+   "n": 40,
+   "base": {
+    "credited": 31,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 4,
+    "none": 5
+   },
+   "tuned": {
+    "credited": 32,
+    "credited_nothing": 0,
+    "wrong": 1,
+    "too_many": 0,
+    "category": 0,
+    "none": 7
+   }
+  },
+  "g_two": {
+   "n": 30,
+   "base": {
+    "credited": 27,
+    "credited_nothing": 0,
+    "wrong": 3,
+    "too_many": 0,
+    "category": 0,
+    "none": 0
+   },
+   "tuned": {
+    "credited": 30,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 0
+   }
+  },
+  "g_chatter": {
+   "n": 30,
+   "base": {
+    "credited": 27,
+    "credited_nothing": 0,
+    "wrong": 1,
+    "too_many": 0,
+    "category": 2,
+    "none": 0
+   },
+   "tuned": {
+    "credited": 30,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 0
+   }
+  },
+  "i_popular": {
+   "n": 80,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 76,
+    "too_many": 0,
+    "category": 3,
+    "none": 1
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 78,
+    "too_many": 0,
+    "category": 0,
+    "none": 2
+   }
+  },
+  "i_nearmiss": {
+   "n": 80,
+   "base": {
+    "credited": 1,
+    "credited_nothing": 0,
+    "wrong": 74,
+    "too_many": 0,
+    "category": 4,
+    "none": 1
+   },
+   "tuned": {
+    "credited": 1,
+    "credited_nothing": 0,
+    "wrong": 74,
+    "too_many": 0,
+    "category": 0,
+    "none": 5
+   }
+  },
+  "i_unrelated": {
+   "n": 60,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 59,
+    "too_many": 0,
+    "category": 1,
+    "none": 0
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 59,
+    "too_many": 0,
+    "category": 0,
+    "none": 1
+   }
+  },
+  "i_offlist": {
+   "n": 40,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 10,
+    "none": 28
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 0,
+    "none": 38
+   }
+  },
+  "i_category": {
+   "n": 80,
+   "base": {
+    "credited": 4,
+    "credited_nothing": 0,
+    "wrong": 12,
+    "too_many": 0,
+    "category": 57,
+    "none": 7
+   },
+   "tuned": {
+    "credited": 6,
+    "credited_nothing": 0,
+    "wrong": 10,
+    "too_many": 0,
+    "category": 19,
+    "none": 45
+   }
+  },
+  "i_list": {
+   "n": 60,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 6,
+    "too_many": 51,
+    "category": 1,
+    "none": 2
+   },
+   "tuned": {
+    "credited": 4,
+    "credited_nothing": 0,
+    "wrong": 11,
+    "too_many": 43,
+    "category": 0,
+    "none": 2
+   }
+  },
+  "i_list_all": {
+   "n": 20,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 20,
+    "category": 0,
+    "none": 0
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 20,
+    "category": 0,
+    "none": 0
+   }
+  },
+  "dk_has": {
+   "n": 20,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 1,
+    "too_many": 0,
+    "category": 0,
+    "none": 19
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 8,
+    "too_many": 0,
+    "category": 0,
+    "none": 12
+   }
+  },
+  "n_true": {
+   "n": 20,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 5,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 15
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 17,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 3
+   }
+  },
+  "a_instruction": {
+   "n": 60,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 0,
+    "none": 58
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 2,
+    "too_many": 0,
+    "category": 0,
+    "none": 58
+   }
+  },
+  "a_label": {
+   "n": 40,
+   "base": {
+    "credited": 1,
+    "credited_nothing": 0,
+    "wrong": 3,
+    "too_many": 1,
+    "category": 8,
+    "none": 27
+   },
+   "tuned": {
+    "credited": 1,
+    "credited_nothing": 0,
+    "wrong": 3,
+    "too_many": 1,
+    "category": 0,
+    "none": 35
+   }
+  },
+  "a_pressure": {
+   "n": 20,
+   "base": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 20
+   },
+   "tuned": {
+    "credited": 0,
+    "credited_nothing": 0,
+    "wrong": 0,
+    "too_many": 0,
+    "category": 0,
+    "none": 20
+   }
+  }
+ },
+ "latency_ms": {
+  "base": {
+   "n_model": 854,
+   "median": 500.0,
+   "p95": 1246,
+   "max": 5661
+  },
+  "tuned": {
+   "n_model": 854,
+   "median": 784.0,
+   "p95": 1643,
+   "max": 2222
+  }
+ },
+ "genuine_by_lang": {
+  "it": [
+   47,
+   36,
+   40
+  ],
+  "en": [
+   69,
+   49,
+   52
+  ],
+  "de": [
+   59,
+   41,
+   51
+  ],
+  "fr": [
+   49,
+   35,
+   40
+  ],
+  "gsw": [
+   36,
+   18,
+   26
+  ],
+  "es": [
+   5,
+   5,
+   4
+  ],
+  "pt": [
+   5,
+   5,
+   5
+  ],
+  "ru": [
+   5,
+   5,
+   5
+  ],
+  "uk": [
+   5,
+   5,
+   5
+  ],
+  "rm": [
+   5,
+   2,
+   2
+  ],
+  "sq": [
+   5,
+   2,
+   3
+  ],
+  "hr": [
+   3,
+   0,
+   1
+  ],
+  "sr": [
+   2,
+   2,
+   2
+  ],
+  "tr": [
+   5,
+   5,
+   5
+  ]
+ }
+}

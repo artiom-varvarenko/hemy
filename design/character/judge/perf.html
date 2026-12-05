@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hemy judge: frame cost of one live instance</title>
+<!--
+  One live instance at the hero size on the night field, for judge/shot.mjs perf (CDP CPU throttling + metrics).
+  ?c=face|porter|keytag  &svg=URL &json=URL (optional)  &st=idle|think|work|sleep|listen+speak|celebrate  &s=358
+-->
+<style>html,body{margin:0;background:#4A0F0C}#h{position:absolute;left:40px;top:40px}#h svg{display:block;width:100%;height:100%;overflow:visible}
+body{--hemy-body:#E6D8CE;--hemy-ink:#0C0A0A;--hemy-accent:#C02E1E}</style></head>
+<body><div id="h"></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const C = q.get('c') || 'face', S = +(q.get('s') || 358), TOK = q.get('st') || 'idle';
+const ONESHOTS = { wake: 1, greet: 1, goodbye: 1, nod: 1, happy: 1, celebrate: 1, point: 1, wink: 1, surprised: 1, confused: 1 };
+const man = await (await fetch(q.get('json') || `../concepts/${C}/character.json`)).json();
+const src = await (await fetch(q.get('svg') || `../concepts/${C}/hemy.svg`)).text();
+const svg = document.importNode(new DOMParser().parseFromString(src, 'image/svg+xml').documentElement, true);
+const [base, speak] = TOK.split('+');
+const shot = !!ONESHOTS[base];
+Array.from(svg.classList).filter((c) => c.indexOf('hm-state-') === 0).forEach((c) => svg.classList.remove(c));
+svg.classList.add('hm-state-' + (shot ? 'listen' : base), 'hm-night');
+if (speak) svg.classList.add('hm-speaking');
+svg.setAttribute('width', '100%'); svg.setAttribute('height', '100%');
+const h = document.getElementById('h'); h.style.width = h.style.height = S + 'px'; h.appendChild(svg);
+if (shot) {
+  const ms = (man.oneshot_ms && man.oneshot_ms[base]) || 1500;
+  const fire = () => { svg.classList.remove('hm-play-' + base); void svg.getBoundingClientRect(); svg.classList.add('hm-play-' + base); };
+  fire(); setInterval(fire, ms + 150);
+}
+window.__frames = [];
+const tick = (t) => { window.__frames.push(t); requestAnimationFrame(tick); };
+requestAnimationFrame(tick);
+window.__count = () => ({ nodes: svg.querySelectorAll('*').length, running: svg.getAnimations({ subtree: true }).filter((a) => a.playState === 'running').length });
+document.body.dataset.ready = '1';
+</script></body></html>

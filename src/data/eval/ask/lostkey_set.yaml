@@ -1,0 +1,137 @@
+# Saturday 5 Dec 2026, Ask brain (R6): messages typed or said to Ask Hemy. positive = must start the lost-key check
+# (own room key or key card lost, missing, left inside, not working, or locked out of the room); negative = must not.
+# The existing wave-2 set (src/tests/data/w2_lostkey_intent.yaml) is read by the same scripts and tests; this file
+# adds the teammates' phrases of the morning test (T3, T10) in several wordings, more look-alikes (Wi-Fi, passwords,
+# TV, safe, luggage, other cards and keys, closings) and Russian and Ukrainian messages.
+teammates:
+  negative:
+    - my internet does not work
+    - My internet doesn't work
+    - internet not working
+    - The internet in my room is not working
+    - password doesnt work
+    - the password doesn't work
+    - The wifi password does not work
+    - wifi password not working
+    - the wifi does not work
+    - Wi-Fi doesn't work although the password is right
+    - and if the password is right?
+    - I can't connect to the wifi
+    - Mein Internet funktioniert nicht
+    - Das WLAN-Passwort geht nicht
+    - Mon internet ne marche pas
+    - Le mot de passe ne fonctionne pas
+    - Internet non funziona
+    - La password non funziona
+    - Mis Internet gaht nöd
+    - S Passwort gaht nöd
+en:
+  positive:
+    - I lost my key card
+    - my key card is dead
+    - the card for my room is dead
+    - I'm locked out
+    - locked out of room 214
+    - my room key stopped working
+    - I left my card inside
+    - my keycard doesn't open the door
+    - Hi Hemy, I lost my room key and need to get in
+    - the door won't open with my card
+  negative:
+    - What is the wifi password?
+    - wifi?
+    - The TV doesn't work
+    - the TV remote is not working
+    - the safe won't open
+    - I can't open the safe
+    - I lost my luggage
+    - I lost my phone
+    - I lost my wallet in the bar
+    - my credit card doesn't work
+    - My BaselCard doesn't work
+    - I lost my BaselCard
+    - the heating is not working
+    - I lost my car keys
+    - my wifi key doesn't work
+    - I forgot the wifi password
+    - Can my wife get a key too?
+    - Where do I leave the key at check-out?
+    - the lift is not working
+    - finish
+    - thanks, bye
+    - how do I get to the second floor?
+de:
+  positive:
+    - Meine Zimmerkarte ist kaputt
+    - Ich habe meinen Schlüssel im Zimmer vergessen
+    - Ich komme nicht mehr in mein Zimmer rein
+    - Die Karte für mein Zimmer geht nicht mehr
+    - Ich bin aus meinem Zimmer ausgesperrt
+  negative:
+    - Das WLAN funktioniert nicht
+    - Der WLAN-Schlüssel funktioniert nicht
+    - Der Fernseher geht nicht
+    - Der Safe geht nicht auf
+    - Ich habe mein Handy verloren
+    - Meine Kreditkarte funktioniert nicht
+    - Mein Gepäck ist weg
+    - Die Heizung geht nicht
+    - Meine Frau braucht auch eine Karte
+    - Ich habe meinen Autoschlüssel verloren
+gsw:
+  positive:
+    - Mini Charte isch kaputt
+    - Ich ha de Schlüssel im Zimmer vergässe
+    - Ich bin usgsperrt worde
+  negative:
+    - S WLAN gaht nüme
+    - Ich ha mis Handy verlore
+    - De Fernseh gaht nöd
+    - Mini Kreditcharte gaht nöd
+    - Ich ha mis Portemonnaie verlore
+fr:
+  positive:
+    - Ma carte de chambre ne marche plus
+    - J'ai perdu ma carte-clé
+    - Je suis bloquée hors de ma chambre
+  negative:
+    - Le Wi-Fi ne fonctionne pas
+    - La télé ne marche pas
+    - Le coffre ne s'ouvre pas
+    - J'ai perdu mon téléphone
+    - Ma carte bancaire ne fonctionne pas
+    - La clé wifi ne marche pas
+    - Le chauffage ne marche pas
+    - J'ai perdu mes bagages
+it:
+  positive:
+    - La tessera della camera è smagnetizzata
+    - Ho perso la chiave magnetica
+    - Sono rimasto chiuso fuori dalla stanza
+  negative:
+    - Il Wi-Fi non va
+    - La TV non funziona
+    - La cassaforte non si apre
+    - Ho perso il telefono
+    - La mia carta di credito non funziona
+    - Il riscaldamento non funziona
+    - Ho perso i bagagli
+ru:
+  positive:
+    - Я потерял ключ от номера
+    - Я не могу попасть в свой номер
+    - Моя карта-ключ не работает
+  negative:
+    - У меня не работает интернет
+    - Пароль от вайфая не работает
+    - Телевизор не работает
+    - Я нашёл ключ
+uk:
+  positive:
+    - Я загубив ключ від номера
+    - Моя картка від номера не працює
+    - Я не можу потрапити в номер
+  negative:
+    - У мене не працює інтернет
+    - Пароль не працює
+    - Телевізор не працює

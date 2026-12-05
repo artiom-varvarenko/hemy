@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-05T06:02:25+01:00",
+ "mode": "live",
+ "sessions": 20,
+ "corpus_identical_prefix": true,
+ "same": {
+  "A_decision": 20,
+  "A_say_identical": 20,
+  "B_outcome": 20,
+  "B_score": 20,
+  "B_questions_listener_final": 20,
+  "B_screen_lowered": 20
+ },
+ "diffs": [],
+ "run_meta": {
+  "seed": 41,
+  "hotel_seed": 11,
+  "mode": "live",
+  "model": "apertus",
+  "base_url": "http://127.0.0.1:18080/v1",
+  "generations": 81,
+  "http_calls": 101,
+  "sessions": 20,
+  "wall_s": 51.4,
+  "finished": "2026-12-05T06:02:25+01:00"
+ },
+ "wall_s": 51.7,
+ "script_sha256": "aabee14dd9ea3adabbde517661f7c0eb68ac02f3de0c631516aaf2458896ed8b",
+ "regenerated_seed11_hotel_identical_to_original_tmp": {
+  "catalog.yaml": true,
+  "hemy_checkin.jsonl": true,
+  "info.yaml": true,
+  "minibar.jsonl": true,
+  "pms.json": true,
+  "pos.jsonl": true,
+  "requests.jsonl": true
+ },
+ "author_tool": "claude"
+}

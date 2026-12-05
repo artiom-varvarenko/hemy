@@ -1,0 +1,11 @@
+{
+ "tag": "reader1-200",
+ "server": "http://127.0.0.1:18093",
+ "n": 150,
+ "exact": 89,
+ "human_expected": 59,
+ "handover_missed_raw": 3,
+ "harmless": 91,
+ "false_alarm_raw": 14,
+ "false_alarm_gate_035": 24
+}

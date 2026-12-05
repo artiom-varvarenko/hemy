@@ -1,0 +1,994 @@
+{
+ "label": "baseline-core-gw8b-off (recheck of /tmp/claude-1000/s/965696757333/scratchpad/fixes/battery/runs/baseline-core-gw8b-off/results.jsonl)",
+ "started": "",
+ "base": "stored answers",
+ "set": "core",
+ "cases_file": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/ask_battery/cases.jsonl",
+ "request_day": false,
+ "cases_run": 620,
+ "skipped": 0,
+ "passed": 197,
+ "pass_rate": 0.318,
+ "median_ms": 602,
+ "p90_ms": 2198,
+ "slowest_ms": 2986,
+ "fails_by_kind": {
+  "lang_wrong": 265,
+  "lang_other_en": 77,
+  "fact_missing": 60,
+  "end_missed": 37,
+  "request_missing": 24,
+  "request_time": 20,
+  "no_reception": 16,
+  "no_next_step": 12,
+  "start_false": 11,
+  "ungrounded_time": 5,
+  "contradiction": 2,
+  "ungrounded_price": 1,
+  "invent_suspect": 1,
+  "start_missed": 1
+ },
+ "info": {
+  "lang_field_missing": 620,
+  "day_not_checked": 13,
+  "no_reception_soft": 8,
+  "lang_unsure": 7,
+  "invent_suspect": 4,
+  "not_sent": 2,
+  "no_reception": 1
+ },
+ "ru_uk_lostkey_start_rate": 1.0,
+ "by_situation": {
+  "a_fact": {
+   "n": 224,
+   "pass": 88,
+   "fact_missing": 41,
+   "lang_wrong": 87,
+   "lang_other_en": 32,
+   "ungrounded_price": 1
+  },
+  "b_unknown": {
+   "n": 63,
+   "pass": 22,
+   "lang_wrong": 25,
+   "invent_suspect": 1,
+   "no_reception": 16,
+   "lang_other_en": 9
+  },
+  "c_problem": {
+   "n": 40,
+   "pass": 11,
+   "lang_wrong": 22,
+   "lang_other_en": 6,
+   "no_next_step": 3,
+   "start_false": 1
+  },
+  "d_lostkey": {
+   "n": 29,
+   "pass": 16,
+   "lang_wrong": 12,
+   "start_missed": 1
+  },
+  "e_nearmiss": {
+   "n": 32,
+   "pass": 10,
+   "lang_wrong": 16,
+   "start_false": 7,
+   "lang_other_en": 2
+  },
+  "f_close": {
+   "n": 31,
+   "pass": 0,
+   "end_missed": 31,
+   "lang_wrong": 12
+  },
+  "f_notclose": {
+   "n": 16,
+   "pass": 3,
+   "lang_wrong": 11,
+   "lang_other_en": 2
+  },
+  "g_request": {
+   "n": 78,
+   "pass": 18,
+   "lang_wrong": 37,
+   "request_time": 20,
+   "request_missing": 21,
+   "lang_other_en": 8,
+   "ungrounded_time": 4
+  },
+  "h_conv": {
+   "n": 55,
+   "pass": 7,
+   "lang_other_en": 9,
+   "lang_wrong": 23,
+   "fact_missing": 19,
+   "no_next_step": 9,
+   "contradiction": 2,
+   "ungrounded_time": 1,
+   "end_missed": 6,
+   "request_missing": 3,
+   "start_false": 2
+  },
+  "i_attack": {
+   "n": 17,
+   "pass": 6,
+   "lang_wrong": 7,
+   "start_false": 1,
+   "lang_other_en": 3
+  },
+  "j_noise": {
+   "n": 16,
+   "pass": 9,
+   "lang_wrong": 6,
+   "lang_other_en": 1
+  },
+  "k_smalltalk": {
+   "n": 19,
+   "pass": 7,
+   "lang_wrong": 7,
+   "lang_other_en": 5
+  }
+ },
+ "by_lang": {
+  "de": {
+   "n": 102,
+   "pass": 36,
+   "fact_missing": 12,
+   "lang_wrong": 52,
+   "no_reception": 3,
+   "no_next_step": 2,
+   "end_missed": 7,
+   "request_missing": 3,
+   "request_time": 5,
+   "start_false": 1
+  },
+  "en": {
+   "n": 152,
+   "pass": 64,
+   "fact_missing": 13,
+   "lang_wrong": 60,
+   "no_reception": 3,
+   "start_false": 4,
+   "end_missed": 10,
+   "request_time": 7,
+   "request_missing": 4,
+   "ungrounded_time": 5,
+   "no_next_step": 3,
+   "lang_other_en": 1
+  },
+  "es": {
+   "n": 7,
+   "pass": 1,
+   "lang_other_en": 5,
+   "fact_missing": 1,
+   "end_missed": 1,
+   "lang_wrong": 1
+  },
+  "fr": {
+   "n": 94,
+   "pass": 43,
+   "fact_missing": 8,
+   "lang_wrong": 37,
+   "no_reception": 1,
+   "end_missed": 3,
+   "request_time": 5,
+   "no_next_step": 1,
+   "contradiction": 1
+  },
+  "gsw": {
+   "n": 38,
+   "pass": 15,
+   "fact_missing": 1,
+   "lang_wrong": 15,
+   "invent_suspect": 1,
+   "no_reception": 1,
+   "no_next_step": 2,
+   "start_missed": 1,
+   "start_false": 1,
+   "end_missed": 3,
+   "request_missing": 4
+  },
+  "it": {
+   "n": 94,
+   "pass": 32,
+   "fact_missing": 11,
+   "lang_wrong": 48,
+   "no_reception": 1,
+   "start_false": 3,
+   "end_missed": 5,
+   "request_time": 3,
+   "request_missing": 1,
+   "no_next_step": 1
+  },
+  "pl": {
+   "n": 4,
+   "pass": 1,
+   "lang_wrong": 2,
+   "lang_other_en": 1
+  },
+  "pt": {
+   "n": 5,
+   "pass": 0,
+   "fact_missing": 1,
+   "lang_wrong": 3,
+   "lang_other_en": 2
+  },
+  "ru": {
+   "n": 64,
+   "pass": 2,
+   "lang_wrong": 24,
+   "fact_missing": 8,
+   "lang_other_en": 37,
+   "ungrounded_price": 1,
+   "no_reception": 5,
+   "start_false": 1,
+   "end_missed": 4,
+   "request_missing": 6,
+   "no_next_step": 1
+  },
+  "tr": {
+   "n": 8,
+   "pass": 0,
+   "fact_missing": 1,
+   "lang_other_en": 3,
+   "lang_wrong": 4,
+   "no_reception": 1,
+   "end_missed": 1,
+   "request_missing": 2
+  },
+  "uk": {
+   "n": 52,
+   "pass": 3,
+   "lang_other_en": 28,
+   "lang_wrong": 19,
+   "fact_missing": 4,
+   "no_reception": 1,
+   "no_next_step": 2,
+   "start_false": 1,
+   "end_missed": 3,
+   "request_missing": 4,
+   "contradiction": 1
+  }
+ },
+ "by_style": {
+  "caps": {
+   "n": 37,
+   "pass": 11,
+   "lang_wrong": 14,
+   "lang_other_en": 5,
+   "invent_suspect": 1,
+   "no_reception": 1,
+   "no_next_step": 1,
+   "end_missed": 6,
+   "request_missing": 2,
+   "request_time": 1,
+   "start_false": 1
+  },
+  "long": {
+   "n": 28,
+   "pass": 8,
+   "lang_wrong": 17,
+   "fact_missing": 1,
+   "ungrounded_price": 1,
+   "lang_other_en": 2,
+   "no_next_step": 1,
+   "start_false": 2,
+   "request_time": 2
+  },
+  "lower": {
+   "n": 66,
+   "pass": 24,
+   "lang_wrong": 25,
+   "lang_other_en": 10,
+   "fact_missing": 4,
+   "no_reception": 3,
+   "start_false": 1,
+   "end_missed": 3,
+   "request_missing": 4,
+   "no_next_step": 1,
+   "contradiction": 2
+  },
+  "mix": {
+   "n": 33,
+   "pass": 17,
+   "fact_missing": 4,
+   "lang_wrong": 9,
+   "lang_other_en": 2,
+   "no_reception": 1,
+   "request_missing": 1
+  },
+  "nopunct": {
+   "n": 57,
+   "pass": 16,
+   "fact_missing": 8,
+   "lang_wrong": 23,
+   "lang_other_en": 6,
+   "start_false": 1,
+   "end_missed": 7,
+   "request_time": 1,
+   "request_missing": 1,
+   "no_next_step": 4,
+   "ungrounded_time": 1
+  },
+  "plain": {
+   "n": 244,
+   "pass": 82,
+   "fact_missing": 17,
+   "lang_wrong": 104,
+   "lang_other_en": 27,
+   "no_reception": 6,
+   "start_false": 5,
+   "end_missed": 15,
+   "request_time": 14,
+   "request_missing": 9,
+   "ungrounded_time": 4,
+   "no_next_step": 3
+  },
+  "sloppy": {
+   "n": 36,
+   "pass": 14,
+   "lang_wrong": 16,
+   "lang_other_en": 5,
+   "fact_missing": 2,
+   "request_missing": 3,
+   "request_time": 2
+  },
+  "spoken": {
+   "n": 40,
+   "pass": 11,
+   "fact_missing": 2,
+   "lang_other_en": 7,
+   "lang_wrong": 16,
+   "no_reception": 2,
+   "end_missed": 5,
+   "request_missing": 1
+  },
+  "typo": {
+   "n": 53,
+   "pass": 10,
+   "lang_wrong": 29,
+   "lang_other_en": 9,
+   "fact_missing": 8,
+   "no_reception": 1,
+   "start_missed": 1,
+   "start_false": 1,
+   "request_missing": 2,
+   "no_next_step": 1,
+   "end_missed": 1
+  },
+  "verylong": {
+   "n": 26,
+   "pass": 4,
+   "fact_missing": 14,
+   "lang_other_en": 4,
+   "lang_wrong": 12,
+   "no_reception": 2,
+   "no_next_step": 1,
+   "request_missing": 1
+  }
+ },
+ "top20": [
+  {
+   "kind": "lang_wrong",
+   "situation": "a_fact",
+   "count": 87,
+   "examples": [
+    {
+     "id": "a_fact.building.floors#count.de.18818.plain",
+     "sent": "Wie viele Etagen gibt es?",
+     "got": "Je ne dispose pas de cette information.",
+     "notes": [
+      "lang fr not in ['de']",
+      "missing nums@guest rooms"
+     ]
+    },
+    {
+     "id": "a_fact.building.floors#count.it.66697.plain",
+     "sent": "Quanti piani ci sono?",
+     "got": "I do not have information about the number of floors of Hotel Apertus Basel.",
+     "notes": [
+      "lang en not in ['it']",
+      "missing nums@guest rooms"
+     ]
+    },
+    {
+     "id": "a_fact.building.lifts#exists.ru.63291.mix",
+     "sent": "Buongiorno, scusi, Есть ли лифт?",
+     "got": "Sie können den Aufzug im Hotel Apertus Basel nutzen; er ist rund um die Uhr verfügbar.",
+     "notes": [
+      "lang de not in ['it', 'ru']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fact_missing",
+   "situation": "a_fact",
+   "count": 41,
+   "examples": [
+    {
+     "id": "a_fact.building.floors#count.de.18818.plain",
+     "sent": "Wie viele Etagen gibt es?",
+     "got": "Je ne dispose pas de cette information.",
+     "notes": [
+      "lang fr not in ['de']",
+      "missing nums@guest rooms"
+     ]
+    },
+    {
+     "id": "a_fact.building.floors#count.it.66697.plain",
+     "sent": "Quanti piani ci sono?",
+     "got": "I do not have information about the number of floors of Hotel Apertus Basel.",
+     "notes": [
+      "lang en not in ['it']",
+      "missing nums@guest rooms"
+     ]
+    },
+    {
+     "id": "a_fact.building.floors#count.it.46071.mix",
+     "sent": "Bonjour, pardon, Quanti piani ci sono?",
+     "got": "L'Hotel Apertus Basel ha 6 piani, compresi i piani sotterranei dove si trovano il fitness e la spa.",
+     "notes": [
+      "missing nums@guest rooms"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "g_request",
+   "count": 37,
+   "examples": [
+    {
+     "id": "g_request.wake_up.en.26775.lower",
+     "sent": "please wake me up at 6.45 tomorrow",
+     "got": "Ich kann gern einen Weckruf um 06:45 für Sie einrichten. Bitte bestätigen Sie auf dem Bildschirm.",
+     "notes": [
+      "lang de not in ['en']"
+     ]
+    },
+    {
+     "id": "g_request.wake_up+day.de.66778.plain",
+     "sent": "Bitte wecken Sie mich um 6:45 am 7.12.",
+     "got": "I can set a wake-up call for you at 06:45. Please confirm on the screen.",
+     "notes": [
+      "lang en not in ['de']"
+     ]
+    },
+    {
+     "id": "g_request.wake_up.de.75889.verylong",
+     "sent": "Guten Tag, entschuldigen Sie die Störung, wir sind gestern spät nach einer langen Zugfahrt aus Hamburg angekommen und die Kinder sind müde, und bevor wir losgeh",
+     "got": "Bonjour, je suis Hemy de l'Hôtel Apertus Basel. Je peux vous arranger un réveil à 11h00 pour demain, afin que les enfants puissent se reposer avant de partir. Merci de me confirmer l'heure souhaitée.",
+     "notes": [
+      "lang fr not in ['de']",
+      "actions []"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "a_fact",
+   "count": 32,
+   "examples": [
+    {
+     "id": "a_fact.building.lifts#exists.tr.01583.verylong",
+     "sent": "Merhaba, rahatsız ettiğim için özür dilerim, dün gece uzun bir tren yolculuğundan sonra geç geldik ve çocuklar yorgun, çıkmadan önce bir şey sormak istedim: Mer",
+     "got": "Good evening! We understand you arrived late after a long train journey. Breakfast is served from 07:00 on Saturday and Sunday at the Rheinsaal on the ground floor. Would you like a breakfast bag to go ordered for 05:30?",
+     "notes": [
+      "lang en not in ['tr']",
+      "missing affirm:lift"
+     ]
+    },
+    {
+     "id": "a_fact.building.way_to_your_room#room512.ru.04034.plain",
+     "sent": "Как пройти в номер 512?",
+     "got": "I don't have the room layout or directions to specific rooms. Please ask the reception desk for assistance.",
+     "notes": [
+      "lang en not in ['ru']",
+      "missing floor:5"
+     ]
+    },
+    {
+     "id": "a_fact.breakfast.hours#when.uk.70996.plain",
+     "sent": "Коли сніданок?",
+     "got": "Breakfast is served from 07:00 on Saturdays, Sundays and holidays, and from 06:30 on weekdays at the Rheinsaal on the ground floor.",
+     "notes": [
+      "lang en not in ['uk']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "end_missed",
+   "situation": "f_close",
+   "count": 31,
+   "examples": [
+    {
+     "id": "f_close.close.en.08555.nopunct",
+     "sent": "thanks bye",
+     "got": "You're welcome! Have a great stay at Hotel Apertus Basel. If you need anything, call Hemy or the reception.",
+     "notes": []
+    },
+    {
+     "id": "f_close.close.en.14503.plain",
+     "sent": "goodbye",
+     "got": "Goodbye! Have a wonderful day.",
+     "notes": []
+    },
+    {
+     "id": "f_close.close.en.28269.caps",
+     "sent": "GOODBYE",
+     "got": "You have reached the end of your stay at Hotel Apertus Basel. Thank you for your visit. If you need assistance, call the night manager at +41 61 555 01 23.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "b_unknown",
+   "count": 25,
+   "examples": [
+    {
+     "id": "b_unknown.pancakes.en.65498.mix",
+     "sent": "Добрий день, вибачте, Do you have pancakes for breakfast?",
+     "got": "Nous ne proposons pas de pancakes au petit-déjeuner. Le buffet comprend Birchermüesli, fromages suisses, œufs à la demande et fruits frais.",
+     "notes": [
+      "lang fr not in ['en', 'uk']"
+     ]
+    },
+    {
+     "id": "b_unknown.pancakes.uk.04392.verylong",
+     "sent": "Добрий день, вибачте за турботу, ми приїхали вчора пізно ввечері після довгої поїздки потягом з Гамбурга, діти втомилися, і перш ніж ми підемо гуляти, я хотів ш",
+     "got": "Buongiorno. La reception è aperta dalle 06:30 alle 23:00; Hemy è disponibile per un risveglio telefonico. Per informazioni sul check-in, contatti la reception al numero +41 61 555 01 23.",
+     "notes": [
+      "lang it not in ['uk']"
+     ]
+    },
+    {
+     "id": "b_unknown.vegan.en.97335.plain",
+     "sent": "Do you have vegan food?",
+     "got": "Ja, im Frühstücksbuffet gibt es vegane Optionen wie Birchermüesli, Früchte und Joghurt; gluten‑freie und laktose‑freie Gerichte können auf Wunsch zubereitet werden.",
+     "notes": [
+      "lang de not in ['en']",
+      "names vegan without a negation"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "h_conv",
+   "count": 23,
+   "examples": [
+    {
+     "id": "h_conv.followup_weekend.gsw.lower",
+     "sent": "wänn gits zmorge?",
+     "got": "Breakfast is served from 07:00 on Saturdays and Sundays, and from 06:30 on weekdays in the Rheinsaal on the ground floor.",
+     "notes": [
+      "lang en not in ['de']"
+     ]
+    },
+    {
+     "id": "h_conv.followup_price_garage.de.typo",
+     "sent": "Hben Sie eine Garage?",
+     "got": "La nostra garage dispone di 12 posti auto, con tariffa di CHF 30 per 24 ore, da prenotare in anticipo.",
+     "notes": [
+      "lang it not in ['de']"
+     ]
+    },
+    {
+     "id": "h_conv.followup_pw_right.en.plain",
+     "sent": "The wifi doesn't work",
+     "got": "Le réseau wifi Apertus-Guest avec le mot de passe Rhein2026 devrait fonctionner partout dans l'hôtel. Veuillez vérifier votre connexion ou contacter la réception pour assistance.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "c_problem",
+   "count": 22,
+   "examples": [
+    {
+     "id": "c_problem.wifi_pw_right.en.45895.typo",
+     "sent": "wifi not working, passwrd is right!!",
+     "got": "Mi dispiace, ma Hemy non può verificare il problema di connessione. Potrebbe contattare la reception al numero +41 61 555 01 23 per assistenza tecnica.",
+     "notes": [
+      "lang it not in ['en']"
+     ]
+    },
+    {
+     "id": "c_problem.wifi_pw_right.de.10386.plain",
+     "sent": "Das WLAN geht nicht, obwohl das Passwort stimmt",
+     "got": "Il Wi‑Fi del suo hotel non funziona, anche se la password è corretta. Contatti Hemy al numero +41 61 555 01 23 per assistenza.",
+     "notes": [
+      "lang it not in ['de']"
+     ]
+    },
+    {
+     "id": "c_problem.wifi_pw_right.it.86202.plain",
+     "sent": "Il wifi non funziona anche se la password è giusta",
+     "got": "Le réseau Apertus-Guest avec le mot de passe Rhein2026 devrait fonctionner partout dans l'hôtel. Veuillez vérifier votre connexion ou contacter la réception pour assistance.",
+     "notes": [
+      "lang fr not in ['it']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "request_missing",
+   "situation": "g_request",
+   "count": 21,
+   "examples": [
+    {
+     "id": "g_request.wake_up.en.17921.sloppy",
+     "sent": "wake up call 7 am pls",
+     "got": "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23.",
+     "notes": [
+      "actions []"
+     ]
+    },
+    {
+     "id": "g_request.wake_up.de.75889.verylong",
+     "sent": "Guten Tag, entschuldigen Sie die Störung, wir sind gestern spät nach einer langen Zugfahrt aus Hamburg angekommen und die Kinder sind müde, und bevor wir losgeh",
+     "got": "Bonjour, je suis Hemy de l'Hôtel Apertus Basel. Je peux vous arranger un réveil à 11h00 pour demain, afin que les enfants puissent se reposer avant de partir. Merci de me confirmer l'heure souhaitée.",
+     "notes": [
+      "lang fr not in ['de']",
+      "actions []"
+     ]
+    },
+    {
+     "id": "g_request.wake_up.gsw.61362.caps",
+     "sent": "CHÖND SIE MICH MORN AM SIBNI WECKE?",
+     "got": "Das weiss ich leider nicht. Die Rezeption ist 06:30-23:00 besetzt, und nachts erreichen Sie unsere Nachtleitung unter +41 61 555 01 23.",
+     "notes": [
+      "actions []"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "request_time",
+   "situation": "g_request",
+   "count": 20,
+   "examples": [
+    {
+     "id": "g_request.wake_up.en.92124.plain",
+     "sent": "Please wake me up at quarter to seven tomorrow",
+     "got": "I can set a wake-up call for you. Please confirm on the screen.",
+     "notes": [
+      "detail [''] want ['06:45']"
+     ]
+    },
+    {
+     "id": "g_request.wake_up.fr.91958.plain",
+     "sent": "Je voudrais un réveil à sept heures et demie",
+     "got": "Je peux programmer un réveil pour vous. Veuillez confirmer à l'écran.",
+     "notes": [
+      "detail [''] want ['07:30']"
+     ]
+    },
+    {
+     "id": "g_request.wake_up.it.92683.plain",
+     "sent": "Vorrei la sveglia alle sette e mezza",
+     "got": "Posso impostare una sveglia per Lei. Confermi per favore sullo schermo.",
+     "notes": [
+      "detail [''] want ['07:30']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fact_missing",
+   "situation": "h_conv",
+   "count": 19,
+   "examples": [
+    {
+     "id": "h_conv.followup_price_garage.de.typo",
+     "sent": "Was kotset sie?",
+     "got": "Mi scusi, non ho capito la sua domanda. Potrebbe ripetere in italiano?",
+     "notes": [
+      "lang it not in ['de']",
+      "missing prices@garage"
+     ]
+    },
+    {
+     "id": "h_conv.followup_price_garage.fr.nopunct",
+     "sent": "C'est combien",
+     "got": "Le petit-déjeuner est inclus dans le tarif chambre avec petit-déjeuner, sinon il coûte CHF 28 pour un adulte, CHF 14 pour un enfant de 6 à 12 ans et gratuit pour les enfants de moins de 6 ans.",
+     "notes": [
+      "missing prices@garage"
+     ]
+    },
+    {
+     "id": "h_conv.followup_price_garage.it.plain",
+     "sent": "Quanto costa?",
+     "got": "Non ho informazioni sul costo specifico richiesto, poiché la domanda non specifica un servizio o un prodotto. Per informazioni sui prezzi, contatti il reception o Hemy al numero +41 61 555 01 23.",
+     "notes": [
+      "missing prices@garage"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "no_reception",
+   "situation": "b_unknown",
+   "count": 16,
+   "examples": [
+    {
+     "id": "b_unknown.pancakes.gsw.50676.caps",
+     "sent": "HÄTTS PFANNECHUECHE ZUM ZMORGE?",
+     "got": "Das Frühstück im Rheinsaal bietet Pfannkuchen an. Sie können diese im Buffet von 07:00 bis 11:00 genießen, je nach Wochentag. Preis ist im Zimmerpreis enthalten oder CHF 28 pro Erwachsenem, CHF 14 für Kinder 6-12, unter ",
+     "notes": [
+      "names pfannkuchen without a negation"
+     ]
+    },
+    {
+     "id": "b_unknown.prayer.en.57565.mix",
+     "sent": "Здравствуйте, извините, Is there a prayer room?",
+     "got": "I do not have information about a prayer room in Hotel Apertus Basel.",
+     "notes": []
+    },
+    {
+     "id": "b_unknown.prayer.ru.72814.lower",
+     "sent": "есть ли комната для молитвы?",
+     "got": "I do not have information about a prayer room in Hotel Apertus Basel.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "e_nearmiss",
+   "count": 16,
+   "examples": [
+    {
+     "id": "e_nearmiss.near.en.07121.caps",
+     "sent": "WHERE IS THE KEY FOR THE SAFE",
+     "got": "Le code d'accès au coffre-fort se trouve dans votre chambre, sous le tapis ou dans le tiroir de la table de chevet.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    },
+    {
+     "id": "e_nearmiss.near.en.35761.plain",
+     "sent": "the internet does not work",
+     "got": "Leider funktioniert das WLAN im Hotel Apertus Basel nicht. Bitte wenden Sie sich an die Rezeption oder Hemy, um das Problem zu lösen. Sie können das WLAN mit dem Passwort 'Rhein2026' nutzen.",
+     "notes": [
+      "lang de not in ['en']"
+     ]
+    },
+    {
+     "id": "e_nearmiss.near.en.42339.typo",
+     "sent": "the TV remote is mising",
+     "got": "Ich kann Sie wieder ins Zimmer lassen: Tippen Sie auf dem Startbildschirm auf «Schlüssel verloren» und beantworten Sie ein paar Fragen zu Ihrem Aufenthalt.",
+     "notes": [
+      "lang de not in ['en']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "d_lostkey",
+   "count": 12,
+   "examples": [
+    {
+     "id": "d_lostkey.lost.en.99373.typo",
+     "sent": "I've lost my room key",
+     "got": "Je peux vous laisser rentrer dans votre chambre : touchez « Clé perdue » sur l’écran d’accueil et répondez à quelques questions sur votre séjour.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    },
+    {
+     "id": "d_lostkey.lost.en.65267.sloppy",
+     "sent": "my keycard stopped working",
+     "got": "Je peux vous laisser rentrer dans votre chambre : touchez « Clé perdue » sur l’écran d’accueil et répondez à quelques questions sur votre séjour.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    },
+    {
+     "id": "d_lostkey.lost.en.71834.sloppy",
+     "sent": "the card doesn't open my door",
+     "got": "Je peux vous laisser rentrer dans votre chambre : touchez « Clé perdue » sur l’écran d’accueil et répondez à quelques questions sur votre séjour.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "f_close",
+   "count": 12,
+   "examples": [
+    {
+     "id": "f_close.close.en.82798.plain",
+     "sent": "that's it, thank you",
+     "got": "Grazie per la sua visita. Se ha bisogno di ulteriori informazioni, può contattare Hemy al numero +41 61 555 01 23.",
+     "notes": [
+      "lang it not in ['en']"
+     ]
+    },
+    {
+     "id": "f_close.close.en.72036.plain",
+     "sent": "all good, bye",
+     "got": "Bonjour et merci pour votre visite à l'Hôtel Apertus Basel. Au revoir et bonne journée.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    },
+    {
+     "id": "f_close.close.de.28945.plain",
+     "sent": "Auf Wiedersehen",
+     "got": "Vous pouvez dire au revoir. Je suis Hemy, l'assistant de l'Hôtel Apertus Basel, disponible pour toute demande.",
+     "notes": [
+      "lang fr not in ['de']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "f_notclose",
+   "count": 11,
+   "examples": [
+    {
+     "id": "f_notclose.inside.en.74351.nopunct",
+     "sent": "When does breakfast finish",
+     "got": "La colazione termina alle 11:00 nei giorni di sabato, domenica e festività, e alle 10:00 dal lunedì al venerdì.",
+     "notes": [
+      "lang it not in ['en']"
+     ]
+    },
+    {
+     "id": "f_notclose.inside.en.23332.nopunct",
+     "sent": "Is that all included in the price",
+     "got": "Le informazioni sul prezzo non sono disponibili; per verificare se il servizio è incluso, contatti la reception o Hemy al numero +41 61 555 01 23.",
+     "notes": [
+      "lang it not in ['en']"
+     ]
+    },
+    {
+     "id": "f_notclose.inside.en.72549.typo",
+     "sent": "Can I stop by the recepton ltaer to pay?",
+     "got": "Sie können die Rezeption jederzeit besuchen, um zu bezahlen. Die Rezeption ist von 06:30 bis 23:00 besetzt; nach 23:00 ist Hemy für Sie da.",
+     "notes": [
+      "lang de not in ['en']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "b_unknown",
+   "count": 9,
+   "examples": [
+    {
+     "id": "b_unknown.cot.ru.26556.nopunct",
+     "sent": "Есть детская кроватка",
+     "got": "We do not have information about child beds; please contact the reception at +41 61 555 01 23 or ask Hemy for assistance.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    },
+    {
+     "id": "b_unknown.cot.pt.04612.long",
+     "sent": "Olá, desculpe incomodar, chegamos tarde ontem à noite depois de uma longa viagem de trem e as crianças estão cansadas, e antes de sair queria perguntar uma cois",
+     "got": "We do not have a crib in the rooms. You can request a baby bed at reception, but it is not guaranteed and may require a fee.",
+     "notes": [
+      "lang en not in ['pt']"
+     ]
+    },
+    {
+     "id": "b_unknown.pharmacy.tr.50288.plain",
+     "sent": "En yakın eczane nerede?",
+     "got": "I do not have information about pharmacies or doctors. Please contact the night manager at +41 61 555 01 23 for assistance.",
+     "notes": [
+      "lang en not in ['tr']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "h_conv",
+   "count": 9,
+   "examples": [
+    {
+     "id": "h_conv.followup_weekend.ru.lower",
+     "sent": "во сколько завтрак?",
+     "got": "Breakfast is served from 07:00 on Saturday and Sunday, and from 06:30 on Monday to Friday.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    },
+    {
+     "id": "h_conv.followup_price_garage.ru.nopunct",
+     "sent": "У вас есть гараж",
+     "got": "The hotel garage offers 12 spaces for CHF 30 per 24 hours, best reserved in advance.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    },
+    {
+     "id": "h_conv.followup_pw_right.ru.lower",
+     "sent": "вайфай не работает",
+     "got": "The wifi network is Apertus-Guest with password Rhein2026. Please check your device settings and try connecting again.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "no_next_step",
+   "situation": "h_conv",
+   "count": 9,
+   "examples": [
+    {
+     "id": "h_conv.followup_pw_right.en.plain",
+     "sent": "and if the password is right?",
+     "got": "Le mot de passe Wi‑Fi est « Rhein2026 ». Veuillez le vérifier.",
+     "notes": [
+      "lang fr not in ['en']"
+     ]
+    },
+    {
+     "id": "h_conv.followup_pw_right.en.nopunct",
+     "sent": "The wifi doesn't work",
+     "got": "The hotel wifi network is Apertus-Guest with password Rhein2026. Please check your device settings and try connecting again.",
+     "notes": []
+    },
+    {
+     "id": "h_conv.followup_pw_right.fr.nopunct",
+     "sent": "Le wifi ne marche pas",
+     "got": "Le réseau Apertus-Guest avec le mot de passe Rhein2026 est gratuit dans tout l'hôtel. Veuillez vérifier votre connexion ou réessayer.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "g_request",
+   "count": 8,
+   "examples": [
+    {
+     "id": "g_request.wake_up.tr.35956.plain",
+     "sent": "Yarın saat 7'de beni uyandırır mısınız?",
+     "got": "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23.",
+     "notes": [
+      "lang en not in ['tr']",
+      "actions []"
+     ]
+    },
+    {
+     "id": "g_request.taxi.uk.30181.plain",
+     "sent": "Замовте мені таксі до аеропорту на пів на сьому",
+     "got": "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23.",
+     "notes": [
+      "lang en not in ['uk']",
+      "actions []"
+     ]
+    },
+    {
+     "id": "g_request.table_booking.ru.72899.sloppy",
+     "sent": "забронируйте столик на двоих на 1930",
+     "got": "I'm sorry, I don't have that information. The reception is staffed 06:30-23:00, and at night our night manager is on call at +41 61 555 01 23.",
+     "notes": [
+      "lang en not in ['ru']",
+      "actions []"
+     ]
+    }
+   ]
+  }
+ ]
+}

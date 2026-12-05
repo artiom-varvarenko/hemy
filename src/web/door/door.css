@@ -1,0 +1,71 @@
+/* /door/{room}: a phone propped against a "door". The page is the door: the field colour, a key-card lock on it.
+   On key_issued for this room: the LED turns green, the lever turns, the door swings ajar, the field floods green.
+   Motion: transform and opacity only. Four sizes: fs-2, fs-4, fs-5, and the state word. */
+
+html, body { height: 100%; overflow: hidden; }
+.door {
+  position: fixed; inset: 0; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 28px 24px 22px;
+  background: var(--c-field); color: var(--c-field-ink);
+  text-align: center;
+}
+.dr-flood {
+  position: absolute; inset: 0; background: var(--c-ok);
+  transform: scaleY(0); transform-origin: 50% 100%;
+  transition: transform 500ms var(--e-in-out);
+}
+.door[data-state="open"] .dr-flood { transform: none; transition: transform 800ms var(--e-in-out) 250ms; }
+.door > *:not(.dr-flood) { position: relative; }
+
+.dr-head { width: 100%; }
+.dr-room { margin: 0; font-size: var(--fs-5); }
+.dr-hotel { margin: 6px 0 0; font-size: var(--fs-2); opacity: .75; }
+
+.dr-stage { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; perspective: 1100px; }
+.dr-plate-wrap {
+  height: 100%; max-height: 430px; aspect-ratio: 220 / 470;
+  transform-origin: 0% 50%;
+  transition: transform 700ms var(--e-in-out);
+}
+.door[data-state="open"] .dr-plate-wrap { transform: translateX(-10px) rotateY(-16deg); transition: transform 1100ms var(--e-out) 700ms; }
+.dr-lock { width: 100%; height: 100%; overflow: visible; display: block; }
+.dr-plate { fill: var(--c-support); }
+.dr-reader { fill: var(--c-field); fill-opacity: .1; }
+.dr-waves path { stroke: var(--c-field); }
+.dr-wave-dot { fill: var(--c-field); stroke: none; }
+.dr-led-off { fill: var(--c-field); opacity: .45; animation: dr-breathe 4s ease-in-out infinite; }
+.door.is-offline .dr-led-off { animation: none; opacity: .2; }
+@keyframes dr-breathe { 0%, 86%, 100% { opacity: .45; } 92% { opacity: .9; } }
+.dr-led-on { fill: var(--c-ok); opacity: 0; transition: opacity var(--d-mid) linear; }
+.door[data-state="open"] .dr-led-on { opacity: 1; }
+.dr-led-ring { fill: none; stroke: var(--c-ok); stroke-width: 5; opacity: 0; transform-box: fill-box; transform-origin: 50% 50%; }
+.door[data-state="open"] .dr-led-ring { animation: dr-ring 1200ms var(--e-out) 2; }
+@keyframes dr-ring { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(3.4); } }
+.dr-handle { transform-box: view-box; transform-origin: 110px 311px; transition: transform 500ms var(--e-in-out); }
+.door[data-state="open"] .dr-handle { transform: rotate(34deg); transition: transform 650ms var(--e-spring) 350ms; }
+.dr-lever, .dr-rose { fill: var(--c-field); stroke: var(--c-support); stroke-width: 6; paint-order: stroke; }
+.dr-rose-in { fill: var(--c-support); opacity: .35; }
+.dr-cyl { fill: var(--c-field); fill-opacity: .18; }
+.dr-cyl-slot { fill: var(--c-field); opacity: .7; }
+
+.dr-foot { width: 100%; padding-top: 12px; }
+.dr-state { margin: 0; font-size: var(--fs-5); }
+.dr-state.is-swap { animation: dr-swap var(--d-slow) var(--e-spring) both; }
+@keyframes dr-swap { from { opacity: 0; transform: translateY(16px) scale(.94); } to { opacity: 1; transform: none; } }
+.dr-detail { margin: 8px 0 0; font-size: var(--fs-2); min-height: 1.4em; opacity: .9; font-variant-numeric: tabular-nums; }
+.dr-sound {
+  margin-top: 16px; min-height: 44px; padding: 0 18px; border-radius: 999px;
+  border: 2px solid var(--c-field-ink); background: transparent; color: inherit;
+  font-size: var(--fs-1); font-weight: 600; opacity: .7;
+}
+.dr-sound[aria-pressed="true"] { opacity: 1; }
+
+/* a wider screen (tablet or laptop): lock left, words right */
+@media (min-width: 760px) and (min-aspect-ratio: 1/1) {
+  .door { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; align-items: center; text-align: left; padding: 48px 64px; column-gap: 48px; }
+  .dr-head { grid-column: 1 / -1; }
+  .dr-stage { grid-row: 2; height: 100%; }
+  .dr-foot { grid-row: 2; }
+  .dr-state { font-size: var(--fs-6); }
+}

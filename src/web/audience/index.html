@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy · live · Hotel Apertus Basel</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/shared/ops.css">
+<link rel="stylesheet" href="/static/audience/audience.css">
+<script type="module" src="/static/audience/audience.js"></script>
+</head>
+<body>
+<div class="a-viewport">
+  <div class="a-stage" id="stage" data-mode="idle">
+    <section class="a-band" id="band">
+      <div class="a-flood" id="flood"></div>
+      <div class="a-top">
+        <span class="a-hotel">Hotel Apertus Basel</span>
+        <span class="a-where">Hemy at the reception</span>
+        <button class="a-seal" id="seal" type="button" aria-pressed="true" title="Sealed: right and wrong appear only after Hemy decides (key S)">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="a-seal-icon"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path class="a-shackle" d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
+          <span id="seal-text">Sealed</span>
+        </button>
+        <span class="a-clock o-num" id="clock"></span>
+      </div>
+      <div class="a-main">
+        <div class="a-say" id="say">
+          <p class="a-kicker" id="kicker"></p>
+          <p class="a-line" id="line"></p>
+          <p class="a-sub" id="sub"></p>
+        </div>
+        <aside class="a-porter" aria-label="What Apertus did">
+          <p class="a-porter-head"><span class="a-porter-name">Apertus</span> <span class="a-porter-model" id="model"></span></p>
+          <ol class="a-jobs" id="jobs"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="a-chart">
+      <div class="a-chart-head">
+        <h1 class="a-title">Evidence that this is the guest</h1>
+        <div class="a-hero" id="hero">
+          <span class="a-hero-num" id="hero-num"></span>
+          <span class="a-hero-cap" id="hero-cap"></span>
+        </div>
+      </div>
+      <svg class="a-svg" id="svg" viewBox="0 0 1760 560" role="img" aria-labelledby="svg-title">
+        <title id="svg-title">Evidence after each answer, against the lines for a key until checkout, a key until 07:00, and the manager</title>
+      </svg>
+    </section>
+  </div>
+</div>
+</body>
+</html>

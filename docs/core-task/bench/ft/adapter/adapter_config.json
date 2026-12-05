@@ -1,0 +1,26 @@
+{
+  "fine_tune_type": "lora",
+  "num_layers": 16,
+  "lora_parameters": {
+    "rank": 16,
+    "scale": 10.0,
+    "dropout": 0.05
+  },
+  "model": "models/apertus-v1.5-8b-mlx-4bit-dwq",
+  "iters": 600,
+  "batch_size": 2,
+  "learning_rate": 0.0001,
+  "warmup": 20,
+  "max_seq_length": 1024,
+  "grad_accumulation_steps": 2,
+  "seed": 7,
+  "task_weights": {
+    "label": 1.0,
+    "screen": 1.0,
+    "choose": 1.0,
+    "phrase": 1.0
+  },
+  "data": "data-reader1",
+  "loss": "completion + <|assistant_end|> only; prompt masked",
+  "created": "2026-12-05 01:23:02"
+}

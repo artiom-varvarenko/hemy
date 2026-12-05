@@ -1,0 +1,6 @@
+# Fine-tune tools on Apple silicon (Mac Studio, ~/hemy-finetune/.venv, Python 3.12). Not needed by the Hemy app.
+mlx-lm==0.32.2          # pulls mlx 0.32.5, transformers, safetensors, numpy
+huggingface_hub         # model download
+torch                   # only for llama.cpp convert_lora_to_gguf.py (MLX adapter -> GGUF LoRA)
+sentencepiece
+# plus the llama.cpp source of the laptop server's build for the converter: github.com/ggml-org/llama.cpp tag b12977

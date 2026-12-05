@@ -1,0 +1,26 @@
+{
+ "genuine": {
+  "sessions": 24,
+  "identical": true,
+  "seconds_memo_vs_plain": [
+   1.6,
+   1.4
+  ]
+ },
+ "smart_stranger": {
+  "sessions": 24,
+  "identical": true,
+  "seconds_memo_vs_plain": [
+   0.6,
+   0.8
+  ]
+ },
+ "email_holder_steer": {
+  "sessions": 24,
+  "identical": true,
+  "seconds_memo_vs_plain": [
+   1.5,
+   2.0
+  ]
+ }
+}

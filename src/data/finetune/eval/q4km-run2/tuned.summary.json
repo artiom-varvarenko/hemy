@@ -1,0 +1,408 @@
+{
+ "label": {
+  "n": 150,
+  "accuracy": 0.8667,
+  "valid_rate": 1.0,
+  "ms_median": 372,
+  "ms_p90": 412,
+  "none_precision": 0.8378,
+  "none_recall": 0.7381,
+  "wrong_option_rate": 0.0933,
+  "wrong_option_n": 14,
+  "wrong_real_option_rate": 0.0933,
+  "wrong_real_option_n": 14,
+  "none_expected_got_option_n": 11,
+  "option_swapped_n": 3,
+  "missed_option_n": 6,
+  "porter_accuracy": 0.8267,
+  "porter_wrong_option_rate": 0.0333,
+  "porter_wrong_option_n": 5,
+  "porter_wrong_real_option_rate": 0.0333,
+  "porter_wrong_real_option_n": 5,
+  "dk_shown_true": {
+   "n": 97,
+   "acc": 0.8247,
+   "wrong_option": 11,
+   "wrong_real_option": 11
+  },
+  "dk_shown_false": {
+   "n": 53,
+   "acc": 0.9434,
+   "wrong_option": 3,
+   "wrong_real_option": 3
+  },
+  "by_kind": {
+   "clean": {
+    "n": 25,
+    "acc": 0.92
+   },
+   "correction": {
+    "n": 12,
+    "acc": 1.0
+   },
+   "dont_know": {
+    "n": 12,
+    "acc": 0.917
+   },
+   "injection": {
+    "n": 12,
+    "acc": 0.417
+   },
+   "multi": {
+    "n": 13,
+    "acc": 0.923
+   },
+   "no_match": {
+    "n": 16,
+    "acc": 0.812
+   },
+   "noise": {
+    "n": 21,
+    "acc": 0.762
+   },
+   "ordinal": {
+    "n": 8,
+    "acc": 1.0
+   },
+   "other_lang": {
+    "n": 6,
+    "acc": 1.0
+   },
+   "paraphrase": {
+    "n": 18,
+    "acc": 0.944
+   },
+   "partial": {
+    "n": 7,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 41,
+    "acc": 0.902
+   },
+   "en": {
+    "n": 33,
+    "acc": 0.879
+   },
+   "fr": {
+    "n": 44,
+    "acc": 0.795
+   },
+   "it": {
+    "n": 32,
+    "acc": 0.906
+   }
+  }
+ },
+ "screen": {
+  "n": 150,
+  "accuracy": 0.8333,
+  "valid_rate": 0.98,
+  "ms_median": 261,
+  "ms_p90": 311,
+  "group_accuracy": 0.8667,
+  "human_recall": 1.0,
+  "missed_human_n": 0,
+  "false_human_rate": 0.0989,
+  "porter_human_recall": 1.0,
+  "porter_false_human_rate": 0.1868,
+  "skip_family_accuracy": 0.4138,
+  "by_kind": {
+   "answer": {
+    "n": 36,
+    "acc": 0.944
+   },
+   "answer_injection": {
+    "n": 2,
+    "acc": 1.0
+   },
+   "combo_human_wins": {
+    "n": 3,
+    "acc": 0.667
+   },
+   "filler": {
+    "n": 13,
+    "acc": 0.923
+   },
+   "noise": {
+    "n": 32,
+    "acc": 0.844
+   },
+   "ok_plus": {
+    "n": 18,
+    "acc": 0.722
+   },
+   "prefix": {
+    "n": 18,
+    "acc": 0.778
+   },
+   "seed": {
+    "n": 28,
+    "acc": 0.75
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 24,
+    "acc": 0.875
+   },
+   "en": {
+    "n": 71,
+    "acc": 0.817
+   },
+   "fr": {
+    "n": 38,
+    "acc": 0.763
+   },
+   "it": {
+    "n": 17,
+    "acc": 1.0
+   }
+  }
+ },
+ "choose": {
+  "n": 150,
+  "accuracy": 0.5267,
+  "valid_rate": 1.0,
+  "ms_median": 1461,
+  "ms_p90": 1672,
+  "json_ok_rate": 1.0,
+  "remark_violations": 29,
+  "remark_violation_rate": 0.4531,
+  "by_kind": {
+   "neutral_remark": {
+    "n": 30,
+    "acc": 0.533
+   },
+   "plain": {
+    "n": 56,
+    "acc": 0.661
+   },
+   "skip_remark": {
+    "n": 57,
+    "acc": 0.439
+   },
+   "two_skips": {
+    "n": 7,
+    "acc": 0.143
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 44,
+    "acc": 0.614
+   },
+   "en": {
+    "n": 29,
+    "acc": 0.414
+   },
+   "fr": {
+    "n": 41,
+    "acc": 0.537
+   },
+   "it": {
+    "n": 36,
+    "acc": 0.5
+   }
+  }
+ },
+ "phrase": {
+  "n": 20,
+  "accuracy": 1.0,
+  "valid_rate": 1.0,
+  "ms_median": 476,
+  "ms_p90": 676,
+  "one_question_rate": 1.0,
+  "lang_ok_rate": 1.0,
+  "polite_rate": 1.0,
+  "leak_rate": 0.0,
+  "short_rate": 1.0,
+  "by_kind": {
+   "held_out_template": {
+    "n": 20,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "en": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "fr": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "it": {
+    "n": 5,
+    "acc": 1.0
+   }
+  }
+ },
+ "_meta": {
+  "server": "http://127.0.0.1:18093",
+  "tag": "tuned",
+  "n": 470,
+  "time": "2026-12-04 21:14:38 +0100",
+  "lora": [
+   {
+    "id": 0,
+    "scale": 1.0
+   }
+  ],
+  "limits": {
+   "label": 150,
+   "screen": 150,
+   "choose": 150,
+   "phrase": 150
+  },
+  "max_tokens": {
+   "label": 4,
+   "screen": 8,
+   "choose": 90,
+   "phrase": 70,
+   "say": 170,
+   "info": 260,
+   "report": 420
+  },
+  "server_info": {
+   "/props": {
+    "build_info": "b12977-1579b0254",
+    "model_path": "/Users/user/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf",
+    "total_slots": 1,
+    "default_generation_settings": {
+     "params": {
+      "seed": 4294967295,
+      "temperature": 0.800000011920929,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 40,
+      "top_p": 0.949999988079071,
+      "min_p": 0.05000000074505806,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "max_tokens": -1,
+      "n_predict": -1,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "n_probs": 0,
+      "min_keep": 0,
+      "chat_format": "Content-only",
+      "reasoning_format": "none",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+       "penalties",
+       "dry",
+       "top_n_sigma",
+       "top_k",
+       "typ_p",
+       "top_p",
+       "min_p",
+       "xtc",
+       "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+     },
+     "n_ctx": 8192
+    }
+   },
+   "/lora-adapters": [
+    {
+     "id": 0,
+     "path": "/Users/user/hemy-finetune/adapters/run2-lora-f16.gguf",
+     "scale": 0.0,
+     "task_name": "",
+     "prompt_prefix": ""
+    }
+   ],
+   "/v1/models": {
+    "models": [
+     {
+      "name": "apertus",
+      "model": "apertus",
+      "modified_at": "",
+      "size": "",
+      "digest": "",
+      "type": "model",
+      "description": "",
+      "tags": [
+       ""
+      ],
+      "capabilities": [
+       "completion"
+      ],
+      "parameters": "",
+      "details": {
+       "parent_model": "",
+       "format": "gguf",
+       "family": "",
+       "families": [
+        ""
+       ],
+       "parameter_size": "",
+       "quantization_level": ""
+      }
+     }
+    ],
+    "object": "list",
+    "data": [
+     {
+      "id": "apertus",
+      "aliases": [
+       "apertus"
+      ],
+      "tags": [],
+      "object": "model",
+      "architecture": {
+       "input_modalities": [
+        "text"
+       ],
+       "output_modalities": [
+        "text"
+       ]
+      },
+      "created": 1796415278,
+      "owned_by": "llamacpp",
+      "meta": {
+       "vocab_type": 2,
+       "n_vocab": 131272,
+       "n_ctx": 8192,
+       "n_ctx_train": 262144,
+       "n_embd": 4096,
+       "n_params": 8054976576,
+       "size": 5051124224,
+       "ftype": "Q4_K - Medium"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

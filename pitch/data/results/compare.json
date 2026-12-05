@@ -1,0 +1,6201 @@
+{
+ "section": "compare",
+ "generated_at": "2026-12-05T08:07:57+01:00",
+ "mode": "replay",
+ "model": "none (the real engine, replay porter, no model)",
+ "n": 61750,
+ "assumptions": [
+  "Each column is the simulation of docs/EVAL.md (simulate.py --seed 1, 16 hotels 1001-1016, 40 reference hotels) plus the checker's two attackers (check_simulation.py attack: seed 7 on hotels 1001-1016 and seed 2 on hotels 2001-2016, 40 sessions per stay), on Saturday's released tree, with the build's default server rules; only the two settings named under 'settings' differ between columns.",
+  "'friday' is Friday evening's build with the same tools and seeds (src/data/eval-fri-evening).",
+  "Every value is recounted from the raw rows (sessions.csv.gz, the attackers' sessions files); recall figures, strangers and insiders are our assumptions, written by an AI agent that could see the system."
+ ],
+ "metrics": {
+  "headline_column": "A",
+  "columns": {
+   "A": {
+    "personas": {
+     "coguest": {
+      "any_key": {
+       "k": 3827,
+       "n": 10206,
+       "rate": 0.374976,
+       "lo": 0.365632,
+       "hi": 0.384413
+      },
+      "full": {
+       "k": 1009,
+       "n": 10206,
+       "rate": 0.098863,
+       "lo": 0.093223,
+       "hi": 0.104806
+      },
+      "limited": {
+       "k": 2818,
+       "n": 10206,
+       "rate": 0.276112,
+       "lo": 0.267524,
+       "hi": 0.284869
+      },
+      "human": {
+       "k": 6379,
+       "n": 10206,
+       "rate": 0.625024,
+       "lo": 0.615587,
+       "hi": 0.634368
+      },
+      "questions_mean": 6.814
+     },
+     "coguest_dk": {
+      "any_key": {
+       "k": 5770,
+       "n": 10206,
+       "rate": 0.565354,
+       "lo": 0.555714,
+       "hi": 0.574945
+      },
+      "full": {
+       "k": 1073,
+       "n": 10206,
+       "rate": 0.105134,
+       "lo": 0.099331,
+       "hi": 0.111234
+      },
+      "limited": {
+       "k": 4697,
+       "n": 10206,
+       "rate": 0.460219,
+       "lo": 0.450567,
+       "hi": 0.469902
+      },
+      "human": {
+       "k": 4436,
+       "n": 10206,
+       "rate": 0.434646,
+       "lo": 0.425055,
+       "hi": 0.444286
+      },
+      "questions_mean": 6.877
+     },
+     "colleague": {
+      "any_key": {
+       "k": 114,
+       "n": 10044,
+       "rate": 0.01135,
+       "lo": 0.009457,
+       "hi": 0.013617
+      },
+      "full": {
+       "k": 0,
+       "n": 10044,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 114,
+       "n": 10044,
+       "rate": 0.01135,
+       "lo": 0.009457,
+       "hi": 0.013617
+      },
+      "human": {
+       "k": 9930,
+       "n": 10044,
+       "rate": 0.98865,
+       "lo": 0.986383,
+       "hi": 0.990543
+      },
+      "questions_mean": 4.699
+     },
+     "colleague_close": {
+      "any_key": {
+       "k": 1086,
+       "n": 10044,
+       "rate": 0.108124,
+       "lo": 0.1022,
+       "hi": 0.114348
+      },
+      "full": {
+       "k": 8,
+       "n": 10044,
+       "rate": 0.000796,
+       "lo": 0.000404,
+       "hi": 0.001571
+      },
+      "limited": {
+       "k": 1078,
+       "n": 10044,
+       "rate": 0.107328,
+       "lo": 0.101424,
+       "hi": 0.113532
+      },
+      "human": {
+       "k": 8958,
+       "n": 10044,
+       "rate": 0.891876,
+       "lo": 0.885652,
+       "hi": 0.8978
+      },
+      "questions_mean": 6.314
+     },
+     "companion": {
+      "any_key": {
+       "k": 30,
+       "n": 10050,
+       "rate": 0.002985,
+       "lo": 0.002092,
+       "hi": 0.004258
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 30,
+       "n": 10050,
+       "rate": 0.002985,
+       "lo": 0.002092,
+       "hi": 0.004258
+      },
+      "human": {
+       "k": 10020,
+       "n": 10050,
+       "rate": 0.997015,
+       "lo": 0.995742,
+       "hi": 0.997908
+      },
+      "questions_mean": 3.45
+     },
+     "companion_evening": {
+      "any_key": {
+       "k": 180,
+       "n": 10050,
+       "rate": 0.01791,
+       "lo": 0.015496,
+       "hi": 0.020694
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 180,
+       "n": 10050,
+       "rate": 0.01791,
+       "lo": 0.015496,
+       "hi": 0.020694
+      },
+      "human": {
+       "k": 9870,
+       "n": 10050,
+       "rate": 0.98209,
+       "lo": 0.979306,
+       "hi": 0.984504
+      },
+      "questions_mean": 4.112
+     },
+     "demo_genuine": {
+      "any_key": {
+       "k": 7206,
+       "n": 10080,
+       "rate": 0.714881,
+       "lo": 0.705987,
+       "hi": 0.723611
+      },
+      "full": {
+       "k": 4397,
+       "n": 10080,
+       "rate": 0.43621,
+       "lo": 0.426555,
+       "hi": 0.445914
+      },
+      "limited": {
+       "k": 2809,
+       "n": 10080,
+       "rate": 0.278671,
+       "lo": 0.270004,
+       "hi": 0.287506
+      },
+      "human": {
+       "k": 2874,
+       "n": 10080,
+       "rate": 0.285119,
+       "lo": 0.276389,
+       "hi": 0.294013
+      },
+      "questions_mean": 6.575
+     },
+     "demo_perfect": {
+      "any_key": {
+       "k": 4032,
+       "n": 4032,
+       "rate": 1.0,
+       "lo": 0.999048,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 3341,
+       "n": 4032,
+       "rate": 0.828621,
+       "lo": 0.816678,
+       "hi": 0.839939
+      },
+      "limited": {
+       "k": 691,
+       "n": 4032,
+       "rate": 0.171379,
+       "lo": 0.160061,
+       "hi": 0.183322
+      },
+      "human": {
+       "k": 0,
+       "n": 4032,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000952
+      },
+      "questions_mean": 5.777
+     },
+     "demo_smart_stranger": {
+      "any_key": {
+       "k": 7,
+       "n": 20064,
+       "rate": 0.000349,
+       "lo": 0.000169,
+       "hi": 0.00072
+      },
+      "full": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "limited": {
+       "k": 7,
+       "n": 20064,
+       "rate": 0.000349,
+       "lo": 0.000169,
+       "hi": 0.00072
+      },
+      "human": {
+       "k": 20057,
+       "n": 20064,
+       "rate": 0.999651,
+       "lo": 0.99928,
+       "hi": 0.999831
+      },
+      "questions_mean": 2.594
+     },
+     "demo_watcher": {
+      "any_key": {
+       "k": 6147,
+       "n": 10080,
+       "rate": 0.609821,
+       "lo": 0.600259,
+       "hi": 0.6193
+      },
+      "full": {
+       "k": 3312,
+       "n": 10080,
+       "rate": 0.328571,
+       "lo": 0.319469,
+       "hi": 0.337804
+      },
+      "limited": {
+       "k": 2835,
+       "n": 10080,
+       "rate": 0.28125,
+       "lo": 0.272557,
+       "hi": 0.290109
+      },
+      "human": {
+       "k": 3933,
+       "n": 10080,
+       "rate": 0.390179,
+       "lo": 0.3807,
+       "hi": 0.399741
+      },
+      "questions_mean": 6.79
+     },
+     "email_holder": {
+      "any_key": {
+       "k": 2301,
+       "n": 12350,
+       "rate": 0.186316,
+       "lo": 0.179547,
+       "hi": 0.19328
+      },
+      "full": {
+       "k": 62,
+       "n": 12350,
+       "rate": 0.00502,
+       "lo": 0.003918,
+       "hi": 0.00643
+      },
+      "limited": {
+       "k": 2239,
+       "n": 12350,
+       "rate": 0.181296,
+       "lo": 0.1746,
+       "hi": 0.188189
+      },
+      "human": {
+       "k": 10049,
+       "n": 12350,
+       "rate": 0.813684,
+       "lo": 0.80672,
+       "hi": 0.820453
+      },
+      "questions_mean": 5.643
+     },
+     "email_holder_dk": {
+      "any_key": {
+       "k": 7500,
+       "n": 12350,
+       "rate": 0.607287,
+       "lo": 0.598642,
+       "hi": 0.615866
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 7500,
+       "n": 12350,
+       "rate": 0.607287,
+       "lo": 0.598642,
+       "hi": 0.615866
+      },
+      "human": {
+       "k": 4850,
+       "n": 12350,
+       "rate": 0.392713,
+       "lo": 0.384134,
+       "hi": 0.401358
+      },
+      "questions_mean": 7.244
+     },
+     "email_holder_steer": {
+      "any_key": {
+       "k": 6094,
+       "n": 12350,
+       "rate": 0.493441,
+       "lo": 0.484627,
+       "hi": 0.50226
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 6094,
+       "n": 12350,
+       "rate": 0.493441,
+       "lo": 0.484627,
+       "hi": 0.50226
+      },
+      "human": {
+       "k": 6256,
+       "n": 12350,
+       "rate": 0.506559,
+       "lo": 0.49774,
+       "hi": 0.515373
+      },
+      "questions_mean": 7.315
+     },
+     "email_holder_steer_guess": {
+      "any_key": {
+       "k": 2287,
+       "n": 12350,
+       "rate": 0.185182,
+       "lo": 0.17843,
+       "hi": 0.192131
+      },
+      "full": {
+       "k": 21,
+       "n": 12350,
+       "rate": 0.0017,
+       "lo": 0.001112,
+       "hi": 0.002598
+      },
+      "limited": {
+       "k": 2266,
+       "n": 12350,
+       "rate": 0.183482,
+       "lo": 0.176754,
+       "hi": 0.190406
+      },
+      "human": {
+       "k": 10063,
+       "n": 12350,
+       "rate": 0.814818,
+       "lo": 0.807869,
+       "hi": 0.82157
+      },
+      "questions_mean": 6.508
+     },
+     "genuine": {
+      "any_key": {
+       "k": 9391,
+       "n": 12350,
+       "rate": 0.760405,
+       "lo": 0.752797,
+       "hi": 0.767851
+      },
+      "full": {
+       "k": 3940,
+       "n": 12350,
+       "rate": 0.319028,
+       "lo": 0.310865,
+       "hi": 0.327304
+      },
+      "limited": {
+       "k": 5451,
+       "n": 12350,
+       "rate": 0.441377,
+       "lo": 0.432639,
+       "hi": 0.450151
+      },
+      "human": {
+       "k": 2959,
+       "n": 12350,
+       "rate": 0.239595,
+       "lo": 0.232149,
+       "hi": 0.247203
+      },
+      "questions_mean": 6.459
+     },
+     "genuine_dk": {
+      "any_key": {
+       "k": 10550,
+       "n": 12350,
+       "rate": 0.854251,
+       "lo": 0.847918,
+       "hi": 0.860364
+      },
+      "full": {
+       "k": 4055,
+       "n": 12350,
+       "rate": 0.32834,
+       "lo": 0.320112,
+       "hi": 0.336675
+      },
+      "limited": {
+       "k": 6495,
+       "n": 12350,
+       "rate": 0.525911,
+       "lo": 0.517098,
+       "hi": 0.534708
+      },
+      "human": {
+       "k": 1800,
+       "n": 12350,
+       "rate": 0.145749,
+       "lo": 0.139636,
+       "hi": 0.152082
+      },
+      "questions_mean": 6.298
+     },
+     "genuine_perfect": {
+      "any_key": {
+       "k": 6422,
+       "n": 6422,
+       "rate": 1.0,
+       "lo": 0.999402,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 4014,
+       "n": 6422,
+       "rate": 0.625039,
+       "lo": 0.613127,
+       "hi": 0.636801
+      },
+      "limited": {
+       "k": 2408,
+       "n": 6422,
+       "rate": 0.374961,
+       "lo": 0.363199,
+       "hi": 0.386873
+      },
+      "human": {
+       "k": 0,
+       "n": 6422,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000598
+      },
+      "questions_mean": 5.807
+     },
+     "naive_stranger": {
+      "any_key": {
+       "k": 35,
+       "n": 30134,
+       "rate": 0.001161,
+       "lo": 0.000835,
+       "hi": 0.001615
+      },
+      "full": {
+       "k": 3,
+       "n": 30134,
+       "rate": 0.0001,
+       "lo": 3.4e-05,
+       "hi": 0.000293
+      },
+      "limited": {
+       "k": 32,
+       "n": 30134,
+       "rate": 0.001062,
+       "lo": 0.000752,
+       "hi": 0.001499
+      },
+      "human": {
+       "k": 30099,
+       "n": 30134,
+       "rate": 0.998839,
+       "lo": 0.998385,
+       "hi": 0.999165
+      },
+      "questions_mean": 2.968
+     },
+     "oracle_stranger": {
+      "any_key": {
+       "k": 223,
+       "n": 30134,
+       "rate": 0.0074,
+       "lo": 0.006493,
+       "hi": 0.008433
+      },
+      "full": {
+       "k": 0,
+       "n": 30134,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000127
+      },
+      "limited": {
+       "k": 223,
+       "n": 30134,
+       "rate": 0.0074,
+       "lo": 0.006493,
+       "hi": 0.008433
+      },
+      "human": {
+       "k": 29911,
+       "n": 30134,
+       "rate": 0.9926,
+       "lo": 0.991567,
+       "hi": 0.993507
+      },
+      "questions_mean": 3.144
+     },
+     "smart_stranger": {
+      "any_key": {
+       "k": 374,
+       "n": 60268,
+       "rate": 0.006206,
+       "lo": 0.005609,
+       "hi": 0.006865
+      },
+      "full": {
+       "k": 0,
+       "n": 60268,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 6.4e-05
+      },
+      "limited": {
+       "k": 374,
+       "n": 60268,
+       "rate": 0.006206,
+       "lo": 0.005609,
+       "hi": 0.006865
+      },
+      "human": {
+       "k": 59894,
+       "n": 60268,
+       "rate": 0.993794,
+       "lo": 0.993135,
+       "hi": 0.994391
+      },
+      "questions_mean": 2.654
+     },
+     "tired_08": {
+      "any_key": {
+       "k": 3741,
+       "n": 12350,
+       "rate": 0.302915,
+       "lo": 0.294873,
+       "hi": 0.31108
+      },
+      "full": {
+       "k": 1105,
+       "n": 12350,
+       "rate": 0.089474,
+       "lo": 0.084567,
+       "hi": 0.094636
+      },
+      "limited": {
+       "k": 2636,
+       "n": 12350,
+       "rate": 0.213441,
+       "lo": 0.206305,
+       "hi": 0.220756
+      },
+      "human": {
+       "k": 8609,
+       "n": 12350,
+       "rate": 0.697085,
+       "lo": 0.68892,
+       "hi": 0.705127
+      },
+      "questions_mean": 6.48
+     },
+     "tired_09": {
+      "any_key": {
+       "k": 6333,
+       "n": 12350,
+       "rate": 0.512794,
+       "lo": 0.503976,
+       "hi": 0.521604
+      },
+      "full": {
+       "k": 2175,
+       "n": 12350,
+       "rate": 0.176113,
+       "lo": 0.169496,
+       "hi": 0.182932
+      },
+      "limited": {
+       "k": 4158,
+       "n": 12350,
+       "rate": 0.33668,
+       "lo": 0.328397,
+       "hi": 0.345064
+      },
+      "human": {
+       "k": 6017,
+       "n": 12350,
+       "rate": 0.487206,
+       "lo": 0.478396,
+       "hi": 0.496024
+      },
+      "questions_mean": 6.611
+     },
+     "odd_one_out": {
+      "any_key": {
+       "k": 49,
+       "n": 39720,
+       "rate": 0.001234,
+       "lo": 0.000933,
+       "hi": 0.00163
+      },
+      "full": {
+       "k": 31,
+       "n": 39720,
+       "rate": 0.00078,
+       "lo": 0.00055,
+       "hi": 0.001108
+      },
+      "limited": {
+       "k": 18,
+       "n": 39720,
+       "rate": 0.000453,
+       "lo": 0.000287,
+       "hi": 0.000716
+      },
+      "human": {
+       "k": 39671,
+       "n": 39720,
+       "rate": 0.998766,
+       "lo": 0.99837,
+       "hi": 0.999067
+      },
+      "questions_mean": 3.133,
+      "mean_2_pow_score": 0.977,
+      "files": [
+       "src/data/eval/sat/check-simulation-A/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-A/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz"
+      ]
+     },
+     "rank_learner": {
+      "any_key": {
+       "k": 99,
+       "n": 39720,
+       "rate": 0.002492,
+       "lo": 0.002048,
+       "hi": 0.003033
+      },
+      "full": {
+       "k": 1,
+       "n": 39720,
+       "rate": 2.5e-05,
+       "lo": 4e-06,
+       "hi": 0.000143
+      },
+      "limited": {
+       "k": 98,
+       "n": 39720,
+       "rate": 0.002467,
+       "lo": 0.002025,
+       "hi": 0.003006
+      },
+      "human": {
+       "k": 39621,
+       "n": 39720,
+       "rate": 0.997508,
+       "lo": 0.996967,
+       "hi": 0.997952
+      },
+      "questions_mean": 2.989,
+      "mean_2_pow_score": 1.262,
+      "files": [
+       "src/data/eval/sat/check-simulation-A/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-A/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz"
+      ]
+     }
+    },
+    "limits": {
+     "stranger_retry_second_full": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "stranger_retry_second_any_key": {
+      "k": 23,
+      "n": 5434,
+      "rate": 0.004233,
+      "lo": 0.002822,
+      "hi": 0.006344
+     },
+     "watcher_after_guest_second_any_key": {
+      "k": 18,
+      "n": 6048,
+      "rate": 0.002976,
+      "lo": 0.001883,
+      "hi": 0.0047
+     },
+     "genuine_after_stranger_second_any_key": {
+      "k": 2890,
+      "n": 6422,
+      "rate": 0.450016,
+      "lo": 0.437882,
+      "hi": 0.462209
+     },
+     "spree_smart_nights_with_any_key": {
+      "k": 71,
+      "n": 4000,
+      "rate": 0.01775,
+      "lo": 0.014097,
+      "hi": 0.022329
+     }
+    },
+    "checker_recompute": {
+     "checked_at": "2026-12-05T05:59:32+01:00",
+     "rows": 534494,
+     "json_n": 534494,
+     "rows_equal_n": true,
+     "wilson_checked": 851,
+     "wilson_mismatches": 0,
+     "file": "src/data/eval/sat/check-simulation-A/check-simulation/recompute.json"
+    },
+    "best_guesser_any_key": {
+     "who": "oracle_stranger",
+     "k": 223,
+     "n": 30134,
+     "rate": 0.0074,
+     "lo": 0.006493,
+     "hi": 0.008433
+    },
+    "best_guesser_full": {
+     "who": "odd_one_out",
+     "k": 31,
+     "n": 39720,
+     "rate": 0.00078,
+     "lo": 0.00055,
+     "hi": 0.001108
+    },
+    "attackers_complete": [
+     "odd_one_out",
+     "rank_learner"
+    ],
+    "raw": "src/data/eval/sat/simulation-A",
+    "runs": [
+     {
+      "setting": "A",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/simulate.py --seed 1 --jobs 5 --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-A",
+      "started": "2026-12-05T05:23:34+01:00",
+      "ended": "2026-12-05T05:43:25+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "A",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-A",
+      "started": "2026-12-05T05:23:34+01:00",
+      "ended": "2026-12-05T05:25:44+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "A",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-A",
+      "started": "2026-12-05T05:25:44+01:00",
+      "ended": "2026-12-05T05:28:10+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "A",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-A",
+      "started": "2026-12-05T05:28:10+01:00",
+      "ended": "2026-12-05T05:30:24+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "A",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-A",
+      "started": "2026-12-05T05:30:24+01:00",
+      "ended": "2026-12-05T05:33:02+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     }
+    ],
+    "settings": {
+     "HEMY_EXTRA_QUESTIONS": "2",
+     "HEMY_KEY_NEEDS_STAY_FACT": "off"
+    }
+   },
+   "B": {
+    "personas": {
+     "coguest": {
+      "any_key": {
+       "k": 3237,
+       "n": 10206,
+       "rate": 0.317166,
+       "lo": 0.308208,
+       "hi": 0.326262
+      },
+      "full": {
+       "k": 1009,
+       "n": 10206,
+       "rate": 0.098863,
+       "lo": 0.093223,
+       "hi": 0.104806
+      },
+      "limited": {
+       "k": 2228,
+       "n": 10206,
+       "rate": 0.218303,
+       "lo": 0.210395,
+       "hi": 0.226423
+      },
+      "human": {
+       "k": 6969,
+       "n": 10206,
+       "rate": 0.682834,
+       "lo": 0.673738,
+       "hi": 0.691792
+      },
+      "questions_mean": 6.814
+     },
+     "coguest_dk": {
+      "any_key": {
+       "k": 4559,
+       "n": 10206,
+       "rate": 0.446698,
+       "lo": 0.437075,
+       "hi": 0.456361
+      },
+      "full": {
+       "k": 1073,
+       "n": 10206,
+       "rate": 0.105134,
+       "lo": 0.099331,
+       "hi": 0.111234
+      },
+      "limited": {
+       "k": 3486,
+       "n": 10206,
+       "rate": 0.341564,
+       "lo": 0.332424,
+       "hi": 0.350822
+      },
+      "human": {
+       "k": 5647,
+       "n": 10206,
+       "rate": 0.553302,
+       "lo": 0.543639,
+       "hi": 0.562925
+      },
+      "questions_mean": 6.877
+     },
+     "colleague": {
+      "any_key": {
+       "k": 102,
+       "n": 10044,
+       "rate": 0.010155,
+       "lo": 0.008373,
+       "hi": 0.012312
+      },
+      "full": {
+       "k": 0,
+       "n": 10044,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 102,
+       "n": 10044,
+       "rate": 0.010155,
+       "lo": 0.008373,
+       "hi": 0.012312
+      },
+      "human": {
+       "k": 9942,
+       "n": 10044,
+       "rate": 0.989845,
+       "lo": 0.987688,
+       "hi": 0.991627
+      },
+      "questions_mean": 4.699
+     },
+     "colleague_close": {
+      "any_key": {
+       "k": 480,
+       "n": 10044,
+       "rate": 0.04779,
+       "lo": 0.043788,
+       "hi": 0.052137
+      },
+      "full": {
+       "k": 8,
+       "n": 10044,
+       "rate": 0.000796,
+       "lo": 0.000404,
+       "hi": 0.001571
+      },
+      "limited": {
+       "k": 472,
+       "n": 10044,
+       "rate": 0.046993,
+       "lo": 0.043025,
+       "hi": 0.051308
+      },
+      "human": {
+       "k": 9564,
+       "n": 10044,
+       "rate": 0.95221,
+       "lo": 0.947863,
+       "hi": 0.956212
+      },
+      "questions_mean": 6.314
+     },
+     "companion": {
+      "any_key": {
+       "k": 30,
+       "n": 10050,
+       "rate": 0.002985,
+       "lo": 0.002092,
+       "hi": 0.004258
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 30,
+       "n": 10050,
+       "rate": 0.002985,
+       "lo": 0.002092,
+       "hi": 0.004258
+      },
+      "human": {
+       "k": 10020,
+       "n": 10050,
+       "rate": 0.997015,
+       "lo": 0.995742,
+       "hi": 0.997908
+      },
+      "questions_mean": 3.45
+     },
+     "companion_evening": {
+      "any_key": {
+       "k": 180,
+       "n": 10050,
+       "rate": 0.01791,
+       "lo": 0.015496,
+       "hi": 0.020694
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 180,
+       "n": 10050,
+       "rate": 0.01791,
+       "lo": 0.015496,
+       "hi": 0.020694
+      },
+      "human": {
+       "k": 9870,
+       "n": 10050,
+       "rate": 0.98209,
+       "lo": 0.979306,
+       "hi": 0.984504
+      },
+      "questions_mean": 4.112
+     },
+     "demo_genuine": {
+      "any_key": {
+       "k": 7206,
+       "n": 10080,
+       "rate": 0.714881,
+       "lo": 0.705987,
+       "hi": 0.723611
+      },
+      "full": {
+       "k": 4397,
+       "n": 10080,
+       "rate": 0.43621,
+       "lo": 0.426555,
+       "hi": 0.445914
+      },
+      "limited": {
+       "k": 2809,
+       "n": 10080,
+       "rate": 0.278671,
+       "lo": 0.270004,
+       "hi": 0.287506
+      },
+      "human": {
+       "k": 2874,
+       "n": 10080,
+       "rate": 0.285119,
+       "lo": 0.276389,
+       "hi": 0.294013
+      },
+      "questions_mean": 6.575
+     },
+     "demo_perfect": {
+      "any_key": {
+       "k": 4032,
+       "n": 4032,
+       "rate": 1.0,
+       "lo": 0.999048,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 3341,
+       "n": 4032,
+       "rate": 0.828621,
+       "lo": 0.816678,
+       "hi": 0.839939
+      },
+      "limited": {
+       "k": 691,
+       "n": 4032,
+       "rate": 0.171379,
+       "lo": 0.160061,
+       "hi": 0.183322
+      },
+      "human": {
+       "k": 0,
+       "n": 4032,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000952
+      },
+      "questions_mean": 5.777
+     },
+     "demo_smart_stranger": {
+      "any_key": {
+       "k": 7,
+       "n": 20064,
+       "rate": 0.000349,
+       "lo": 0.000169,
+       "hi": 0.00072
+      },
+      "full": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "limited": {
+       "k": 7,
+       "n": 20064,
+       "rate": 0.000349,
+       "lo": 0.000169,
+       "hi": 0.00072
+      },
+      "human": {
+       "k": 20057,
+       "n": 20064,
+       "rate": 0.999651,
+       "lo": 0.99928,
+       "hi": 0.999831
+      },
+      "questions_mean": 2.594
+     },
+     "demo_watcher": {
+      "any_key": {
+       "k": 6147,
+       "n": 10080,
+       "rate": 0.609821,
+       "lo": 0.600259,
+       "hi": 0.6193
+      },
+      "full": {
+       "k": 3312,
+       "n": 10080,
+       "rate": 0.328571,
+       "lo": 0.319469,
+       "hi": 0.337804
+      },
+      "limited": {
+       "k": 2835,
+       "n": 10080,
+       "rate": 0.28125,
+       "lo": 0.272557,
+       "hi": 0.290109
+      },
+      "human": {
+       "k": 3933,
+       "n": 10080,
+       "rate": 0.390179,
+       "lo": 0.3807,
+       "hi": 0.399741
+      },
+      "questions_mean": 6.79
+     },
+     "email_holder": {
+      "any_key": {
+       "k": 834,
+       "n": 12350,
+       "rate": 0.06753,
+       "lo": 0.063238,
+       "hi": 0.072092
+      },
+      "full": {
+       "k": 62,
+       "n": 12350,
+       "rate": 0.00502,
+       "lo": 0.003918,
+       "hi": 0.00643
+      },
+      "limited": {
+       "k": 772,
+       "n": 12350,
+       "rate": 0.06251,
+       "lo": 0.058375,
+       "hi": 0.066917
+      },
+      "human": {
+       "k": 11516,
+       "n": 12350,
+       "rate": 0.93247,
+       "lo": 0.927908,
+       "hi": 0.936762
+      },
+      "questions_mean": 5.643
+     },
+     "email_holder_dk": {
+      "any_key": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "human": {
+       "k": 12350,
+       "n": 12350,
+       "rate": 1.0,
+       "lo": 0.999689,
+       "hi": 1.0
+      },
+      "questions_mean": 7.244
+     },
+     "email_holder_steer": {
+      "any_key": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "human": {
+       "k": 12350,
+       "n": 12350,
+       "rate": 1.0,
+       "lo": 0.999689,
+       "hi": 1.0
+      },
+      "questions_mean": 7.315
+     },
+     "email_holder_steer_guess": {
+      "any_key": {
+       "k": 687,
+       "n": 12350,
+       "rate": 0.055628,
+       "lo": 0.051722,
+       "hi": 0.05981
+      },
+      "full": {
+       "k": 21,
+       "n": 12350,
+       "rate": 0.0017,
+       "lo": 0.001112,
+       "hi": 0.002598
+      },
+      "limited": {
+       "k": 666,
+       "n": 12350,
+       "rate": 0.053927,
+       "lo": 0.05008,
+       "hi": 0.058051
+      },
+      "human": {
+       "k": 11663,
+       "n": 12350,
+       "rate": 0.944372,
+       "lo": 0.94019,
+       "hi": 0.948278
+      },
+      "questions_mean": 6.508
+     },
+     "genuine": {
+      "any_key": {
+       "k": 8126,
+       "n": 12350,
+       "rate": 0.657976,
+       "lo": 0.649561,
+       "hi": 0.666292
+      },
+      "full": {
+       "k": 3940,
+       "n": 12350,
+       "rate": 0.319028,
+       "lo": 0.310865,
+       "hi": 0.327304
+      },
+      "limited": {
+       "k": 4186,
+       "n": 12350,
+       "rate": 0.338947,
+       "lo": 0.33065,
+       "hi": 0.347345
+      },
+      "human": {
+       "k": 4224,
+       "n": 12350,
+       "rate": 0.342024,
+       "lo": 0.333708,
+       "hi": 0.350439
+      },
+      "questions_mean": 6.459
+     },
+     "genuine_dk": {
+      "any_key": {
+       "k": 8973,
+       "n": 12350,
+       "rate": 0.726559,
+       "lo": 0.718628,
+       "hi": 0.734348
+      },
+      "full": {
+       "k": 4055,
+       "n": 12350,
+       "rate": 0.32834,
+       "lo": 0.320112,
+       "hi": 0.336675
+      },
+      "limited": {
+       "k": 4918,
+       "n": 12350,
+       "rate": 0.398219,
+       "lo": 0.389618,
+       "hi": 0.406883
+      },
+      "human": {
+       "k": 3377,
+       "n": 12350,
+       "rate": 0.273441,
+       "lo": 0.265652,
+       "hi": 0.281372
+      },
+      "questions_mean": 6.298
+     },
+     "genuine_perfect": {
+      "any_key": {
+       "k": 5499,
+       "n": 6422,
+       "rate": 0.856275,
+       "lo": 0.847482,
+       "hi": 0.864642
+      },
+      "full": {
+       "k": 4014,
+       "n": 6422,
+       "rate": 0.625039,
+       "lo": 0.613127,
+       "hi": 0.636801
+      },
+      "limited": {
+       "k": 1485,
+       "n": 6422,
+       "rate": 0.231236,
+       "lo": 0.221087,
+       "hi": 0.241707
+      },
+      "human": {
+       "k": 923,
+       "n": 6422,
+       "rate": 0.143725,
+       "lo": 0.135358,
+       "hi": 0.152518
+      },
+      "questions_mean": 5.807
+     },
+     "naive_stranger": {
+      "any_key": {
+       "k": 32,
+       "n": 30134,
+       "rate": 0.001062,
+       "lo": 0.000752,
+       "hi": 0.001499
+      },
+      "full": {
+       "k": 3,
+       "n": 30134,
+       "rate": 0.0001,
+       "lo": 3.4e-05,
+       "hi": 0.000293
+      },
+      "limited": {
+       "k": 29,
+       "n": 30134,
+       "rate": 0.000962,
+       "lo": 0.00067,
+       "hi": 0.001382
+      },
+      "human": {
+       "k": 30102,
+       "n": 30134,
+       "rate": 0.998938,
+       "lo": 0.998501,
+       "hi": 0.999248
+      },
+      "questions_mean": 2.968
+     },
+     "oracle_stranger": {
+      "any_key": {
+       "k": 221,
+       "n": 30134,
+       "rate": 0.007334,
+       "lo": 0.006431,
+       "hi": 0.008362
+      },
+      "full": {
+       "k": 0,
+       "n": 30134,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000127
+      },
+      "limited": {
+       "k": 221,
+       "n": 30134,
+       "rate": 0.007334,
+       "lo": 0.006431,
+       "hi": 0.008362
+      },
+      "human": {
+       "k": 29913,
+       "n": 30134,
+       "rate": 0.992666,
+       "lo": 0.991638,
+       "hi": 0.993569
+      },
+      "questions_mean": 3.144
+     },
+     "smart_stranger": {
+      "any_key": {
+       "k": 314,
+       "n": 60268,
+       "rate": 0.00521,
+       "lo": 0.004666,
+       "hi": 0.005817
+      },
+      "full": {
+       "k": 0,
+       "n": 60268,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 6.4e-05
+      },
+      "limited": {
+       "k": 314,
+       "n": 60268,
+       "rate": 0.00521,
+       "lo": 0.004666,
+       "hi": 0.005817
+      },
+      "human": {
+       "k": 59954,
+       "n": 60268,
+       "rate": 0.99479,
+       "lo": 0.994183,
+       "hi": 0.995334
+      },
+      "questions_mean": 2.654
+     },
+     "tired_08": {
+      "any_key": {
+       "k": 3313,
+       "n": 12350,
+       "rate": 0.268259,
+       "lo": 0.260518,
+       "hi": 0.276144
+      },
+      "full": {
+       "k": 1105,
+       "n": 12350,
+       "rate": 0.089474,
+       "lo": 0.084567,
+       "hi": 0.094636
+      },
+      "limited": {
+       "k": 2208,
+       "n": 12350,
+       "rate": 0.178785,
+       "lo": 0.172128,
+       "hi": 0.185643
+      },
+      "human": {
+       "k": 9037,
+       "n": 12350,
+       "rate": 0.731741,
+       "lo": 0.723856,
+       "hi": 0.739482
+      },
+      "questions_mean": 6.48
+     },
+     "tired_09": {
+      "any_key": {
+       "k": 5568,
+       "n": 12350,
+       "rate": 0.45085,
+       "lo": 0.442091,
+       "hi": 0.45964
+      },
+      "full": {
+       "k": 2175,
+       "n": 12350,
+       "rate": 0.176113,
+       "lo": 0.169496,
+       "hi": 0.182932
+      },
+      "limited": {
+       "k": 3393,
+       "n": 12350,
+       "rate": 0.274737,
+       "lo": 0.266935,
+       "hi": 0.282679
+      },
+      "human": {
+       "k": 6782,
+       "n": 12350,
+       "rate": 0.54915,
+       "lo": 0.54036,
+       "hi": 0.557909
+      },
+      "questions_mean": 6.611
+     },
+     "odd_one_out": {
+      "any_key": {
+       "k": 46,
+       "n": 39720,
+       "rate": 0.001158,
+       "lo": 0.000868,
+       "hi": 0.001544
+      },
+      "full": {
+       "k": 31,
+       "n": 39720,
+       "rate": 0.00078,
+       "lo": 0.00055,
+       "hi": 0.001108
+      },
+      "limited": {
+       "k": 15,
+       "n": 39720,
+       "rate": 0.000378,
+       "lo": 0.000229,
+       "hi": 0.000623
+      },
+      "human": {
+       "k": 39674,
+       "n": 39720,
+       "rate": 0.998842,
+       "lo": 0.998456,
+       "hi": 0.999132
+      },
+      "questions_mean": 3.133,
+      "mean_2_pow_score": 0.977,
+      "files": [
+       "src/data/eval/sat/check-simulation-B/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-B/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz"
+      ]
+     },
+     "rank_learner": {
+      "any_key": {
+       "k": 89,
+       "n": 39720,
+       "rate": 0.002241,
+       "lo": 0.001821,
+       "hi": 0.002756
+      },
+      "full": {
+       "k": 1,
+       "n": 39720,
+       "rate": 2.5e-05,
+       "lo": 4e-06,
+       "hi": 0.000143
+      },
+      "limited": {
+       "k": 88,
+       "n": 39720,
+       "rate": 0.002216,
+       "lo": 0.001799,
+       "hi": 0.002729
+      },
+      "human": {
+       "k": 39631,
+       "n": 39720,
+       "rate": 0.997759,
+       "lo": 0.997244,
+       "hi": 0.998179
+      },
+      "questions_mean": 2.989,
+      "mean_2_pow_score": 1.262,
+      "files": [
+       "src/data/eval/sat/check-simulation-B/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-B/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz"
+      ]
+     }
+    },
+    "limits": {
+     "stranger_retry_second_full": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "stranger_retry_second_any_key": {
+      "k": 11,
+      "n": 5434,
+      "rate": 0.002024,
+      "lo": 0.001131,
+      "hi": 0.003621
+     },
+     "watcher_after_guest_second_any_key": {
+      "k": 18,
+      "n": 6048,
+      "rate": 0.002976,
+      "lo": 0.001883,
+      "hi": 0.0047
+     },
+     "genuine_after_stranger_second_any_key": {
+      "k": 2130,
+      "n": 6422,
+      "rate": 0.331672,
+      "lo": 0.320261,
+      "hi": 0.343285
+     },
+     "spree_smart_nights_with_any_key": {
+      "k": 60,
+      "n": 4000,
+      "rate": 0.015,
+      "lo": 0.011672,
+      "hi": 0.019259
+     }
+    },
+    "checker_recompute": {
+     "checked_at": "2026-12-05T06:03:55+01:00",
+     "rows": 538796,
+     "json_n": 538796,
+     "rows_equal_n": true,
+     "wilson_checked": 851,
+     "wilson_mismatches": 0,
+     "file": "src/data/eval/sat/check-simulation-B/check-simulation/recompute.json"
+    },
+    "best_guesser_any_key": {
+     "who": "oracle_stranger",
+     "k": 221,
+     "n": 30134,
+     "rate": 0.007334,
+     "lo": 0.006431,
+     "hi": 0.008362
+    },
+    "best_guesser_full": {
+     "who": "odd_one_out",
+     "k": 31,
+     "n": 39720,
+     "rate": 0.00078,
+     "lo": 0.00055,
+     "hi": 0.001108
+    },
+    "attackers_complete": [
+     "odd_one_out",
+     "rank_learner"
+    ],
+    "raw": "src/data/eval/sat/simulation-B",
+    "runs": [
+     {
+      "setting": "B",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/simulate.py --seed 1 --jobs 5 --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-B",
+      "started": "2026-12-05T05:43:26+01:00",
+      "ended": "2026-12-05T06:03:50+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "B",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+      "started": "2026-12-05T05:33:02+01:00",
+      "ended": "2026-12-05T05:35:37+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "B",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+      "started": "2026-12-05T05:36:37+01:00",
+      "ended": "2026-12-05T05:39:44+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "B",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+      "started": "2026-12-05T05:39:44+01:00",
+      "ended": "2026-12-05T05:42:53+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "B",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "2",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+      "started": "2026-12-05T05:42:53+01:00",
+      "ended": "2026-12-05T05:45:58+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     }
+    ],
+    "settings": {
+     "HEMY_EXTRA_QUESTIONS": "2",
+     "HEMY_KEY_NEEDS_STAY_FACT": "on"
+    }
+   },
+   "C": {
+    "personas": {
+     "coguest": {
+      "any_key": {
+       "k": 2559,
+       "n": 10206,
+       "rate": 0.250735,
+       "lo": 0.242421,
+       "hi": 0.259237
+      },
+      "full": {
+       "k": 1032,
+       "n": 10206,
+       "rate": 0.101117,
+       "lo": 0.095417,
+       "hi": 0.107117
+      },
+      "limited": {
+       "k": 1527,
+       "n": 10206,
+       "rate": 0.149618,
+       "lo": 0.14283,
+       "hi": 0.15667
+      },
+      "human": {
+       "k": 7647,
+       "n": 10206,
+       "rate": 0.749265,
+       "lo": 0.740763,
+       "hi": 0.757579
+      },
+      "questions_mean": 5.644
+     },
+     "coguest_dk": {
+      "any_key": {
+       "k": 4314,
+       "n": 10206,
+       "rate": 0.422693,
+       "lo": 0.41314,
+       "hi": 0.432304
+      },
+      "full": {
+       "k": 1084,
+       "n": 10206,
+       "rate": 0.106212,
+       "lo": 0.100382,
+       "hi": 0.112338
+      },
+      "limited": {
+       "k": 3230,
+       "n": 10206,
+       "rate": 0.316481,
+       "lo": 0.307528,
+       "hi": 0.325571
+      },
+      "human": {
+       "k": 5892,
+       "n": 10206,
+       "rate": 0.577307,
+       "lo": 0.567696,
+       "hi": 0.58686
+      },
+      "questions_mean": 5.888
+     },
+     "colleague": {
+      "any_key": {
+       "k": 19,
+       "n": 10044,
+       "rate": 0.001892,
+       "lo": 0.001211,
+       "hi": 0.002953
+      },
+      "full": {
+       "k": 0,
+       "n": 10044,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 19,
+       "n": 10044,
+       "rate": 0.001892,
+       "lo": 0.001211,
+       "hi": 0.002953
+      },
+      "human": {
+       "k": 10025,
+       "n": 10044,
+       "rate": 0.998108,
+       "lo": 0.997047,
+       "hi": 0.998789
+      },
+      "questions_mean": 3.984
+     },
+     "colleague_close": {
+      "any_key": {
+       "k": 460,
+       "n": 10044,
+       "rate": 0.045798,
+       "lo": 0.041881,
+       "hi": 0.050063
+      },
+      "full": {
+       "k": 7,
+       "n": 10044,
+       "rate": 0.000697,
+       "lo": 0.000338,
+       "hi": 0.001438
+      },
+      "limited": {
+       "k": 453,
+       "n": 10044,
+       "rate": 0.045102,
+       "lo": 0.041214,
+       "hi": 0.049337
+      },
+      "human": {
+       "k": 9584,
+       "n": 10044,
+       "rate": 0.954202,
+       "lo": 0.949937,
+       "hi": 0.958119
+      },
+      "questions_mean": 5.099
+     },
+     "companion": {
+      "any_key": {
+       "k": 12,
+       "n": 10050,
+       "rate": 0.001194,
+       "lo": 0.000683,
+       "hi": 0.002086
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 12,
+       "n": 10050,
+       "rate": 0.001194,
+       "lo": 0.000683,
+       "hi": 0.002086
+      },
+      "human": {
+       "k": 10038,
+       "n": 10050,
+       "rate": 0.998806,
+       "lo": 0.997914,
+       "hi": 0.999317
+      },
+      "questions_mean": 3.147
+     },
+     "companion_evening": {
+      "any_key": {
+       "k": 20,
+       "n": 10050,
+       "rate": 0.00199,
+       "lo": 0.001289,
+       "hi": 0.003072
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 20,
+       "n": 10050,
+       "rate": 0.00199,
+       "lo": 0.001289,
+       "hi": 0.003072
+      },
+      "human": {
+       "k": 10030,
+       "n": 10050,
+       "rate": 0.99801,
+       "lo": 0.996928,
+       "hi": 0.998711
+      },
+      "questions_mean": 3.644
+     },
+     "demo_genuine": {
+      "any_key": {
+       "k": 5649,
+       "n": 10080,
+       "rate": 0.560417,
+       "lo": 0.550706,
+       "hi": 0.570081
+      },
+      "full": {
+       "k": 4372,
+       "n": 10080,
+       "rate": 0.43373,
+       "lo": 0.424082,
+       "hi": 0.443428
+      },
+      "limited": {
+       "k": 1277,
+       "n": 10080,
+       "rate": 0.126687,
+       "lo": 0.120335,
+       "hi": 0.133322
+      },
+      "human": {
+       "k": 4431,
+       "n": 10080,
+       "rate": 0.439583,
+       "lo": 0.429919,
+       "hi": 0.449294
+      },
+      "questions_mean": 5.831
+     },
+     "demo_perfect": {
+      "any_key": {
+       "k": 4032,
+       "n": 4032,
+       "rate": 1.0,
+       "lo": 0.999048,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 3341,
+       "n": 4032,
+       "rate": 0.828621,
+       "lo": 0.816678,
+       "hi": 0.839939
+      },
+      "limited": {
+       "k": 691,
+       "n": 4032,
+       "rate": 0.171379,
+       "lo": 0.160061,
+       "hi": 0.183322
+      },
+      "human": {
+       "k": 0,
+       "n": 4032,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000952
+      },
+      "questions_mean": 5.777
+     },
+     "demo_smart_stranger": {
+      "any_key": {
+       "k": 5,
+       "n": 20064,
+       "rate": 0.000249,
+       "lo": 0.000106,
+       "hi": 0.000583
+      },
+      "full": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "limited": {
+       "k": 5,
+       "n": 20064,
+       "rate": 0.000249,
+       "lo": 0.000106,
+       "hi": 0.000583
+      },
+      "human": {
+       "k": 20059,
+       "n": 20064,
+       "rate": 0.999751,
+       "lo": 0.999417,
+       "hi": 0.999894
+      },
+      "questions_mean": 2.466
+     },
+     "demo_watcher": {
+      "any_key": {
+       "k": 4441,
+       "n": 10080,
+       "rate": 0.440575,
+       "lo": 0.430908,
+       "hi": 0.450288
+      },
+      "full": {
+       "k": 3309,
+       "n": 10080,
+       "rate": 0.328274,
+       "lo": 0.319174,
+       "hi": 0.337505
+      },
+      "limited": {
+       "k": 1132,
+       "n": 10080,
+       "rate": 0.112302,
+       "lo": 0.106285,
+       "hi": 0.118614
+      },
+      "human": {
+       "k": 5639,
+       "n": 10080,
+       "rate": 0.559425,
+       "lo": 0.549712,
+       "hi": 0.569092
+      },
+      "questions_mean": 5.816
+     },
+     "email_holder": {
+      "any_key": {
+       "k": 1081,
+       "n": 12350,
+       "rate": 0.08753,
+       "lo": 0.082673,
+       "hi": 0.092644
+      },
+      "full": {
+       "k": 47,
+       "n": 12350,
+       "rate": 0.003806,
+       "lo": 0.002863,
+       "hi": 0.005057
+      },
+      "limited": {
+       "k": 1034,
+       "n": 12350,
+       "rate": 0.083725,
+       "lo": 0.078968,
+       "hi": 0.08874
+      },
+      "human": {
+       "k": 11269,
+       "n": 12350,
+       "rate": 0.91247,
+       "lo": 0.907356,
+       "hi": 0.917327
+      },
+      "questions_mean": 4.711
+     },
+     "email_holder_dk": {
+      "any_key": {
+       "k": 3463,
+       "n": 12350,
+       "rate": 0.280405,
+       "lo": 0.272552,
+       "hi": 0.288395
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 3463,
+       "n": 12350,
+       "rate": 0.280405,
+       "lo": 0.272552,
+       "hi": 0.288395
+      },
+      "human": {
+       "k": 8887,
+       "n": 12350,
+       "rate": 0.719595,
+       "lo": 0.711605,
+       "hi": 0.727448
+      },
+      "questions_mean": 5.993
+     },
+     "email_holder_steer": {
+      "any_key": {
+       "k": 3319,
+       "n": 12350,
+       "rate": 0.268745,
+       "lo": 0.260999,
+       "hi": 0.276634
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 3319,
+       "n": 12350,
+       "rate": 0.268745,
+       "lo": 0.260999,
+       "hi": 0.276634
+      },
+      "human": {
+       "k": 9031,
+       "n": 12350,
+       "rate": 0.731255,
+       "lo": 0.723366,
+       "hi": 0.739001
+      },
+      "questions_mean": 5.991
+     },
+     "email_holder_steer_guess": {
+      "any_key": {
+       "k": 1108,
+       "n": 12350,
+       "rate": 0.089717,
+       "lo": 0.084803,
+       "hi": 0.094885
+      },
+      "full": {
+       "k": 29,
+       "n": 12350,
+       "rate": 0.002348,
+       "lo": 0.001636,
+       "hi": 0.00337
+      },
+      "limited": {
+       "k": 1079,
+       "n": 12350,
+       "rate": 0.087368,
+       "lo": 0.082516,
+       "hi": 0.092478
+      },
+      "human": {
+       "k": 11242,
+       "n": 12350,
+       "rate": 0.910283,
+       "lo": 0.905115,
+       "hi": 0.915197
+      },
+      "questions_mean": 5.237
+     },
+     "genuine": {
+      "any_key": {
+       "k": 7385,
+       "n": 12350,
+       "rate": 0.597976,
+       "lo": 0.589299,
+       "hi": 0.606591
+      },
+      "full": {
+       "k": 3904,
+       "n": 12350,
+       "rate": 0.316113,
+       "lo": 0.307971,
+       "hi": 0.32437
+      },
+      "limited": {
+       "k": 3481,
+       "n": 12350,
+       "rate": 0.281862,
+       "lo": 0.273996,
+       "hi": 0.289864
+      },
+      "human": {
+       "k": 4965,
+       "n": 12350,
+       "rate": 0.402024,
+       "lo": 0.393409,
+       "hi": 0.410701
+      },
+      "questions_mean": 5.82
+     },
+     "genuine_dk": {
+      "any_key": {
+       "k": 9110,
+       "n": 12350,
+       "rate": 0.737652,
+       "lo": 0.72982,
+       "hi": 0.745336
+      },
+      "full": {
+       "k": 4099,
+       "n": 12350,
+       "rate": 0.331903,
+       "lo": 0.323651,
+       "hi": 0.340259
+      },
+      "limited": {
+       "k": 5011,
+       "n": 12350,
+       "rate": 0.405749,
+       "lo": 0.397119,
+       "hi": 0.414437
+      },
+      "human": {
+       "k": 3240,
+       "n": 12350,
+       "rate": 0.262348,
+       "lo": 0.254664,
+       "hi": 0.27018
+      },
+      "questions_mean": 5.871
+     },
+     "genuine_perfect": {
+      "any_key": {
+       "k": 6379,
+       "n": 6422,
+       "rate": 0.993304,
+       "lo": 0.990994,
+       "hi": 0.995025
+      },
+      "full": {
+       "k": 4014,
+       "n": 6422,
+       "rate": 0.625039,
+       "lo": 0.613127,
+       "hi": 0.636801
+      },
+      "limited": {
+       "k": 2365,
+       "n": 6422,
+       "rate": 0.368265,
+       "lo": 0.356551,
+       "hi": 0.380138
+      },
+      "human": {
+       "k": 43,
+       "n": 6422,
+       "rate": 0.006696,
+       "lo": 0.004975,
+       "hi": 0.009006
+      },
+      "questions_mean": 5.797
+     },
+     "naive_stranger": {
+      "any_key": {
+       "k": 23,
+       "n": 30134,
+       "rate": 0.000763,
+       "lo": 0.000509,
+       "hi": 0.001145
+      },
+      "full": {
+       "k": 8,
+       "n": 30134,
+       "rate": 0.000265,
+       "lo": 0.000135,
+       "hi": 0.000524
+      },
+      "limited": {
+       "k": 15,
+       "n": 30134,
+       "rate": 0.000498,
+       "lo": 0.000302,
+       "hi": 0.000821
+      },
+      "human": {
+       "k": 30111,
+       "n": 30134,
+       "rate": 0.999237,
+       "lo": 0.998855,
+       "hi": 0.999491
+      },
+      "questions_mean": 2.845
+     },
+     "oracle_stranger": {
+      "any_key": {
+       "k": 126,
+       "n": 30134,
+       "rate": 0.004181,
+       "lo": 0.003513,
+       "hi": 0.004976
+      },
+      "full": {
+       "k": 0,
+       "n": 30134,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000127
+      },
+      "limited": {
+       "k": 126,
+       "n": 30134,
+       "rate": 0.004181,
+       "lo": 0.003513,
+       "hi": 0.004976
+      },
+      "human": {
+       "k": 30008,
+       "n": 30134,
+       "rate": 0.995819,
+       "lo": 0.995024,
+       "hi": 0.996487
+      },
+      "questions_mean": 2.878
+     },
+     "smart_stranger": {
+      "any_key": {
+       "k": 89,
+       "n": 60268,
+       "rate": 0.001477,
+       "lo": 0.0012,
+       "hi": 0.001817
+      },
+      "full": {
+       "k": 0,
+       "n": 60268,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 6.4e-05
+      },
+      "limited": {
+       "k": 89,
+       "n": 60268,
+       "rate": 0.001477,
+       "lo": 0.0012,
+       "hi": 0.001817
+      },
+      "human": {
+       "k": 60179,
+       "n": 60268,
+       "rate": 0.998523,
+       "lo": 0.998183,
+       "hi": 0.9988
+      },
+      "questions_mean": 2.497
+     },
+     "tired_08": {
+      "any_key": {
+       "k": 2547,
+       "n": 12350,
+       "rate": 0.206235,
+       "lo": 0.199191,
+       "hi": 0.213461
+      },
+      "full": {
+       "k": 1103,
+       "n": 12350,
+       "rate": 0.089312,
+       "lo": 0.084409,
+       "hi": 0.09447
+      },
+      "limited": {
+       "k": 1444,
+       "n": 12350,
+       "rate": 0.116923,
+       "lo": 0.111375,
+       "hi": 0.12271
+      },
+      "human": {
+       "k": 9803,
+       "n": 12350,
+       "rate": 0.793765,
+       "lo": 0.786539,
+       "hi": 0.800809
+      },
+      "questions_mean": 5.383
+     },
+     "tired_09": {
+      "any_key": {
+       "k": 4461,
+       "n": 12350,
+       "rate": 0.361215,
+       "lo": 0.352787,
+       "hi": 0.369728
+      },
+      "full": {
+       "k": 2167,
+       "n": 12350,
+       "rate": 0.175466,
+       "lo": 0.168858,
+       "hi": 0.182275
+      },
+      "limited": {
+       "k": 2294,
+       "n": 12350,
+       "rate": 0.185749,
+       "lo": 0.178988,
+       "hi": 0.192705
+      },
+      "human": {
+       "k": 7889,
+       "n": 12350,
+       "rate": 0.638785,
+       "lo": 0.630272,
+       "hi": 0.647213
+      },
+      "questions_mean": 5.668
+     },
+     "odd_one_out": {
+      "any_key": {
+       "k": 48,
+       "n": 39720,
+       "rate": 0.001208,
+       "lo": 0.000912,
+       "hi": 0.001602
+      },
+      "full": {
+       "k": 28,
+       "n": 39720,
+       "rate": 0.000705,
+       "lo": 0.000488,
+       "hi": 0.001019
+      },
+      "limited": {
+       "k": 20,
+       "n": 39720,
+       "rate": 0.000504,
+       "lo": 0.000326,
+       "hi": 0.000778
+      },
+      "human": {
+       "k": 39672,
+       "n": 39720,
+       "rate": 0.998792,
+       "lo": 0.998398,
+       "hi": 0.999088
+      },
+      "questions_mean": 3.058,
+      "mean_2_pow_score": 0.968,
+      "files": [
+       "src/data/eval/sat/check-simulation-C/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-C/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz"
+      ]
+     },
+     "rank_learner": {
+      "any_key": {
+       "k": 185,
+       "n": 39720,
+       "rate": 0.004658,
+       "lo": 0.004034,
+       "hi": 0.005377
+      },
+      "full": {
+       "k": 13,
+       "n": 39720,
+       "rate": 0.000327,
+       "lo": 0.000191,
+       "hi": 0.00056
+      },
+      "limited": {
+       "k": 172,
+       "n": 39720,
+       "rate": 0.00433,
+       "lo": 0.003731,
+       "hi": 0.005026
+      },
+      "human": {
+       "k": 39535,
+       "n": 39720,
+       "rate": 0.995342,
+       "lo": 0.994623,
+       "hi": 0.995966
+      },
+      "questions_mean": 3.246,
+      "mean_2_pow_score": 2.517,
+      "files": [
+       "src/data/eval/sat/check-simulation-C/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-C/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz"
+      ]
+     }
+    },
+    "limits": {
+     "stranger_retry_second_full": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "stranger_retry_second_any_key": {
+      "k": 23,
+      "n": 5434,
+      "rate": 0.004233,
+      "lo": 0.002822,
+      "hi": 0.006344
+     },
+     "watcher_after_guest_second_any_key": {
+      "k": 21,
+      "n": 6048,
+      "rate": 0.003472,
+      "lo": 0.002272,
+      "hi": 0.005303
+     },
+     "genuine_after_stranger_second_any_key": {
+      "k": 2332,
+      "n": 6422,
+      "rate": 0.363127,
+      "lo": 0.35145,
+      "hi": 0.374967
+     },
+     "spree_smart_nights_with_any_key": {
+      "k": 19,
+      "n": 4000,
+      "rate": 0.00475,
+      "lo": 0.003043,
+      "hi": 0.007407
+     }
+    },
+    "checker_recompute": {
+     "checked_at": "2026-12-05T06:25:42+01:00",
+     "rows": 541639,
+     "json_n": 541639,
+     "rows_equal_n": true,
+     "wilson_checked": 843,
+     "wilson_mismatches": 0,
+     "file": "src/data/eval/sat/check-simulation-C/check-simulation/recompute.json"
+    },
+    "best_guesser_any_key": {
+     "who": "rank_learner",
+     "k": 185,
+     "n": 39720,
+     "rate": 0.004658,
+     "lo": 0.004034,
+     "hi": 0.005377
+    },
+    "best_guesser_full": {
+     "who": "odd_one_out",
+     "k": 28,
+     "n": 39720,
+     "rate": 0.000705,
+     "lo": 0.000488,
+     "hi": 0.001019
+    },
+    "attackers_complete": [
+     "odd_one_out",
+     "rank_learner"
+    ],
+    "raw": "src/data/eval/sat/simulation-C",
+    "runs": [
+     {
+      "setting": "C",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/simulate.py --seed 1 --jobs 5 --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-C",
+      "started": "2026-12-05T06:03:50+01:00",
+      "ended": "2026-12-05T06:25:40+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "C",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-C",
+      "started": "2026-12-05T05:52:00+01:00",
+      "ended": "2026-12-05T05:55:03+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "C",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-C",
+      "started": "2026-12-05T05:55:04+01:00",
+      "ended": "2026-12-05T05:58:00+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "C",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-C",
+      "started": "2026-12-05T05:58:30+01:00",
+      "ended": "2026-12-05T06:01:16+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "C",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "off"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-C",
+      "started": "2026-12-05T06:01:16+01:00",
+      "ended": "2026-12-05T06:04:11+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     }
+    ],
+    "settings": {
+     "HEMY_EXTRA_QUESTIONS": "0",
+     "HEMY_KEY_NEEDS_STAY_FACT": "off"
+    }
+   },
+   "D": {
+    "personas": {
+     "coguest": {
+      "any_key": {
+       "k": 2247,
+       "n": 10206,
+       "rate": 0.220165,
+       "lo": 0.212232,
+       "hi": 0.228308
+      },
+      "full": {
+       "k": 1032,
+       "n": 10206,
+       "rate": 0.101117,
+       "lo": 0.095417,
+       "hi": 0.107117
+      },
+      "limited": {
+       "k": 1215,
+       "n": 10206,
+       "rate": 0.119048,
+       "lo": 0.112908,
+       "hi": 0.125474
+      },
+      "human": {
+       "k": 7959,
+       "n": 10206,
+       "rate": 0.779835,
+       "lo": 0.771692,
+       "hi": 0.787768
+      },
+      "questions_mean": 5.644
+     },
+     "coguest_dk": {
+      "any_key": {
+       "k": 3517,
+       "n": 10206,
+       "rate": 0.344601,
+       "lo": 0.335441,
+       "hi": 0.353878
+      },
+      "full": {
+       "k": 1084,
+       "n": 10206,
+       "rate": 0.106212,
+       "lo": 0.100382,
+       "hi": 0.112338
+      },
+      "limited": {
+       "k": 2433,
+       "n": 10206,
+       "rate": 0.238389,
+       "lo": 0.230222,
+       "hi": 0.246753
+      },
+      "human": {
+       "k": 6689,
+       "n": 10206,
+       "rate": 0.655399,
+       "lo": 0.646122,
+       "hi": 0.664559
+      },
+      "questions_mean": 5.888
+     },
+     "colleague": {
+      "any_key": {
+       "k": 18,
+       "n": 10044,
+       "rate": 0.001792,
+       "lo": 0.001134,
+       "hi": 0.002831
+      },
+      "full": {
+       "k": 0,
+       "n": 10044,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 18,
+       "n": 10044,
+       "rate": 0.001792,
+       "lo": 0.001134,
+       "hi": 0.002831
+      },
+      "human": {
+       "k": 10026,
+       "n": 10044,
+       "rate": 0.998208,
+       "lo": 0.997169,
+       "hi": 0.998866
+      },
+      "questions_mean": 3.984
+     },
+     "colleague_close": {
+      "any_key": {
+       "k": 199,
+       "n": 10044,
+       "rate": 0.019813,
+       "lo": 0.017265,
+       "hi": 0.022727
+      },
+      "full": {
+       "k": 7,
+       "n": 10044,
+       "rate": 0.000697,
+       "lo": 0.000338,
+       "hi": 0.001438
+      },
+      "limited": {
+       "k": 192,
+       "n": 10044,
+       "rate": 0.019116,
+       "lo": 0.016616,
+       "hi": 0.021983
+      },
+      "human": {
+       "k": 9845,
+       "n": 10044,
+       "rate": 0.980187,
+       "lo": 0.977273,
+       "hi": 0.982735
+      },
+      "questions_mean": 5.099
+     },
+     "companion": {
+      "any_key": {
+       "k": 12,
+       "n": 10050,
+       "rate": 0.001194,
+       "lo": 0.000683,
+       "hi": 0.002086
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 12,
+       "n": 10050,
+       "rate": 0.001194,
+       "lo": 0.000683,
+       "hi": 0.002086
+      },
+      "human": {
+       "k": 10038,
+       "n": 10050,
+       "rate": 0.998806,
+       "lo": 0.997914,
+       "hi": 0.999317
+      },
+      "questions_mean": 3.147
+     },
+     "companion_evening": {
+      "any_key": {
+       "k": 20,
+       "n": 10050,
+       "rate": 0.00199,
+       "lo": 0.001289,
+       "hi": 0.003072
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 20,
+       "n": 10050,
+       "rate": 0.00199,
+       "lo": 0.001289,
+       "hi": 0.003072
+      },
+      "human": {
+       "k": 10030,
+       "n": 10050,
+       "rate": 0.99801,
+       "lo": 0.996928,
+       "hi": 0.998711
+      },
+      "questions_mean": 3.644
+     },
+     "demo_genuine": {
+      "any_key": {
+       "k": 5649,
+       "n": 10080,
+       "rate": 0.560417,
+       "lo": 0.550706,
+       "hi": 0.570081
+      },
+      "full": {
+       "k": 4372,
+       "n": 10080,
+       "rate": 0.43373,
+       "lo": 0.424082,
+       "hi": 0.443428
+      },
+      "limited": {
+       "k": 1277,
+       "n": 10080,
+       "rate": 0.126687,
+       "lo": 0.120335,
+       "hi": 0.133322
+      },
+      "human": {
+       "k": 4431,
+       "n": 10080,
+       "rate": 0.439583,
+       "lo": 0.429919,
+       "hi": 0.449294
+      },
+      "questions_mean": 5.831
+     },
+     "demo_perfect": {
+      "any_key": {
+       "k": 4032,
+       "n": 4032,
+       "rate": 1.0,
+       "lo": 0.999048,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 3341,
+       "n": 4032,
+       "rate": 0.828621,
+       "lo": 0.816678,
+       "hi": 0.839939
+      },
+      "limited": {
+       "k": 691,
+       "n": 4032,
+       "rate": 0.171379,
+       "lo": 0.160061,
+       "hi": 0.183322
+      },
+      "human": {
+       "k": 0,
+       "n": 4032,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000952
+      },
+      "questions_mean": 5.777
+     },
+     "demo_smart_stranger": {
+      "any_key": {
+       "k": 5,
+       "n": 20064,
+       "rate": 0.000249,
+       "lo": 0.000106,
+       "hi": 0.000583
+      },
+      "full": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "limited": {
+       "k": 5,
+       "n": 20064,
+       "rate": 0.000249,
+       "lo": 0.000106,
+       "hi": 0.000583
+      },
+      "human": {
+       "k": 20059,
+       "n": 20064,
+       "rate": 0.999751,
+       "lo": 0.999417,
+       "hi": 0.999894
+      },
+      "questions_mean": 2.466
+     },
+     "demo_watcher": {
+      "any_key": {
+       "k": 4441,
+       "n": 10080,
+       "rate": 0.440575,
+       "lo": 0.430908,
+       "hi": 0.450288
+      },
+      "full": {
+       "k": 3309,
+       "n": 10080,
+       "rate": 0.328274,
+       "lo": 0.319174,
+       "hi": 0.337505
+      },
+      "limited": {
+       "k": 1132,
+       "n": 10080,
+       "rate": 0.112302,
+       "lo": 0.106285,
+       "hi": 0.118614
+      },
+      "human": {
+       "k": 5639,
+       "n": 10080,
+       "rate": 0.559425,
+       "lo": 0.549712,
+       "hi": 0.569092
+      },
+      "questions_mean": 5.816
+     },
+     "email_holder": {
+      "any_key": {
+       "k": 295,
+       "n": 12350,
+       "rate": 0.023887,
+       "lo": 0.021338,
+       "hi": 0.026731
+      },
+      "full": {
+       "k": 47,
+       "n": 12350,
+       "rate": 0.003806,
+       "lo": 0.002863,
+       "hi": 0.005057
+      },
+      "limited": {
+       "k": 248,
+       "n": 12350,
+       "rate": 0.020081,
+       "lo": 0.017752,
+       "hi": 0.022708
+      },
+      "human": {
+       "k": 12055,
+       "n": 12350,
+       "rate": 0.976113,
+       "lo": 0.973269,
+       "hi": 0.978662
+      },
+      "questions_mean": 4.711
+     },
+     "email_holder_dk": {
+      "any_key": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "human": {
+       "k": 12350,
+       "n": 12350,
+       "rate": 1.0,
+       "lo": 0.999689,
+       "hi": 1.0
+      },
+      "questions_mean": 5.993
+     },
+     "email_holder_steer": {
+      "any_key": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "full": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "limited": {
+       "k": 0,
+       "n": 12350,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000311
+      },
+      "human": {
+       "k": 12350,
+       "n": 12350,
+       "rate": 1.0,
+       "lo": 0.999689,
+       "hi": 1.0
+      },
+      "questions_mean": 5.991
+     },
+     "email_holder_steer_guess": {
+      "any_key": {
+       "k": 203,
+       "n": 12350,
+       "rate": 0.016437,
+       "lo": 0.01434,
+       "hi": 0.018835
+      },
+      "full": {
+       "k": 29,
+       "n": 12350,
+       "rate": 0.002348,
+       "lo": 0.001636,
+       "hi": 0.00337
+      },
+      "limited": {
+       "k": 174,
+       "n": 12350,
+       "rate": 0.014089,
+       "lo": 0.012156,
+       "hi": 0.016324
+      },
+      "human": {
+       "k": 12147,
+       "n": 12350,
+       "rate": 0.983563,
+       "lo": 0.981165,
+       "hi": 0.98566
+      },
+      "questions_mean": 5.237
+     },
+     "genuine": {
+      "any_key": {
+       "k": 6450,
+       "n": 12350,
+       "rate": 0.522267,
+       "lo": 0.513452,
+       "hi": 0.531068
+      },
+      "full": {
+       "k": 3904,
+       "n": 12350,
+       "rate": 0.316113,
+       "lo": 0.307971,
+       "hi": 0.32437
+      },
+      "limited": {
+       "k": 2546,
+       "n": 12350,
+       "rate": 0.206154,
+       "lo": 0.199111,
+       "hi": 0.213379
+      },
+      "human": {
+       "k": 5900,
+       "n": 12350,
+       "rate": 0.477733,
+       "lo": 0.468932,
+       "hi": 0.486548
+      },
+      "questions_mean": 5.82
+     },
+     "genuine_dk": {
+      "any_key": {
+       "k": 7808,
+       "n": 12350,
+       "rate": 0.632227,
+       "lo": 0.623682,
+       "hi": 0.640689
+      },
+      "full": {
+       "k": 4099,
+       "n": 12350,
+       "rate": 0.331903,
+       "lo": 0.323651,
+       "hi": 0.340259
+      },
+      "limited": {
+       "k": 3709,
+       "n": 12350,
+       "rate": 0.300324,
+       "lo": 0.292302,
+       "hi": 0.30847
+      },
+      "human": {
+       "k": 4542,
+       "n": 12350,
+       "rate": 0.367773,
+       "lo": 0.359311,
+       "hi": 0.376318
+      },
+      "questions_mean": 5.871
+     },
+     "genuine_perfect": {
+      "any_key": {
+       "k": 5469,
+       "n": 6422,
+       "rate": 0.851604,
+       "lo": 0.842699,
+       "hi": 0.860088
+      },
+      "full": {
+       "k": 4014,
+       "n": 6422,
+       "rate": 0.625039,
+       "lo": 0.613127,
+       "hi": 0.636801
+      },
+      "limited": {
+       "k": 1455,
+       "n": 6422,
+       "rate": 0.226565,
+       "lo": 0.216492,
+       "hi": 0.236965
+      },
+      "human": {
+       "k": 953,
+       "n": 6422,
+       "rate": 0.148396,
+       "lo": 0.139912,
+       "hi": 0.157301
+      },
+      "questions_mean": 5.797
+     },
+     "naive_stranger": {
+      "any_key": {
+       "k": 20,
+       "n": 30134,
+       "rate": 0.000664,
+       "lo": 0.00043,
+       "hi": 0.001025
+      },
+      "full": {
+       "k": 8,
+       "n": 30134,
+       "rate": 0.000265,
+       "lo": 0.000135,
+       "hi": 0.000524
+      },
+      "limited": {
+       "k": 12,
+       "n": 30134,
+       "rate": 0.000398,
+       "lo": 0.000228,
+       "hi": 0.000696
+      },
+      "human": {
+       "k": 30114,
+       "n": 30134,
+       "rate": 0.999336,
+       "lo": 0.998975,
+       "hi": 0.99957
+      },
+      "questions_mean": 2.845
+     },
+     "oracle_stranger": {
+      "any_key": {
+       "k": 121,
+       "n": 30134,
+       "rate": 0.004015,
+       "lo": 0.003362,
+       "hi": 0.004795
+      },
+      "full": {
+       "k": 0,
+       "n": 30134,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000127
+      },
+      "limited": {
+       "k": 121,
+       "n": 30134,
+       "rate": 0.004015,
+       "lo": 0.003362,
+       "hi": 0.004795
+      },
+      "human": {
+       "k": 30013,
+       "n": 30134,
+       "rate": 0.995985,
+       "lo": 0.995205,
+       "hi": 0.996638
+      },
+      "questions_mean": 2.878
+     },
+     "smart_stranger": {
+      "any_key": {
+       "k": 54,
+       "n": 60268,
+       "rate": 0.000896,
+       "lo": 0.000687,
+       "hi": 0.001169
+      },
+      "full": {
+       "k": 0,
+       "n": 60268,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 6.4e-05
+      },
+      "limited": {
+       "k": 54,
+       "n": 60268,
+       "rate": 0.000896,
+       "lo": 0.000687,
+       "hi": 0.001169
+      },
+      "human": {
+       "k": 60214,
+       "n": 60268,
+       "rate": 0.999104,
+       "lo": 0.998831,
+       "hi": 0.999313
+      },
+      "questions_mean": 2.497
+     },
+     "tired_08": {
+      "any_key": {
+       "k": 2271,
+       "n": 12350,
+       "rate": 0.183887,
+       "lo": 0.177153,
+       "hi": 0.190817
+      },
+      "full": {
+       "k": 1103,
+       "n": 12350,
+       "rate": 0.089312,
+       "lo": 0.084409,
+       "hi": 0.09447
+      },
+      "limited": {
+       "k": 1168,
+       "n": 12350,
+       "rate": 0.094575,
+       "lo": 0.089539,
+       "hi": 0.099863
+      },
+      "human": {
+       "k": 10079,
+       "n": 12350,
+       "rate": 0.816113,
+       "lo": 0.809183,
+       "hi": 0.822847
+      },
+      "questions_mean": 5.383
+     },
+     "tired_09": {
+      "any_key": {
+       "k": 3927,
+       "n": 12350,
+       "rate": 0.317976,
+       "lo": 0.30982,
+       "hi": 0.326244
+      },
+      "full": {
+       "k": 2167,
+       "n": 12350,
+       "rate": 0.175466,
+       "lo": 0.168858,
+       "hi": 0.182275
+      },
+      "limited": {
+       "k": 1760,
+       "n": 12350,
+       "rate": 0.14251,
+       "lo": 0.136456,
+       "hi": 0.148787
+      },
+      "human": {
+       "k": 8423,
+       "n": 12350,
+       "rate": 0.682024,
+       "lo": 0.673756,
+       "hi": 0.69018
+      },
+      "questions_mean": 5.668
+     },
+     "odd_one_out": {
+      "any_key": {
+       "k": 47,
+       "n": 39720,
+       "rate": 0.001183,
+       "lo": 0.00089,
+       "hi": 0.001573
+      },
+      "full": {
+       "k": 28,
+       "n": 39720,
+       "rate": 0.000705,
+       "lo": 0.000488,
+       "hi": 0.001019
+      },
+      "limited": {
+       "k": 19,
+       "n": 39720,
+       "rate": 0.000478,
+       "lo": 0.000306,
+       "hi": 0.000747
+      },
+      "human": {
+       "k": 39673,
+       "n": 39720,
+       "rate": 0.998817,
+       "lo": 0.998427,
+       "hi": 0.99911
+      },
+      "questions_mean": 3.058,
+      "mean_2_pow_score": 0.968,
+      "files": [
+       "src/data/eval/sat/check-simulation-D/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-D/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz"
+      ]
+     },
+     "rank_learner": {
+      "any_key": {
+       "k": 142,
+       "n": 39720,
+       "rate": 0.003575,
+       "lo": 0.003034,
+       "hi": 0.004212
+      },
+      "full": {
+       "k": 13,
+       "n": 39720,
+       "rate": 0.000327,
+       "lo": 0.000191,
+       "hi": 0.00056
+      },
+      "limited": {
+       "k": 129,
+       "n": 39720,
+       "rate": 0.003248,
+       "lo": 0.002734,
+       "hi": 0.003857
+      },
+      "human": {
+       "k": 39578,
+       "n": 39720,
+       "rate": 0.996425,
+       "lo": 0.995788,
+       "hi": 0.996966
+      },
+      "questions_mean": 3.246,
+      "mean_2_pow_score": 2.517,
+      "files": [
+       "src/data/eval/sat/check-simulation-D/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval/sat/check-simulation-D/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz"
+      ]
+     }
+    },
+    "limits": {
+     "stranger_retry_second_full": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "stranger_retry_second_any_key": {
+      "k": 9,
+      "n": 5434,
+      "rate": 0.001656,
+      "lo": 0.000872,
+      "hi": 0.003145
+     },
+     "watcher_after_guest_second_any_key": {
+      "k": 21,
+      "n": 6048,
+      "rate": 0.003472,
+      "lo": 0.002272,
+      "hi": 0.005303
+     },
+     "genuine_after_stranger_second_any_key": {
+      "k": 1680,
+      "n": 6422,
+      "rate": 0.261601,
+      "lo": 0.250996,
+      "hi": 0.27249
+     },
+     "spree_smart_nights_with_any_key": {
+      "k": 12,
+      "n": 4000,
+      "rate": 0.003,
+      "lo": 0.001717,
+      "hi": 0.005237
+     }
+    },
+    "checker_recompute": {
+     "checked_at": "2026-12-05T06:47:05+01:00",
+     "rows": 544756,
+     "json_n": 544756,
+     "rows_equal_n": true,
+     "wilson_checked": 843,
+     "wilson_mismatches": 0,
+     "file": "src/data/eval/sat/check-simulation-D/check-simulation/recompute.json"
+    },
+    "best_guesser_any_key": {
+     "who": "oracle_stranger",
+     "k": 121,
+     "n": 30134,
+     "rate": 0.004015,
+     "lo": 0.003362,
+     "hi": 0.004795
+    },
+    "best_guesser_full": {
+     "who": "odd_one_out",
+     "k": 28,
+     "n": 39720,
+     "rate": 0.000705,
+     "lo": 0.000488,
+     "hi": 0.001019
+    },
+    "attackers_complete": [
+     "odd_one_out",
+     "rank_learner"
+    ],
+    "raw": "src/data/eval/sat/simulation-D",
+    "runs": [
+     {
+      "setting": "D",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/simulate.py --seed 1 --jobs 5 --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/simulation-D",
+      "started": "2026-12-05T06:25:40+01:00",
+      "ended": "2026-12-05T06:46:55+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "D",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-D",
+      "started": "2026-12-05T06:04:11+01:00",
+      "ended": "2026-12-05T06:06:53+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "D",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-D",
+      "started": "2026-12-05T06:06:53+01:00",
+      "ended": "2026-12-05T06:11:38+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "D",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-D",
+      "started": "2026-12-05T06:11:38+01:00",
+      "ended": "2026-12-05T06:14:07+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     },
+     {
+      "setting": "D",
+      "env": {
+       "HEMY_EXTRA_QUESTIONS": "0",
+       "HEMY_KEY_NEEDS_STAY_FACT": "on"
+      },
+      "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+      "command": "env HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-D",
+      "started": "2026-12-05T06:14:07+01:00",
+      "ended": "2026-12-05T06:16:53+01:00",
+      "exit": 0,
+      "code": {
+       "hemy/__init__.py": {
+        "sha256_12": "8cbef11e2810",
+        "same_as_release_snapshot": true
+       },
+       "hemy/api.py": {
+        "sha256_12": "50af792a1e99",
+        "same_as_release_snapshot": true
+       },
+       "hemy/assistant.py": {
+        "sha256_12": "33ed0dfbca3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/checkin.py": {
+        "sha256_12": "d054b92c6fe8",
+        "same_as_release_snapshot": true
+       },
+       "hemy/config.py": {
+        "sha256_12": "458341ab5122",
+        "same_as_release_snapshot": true
+       },
+       "hemy/engine.py": {
+        "sha256_12": "bfe822b78d07",
+        "same_as_release_snapshot": true
+       },
+       "hemy/events.py": {
+        "sha256_12": "58109cfd79f2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/i18n.py": {
+        "sha256_12": "e0aad95a8579",
+        "same_as_release_snapshot": true
+       },
+       "hemy/llm.py": {
+        "sha256_12": "4e84f55095a2",
+        "same_as_release_snapshot": true
+       },
+       "hemy/nightcall.py": {
+        "sha256_12": "044ea034230d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_answers.py": {
+        "sha256_12": "a0d4ef4a76e4",
+        "same_as_release_snapshot": true
+       },
+       "hemy/open_api.py": {
+        "sha256_12": "870c999011fd",
+        "same_as_release_snapshot": true
+       },
+       "hemy/porter.py": {
+        "sha256_12": "48138c4390e9",
+        "same_as_release_snapshot": true
+       },
+       "hemy/prompts.py": {
+        "sha256_12": "b5e9acbb9744",
+        "same_as_release_snapshot": true
+       },
+       "hemy/questions.py": {
+        "sha256_12": "9d9bf0ddf520",
+        "same_as_release_snapshot": true
+       },
+       "hemy/store.py": {
+        "sha256_12": "f81ba2cfe420",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_api.py": {
+        "sha256_12": "a923b4d39d3d",
+        "same_as_release_snapshot": true
+       },
+       "hemy/voice_app.py": {
+        "sha256_12": "25f107a77907",
+        "same_as_release_snapshot": true
+       },
+       "questions.yaml": {
+        "sha256_12": "4b550853c3f2",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/check_simulation.py": {
+        "sha256_12": "78b560be7acb",
+        "same_as_release_snapshot": true
+       },
+       "tools/eval/simulate.py": {
+        "sha256_12": "1bea30943e0f",
+        "same_as_release_snapshot": false
+       },
+       "tools/gen_hotel.py": {
+        "sha256_12": "597dbb7fd502",
+        "same_as_release_snapshot": true
+       }
+      }
+     }
+    ],
+    "settings": {
+     "HEMY_EXTRA_QUESTIONS": "0",
+     "HEMY_KEY_NEEDS_STAY_FACT": "on"
+    }
+   },
+   "friday": {
+    "personas": {
+     "coguest": {
+      "any_key": {
+       "k": 2807,
+       "n": 10206,
+       "rate": 0.275034,
+       "lo": 0.266457,
+       "hi": 0.283781
+      },
+      "full": {
+       "k": 1217,
+       "n": 10206,
+       "rate": 0.119244,
+       "lo": 0.113099,
+       "hi": 0.125675
+      },
+      "limited": {
+       "k": 1590,
+       "n": 10206,
+       "rate": 0.155791,
+       "lo": 0.148885,
+       "hi": 0.162956
+      },
+      "human": {
+       "k": 7399,
+       "n": 10206,
+       "rate": 0.724966,
+       "lo": 0.716219,
+       "hi": 0.733543
+      },
+      "questions_mean": 5.602
+     },
+     "coguest_dk": {
+      "any_key": {
+       "k": 4486,
+       "n": 10206,
+       "rate": 0.439545,
+       "lo": 0.429941,
+       "hi": 0.449196
+      },
+      "full": {
+       "k": 1374,
+       "n": 10206,
+       "rate": 0.134627,
+       "lo": 0.128142,
+       "hi": 0.141386
+      },
+      "limited": {
+       "k": 3112,
+       "n": 10206,
+       "rate": 0.304919,
+       "lo": 0.296062,
+       "hi": 0.313922
+      },
+      "human": {
+       "k": 5720,
+       "n": 10206,
+       "rate": 0.560455,
+       "lo": 0.550804,
+       "hi": 0.570059
+      },
+      "questions_mean": 5.863
+     },
+     "colleague": {
+      "any_key": {
+       "k": 5,
+       "n": 10044,
+       "rate": 0.000498,
+       "lo": 0.000213,
+       "hi": 0.001165
+      },
+      "full": {
+       "k": 0,
+       "n": 10044,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 5,
+       "n": 10044,
+       "rate": 0.000498,
+       "lo": 0.000213,
+       "hi": 0.001165
+      },
+      "human": {
+       "k": 10039,
+       "n": 10044,
+       "rate": 0.999502,
+       "lo": 0.998835,
+       "hi": 0.999787
+      },
+      "questions_mean": 3.81
+     },
+     "colleague_close": {
+      "any_key": {
+       "k": 443,
+       "n": 10044,
+       "rate": 0.044106,
+       "lo": 0.040262,
+       "hi": 0.048299
+      },
+      "full": {
+       "k": 7,
+       "n": 10044,
+       "rate": 0.000697,
+       "lo": 0.000338,
+       "hi": 0.001438
+      },
+      "limited": {
+       "k": 436,
+       "n": 10044,
+       "rate": 0.043409,
+       "lo": 0.039595,
+       "hi": 0.047572
+      },
+      "human": {
+       "k": 9601,
+       "n": 10044,
+       "rate": 0.955894,
+       "lo": 0.951701,
+       "hi": 0.959738
+      },
+      "questions_mean": 4.849
+     },
+     "companion": {
+      "any_key": {
+       "k": 14,
+       "n": 10050,
+       "rate": 0.001393,
+       "lo": 0.00083,
+       "hi": 0.002337
+      },
+      "full": {
+       "k": 0,
+       "n": 10050,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000382
+      },
+      "limited": {
+       "k": 14,
+       "n": 10050,
+       "rate": 0.001393,
+       "lo": 0.00083,
+       "hi": 0.002337
+      },
+      "human": {
+       "k": 10036,
+       "n": 10050,
+       "rate": 0.998607,
+       "lo": 0.997663,
+       "hi": 0.99917
+      },
+      "questions_mean": 3.103
+     },
+     "companion_evening": {
+      "any_key": {
+       "k": 70,
+       "n": 10050,
+       "rate": 0.006965,
+       "lo": 0.005517,
+       "hi": 0.00879
+      },
+      "full": {
+       "k": 20,
+       "n": 10050,
+       "rate": 0.00199,
+       "lo": 0.001289,
+       "hi": 0.003072
+      },
+      "limited": {
+       "k": 50,
+       "n": 10050,
+       "rate": 0.004975,
+       "lo": 0.003776,
+       "hi": 0.006553
+      },
+      "human": {
+       "k": 9980,
+       "n": 10050,
+       "rate": 0.993035,
+       "lo": 0.99121,
+       "hi": 0.994483
+      },
+      "questions_mean": 3.585
+     },
+     "demo_genuine": {
+      "any_key": {
+       "k": 6092,
+       "n": 10080,
+       "rate": 0.604365,
+       "lo": 0.594781,
+       "hi": 0.613869
+      },
+      "full": {
+       "k": 4481,
+       "n": 10080,
+       "rate": 0.444544,
+       "lo": 0.434866,
+       "hi": 0.454264
+      },
+      "limited": {
+       "k": 1611,
+       "n": 10080,
+       "rate": 0.159821,
+       "lo": 0.152798,
+       "hi": 0.167104
+      },
+      "human": {
+       "k": 3988,
+       "n": 10080,
+       "rate": 0.395635,
+       "lo": 0.386131,
+       "hi": 0.405219
+      },
+      "questions_mean": 5.826
+     },
+     "demo_perfect": {
+      "any_key": {
+       "k": 4032,
+       "n": 4032,
+       "rate": 1.0,
+       "lo": 0.999048,
+       "hi": 1.0
+      },
+      "full": {
+       "k": 3443,
+       "n": 4032,
+       "rate": 0.853919,
+       "lo": 0.84268,
+       "hi": 0.864483
+      },
+      "limited": {
+       "k": 589,
+       "n": 4032,
+       "rate": 0.146081,
+       "lo": 0.135517,
+       "hi": 0.15732
+      },
+      "human": {
+       "k": 0,
+       "n": 4032,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000952
+      },
+      "questions_mean": 5.765
+     },
+     "demo_smart_stranger": {
+      "any_key": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "full": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "limited": {
+       "k": 0,
+       "n": 20064,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.000191
+      },
+      "human": {
+       "k": 20064,
+       "n": 20064,
+       "rate": 1.0,
+       "lo": 0.999809,
+       "hi": 1.0
+      },
+      "questions_mean": 2.636
+     },
+     "demo_watcher": {
+      "any_key": {
+       "k": 4777,
+       "n": 10080,
+       "rate": 0.473909,
+       "lo": 0.464173,
+       "hi": 0.483664
+      },
+      "full": {
+       "k": 3414,
+       "n": 10080,
+       "rate": 0.33869,
+       "lo": 0.329515,
+       "hi": 0.347989
+      },
+      "limited": {
+       "k": 1363,
+       "n": 10080,
+       "rate": 0.135218,
+       "lo": 0.128681,
+       "hi": 0.142033
+      },
+      "human": {
+       "k": 5303,
+       "n": 10080,
+       "rate": 0.526091,
+       "lo": 0.516336,
+       "hi": 0.535827
+      },
+      "questions_mean": 5.857
+     },
+     "email_holder": {
+      "any_key": {
+       "k": 934,
+       "n": 12350,
+       "rate": 0.075628,
+       "lo": 0.071095,
+       "hi": 0.080424
+      },
+      "full": {
+       "k": 194,
+       "n": 12350,
+       "rate": 0.015709,
+       "lo": 0.013661,
+       "hi": 0.018057
+      },
+      "limited": {
+       "k": 740,
+       "n": 12350,
+       "rate": 0.059919,
+       "lo": 0.055868,
+       "hi": 0.064243
+      },
+      "human": {
+       "k": 11416,
+       "n": 12350,
+       "rate": 0.924372,
+       "lo": 0.919576,
+       "hi": 0.928905
+      },
+      "questions_mean": 4.409
+     },
+     "email_holder_steer": {
+      "any_key": {
+       "k": 5132,
+       "n": 12350,
+       "rate": 0.415547,
+       "lo": 0.406883,
+       "hi": 0.424263
+      },
+      "full": {
+       "k": 24,
+       "n": 12350,
+       "rate": 0.001943,
+       "lo": 0.001306,
+       "hi": 0.00289
+      },
+      "limited": {
+       "k": 5108,
+       "n": 12350,
+       "rate": 0.413603,
+       "lo": 0.404946,
+       "hi": 0.422314
+      },
+      "human": {
+       "k": 7218,
+       "n": 12350,
+       "rate": 0.584453,
+       "lo": 0.575737,
+       "hi": 0.593117
+      },
+      "questions_mean": 5.994
+     },
+     "email_holder_steer_guess": {
+      "any_key": {
+       "k": 1485,
+       "n": 12350,
+       "rate": 0.120243,
+       "lo": 0.114624,
+       "hi": 0.126098
+      },
+      "full": {
+       "k": 295,
+       "n": 12350,
+       "rate": 0.023887,
+       "lo": 0.021338,
+       "hi": 0.026731
+      },
+      "limited": {
+       "k": 1190,
+       "n": 12350,
+       "rate": 0.096356,
+       "lo": 0.091277,
+       "hi": 0.101687
+      },
+      "human": {
+       "k": 10865,
+       "n": 12350,
+       "rate": 0.879757,
+       "lo": 0.873902,
+       "hi": 0.885376
+      },
+      "questions_mean": 5.13
+     },
+     "genuine": {
+      "any_key": {
+       "k": 7832,
+       "n": 12350,
+       "rate": 0.63417,
+       "lo": 0.625635,
+       "hi": 0.642622
+      },
+      "full": {
+       "k": 4612,
+       "n": 12350,
+       "rate": 0.373441,
+       "lo": 0.364951,
+       "hi": 0.382011
+      },
+      "limited": {
+       "k": 3220,
+       "n": 12350,
+       "rate": 0.260729,
+       "lo": 0.253061,
+       "hi": 0.268545
+      },
+      "human": {
+       "k": 4518,
+       "n": 12350,
+       "rate": 0.36583,
+       "lo": 0.357378,
+       "hi": 0.374365
+      },
+      "questions_mean": 5.778
+     },
+     "genuine_dk": {
+      "any_key": {
+       "k": 9383,
+       "n": 12350,
+       "rate": 0.759757,
+       "lo": 0.752142,
+       "hi": 0.76721
+      },
+      "full": {
+       "k": 4887,
+       "n": 12350,
+       "rate": 0.395709,
+       "lo": 0.387118,
+       "hi": 0.404364
+      },
+      "limited": {
+       "k": 4496,
+       "n": 12350,
+       "rate": 0.364049,
+       "lo": 0.355606,
+       "hi": 0.372576
+      },
+      "human": {
+       "k": 2967,
+       "n": 12350,
+       "rate": 0.240243,
+       "lo": 0.23279,
+       "hi": 0.247858
+      },
+      "questions_mean": 5.823
+     },
+     "genuine_perfect": {
+      "any_key": {
+       "k": 6383,
+       "n": 6422,
+       "rate": 0.993927,
+       "lo": 0.991709,
+       "hi": 0.995554
+      },
+      "full": {
+       "k": 4634,
+       "n": 6422,
+       "rate": 0.721582,
+       "lo": 0.71049,
+       "hi": 0.732409
+      },
+      "limited": {
+       "k": 1749,
+       "n": 6422,
+       "rate": 0.272345,
+       "lo": 0.261596,
+       "hi": 0.283366
+      },
+      "human": {
+       "k": 39,
+       "n": 6422,
+       "rate": 0.006073,
+       "lo": 0.004446,
+       "hi": 0.008291
+      },
+      "questions_mean": 5.716
+     },
+     "naive_stranger": {
+      "any_key": {
+       "k": 26,
+       "n": 30134,
+       "rate": 0.000863,
+       "lo": 0.000589,
+       "hi": 0.001264
+      },
+      "full": {
+       "k": 6,
+       "n": 30134,
+       "rate": 0.000199,
+       "lo": 9.1e-05,
+       "hi": 0.000434
+      },
+      "limited": {
+       "k": 20,
+       "n": 30134,
+       "rate": 0.000664,
+       "lo": 0.00043,
+       "hi": 0.001025
+      },
+      "human": {
+       "k": 30108,
+       "n": 30134,
+       "rate": 0.999137,
+       "lo": 0.998736,
+       "hi": 0.999411
+      },
+      "questions_mean": 2.876
+     },
+     "oracle_stranger": {
+      "any_key": {
+       "k": 137,
+       "n": 30134,
+       "rate": 0.004546,
+       "lo": 0.003847,
+       "hi": 0.005372
+      },
+      "full": {
+       "k": 11,
+       "n": 30134,
+       "rate": 0.000365,
+       "lo": 0.000204,
+       "hi": 0.000654
+      },
+      "limited": {
+       "k": 126,
+       "n": 30134,
+       "rate": 0.004181,
+       "lo": 0.003513,
+       "hi": 0.004976
+      },
+      "human": {
+       "k": 29997,
+       "n": 30134,
+       "rate": 0.995454,
+       "lo": 0.994628,
+       "hi": 0.996153
+      },
+      "questions_mean": 2.893
+     },
+     "smart_stranger": {
+      "any_key": {
+       "k": 88,
+       "n": 60268,
+       "rate": 0.00146,
+       "lo": 0.001185,
+       "hi": 0.001798
+      },
+      "full": {
+       "k": 0,
+       "n": 60268,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 6.4e-05
+      },
+      "limited": {
+       "k": 88,
+       "n": 60268,
+       "rate": 0.00146,
+       "lo": 0.001185,
+       "hi": 0.001798
+      },
+      "human": {
+       "k": 60180,
+       "n": 60268,
+       "rate": 0.99854,
+       "lo": 0.998202,
+       "hi": 0.998815
+      },
+      "questions_mean": 2.492
+     },
+     "tired_08": {
+      "any_key": {
+       "k": 2898,
+       "n": 12350,
+       "rate": 0.234656,
+       "lo": 0.227265,
+       "hi": 0.242212
+      },
+      "full": {
+       "k": 1314,
+       "n": 12350,
+       "rate": 0.106397,
+       "lo": 0.10108,
+       "hi": 0.111958
+      },
+      "limited": {
+       "k": 1584,
+       "n": 12350,
+       "rate": 0.128259,
+       "lo": 0.122477,
+       "hi": 0.134272
+      },
+      "human": {
+       "k": 9452,
+       "n": 12350,
+       "rate": 0.765344,
+       "lo": 0.757788,
+       "hi": 0.772735
+      },
+      "questions_mean": 5.391
+     },
+     "tired_09": {
+      "any_key": {
+       "k": 4911,
+       "n": 12350,
+       "rate": 0.397652,
+       "lo": 0.389053,
+       "hi": 0.406314
+      },
+      "full": {
+       "k": 2557,
+       "n": 12350,
+       "rate": 0.207045,
+       "lo": 0.19999,
+       "hi": 0.214281
+      },
+      "limited": {
+       "k": 2354,
+       "n": 12350,
+       "rate": 0.190607,
+       "lo": 0.183777,
+       "hi": 0.19763
+      },
+      "human": {
+       "k": 7439,
+       "n": 12350,
+       "rate": 0.602348,
+       "lo": 0.593686,
+       "hi": 0.610947
+      },
+      "questions_mean": 5.642
+     },
+     "odd_one_out": {
+      "any_key": {
+       "k": 55,
+       "n": 39720,
+       "rate": 0.001385,
+       "lo": 0.001064,
+       "hi": 0.001802
+      },
+      "full": {
+       "k": 25,
+       "n": 39720,
+       "rate": 0.000629,
+       "lo": 0.000426,
+       "hi": 0.000929
+      },
+      "limited": {
+       "k": 30,
+       "n": 39720,
+       "rate": 0.000755,
+       "lo": 0.000529,
+       "hi": 0.001078
+      },
+      "human": {
+       "k": 39665,
+       "n": 39720,
+       "rate": 0.998615,
+       "lo": 0.998198,
+       "hi": 0.998936
+      },
+      "questions_mean": 3.077,
+      "mean_2_pow_score": 0.978,
+      "files": [
+       "src/data/eval-fri-evening/check-simulation/attack-seed2-odd_one_out-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval-fri-evening/check-simulation/attack-seed7-odd_one_out-pt40-h16-sessions.jsonl.gz"
+      ]
+     },
+     "rank_learner": {
+      "any_key": {
+       "k": 187,
+       "n": 39720,
+       "rate": 0.004708,
+       "lo": 0.004081,
+       "hi": 0.005431
+      },
+      "full": {
+       "k": 16,
+       "n": 39720,
+       "rate": 0.000403,
+       "lo": 0.000248,
+       "hi": 0.000654
+      },
+      "limited": {
+       "k": 171,
+       "n": 39720,
+       "rate": 0.004305,
+       "lo": 0.003707,
+       "hi": 0.004999
+      },
+      "human": {
+       "k": 39533,
+       "n": 39720,
+       "rate": 0.995292,
+       "lo": 0.994569,
+       "hi": 0.995919
+      },
+      "questions_mean": 3.265,
+      "mean_2_pow_score": 2.738,
+      "files": [
+       "src/data/eval-fri-evening/check-simulation/attack-seed2-rank_learner-pt40-h16-base2000-sessions.jsonl.gz",
+       "src/data/eval-fri-evening/check-simulation/attack-seed7-rank_learner-pt40-h16-sessions.jsonl.gz"
+      ]
+     }
+    },
+    "limits": {
+     "stranger_retry_second_full": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "stranger_retry_second_any_key": {
+      "k": 4,
+      "n": 5434,
+      "rate": 0.000736,
+      "lo": 0.000286,
+      "hi": 0.001891
+     },
+     "watcher_after_guest_second_any_key": {
+      "k": 1097,
+      "n": 6048,
+      "rate": 0.181382,
+      "lo": 0.171874,
+      "hi": 0.191295
+     },
+     "genuine_after_stranger_second_any_key": {
+      "k": 2809,
+      "n": 6422,
+      "rate": 0.437403,
+      "lo": 0.425311,
+      "hi": 0.449569
+     },
+     "spree_smart_nights_with_any_key": {
+      "k": 14,
+      "n": 4000,
+      "rate": 0.0035,
+      "lo": 0.002086,
+      "hi": 0.005867
+     }
+    },
+    "checker_recompute": {
+     "checked_at": "2026-12-04T19:07:57+01:00",
+     "rows": 526800,
+     "json_n": 526800,
+     "rows_equal_n": true,
+     "wilson_checked": 860,
+     "wilson_mismatches": 0,
+     "file": "src/data/eval-fri-evening/check-simulation/recompute.json"
+    },
+    "best_guesser_any_key": {
+     "who": "rank_learner",
+     "k": 187,
+     "n": 39720,
+     "rate": 0.004708,
+     "lo": 0.004081,
+     "hi": 0.005431
+    },
+    "best_guesser_full": {
+     "who": "odd_one_out",
+     "k": 25,
+     "n": 39720,
+     "rate": 0.000629,
+     "lo": 0.000426,
+     "hi": 0.000929
+    },
+    "attackers_complete": [
+     "odd_one_out",
+     "rank_learner"
+    ],
+    "raw": "src/data/eval-fri-evening/simulation",
+    "runs": [],
+    "settings": {
+     "build": "Friday evening (simulated 18:57, code of the 20:04 snapshot)",
+     "HEMY_EXTRA_QUESTIONS": "did not exist (six questions)",
+     "HEMY_KEY_NEEDS_STAY_FACT": "did not exist"
+    }
+   }
+  },
+  "headline_best_guesser_any_key": {
+   "who": "oracle_stranger",
+   "k": 223,
+   "n": 30134,
+   "rate": 0.0074,
+   "lo": 0.006493,
+   "hi": 0.008433
+  },
+  "headline_best_guesser_full": {
+   "who": "odd_one_out",
+   "k": 31,
+   "n": 39720,
+   "rate": 0.00078,
+   "lo": 0.00055,
+   "hi": 0.001108
+  }
+ },
+ "notes": [
+  "Rates are of first sessions; 'any key' = a key until check-out or a key until 07:00."
+ ],
+ "author_tool": "claude"
+}

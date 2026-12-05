@@ -1,0 +1,410 @@
+[
+ {
+  "setting": "B",
+  "env": {
+   "HEMY_EXTRA_QUESTIONS": "2",
+   "HEMY_KEY_NEEDS_STAY_FACT": "on"
+  },
+  "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+  "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+  "started": "2026-12-05T05:33:02+01:00",
+  "ended": "2026-12-05T05:35:37+01:00",
+  "exit": 0,
+  "code": {
+   "hemy/__init__.py": {
+    "sha256_12": "8cbef11e2810",
+    "same_as_release_snapshot": true
+   },
+   "hemy/api.py": {
+    "sha256_12": "50af792a1e99",
+    "same_as_release_snapshot": true
+   },
+   "hemy/assistant.py": {
+    "sha256_12": "33ed0dfbca3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/checkin.py": {
+    "sha256_12": "d054b92c6fe8",
+    "same_as_release_snapshot": true
+   },
+   "hemy/config.py": {
+    "sha256_12": "458341ab5122",
+    "same_as_release_snapshot": true
+   },
+   "hemy/engine.py": {
+    "sha256_12": "bfe822b78d07",
+    "same_as_release_snapshot": true
+   },
+   "hemy/events.py": {
+    "sha256_12": "58109cfd79f2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/i18n.py": {
+    "sha256_12": "e0aad95a8579",
+    "same_as_release_snapshot": true
+   },
+   "hemy/llm.py": {
+    "sha256_12": "4e84f55095a2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/nightcall.py": {
+    "sha256_12": "044ea034230d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_answers.py": {
+    "sha256_12": "a0d4ef4a76e4",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_api.py": {
+    "sha256_12": "870c999011fd",
+    "same_as_release_snapshot": true
+   },
+   "hemy/porter.py": {
+    "sha256_12": "48138c4390e9",
+    "same_as_release_snapshot": true
+   },
+   "hemy/prompts.py": {
+    "sha256_12": "b5e9acbb9744",
+    "same_as_release_snapshot": true
+   },
+   "hemy/questions.py": {
+    "sha256_12": "9d9bf0ddf520",
+    "same_as_release_snapshot": true
+   },
+   "hemy/store.py": {
+    "sha256_12": "f81ba2cfe420",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_api.py": {
+    "sha256_12": "a923b4d39d3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_app.py": {
+    "sha256_12": "25f107a77907",
+    "same_as_release_snapshot": true
+   },
+   "questions.yaml": {
+    "sha256_12": "4b550853c3f2",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/check_simulation.py": {
+    "sha256_12": "78b560be7acb",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/simulate.py": {
+    "sha256_12": "1bea30943e0f",
+    "same_as_release_snapshot": false
+   },
+   "tools/gen_hotel.py": {
+    "sha256_12": "597dbb7fd502",
+    "same_as_release_snapshot": true
+   }
+  }
+ },
+ {
+  "setting": "B",
+  "env": {
+   "HEMY_EXTRA_QUESTIONS": "2",
+   "HEMY_KEY_NEEDS_STAY_FACT": "on"
+  },
+  "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+  "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 7 --hotel-base 1000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+  "started": "2026-12-05T05:36:37+01:00",
+  "ended": "2026-12-05T05:39:44+01:00",
+  "exit": 0,
+  "code": {
+   "hemy/__init__.py": {
+    "sha256_12": "8cbef11e2810",
+    "same_as_release_snapshot": true
+   },
+   "hemy/api.py": {
+    "sha256_12": "50af792a1e99",
+    "same_as_release_snapshot": true
+   },
+   "hemy/assistant.py": {
+    "sha256_12": "33ed0dfbca3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/checkin.py": {
+    "sha256_12": "d054b92c6fe8",
+    "same_as_release_snapshot": true
+   },
+   "hemy/config.py": {
+    "sha256_12": "458341ab5122",
+    "same_as_release_snapshot": true
+   },
+   "hemy/engine.py": {
+    "sha256_12": "bfe822b78d07",
+    "same_as_release_snapshot": true
+   },
+   "hemy/events.py": {
+    "sha256_12": "58109cfd79f2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/i18n.py": {
+    "sha256_12": "e0aad95a8579",
+    "same_as_release_snapshot": true
+   },
+   "hemy/llm.py": {
+    "sha256_12": "4e84f55095a2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/nightcall.py": {
+    "sha256_12": "044ea034230d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_answers.py": {
+    "sha256_12": "a0d4ef4a76e4",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_api.py": {
+    "sha256_12": "870c999011fd",
+    "same_as_release_snapshot": true
+   },
+   "hemy/porter.py": {
+    "sha256_12": "48138c4390e9",
+    "same_as_release_snapshot": true
+   },
+   "hemy/prompts.py": {
+    "sha256_12": "b5e9acbb9744",
+    "same_as_release_snapshot": true
+   },
+   "hemy/questions.py": {
+    "sha256_12": "9d9bf0ddf520",
+    "same_as_release_snapshot": true
+   },
+   "hemy/store.py": {
+    "sha256_12": "f81ba2cfe420",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_api.py": {
+    "sha256_12": "a923b4d39d3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_app.py": {
+    "sha256_12": "25f107a77907",
+    "same_as_release_snapshot": true
+   },
+   "questions.yaml": {
+    "sha256_12": "4b550853c3f2",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/check_simulation.py": {
+    "sha256_12": "78b560be7acb",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/simulate.py": {
+    "sha256_12": "1bea30943e0f",
+    "same_as_release_snapshot": false
+   },
+   "tools/gen_hotel.py": {
+    "sha256_12": "597dbb7fd502",
+    "same_as_release_snapshot": true
+   }
+  }
+ },
+ {
+  "setting": "B",
+  "env": {
+   "HEMY_EXTRA_QUESTIONS": "2",
+   "HEMY_KEY_NEEDS_STAY_FACT": "on"
+  },
+  "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+  "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds odd_one_out --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+  "started": "2026-12-05T05:39:44+01:00",
+  "ended": "2026-12-05T05:42:53+01:00",
+  "exit": 0,
+  "code": {
+   "hemy/__init__.py": {
+    "sha256_12": "8cbef11e2810",
+    "same_as_release_snapshot": true
+   },
+   "hemy/api.py": {
+    "sha256_12": "50af792a1e99",
+    "same_as_release_snapshot": true
+   },
+   "hemy/assistant.py": {
+    "sha256_12": "33ed0dfbca3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/checkin.py": {
+    "sha256_12": "d054b92c6fe8",
+    "same_as_release_snapshot": true
+   },
+   "hemy/config.py": {
+    "sha256_12": "458341ab5122",
+    "same_as_release_snapshot": true
+   },
+   "hemy/engine.py": {
+    "sha256_12": "bfe822b78d07",
+    "same_as_release_snapshot": true
+   },
+   "hemy/events.py": {
+    "sha256_12": "58109cfd79f2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/i18n.py": {
+    "sha256_12": "e0aad95a8579",
+    "same_as_release_snapshot": true
+   },
+   "hemy/llm.py": {
+    "sha256_12": "4e84f55095a2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/nightcall.py": {
+    "sha256_12": "044ea034230d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_answers.py": {
+    "sha256_12": "a0d4ef4a76e4",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_api.py": {
+    "sha256_12": "870c999011fd",
+    "same_as_release_snapshot": true
+   },
+   "hemy/porter.py": {
+    "sha256_12": "48138c4390e9",
+    "same_as_release_snapshot": true
+   },
+   "hemy/prompts.py": {
+    "sha256_12": "b5e9acbb9744",
+    "same_as_release_snapshot": true
+   },
+   "hemy/questions.py": {
+    "sha256_12": "9d9bf0ddf520",
+    "same_as_release_snapshot": true
+   },
+   "hemy/store.py": {
+    "sha256_12": "f81ba2cfe420",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_api.py": {
+    "sha256_12": "a923b4d39d3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_app.py": {
+    "sha256_12": "25f107a77907",
+    "same_as_release_snapshot": true
+   },
+   "questions.yaml": {
+    "sha256_12": "4b550853c3f2",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/check_simulation.py": {
+    "sha256_12": "78b560be7acb",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/simulate.py": {
+    "sha256_12": "1bea30943e0f",
+    "same_as_release_snapshot": false
+   },
+   "tools/gen_hotel.py": {
+    "sha256_12": "597dbb7fd502",
+    "same_as_release_snapshot": true
+   }
+  }
+ },
+ {
+  "setting": "B",
+  "env": {
+   "HEMY_EXTRA_QUESTIONS": "2",
+   "HEMY_KEY_NEEDS_STAY_FACT": "on"
+  },
+  "other_settings": "every other HEMY_* unset: the build's defaults; server rules: LostKeyEngine defaults (no --engine, no --evening-server)",
+  "command": "env HEMY_EXTRA_QUESTIONS=2 HEMY_KEY_NEEDS_STAY_FACT=on /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/check_simulation.py attack --seed 2 --hotel-base 2000 --kinds rank_learner --out /home/user/projects/hack-apertus-basel/hemy/src/data/eval/sat/check-simulation-B",
+  "started": "2026-12-05T05:42:53+01:00",
+  "ended": "2026-12-05T05:45:58+01:00",
+  "exit": 0,
+  "code": {
+   "hemy/__init__.py": {
+    "sha256_12": "8cbef11e2810",
+    "same_as_release_snapshot": true
+   },
+   "hemy/api.py": {
+    "sha256_12": "50af792a1e99",
+    "same_as_release_snapshot": true
+   },
+   "hemy/assistant.py": {
+    "sha256_12": "33ed0dfbca3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/checkin.py": {
+    "sha256_12": "d054b92c6fe8",
+    "same_as_release_snapshot": true
+   },
+   "hemy/config.py": {
+    "sha256_12": "458341ab5122",
+    "same_as_release_snapshot": true
+   },
+   "hemy/engine.py": {
+    "sha256_12": "bfe822b78d07",
+    "same_as_release_snapshot": true
+   },
+   "hemy/events.py": {
+    "sha256_12": "58109cfd79f2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/i18n.py": {
+    "sha256_12": "e0aad95a8579",
+    "same_as_release_snapshot": true
+   },
+   "hemy/llm.py": {
+    "sha256_12": "4e84f55095a2",
+    "same_as_release_snapshot": true
+   },
+   "hemy/nightcall.py": {
+    "sha256_12": "044ea034230d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_answers.py": {
+    "sha256_12": "a0d4ef4a76e4",
+    "same_as_release_snapshot": true
+   },
+   "hemy/open_api.py": {
+    "sha256_12": "870c999011fd",
+    "same_as_release_snapshot": true
+   },
+   "hemy/porter.py": {
+    "sha256_12": "48138c4390e9",
+    "same_as_release_snapshot": true
+   },
+   "hemy/prompts.py": {
+    "sha256_12": "b5e9acbb9744",
+    "same_as_release_snapshot": true
+   },
+   "hemy/questions.py": {
+    "sha256_12": "9d9bf0ddf520",
+    "same_as_release_snapshot": true
+   },
+   "hemy/store.py": {
+    "sha256_12": "f81ba2cfe420",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_api.py": {
+    "sha256_12": "a923b4d39d3d",
+    "same_as_release_snapshot": true
+   },
+   "hemy/voice_app.py": {
+    "sha256_12": "25f107a77907",
+    "same_as_release_snapshot": true
+   },
+   "questions.yaml": {
+    "sha256_12": "4b550853c3f2",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/check_simulation.py": {
+    "sha256_12": "78b560be7acb",
+    "same_as_release_snapshot": true
+   },
+   "tools/eval/simulate.py": {
+    "sha256_12": "1bea30943e0f",
+    "same_as_release_snapshot": false
+   },
+   "tools/gen_hotel.py": {
+    "sha256_12": "597dbb7fd502",
+    "same_as_release_snapshot": true
+   }
+  }
+ }
+]

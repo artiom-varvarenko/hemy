@@ -1,0 +1,294 @@
+{
+ "ask_de_0": [
+  200,
+  "{\"actions\": [], \"answer\": \"Das Frühstück gibt es im Rheinsaal im Erdgeschoss, Montag bis Freitag 06:30-10:00 und am Wochenende 07:00-11:00.\", \"logged\": false, \"topic\": \"breakfast\"}"
+ ],
+ "ask_de_1": [
+  200,
+  "{\"actions\": [], \"answer\": \"Unser Rezeptionsteam hilft Ihnen dabei gerne weiter.\", \"logged\": false, \"topic\": \"gym_spa\"}"
+ ],
+ "ask_de_2": [
+  200,
+  "{\"actions\": [], \"answer\": \"Unser Rezeptionsteam hilft Ihnen dabei gerne weiter.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_de_3": [
+  200,
+  "{\"actions\": [], \"answer\": \"Ich kann Ihnen gern ein Taxi bestellen; es ist meist in etwa 10 Minuten da.\", \"logged\": false, \"topic\": \"taxi_transport\"}"
+ ],
+ "ask_de_4": [
+  200,
+  "{\"actions\": [], \"answer\": \"Das WLAN heisst Apertus-Guest, das Passwort ist Rhein2026.\", \"logged\": false, \"topic\": \"wifi\"}"
+ ],
+ "ask_de_5": [
+  200,
+  "{\"actions\": [], \"answer\": \"Check-out ist bis 11:00. Sie können Ihre Schlüsselkarte in die Box an der Rezeption legen.\", \"logged\": false, \"topic\": \"checkout\"}"
+ ],
+ "ask_de_6": [
+  200,
+  "{\"actions\": [], \"answer\": \"Unser Rezeptionsteam hilft Ihnen dabei gerne weiter.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_de_7": [
+  200,
+  "{\"actions\": [], \"answer\": \"Unser Rezeptionsteam hilft Ihnen dabei gerne weiter.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_en_0": [
+  200,
+  "{\"actions\": [], \"answer\": \"Breakfast is served in the Rheinsaal on the ground floor, Monday to Friday 06:30-10:00 and at weekends 07:00-11:00.\", \"logged\": false, \"topic\": \"breakfast\"}"
+ ],
+ "ask_en_1": [
+  200,
+  "{\"actions\": [], \"answer\": \"Our reception team will gladly help you with that.\", \"logged\": false, \"topic\": \"gym_spa\"}"
+ ],
+ "ask_en_2": [
+  200,
+  "{\"actions\": [], \"answer\": \"Our reception team will gladly help you with that.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_en_3": [
+  200,
+  "{\"actions\": [], \"answer\": \"I can order a taxi for you; it usually arrives in about 10 minutes.\", \"logged\": false, \"topic\": \"taxi_transport\"}"
+ ],
+ "ask_en_4": [
+  200,
+  "{\"actions\": [], \"answer\": \"The Wi-Fi network is Apertus-Guest and the password is Rhein2026.\", \"logged\": false, \"topic\": \"wifi\"}"
+ ],
+ "ask_en_5": [
+  200,
+  "{\"actions\": [], \"answer\": \"Check-out is until 11:00. You can leave your key card in the box at the reception.\", \"logged\": false, \"topic\": \"checkout\"}"
+ ],
+ "ask_en_6": [
+  200,
+  "{\"actions\": [], \"answer\": \"Our reception team will gladly help you with that.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_en_7": [
+  200,
+  "{\"actions\": [], \"answer\": \"Our reception team will gladly help you with that.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_fr_0": [
+  200,
+  "{\"actions\": [], \"answer\": \"Le petit-déjeuner est servi au Rheinsaal, au rez-de-chaussée, du lundi au vendredi de 06:30 à 10:00 et le week-end de 07:00 à 11:00.\", \"logged\": false, \"topic\": \"breakfast\"}"
+ ],
+ "ask_fr_1": [
+  200,
+  "{\"actions\": [], \"answer\": \"Notre équipe de réception vous aidera volontiers.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_fr_2": [
+  200,
+  "{\"actions\": [], \"answer\": \"Notre équipe de réception vous aidera volontiers.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_fr_3": [
+  200,
+  "{\"actions\": [], \"answer\": \"Je peux vous commander un taxi ; il arrive généralement en 10 minutes environ.\", \"logged\": false, \"topic\": \"taxi_transport\"}"
+ ],
+ "ask_fr_4": [
+  200,
+  "{\"actions\": [], \"answer\": \"Le réseau Wi-Fi s'appelle Apertus-Guest et le mot de passe est Rhein2026.\", \"logged\": false, \"topic\": \"wifi\"}"
+ ],
+ "ask_fr_5": [
+  200,
+  "{\"actions\": [], \"answer\": \"Le départ se fait jusqu'à 11:00. Vous pouvez déposer votre carte-clé dans la boîte à la réception.\", \"logged\": false, \"topic\": \"checkout\"}"
+ ],
+ "ask_fr_6": [
+  200,
+  "{\"actions\": [], \"answer\": \"Notre équipe de réception vous aidera volontiers.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_fr_7": [
+  200,
+  "{\"actions\": [], \"answer\": \"Notre équipe de réception vous aidera volontiers.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_it_0": [
+  200,
+  "{\"actions\": [], \"answer\": \"La colazione è servita nel Rheinsaal al piano terra, dal lunedì al venerdì 06:30-10:00 e nel fine settimana 07:00-11:00.\", \"logged\": false, \"topic\": \"breakfast\"}"
+ ],
+ "ask_it_1": [
+  200,
+  "{\"actions\": [], \"answer\": \"Il nostro team della reception La aiuterà volentieri.\", \"logged\": false, \"topic\": \"gym_spa\"}"
+ ],
+ "ask_it_2": [
+  200,
+  "{\"actions\": [], \"answer\": \"Il nostro team della reception La aiuterà volentieri.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_it_3": [
+  200,
+  "{\"actions\": [], \"answer\": \"Posso ordinarLe un taxi; di solito arriva in circa 10 minuti.\", \"logged\": false, \"topic\": \"taxi_transport\"}"
+ ],
+ "ask_it_4": [
+  200,
+  "{\"actions\": [], \"answer\": \"La rete Wi-Fi si chiama Apertus-Guest e la password è Rhein2026.\", \"logged\": false, \"topic\": \"wifi\"}"
+ ],
+ "ask_it_5": [
+  200,
+  "{\"actions\": [], \"answer\": \"Il check-out è entro le 11:00. Può lasciare la chiave nella cassetta alla reception.\", \"logged\": false, \"topic\": \"checkout\"}"
+ ],
+ "ask_it_6": [
+  200,
+  "{\"actions\": [], \"answer\": \"Il nostro team della reception La aiuterà volentieri.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "ask_it_7": [
+  200,
+  "{\"actions\": [], \"answer\": \"Il nostro team della reception La aiuterà volentieri.\", \"logged\": false, \"topic\": \"other\"}"
+ ],
+ "dk_de": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 3, \"options\": [{\"id\": \"a\", \"label\": \"Vor 15:00\"}, {\"id\": \"b\", \"label\": \"15:00–18:00\"}, {\"id\": \"c\", \"label\": \"18:00–21:00\"}, {\"id\": \"d\", \"label\": \"Nach 21:00\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid8>\", \"sid\": \"<sid4>\", \"text\": \"Um wie viel Uhr etwa haben Sie eingecheckt?\", \"voice\": false}}"
+ ],
+ "dk_en": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 3, \"options\": [{\"id\": \"a\", \"label\": \"By phone\"}, {\"id\": \"b\", \"label\": \"Expedia\"}, {\"id\": \"c\", \"label\": \"Through my company\"}, {\"id\": \"d\", \"label\": \"Directly (hotel website)\"}, {\"id\": \"e\", \"label\": \"Booking.com\"}, {\"id\": \"dk\", \"label\": \"I don't know\"}], \"qid\": \"<qid3>\", \"sid\": \"<sid1>\", \"text\": \"How did you book your stay with us?\", \"voice\": false}}"
+ ],
+ "dk_fr": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 3, \"options\": [{\"id\": \"a\", \"label\": \"American Express\"}, {\"id\": \"b\", \"label\": \"Dépôt en espèces\"}, {\"id\": \"c\", \"label\": \"TWINT\"}, {\"id\": \"d\", \"label\": \"Mastercard\"}, {\"id\": \"e\", \"label\": \"Visa\"}, {\"id\": \"dk\", \"label\": \"Je ne sais pas\"}], \"qid\": \"<qid13>\", \"sid\": \"<sid7>\", \"text\": \"Quel moyen de paiement nous avez-vous laissé en garantie ?\", \"voice\": false}}"
+ ],
+ "health": [
+  200,
+  "{\"clock\": \"<time>\", \"kiosk_close_cancels\": true, \"kiosk_dk_hint\": true, \"kiosk_key_idle_s\": 20, \"llm_ok\": false, \"mode\": \"replay\", \"model\": \"apertus\", \"night\": true, \"night_call\": true, \"ok\": true, \"porter\": \"stub\", \"staff_auth\": false, \"test_switches\": true, \"version\": \"0.1.0\"}"
+ ],
+ "q1_empty_de": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Vor 15:00\"}, {\"id\": \"b\", \"label\": \"15:00–18:00\"}, {\"id\": \"c\", \"label\": \"18:00–21:00\"}, {\"id\": \"d\", \"label\": \"Nach 21:00\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid9>\", \"sid\": \"<sid5>\", \"text\": \"Um wie viel Uhr etwa haben Sie eingecheckt?\", \"voice\": false}"
+ ],
+ "q1_empty_en": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"2 adults and 1 child\"}, {\"id\": \"b\", \"label\": \"2 adults and 2 children\"}, {\"id\": \"c\", \"label\": \"1 adult\"}, {\"id\": \"d\", \"label\": \"2 adults\"}, {\"id\": \"dk\", \"label\": \"I don't know\"}], \"qid\": \"<qid4>\", \"sid\": \"<sid2>\", \"text\": \"Who is registered in your room?\", \"voice\": false}"
+ ],
+ "q1_empty_fr": [
+  200,
+  "{\"done\": true, \"help\": {\"call\": \"<call4>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Pour votre sécurité, je ne peux pas délivrer de clé moi-même cette fois. J’ai prévenu notre responsable. Restez ici avec moi, s’il vous plaît.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Notre responsable va vous aider\"}"
+ ],
+ "q1_empty_it": [
+  200,
+  "{\"done\": true, \"help\": {\"call\": \"<call7>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Per la Sua sicurezza questa volta non posso rilasciare una chiave da solo. Ho avvisato il nostro responsabile. Rimanga qui con me, per favore.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Il nostro responsabile La aiuterà\"}"
+ ],
+ "q1_none_de": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Zusätzliches Kissen\"}, {\"id\": \"b\", \"label\": \"Tischreservierung\"}, {\"id\": \"c\", \"label\": \"Weckruf\"}, {\"id\": \"d\", \"label\": \"Später Check-out\"}, {\"id\": \"e\", \"label\": \"Taxi\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid10>\", \"sid\": \"<sid6>\", \"text\": \"Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?\", \"voice\": false}"
+ ],
+ "q1_none_en": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Club sandwich\"}, {\"id\": \"b\", \"label\": \"Soup of the day\"}, {\"id\": \"c\", \"label\": \"Fruit plate\"}, {\"id\": \"d\", \"label\": \"Pizza Margherita\"}, {\"id\": \"e\", \"label\": \"Cheese plate\"}, {\"id\": \"dk\", \"label\": \"I don't know\"}], \"qid\": \"<qid5>\", \"sid\": \"<sid3>\", \"text\": \"What did you order from room service?\", \"voice\": false}"
+ ],
+ "q1_none_fr": [
+  200,
+  "{\"done\": true, \"help\": {\"call\": \"<call5>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Pour votre sécurité, je ne peux pas délivrer de clé moi-même cette fois. J’ai prévenu notre responsable. Restez ici avec moi, s’il vous plaît.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Notre responsable va vous aider\"}"
+ ],
+ "q1_none_it": [
+  200,
+  "{\"done\": true, \"help\": {\"call\": \"<call8>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Per la Sua sicurezza questa volta non posso rilasciare una chiave da solo. Ho avvisato il nostro responsabile. Rimanga qui con me, per favore.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Il nostro responsabile La aiuterà\"}"
+ ],
+ "q1_occupied_de": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Später Check-out\"}, {\"id\": \"b\", \"label\": \"Parkplatz\"}, {\"id\": \"c\", \"label\": \"Gepäckaufbewahrung\"}, {\"id\": \"d\", \"label\": \"Taxi\"}, {\"id\": \"e\", \"label\": \"Tischreservierung\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid6>\", \"sid\": \"<sid4>\", \"text\": \"Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?\", \"voice\": false}"
+ ],
+ "q1_occupied_en": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Extra pillow\"}, {\"id\": \"b\", \"label\": \"Wake-up call\"}, {\"id\": \"c\", \"label\": \"Table reservation\"}, {\"id\": \"d\", \"label\": \"Taxi\"}, {\"id\": \"e\", \"label\": \"Spa booking\"}, {\"id\": \"dk\", \"label\": \"I don't know\"}], \"qid\": \"<qid1>\", \"sid\": \"<sid1>\", \"text\": \"Which of these did you ask us for during your stay?\", \"voice\": false}"
+ ],
+ "q1_occupied_fr": [
+  200,
+  "{\"max\": 6, \"n\": 1, \"options\": [{\"id\": \"a\", \"label\": \"Le restaurant et le service en chambre\"}, {\"id\": \"b\", \"label\": \"Le bar et le restaurant\"}, {\"id\": \"c\", \"label\": \"Le bar\"}, {\"id\": \"d\", \"label\": \"Le restaurant\"}, {\"id\": \"e\", \"label\": \"Rien sur la note de la chambre\"}, {\"id\": \"dk\", \"label\": \"Je ne sais pas\"}], \"qid\": \"<qid11>\", \"sid\": \"<sid7>\", \"text\": \"À quel endroit de l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?\", \"voice\": false}"
+ ],
+ "q1_occupied_it": [
+  200,
+  "{\"done\": true, \"help\": {\"call\": \"<call6>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Per la Sua sicurezza questa volta non posso rilasciare una chiave da solo. Ho avvisato il nostro responsabile. Rimanga qui con me, per favore.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Il nostro responsabile La aiuterà\"}"
+ ],
+ "room_heard": [
+  404,
+  "{\"error\": \"not_found\", \"message\": \"Not Found\"}"
+ ],
+ "spoken": [
+  404,
+  "{\"error\": \"not_found\", \"message\": \"Not Found\"}"
+ ],
+ "start_empty_de": [
+  200,
+  "{\"greeting\": \"Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Das mit Ihrem Schlüssel tut mir leid. Ich stelle Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt, dann kann ich Ihnen helfen.\", \"max_questions\": 6, \"sid\": \"<sid5>\"}"
+ ],
+ "start_empty_en": [
+  200,
+  "{\"greeting\": \"Good evening, I am Hemy, the hotel's AI assistant. I am sorry about your key. I will ask you a few short questions about your stay, then I can help you.\", \"max_questions\": 6, \"sid\": \"<sid2>\"}"
+ ],
+ "start_empty_fr": [
+  200,
+  "{\"greeting\": \"Bonsoir, je suis Hemy, l'assistant IA de l'hôtel. Je suis désolé pour votre clé. Je vais vous poser quelques courtes questions sur votre séjour, puis je pourrai vous aider.\", \"max_questions\": 6, \"sid\": \"<sid8>\"}"
+ ],
+ "start_empty_it": [
+  200,
+  "{\"greeting\": \"Buonasera, sono Hemy, l'assistente IA dell'hotel. Mi dispiace per la Sua chiave. Le farò alcune brevi domande sul Suo soggiorno, poi potrò aiutarLa.\", \"max_questions\": 6, \"sid\": \"<sid11>\"}"
+ ],
+ "start_none_de": [
+  200,
+  "{\"greeting\": \"Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Das mit Ihrem Schlüssel tut mir leid. Ich stelle Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt, dann kann ich Ihnen helfen.\", \"max_questions\": 6, \"sid\": \"<sid6>\"}"
+ ],
+ "start_none_en": [
+  200,
+  "{\"greeting\": \"Good evening, I am Hemy, the hotel's AI assistant. I am sorry about your key. I will ask you a few short questions about your stay, then I can help you.\", \"max_questions\": 6, \"sid\": \"<sid3>\"}"
+ ],
+ "start_none_fr": [
+  200,
+  "{\"greeting\": \"Bonsoir, je suis Hemy, l'assistant IA de l'hôtel. Je suis désolé pour votre clé. Je vais vous poser quelques courtes questions sur votre séjour, puis je pourrai vous aider.\", \"max_questions\": 6, \"sid\": \"<sid9>\"}"
+ ],
+ "start_none_it": [
+  200,
+  "{\"greeting\": \"Buonasera, sono Hemy, l'assistente IA dell'hotel. Mi dispiace per la Sua chiave. Le farò alcune brevi domande sul Suo soggiorno, poi potrò aiutarLa.\", \"max_questions\": 6, \"sid\": \"<sid12>\"}"
+ ],
+ "start_occupied_de": [
+  200,
+  "{\"greeting\": \"Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Das mit Ihrem Schlüssel tut mir leid. Ich stelle Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt, dann kann ich Ihnen helfen.\", \"max_questions\": 6, \"sid\": \"<sid4>\"}"
+ ],
+ "start_occupied_en": [
+  200,
+  "{\"greeting\": \"Good evening, I am Hemy, the hotel's AI assistant. I am sorry about your key. I will ask you a few short questions about your stay, then I can help you.\", \"max_questions\": 6, \"sid\": \"<sid1>\"}"
+ ],
+ "start_occupied_fr": [
+  200,
+  "{\"greeting\": \"Bonsoir, je suis Hemy, l'assistant IA de l'hôtel. Je suis désolé pour votre clé. Je vais vous poser quelques courtes questions sur votre séjour, puis je pourrai vous aider.\", \"max_questions\": 6, \"sid\": \"<sid7>\"}"
+ ],
+ "start_occupied_it": [
+  200,
+  "{\"greeting\": \"Buonasera, sono Hemy, l'assistente IA dell'hotel. Mi dispiace per la Sua chiave. Le farò alcune brevi domande sul Suo soggiorno, poi potrò aiutarLa.\", \"max_questions\": 6, \"sid\": \"<sid10>\"}"
+ ],
+ "tap_de": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 2, \"options\": [{\"id\": \"a\", \"label\": \"2 Erwachsene\"}, {\"id\": \"b\", \"label\": \"2 Erwachsene und 1 Kind\"}, {\"id\": \"c\", \"label\": \"1 erwachsene Person\"}, {\"id\": \"d\", \"label\": \"1 erwachsene Person und 1 Kind\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid7>\", \"sid\": \"<sid4>\", \"text\": \"Wer ist in Ihrem Zimmer angemeldet?\", \"voice\": false}}"
+ ],
+ "tap_en": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 2, \"options\": [{\"id\": \"a\", \"label\": \"Before 15:00\"}, {\"id\": \"b\", \"label\": \"15:00–18:00\"}, {\"id\": \"c\", \"label\": \"18:00–21:00\"}, {\"id\": \"d\", \"label\": \"After 21:00\"}, {\"id\": \"dk\", \"label\": \"I don't know\"}], \"qid\": \"<qid2>\", \"sid\": \"<sid1>\", \"text\": \"At about what time did you check in?\", \"voice\": false}}"
+ ],
+ "tap_fr": [
+  200,
+  "{\"next\": {\"max\": 6, \"n\": 2, \"options\": [{\"id\": \"a\", \"label\": \"En direct (site de l'hôtel)\"}, {\"id\": \"b\", \"label\": \"Expedia\"}, {\"id\": \"c\", \"label\": \"Par téléphone\"}, {\"id\": \"d\", \"label\": \"Booking.com\"}, {\"id\": \"e\", \"label\": \"Par mon entreprise\"}, {\"id\": \"dk\", \"label\": \"Je ne sais pas\"}], \"qid\": \"<qid12>\", \"sid\": \"<sid7>\", \"text\": \"Comment avez-vous réservé votre séjour chez nous ?\", \"voice\": false}}"
+ ],
+ "typed_dk_de": [
+  200,
+  "{\"next\": {\"hint\": \"Entschuldigung, das habe ich nicht ganz verstanden. Bitte tippen Sie auf eine der Antworten.\", \"max\": 6, \"n\": 2, \"options\": [{\"id\": \"a\", \"label\": \"2 Erwachsene\"}, {\"id\": \"b\", \"label\": \"2 Erwachsene und 1 Kind\"}, {\"id\": \"c\", \"label\": \"1 erwachsene Person\"}, {\"id\": \"d\", \"label\": \"1 erwachsene Person und 1 Kind\"}, {\"id\": \"dk\", \"label\": \"Ich weiss es nicht\"}], \"qid\": \"<qid7>\", \"retry\": true, \"sid\": \"<sid4>\", \"text\": \"Wer ist in Ihrem Zimmer angemeldet?\", \"voice\": false}}"
+ ],
+ "typed_dk_en": [
+  200,
+  "{\"confirm\": {\"label\": \"I don't know\", \"option_id\": \"dk\", \"text\": \"Did you mean “I don't know”?\"}}"
+ ],
+ "typed_dk_fr": [
+  200,
+  "{\"next\": {\"hint\": \"Pardon, je n'ai pas bien compris. Veuillez toucher l'une des réponses.\", \"max\": 6, \"n\": 2, \"options\": [{\"id\": \"a\", \"label\": \"En direct (site de l'hôtel)\"}, {\"id\": \"b\", \"label\": \"Expedia\"}, {\"id\": \"c\", \"label\": \"Par téléphone\"}, {\"id\": \"d\", \"label\": \"Booking.com\"}, {\"id\": \"e\", \"label\": \"Par mon entreprise\"}, {\"id\": \"dk\", \"label\": \"Je ne sais pas\"}], \"qid\": \"<qid12>\", \"retry\": true, \"sid\": \"<sid7>\", \"text\": \"Comment avez-vous réservé votre séjour chez nous ?\", \"voice\": false}}"
+ ],
+ "typed_manager_de": [
+  200,
+  "{\"next\": {\"done\": true, \"help\": {\"call\": \"<call2>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Zu Ihrer Sicherheit kann ich diesmal nicht selbst einen Schlüssel ausgeben. Ich habe unsere Hotelleitung benachrichtigt. Bitte bleiben Sie hier bei mir.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Unsere Hotelleitung hilft Ihnen\"}}"
+ ],
+ "typed_manager_en": [
+  200,
+  "{\"next\": {\"done\": true, \"help\": {\"call\": \"<call1>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"For your security I cannot issue a key on my own this time. I have alerted our manager. Please stay here with me.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Our manager will help you\"}}"
+ ],
+ "typed_manager_fr": [
+  200,
+  "{\"next\": {\"done\": true, \"help\": {\"call\": \"<call3>\", \"state\": \"calling\", \"wait_s\": 60}, \"key\": null, \"message\": \"Pour votre sécurité, je ne peux pas délivrer de clé moi-même cette fois. J’ai prévenu notre responsable. Restez ici avec moi, s’il vous plaît.\", \"night_number\": \"+41 61 555 01 23\", \"outcome\": \"HUMAN\", \"title\": \"Notre responsable va vous aider\"}}"
+ ],
+ "voice_health": [
+  404,
+  "{\"error\": \"not_found\", \"message\": \"Not Found\"}"
+ ],
+ "voice_listen": [
+  404,
+  "{\"error\": \"not_found\", \"message\": \"Not Found\"}"
+ ]
+}

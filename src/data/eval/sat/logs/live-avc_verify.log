@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/user/projects/hack-apertus-basel/hemy/src/tools/eval/check_alone_vs_code.py", line 1042, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/user/projects/hack-apertus-basel/hemy/src/tools/eval/check_alone_vs_code.py", line 1023, in main
+    rep = verify(args)
+          ^^^^^^^^^^^^
+  File "/home/user/projects/hack-apertus-basel/hemy/src/tools/eval/check_alone_vs_code.py", line 158, in verify
+    single = {x["id"]: x for x in load_jsonl(ORIG_OUT / "a_single.jsonl")}
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/projects/hack-apertus-basel/hemy/src/tools/eval/check_alone_vs_code.py", line 68, in load_jsonl
+    return [json.loads(x) for x in p.read_text(encoding="utf-8").splitlines() if x.strip()]
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/projects/hack-apertus-basel/hemy/src/data/eval/alone_vs_code/a_single.jsonl'

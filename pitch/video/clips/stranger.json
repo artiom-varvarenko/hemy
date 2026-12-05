@@ -1,0 +1,280 @@
+{
+ "ok": true,
+ "clip": "stranger",
+ "marks": {
+  "s5-stranger": 1.489,
+  "coming": 18.369
+ },
+ "end": 20.569,
+ "notes": [
+  "stranger: 2 questions, outcome screen lk-human",
+  "staff phone: zoomed at 15.6 s",
+  "staff phone: tapped I'm coming"
+ ],
+ "errors": [],
+ "shot_at": "2026-12-05T05:58:57.520Z",
+ "anim": [
+  {
+   "t": 0.29,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 2.17,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-wake"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 3.77,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 3.77,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-greet"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 3.95,
+   "on": [
+    "hm-play-greet",
+    "hm-play-nod",
+    "hm-state-sad"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 4.4,
+   "on": [
+    "hm-play-greet",
+    "hm-state-sad"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.32,
+   "on": [
+    "hm-play-greet",
+    "hm-state-sad",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.37,
+   "on": [
+    "hm-state-sad",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.66,
+   "on": [
+    "hm-play-nod",
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 5.77,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 6.2,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 6.65,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 7,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 7.2,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 7.45,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 7.73,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 8.83,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 9.29,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 10.19,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 10.62,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 11.06,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 11.07,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 12.43,
+   "on": [
+    "hm-state-talk",
+    "hm-speaking"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 13.33,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 13.77,
+   "on": [
+    "hm-state-listen",
+    "hm-play-nod"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 14.21,
+   "on": [
+    "hm-play-nod",
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 14.22,
+   "on": [
+    "hm-state-think"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 15.1,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 19.1,
+   "on": [
+    "hm-state-listen",
+    "hm-play-happy"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 20.3,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "kiosk"
+  },
+  {
+   "t": 20.4,
+   "on": [
+    "hm-state-reassure"
+   ],
+   "where": "kiosk"
+  }
+ ],
+ "apertus": [
+  {
+   "t": 8.91,
+   "job": "choose",
+   "ms": 1175
+  },
+  {
+   "t": 9.28,
+   "job": "phrase",
+   "ms": 374
+  },
+  {
+   "t": 12.05,
+   "job": "choose",
+   "ms": 1425
+  },
+  {
+   "t": 12.42,
+   "job": "phrase",
+   "ms": 373
+  }
+ ],
+ "variant": "tap",
+ "outcome": "lk-human",
+ "questions": 2
+}

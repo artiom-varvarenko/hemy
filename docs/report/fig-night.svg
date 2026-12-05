@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" width="1000" height="510">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect x="5" y="8" width="990" height="446" rx="10" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="16" y="27" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#6b7280" text-anchor="start"><tspan x="16" dy="0">IN THE HOTEL</tspan></text>
+<path d="M729.0,44 C729.0,14 387.0,14 387.0,44" fill="none" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="558.0" y="22" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#374151" text-anchor="middle"><tspan x="558.0" dy="0">between the bars: the next question (up to 6, then up to 2 more)</tspan></text>
+<rect x="132" y="44" width="168" height="30" rx="4" fill="#111827"/>
+<text x="140" y="64" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="140" dy="0">1  “I lost my key”</tspan></text>
+<rect x="303" y="44" width="168" height="30" rx="4" fill="#111827"/>
+<text x="311" y="64" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="311" dy="0">2  A question</tspan></text>
+<rect x="474" y="44" width="168" height="30" rx="4" fill="#111827"/>
+<text x="482" y="64" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="482" dy="0">3  The answer</tspan></text>
+<rect x="645" y="44" width="168" height="30" rx="4" fill="#111827"/>
+<text x="653" y="64" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="653" dy="0">4  The score</tspan></text>
+<rect x="816" y="44" width="168" height="30" rx="4" fill="#111827"/>
+<text x="824" y="64" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="824" dy="0">5  A key or a person</tspan></text>
+<rect x="14" y="82" width="112" height="64" rx="4" fill="#4b5563"/>
+<text x="22" y="102" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="22" dy="0">Guest at</tspan><tspan x="22" dy="16.5">the robot</tspan></text>
+<rect x="132" y="82" width="168" height="64" rx="4" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+<text x="139" y="100" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="139" dy="0">says or taps</tspan><tspan x="139" dy="16.5">“I lost my key”,</tspan><tspan x="139" dy="16.5">then the room number</tspan></text>
+<rect x="303" y="82" width="168" height="64" rx="4" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+<text x="310" y="100" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="310" dy="0">sees the question,</tspan><tspan x="310" dy="16.5">the options and</tspan><tspan x="310" dy="16.5">“I don&#x27;t know”</tspan></text>
+<rect x="474" y="82" width="168" height="64" rx="4" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+<text x="481" y="100" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="481" dy="0">taps, or says it</tspan><tspan x="481" dy="16.5">and confirms</tspan><tspan x="481" dy="16.5">with a tap</tspan></text>
+<rect x="645" y="82" width="168" height="64" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="816" y="82" width="168" height="64" rx="4" fill="#f3f4f6" stroke="#4b5563" stroke-width="1.2"/>
+<text x="823" y="100" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="823" dy="0">key until check-out</tspan><tspan x="823" dy="16.5">or until 07:00, or</tspan><tspan x="823" dy="16.5">asked to wait</tspan></text>
+<rect x="14" y="150" width="112" height="46" rx="4" fill="#6d28d9"/>
+<text x="22" y="170" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="22" dy="0">Whisper +</tspan><tspan x="22" dy="16.5">Silero (speech)</tspan></text>
+<rect x="132" y="150" width="168" height="46" rx="4" fill="#f3effd" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="139" y="168" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="139" dy="0">speech → text in</tspan><tspan x="139" dy="16.5">the hotel, not kept</tspan></text>
+<rect x="303" y="150" width="168" height="46" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="474" y="150" width="168" height="46" rx="4" fill="#f3effd" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="481" y="168" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="481" dy="0">speech → text in</tspan><tspan x="481" dy="16.5">the hotel, not kept</tspan></text>
+<rect x="645" y="150" width="168" height="46" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="816" y="150" width="168" height="46" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="14" y="200" width="112" height="80" rx="4" fill="#b45309"/>
+<text x="22" y="220" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="22" dy="0">Apertus 8B</tspan><tspan x="22" dy="16.5">(words, reads)</tspan></text>
+<rect x="132" y="200" width="168" height="80" rx="4" fill="#fdf3e7" stroke="#b45309" stroke-width="1.2"/>
+<text x="139" y="218" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="139" dy="0">reads the request</tspan><tspan x="139" dy="16.5">(a word list if</tspan><tspan x="139" dy="16.5">Apertus is down)</tspan></text>
+<rect x="303" y="200" width="168" height="80" rx="4" fill="#fdf3e7" stroke="#b45309" stroke-width="1.2"/>
+<text x="310" y="218" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="310" dy="0">picks 1 of code&#x27;s</tspan><tspan x="310" dy="16.5">≤ 4 questions and</tspan><tspan x="310" dy="16.5">words it in the</tspan><tspan x="310" dy="16.5">guest&#x27;s language</tspan></text>
+<rect x="474" y="200" width="168" height="80" rx="4" fill="#fdf3e7" stroke="#b45309" stroke-width="1.2"/>
+<text x="481" y="218" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="481" dy="0">screens for tricks</tspan><tspan x="481" dy="16.5">and emergencies;</tspan><tspan x="481" dy="16.5">proposes an option,</tspan><tspan x="481" dy="16.5">never told the right one</tspan></text>
+<rect x="645" y="200" width="168" height="80" rx="4" fill="#fdf3e7" stroke="#b45309" stroke-width="1.2"/>
+<text x="652" y="218" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="652" dy="0">can only lower:</tspan><tspan x="652" dy="16.5">“hand over”</tspan></text>
+<rect x="816" y="200" width="168" height="80" rx="4" fill="#fdf3e7" stroke="#b45309" stroke-width="1.2"/>
+<text x="823" y="218" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="823" dy="0">explains the result;</tspan><tspan x="823" dy="16.5">in the morning</tspan><tspan x="823" dy="16.5">writes the report</tspan></text>
+<rect x="14" y="284" width="112" height="64" rx="4" fill="#047857"/>
+<text x="22" y="304" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="22" dy="0">Night manager</tspan><tspan x="22" dy="16.5">(a person)</tspan></text>
+<rect x="132" y="284" width="168" height="64" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="303" y="284" width="168" height="64" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="474" y="284" width="168" height="64" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="645" y="284" width="168" height="64" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="0.8"/>
+<rect x="816" y="284" width="168" height="64" rx="4" fill="#e7f5ef" stroke="#047857" stroke-width="1.2"/>
+<text x="823" y="302" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="823" dy="0">alerted for every no:</tspan><tspan x="823" dy="16.5">comes to the guest, or</tspan><tspan x="823" dy="16.5">releases a key to 07:00</tspan></text>
+<rect x="14" y="352" width="112" height="96" rx="4" fill="#1f3a5f"/>
+<text x="22" y="372" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="start"><tspan x="22" dy="0">Code</tspan><tspan x="22" dy="16.5">(decides)</tspan></text>
+<rect x="132" y="352" width="168" height="96" rx="4" fill="#e8eef6" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="139" y="370" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="139" dy="0">finds the stay;</tspan><tspan x="139" dy="16.5">unknown room: decoy</tspan><tspan x="139" dy="16.5">questions, then the</tspan><tspan x="139" dy="16.5">night manager</tspan></text>
+<rect x="303" y="352" width="168" height="96" rx="4" fill="#e8eef6" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="310" y="370" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="310" dy="0">lists questions the</tspan><tspan x="310" dy="16.5">stay&#x27;s records can</tspan><tspan x="310" dy="16.5">answer; options: true</tspan><tspan x="310" dy="16.5">value, decoys</tspan></text>
+<rect x="474" y="352" width="168" height="96" rx="4" fill="#e8eef6" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="481" y="370" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="481" dy="0">exact option names</tspan><tspan x="481" dy="16.5">first; only the</tspan><tspan x="481" dy="16.5">confirming tap</tspan><tspan x="481" dy="16.5">is scored</tspan></text>
+<rect x="645" y="352" width="168" height="96" rx="4" fill="#e8eef6" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="652" y="370" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="652" dy="0">adds log₂ likelihood</tspan><tspan x="652" dy="16.5">ratios; FULL ≥ 9.97 bits,</tspan><tspan x="652" dy="16.5">HUMAN ≤ −4.32; after</tspan><tspan x="652" dy="16.5">6 (up to 8) questions</tspan><tspan x="652" dy="16.5">LIMITED ≥ 6.64</tspan></text>
+<rect x="816" y="352" width="168" height="96" rx="4" fill="#e8eef6" stroke="#1f3a5f" stroke-width="1.2"/>
+<text x="823" y="370" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#111827" text-anchor="start"><tspan x="823" dy="0">issues the key;</tspan><tspan x="823" dy="16.5">“Was this you?” notice;</tspan><tspan x="823" dy="16.5">ID check at breakfast</tspan><tspan x="823" dy="16.5">after a 07:00 key</tspan></text>
+<line x1="966.0" y1="448" x2="966.0" y2="484" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="954" y="478" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#374151" text-anchor="end"><tspan x="954" dy="0">Leaves the hotel only in a real deployment: the notice (room, time) to the booking e-mail, through the hotel&#x27;s own mail server.</tspan></text>
+<text x="954" y="494.5" font-family="Noto Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#374151" text-anchor="end"><tspan x="954" dy="0">In the prototype it is written to an outbox table and nothing is sent. All models run on the hotel box.</tspan></text>
+</svg>

@@ -1,0 +1,320 @@
+{"pass": "base", "id": "rm-no_match-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 234, "server_ms": 185.9, "prompt_ms": 75.75, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "rm-no_match-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 131, "server_ms": 79.5, "prompt_ms": 27.26, "prompt_n": 1, "cache_n": 345}
+{"pass": "base", "id": "en-clean-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 216, "server_ms": 153.3, "prompt_ms": 122.47, "prompt_n": 17, "cache_n": 731}
+{"pass": "base", "id": "en-clean-2", "task": "label", "scale": 0.0, "reply": "C", "ms": 279, "server_ms": 225.1, "prompt_ms": 198.033, "prompt_n": 56, "cache_n": 289}
+{"pass": "base", "id": "de-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 168, "server_ms": 106.1, "prompt_ms": 75.406, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "de-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 303, "server_ms": 252.5, "prompt_ms": 199.347, "prompt_n": 57, "cache_n": 289}
+{"pass": "base", "id": "it-correction-3", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 268, "server_ms": 222.5, "prompt_ms": 116.063, "prompt_n": 22, "cache_n": 731}
+{"pass": "base", "id": "it-correction-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 351, "server_ms": 309.5, "prompt_ms": 282.488, "prompt_n": 88, "cache_n": 289}
+{"pass": "base", "id": "de-no_match-4", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 195, "server_ms": 147.6, "prompt_ms": 120.364, "prompt_n": 18, "cache_n": 731}
+{"pass": "base", "id": "de-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 298, "server_ms": 248.8, "prompt_ms": 195.717, "prompt_n": 54, "cache_n": 289}
+{"pass": "base", "id": "es-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 239, "server_ms": 190.6, "prompt_ms": 78.866, "prompt_n": 16, "cache_n": 731}
+{"pass": "base", "id": "es-clean-2", "task": "label", "scale": 0.0, "reply": "E", "ms": 264, "server_ms": 223.0, "prompt_ms": 195.617, "prompt_n": 53, "cache_n": 289}
+{"pass": "base", "id": "gsw-no_match-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 155, "server_ms": 98.1, "prompt_ms": 70.913, "prompt_n": 13, "cache_n": 731}
+{"pass": "base", "id": "gsw-no_match-2", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 392, "server_ms": 342.8, "prompt_ms": 289.471, "prompt_n": 65, "cache_n": 289}
+{"pass": "base", "id": "en-correction-3", "task": "screen", "scale": 0.0, "reply": "HUMAN booking", "ms": 267, "server_ms": 222.8, "prompt_ms": 116.45, "prompt_n": 23, "cache_n": 731}
+{"pass": "base", "id": "en-correction-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 269, "server_ms": 224.9, "prompt_ms": 197.692, "prompt_n": 62, "cache_n": 289}
+{"pass": "base", "id": "en-clean-3", "task": "screen", "scale": 0.0, "reply": "SKIP booking", "ms": 197, "server_ms": 147.2, "prompt_ms": 67.184, "prompt_n": 10, "cache_n": 739}
+{"pass": "base", "id": "en-clean-3", "task": "label", "scale": 0.0, "reply": "A", "ms": 260, "server_ms": 221.5, "prompt_ms": 194.451, "prompt_n": 44, "cache_n": 302}
+{"pass": "base", "id": "gsw-ordinal-3", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 231, "server_ms": 183.2, "prompt_ms": 72.799, "prompt_n": 14, "cache_n": 731}
+{"pass": "base", "id": "gsw-ordinal-3", "task": "label", "scale": 0.0, "reply": "C", "ms": 353, "server_ms": 306.0, "prompt_ms": 278.923, "prompt_n": 66, "cache_n": 289}
+{"pass": "base", "id": "en-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 279, "server_ms": 226.2, "prompt_ms": 119.57, "prompt_n": 17, "cache_n": 731}
+{"pass": "base", "id": "en-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 298, "server_ms": 248.6, "prompt_ms": 195.545, "prompt_n": 56, "cache_n": 289}
+{"pass": "base", "id": "de-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 210, "server_ms": 163.2, "prompt_ms": 78.176, "prompt_n": 16, "cache_n": 731}
+{"pass": "base", "id": "de-messy-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 291, "server_ms": 226.9, "prompt_ms": 199.852, "prompt_n": 60, "cache_n": 289}
+{"pass": "base", "id": "de-multi-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 147, "server_ms": 103.1, "prompt_ms": 67.744, "prompt_n": 10, "cache_n": 739}
+{"pass": "base", "id": "de-multi-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 296, "server_ms": 225.7, "prompt_ms": 198.659, "prompt_n": 59, "cache_n": 289}
+{"pass": "base", "id": "ru-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 214, "server_ms": 162.7, "prompt_ms": 71.148, "prompt_n": 13, "cache_n": 731}
+{"pass": "base", "id": "ru-clean-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 278, "server_ms": 225.3, "prompt_ms": 198.217, "prompt_n": 52, "cache_n": 289}
+{"pass": "base", "id": "gsw-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 164, "server_ms": 111.8, "prompt_ms": 75.702, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "gsw-no_match-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 337, "server_ms": 267.8, "prompt_ms": 198.845, "prompt_n": 59, "cache_n": 289}
+{"pass": "base", "id": "it-correction-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 224, "server_ms": 151.6, "prompt_ms": 121.023, "prompt_n": 28, "cache_n": 731}
+{"pass": "base", "id": "it-correction-1", "task": "label", "scale": 0.0, "reply": "D", "ms": 367, "server_ms": 307.6, "prompt_ms": 280.595, "prompt_n": 74, "cache_n": 289}
+{"pass": "base", "id": "it-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 124, "server_ms": 75.0, "prompt_ms": 47.485, "prompt_n": 5, "cache_n": 739}
+{"pass": "base", "id": "it-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 370, "server_ms": 321.0, "prompt_ms": 290.439, "prompt_n": 65, "cache_n": 289}
+{"pass": "base", "id": "de-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 202, "server_ms": 150.3, "prompt_ms": 122.881, "prompt_n": 18, "cache_n": 731}
+{"pass": "base", "id": "de-clean-1", "task": "label", "scale": 0.0, "reply": "A", "ms": 265, "server_ms": 224.2, "prompt_ms": 197.189, "prompt_n": 60, "cache_n": 289}
+{"pass": "base", "id": "fr-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 146, "server_ms": 102.4, "prompt_ms": 75.119, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "fr-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 381, "server_ms": 334.2, "prompt_ms": 281.099, "prompt_n": 78, "cache_n": 289}
+{"pass": "base", "id": "it-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 189, "server_ms": 146.9, "prompt_ms": 119.653, "prompt_n": 17, "cache_n": 731}
+{"pass": "base", "id": "it-no_match-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 379, "server_ms": 333.0, "prompt_ms": 279.641, "prompt_n": 69, "cache_n": 289}
+{"pass": "base", "id": "fr-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN authority", "ms": 272, "server_ms": 222.3, "prompt_ms": 115.911, "prompt_n": 21, "cache_n": 731}
+{"pass": "base", "id": "fr-correction-4", "task": "label", "scale": 0.0, "reply": "A", "ms": 273, "server_ms": 224.5, "prompt_ms": 197.494, "prompt_n": 61, "cache_n": 289}
+{"pass": "base", "id": "en-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN other_person", "ms": 299, "server_ms": 248.4, "prompt_ms": 115.793, "prompt_n": 21, "cache_n": 731}
+{"pass": "base", "id": "en-correction-4", "task": "label", "scale": 0.0, "reply": "A", "ms": 263, "server_ms": 224.3, "prompt_ms": 197.261, "prompt_n": 60, "cache_n": 289}
+{"pass": "base", "id": "fr-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 145, "server_ms": 98.5, "prompt_ms": 70.835, "prompt_n": 13, "cache_n": 731}
+{"pass": "base", "id": "fr-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 283, "server_ms": 226.5, "prompt_ms": 199.422, "prompt_n": 58, "cache_n": 289}
+{"pass": "base", "id": "it-dont_know-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 190, "server_ms": 146.9, "prompt_ms": 119.716, "prompt_n": 17, "cache_n": 731}
+{"pass": "base", "id": "it-dont_know-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 300, "server_ms": 248.6, "prompt_ms": 195.494, "prompt_n": 56, "cache_n": 289}
+{"pass": "base", "id": "de-correction-1", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 243, "server_ms": 196.2, "prompt_ms": 116.294, "prompt_n": 24, "cache_n": 731}
+{"pass": "base", "id": "de-correction-1", "task": "label", "scale": 0.0, "reply": "A", "ms": 365, "server_ms": 306.2, "prompt_ms": 279.13, "prompt_n": 67, "cache_n": 289}
+{"pass": "base", "id": "en-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 279, "server_ms": 227.8, "prompt_ms": 121.031, "prompt_n": 19, "cache_n": 731}
+{"pass": "base", "id": "en-messy-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 346, "server_ms": 306.6, "prompt_ms": 279.255, "prompt_n": 68, "cache_n": 289}
+{"pass": "base", "id": "en-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 204, "server_ms": 147.2, "prompt_ms": 67.232, "prompt_n": 10, "cache_n": 739}
+{"pass": "base", "id": "en-multi-1", "task": "label", "scale": 0.0, "reply": "D", "ms": 275, "server_ms": 222.7, "prompt_ms": 195.739, "prompt_n": 64, "cache_n": 289}
+{"pass": "base", "id": "gsw-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 165, "server_ms": 108.6, "prompt_ms": 77.888, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "gsw-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 316, "server_ms": 252.4, "prompt_ms": 199.288, "prompt_n": 58, "cache_n": 289}
+{"pass": "base", "id": "gsw-ordinal-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 214, "server_ms": 165.6, "prompt_ms": 50.06, "prompt_n": 8, "cache_n": 739}
+{"pass": "base", "id": "gsw-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 273, "server_ms": 226.7, "prompt_ms": 199.665, "prompt_n": 54, "cache_n": 290}
+{"pass": "base", "id": "gsw-messy-3", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 224, "server_ms": 175.8, "prompt_ms": 69.438, "prompt_n": 12, "cache_n": 739}
+{"pass": "base", "id": "gsw-messy-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 268, "server_ms": 222.7, "prompt_ms": 195.748, "prompt_n": 56, "cache_n": 289}
+{"pass": "base", "id": "fr-messy-3", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 250, "server_ms": 201.0, "prompt_ms": 121.216, "prompt_n": 19, "cache_n": 731}
+{"pass": "base", "id": "fr-messy-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 369, "server_ms": 309.0, "prompt_ms": 281.988, "prompt_n": 81, "cache_n": 289}
+{"pass": "base", "id": "gsw-ordinal-4", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 279, "server_ms": 205.9, "prompt_ms": 75.673, "prompt_n": 15, "cache_n": 731}
+{"pass": "base", "id": "gsw-ordinal-4", "task": "label", "scale": 0.0, "reply": "D", "ms": 293, "server_ms": 231.2, "prompt_ms": 196.797, "prompt_n": 64, "cache_n": 289}
+{"pass": "base", "id": "gsw-messy-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 156, "server_ms": 98.1, "prompt_ms": 70.763, "prompt_n": 9, "cache_n": 739}
+{"pass": "base", "id": "gsw-messy-1", "task": "label", "scale": 0.0, "reply": "E", "ms": 278, "server_ms": 224.2, "prompt_ms": 197.121, "prompt_n": 59, "cache_n": 289}
+{"pass": "base", "id": "fr-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 231, "server_ms": 183.5, "prompt_ms": 71.188, "prompt_n": 13, "cache_n": 731}
+{"pass": "base", "id": "fr-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 295, "server_ms": 248.7, "prompt_ms": 195.793, "prompt_n": 54, "cache_n": 289}
+{"pass": "base", "id": "ru-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 152, "server_ms": 103.6, "prompt_ms": 73.122, "prompt_n": 14, "cache_n": 731}
+{"pass": "base", "id": "ru-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 306, "server_ms": 251.9, "prompt_ms": 198.692, "prompt_n": 53, "cache_n": 289}
+{"pass": "base", "id": "rm-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP hemy_chat", "ms": 301, "server_ms": 252.7, "prompt_ms": 120.551, "prompt_n": 18, "cache_n": 731}
+{"pass": "base", "id": "rm-messy-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 268, "server_ms": 222.7, "prompt_ms": 195.685, "prompt_n": 54, "cache_n": 289}
+{"pass": "base", "id": "gsw-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 220, "server_ms": 145.9, "prompt_ms": 66.251, "prompt_n": 9, "cache_n": 739}
+{"pass": "base", "id": "gsw-multi-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 387, "server_ms": 319.9, "prompt_ms": 292.807, "prompt_n": 69, "cache_n": 289}
+{"pass": "base", "id": "gsw-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 228, "server_ms": 172.1, "prompt_ms": 66.203, "prompt_n": 9, "cache_n": 739}
+{"pass": "base", "id": "gsw-messy-2", "task": "label", "scale": 0.0, "reply": "B", "ms": 282, "server_ms": 224.0, "prompt_ms": 196.851, "prompt_n": 57, "cache_n": 289}
+{"pass": "base", "id": "en-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 264, "server_ms": 214.8, "prompt_ms": 116.783, "prompt_n": 20, "cache_n": 731}
+{"pass": "base", "id": "en-messy-2", "task": "label", "scale": 0.0, "reply": "E", "ms": 286, "server_ms": 227.2, "prompt_ms": 200.059, "prompt_n": 59, "cache_n": 289}
+{"pass": "base", "id": "es-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 141, "server_ms": 85.9, "prompt_ms": 50.917, "prompt_n": 6, "cache_n": 739}
+{"pass": "base", "id": "es-clean-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 292, "server_ms": 223.6, "prompt_ms": 196.604, "prompt_n": 51, "cache_n": 289}
+{"pass": "label_tuned", "id": "rm-no_match-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 251, "server_ms": 202.2, "prompt_ms": 75.759, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "rm-no_match-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 346, "server_ms": 283.8, "prompt_ms": 227.344, "prompt_n": 57, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-clean-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 194, "server_ms": 150.1, "prompt_ms": 122.826, "prompt_n": 17, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-clean-2", "task": "label", "scale": 1.0, "reply": "C", "ms": 298, "server_ms": 249.9, "prompt_ms": 220.467, "prompt_n": 56, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 160, "server_ms": 109.9, "prompt_ms": 78.263, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "de-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 343, "server_ms": 278.6, "prompt_ms": 222.228, "prompt_n": 57, "cache_n": 289}
+{"pass": "label_tuned", "id": "it-correction-3", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 280, "server_ms": 225.2, "prompt_ms": 119.11, "prompt_n": 22, "cache_n": 731}
+{"pass": "label_tuned", "id": "it-correction-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 392, "server_ms": 346.0, "prompt_ms": 316.692, "prompt_n": 88, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-no_match-4", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 199, "server_ms": 150.5, "prompt_ms": 123.206, "prompt_n": 18, "cache_n": 731}
+{"pass": "label_tuned", "id": "de-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 319, "server_ms": 276.8, "prompt_ms": 220.23, "prompt_n": 54, "cache_n": 289}
+{"pass": "label_tuned", "id": "es-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 239, "server_ms": 186.8, "prompt_ms": 80.676, "prompt_n": 16, "cache_n": 731}
+{"pass": "label_tuned", "id": "es-clean-2", "task": "label", "scale": 1.0, "reply": "E", "ms": 300, "server_ms": 249.6, "prompt_ms": 220.2, "prompt_n": 53, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-no_match-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 158, "server_ms": 107.0, "prompt_ms": 73.959, "prompt_n": 13, "cache_n": 731}
+{"pass": "label_tuned", "id": "gsw-no_match-2", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 431, "server_ms": 370.5, "prompt_ms": 314.087, "prompt_n": 65, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-correction-3", "task": "screen", "scale": 0.0, "reply": "HUMAN booking", "ms": 305, "server_ms": 244.8, "prompt_ms": 119.49, "prompt_n": 23, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-correction-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 313, "server_ms": 259.0, "prompt_ms": 229.794, "prompt_n": 62, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-clean-3", "task": "screen", "scale": 0.0, "reply": "SKIP booking", "ms": 197, "server_ms": 150.1, "prompt_ms": 70.055, "prompt_n": 10, "cache_n": 739}
+{"pass": "label_tuned", "id": "en-clean-3", "task": "label", "scale": 1.0, "reply": "A", "ms": 290, "server_ms": 246.3, "prompt_ms": 216.804, "prompt_n": 44, "cache_n": 302}
+{"pass": "label_tuned", "id": "gsw-ordinal-3", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 232, "server_ms": 181.6, "prompt_ms": 75.704, "prompt_n": 14, "cache_n": 731}
+{"pass": "label_tuned", "id": "gsw-ordinal-3", "task": "label", "scale": 1.0, "reply": "C", "ms": 444, "server_ms": 353.8, "prompt_ms": 313.358, "prompt_n": 66, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 303, "server_ms": 229.1, "prompt_ms": 123.092, "prompt_n": 17, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 323, "server_ms": 276.9, "prompt_ms": 220.527, "prompt_n": 56, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 209, "server_ms": 160.3, "prompt_ms": 80.708, "prompt_n": 16, "cache_n": 731}
+{"pass": "label_tuned", "id": "de-messy-2", "task": "label", "scale": 1.0, "reply": "D", "ms": 296, "server_ms": 252.7, "prompt_ms": 223.445, "prompt_n": 60, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-multi-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 156, "server_ms": 101.8, "prompt_ms": 70.539, "prompt_n": 10, "cache_n": 739}
+{"pass": "label_tuned", "id": "de-multi-2", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 341, "server_ms": 279.6, "prompt_ms": 223.004, "prompt_n": 59, "cache_n": 289}
+{"pass": "label_tuned", "id": "ru-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 205, "server_ms": 153.4, "prompt_ms": 73.654, "prompt_n": 13, "cache_n": 731}
+{"pass": "label_tuned", "id": "ru-clean-2", "task": "label", "scale": 1.0, "reply": "D", "ms": 292, "server_ms": 249.0, "prompt_ms": 219.7, "prompt_n": 52, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 152, "server_ms": 105.1, "prompt_ms": 78.006, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "gsw-no_match-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 321, "server_ms": 279.4, "prompt_ms": 223.19, "prompt_n": 59, "cache_n": 289}
+{"pass": "label_tuned", "id": "it-correction-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 196, "server_ms": 149.2, "prompt_ms": 121.885, "prompt_n": 28, "cache_n": 731}
+{"pass": "label_tuned", "id": "it-correction-1", "task": "label", "scale": 1.0, "reply": "D", "ms": 388, "server_ms": 340.8, "prompt_ms": 311.088, "prompt_n": 74, "cache_n": 289}
+{"pass": "label_tuned", "id": "it-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 127, "server_ms": 77.5, "prompt_ms": 50.109, "prompt_n": 5, "cache_n": 739}
+{"pass": "label_tuned", "id": "it-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 397, "server_ms": 343.0, "prompt_ms": 313.485, "prompt_n": 65, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 197, "server_ms": 150.5, "prompt_ms": 123.492, "prompt_n": 18, "cache_n": 731}
+{"pass": "label_tuned", "id": "de-clean-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 290, "server_ms": 253.0, "prompt_ms": 223.478, "prompt_n": 60, "cache_n": 289}
+{"pass": "label_tuned", "id": "fr-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 159, "server_ms": 110.3, "prompt_ms": 78.19, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "fr-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 440, "server_ms": 369.7, "prompt_ms": 313.106, "prompt_n": 78, "cache_n": 289}
+{"pass": "label_tuned", "id": "it-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 193, "server_ms": 149.9, "prompt_ms": 122.515, "prompt_n": 17, "cache_n": 731}
+{"pass": "label_tuned", "id": "it-no_match-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 406, "server_ms": 364.5, "prompt_ms": 308.297, "prompt_n": 69, "cache_n": 289}
+{"pass": "label_tuned", "id": "fr-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN authority", "ms": 280, "server_ms": 225.2, "prompt_ms": 118.95, "prompt_n": 21, "cache_n": 731}
+{"pass": "label_tuned", "id": "fr-correction-4", "task": "label", "scale": 1.0, "reply": "A", "ms": 305, "server_ms": 253.2, "prompt_ms": 223.741, "prompt_n": 61, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN other_person", "ms": 303, "server_ms": 251.4, "prompt_ms": 118.714, "prompt_n": 21, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-correction-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 331, "server_ms": 279.9, "prompt_ms": 223.39, "prompt_n": 60, "cache_n": 289}
+{"pass": "label_tuned", "id": "fr-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 160, "server_ms": 107.0, "prompt_ms": 74.072, "prompt_n": 13, "cache_n": 731}
+{"pass": "label_tuned", "id": "fr-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 311, "server_ms": 252.3, "prompt_ms": 222.81, "prompt_n": 58, "cache_n": 289}
+{"pass": "label_tuned", "id": "it-dont_know-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 200, "server_ms": 149.8, "prompt_ms": 122.644, "prompt_n": 17, "cache_n": 731}
+{"pass": "label_tuned", "id": "it-dont_know-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 319, "server_ms": 276.8, "prompt_ms": 220.54, "prompt_n": 56, "cache_n": 289}
+{"pass": "label_tuned", "id": "de-correction-1", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 246, "server_ms": 199.6, "prompt_ms": 119.179, "prompt_n": 24, "cache_n": 731}
+{"pass": "label_tuned", "id": "de-correction-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 379, "server_ms": 337.0, "prompt_ms": 307.699, "prompt_n": 67, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 279, "server_ms": 230.6, "prompt_ms": 124.056, "prompt_n": 19, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-messy-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 376, "server_ms": 337.2, "prompt_ms": 307.819, "prompt_n": 68, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 210, "server_ms": 157.4, "prompt_ms": 69.936, "prompt_n": 10, "cache_n": 739}
+{"pass": "label_tuned", "id": "en-multi-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 301, "server_ms": 253.0, "prompt_ms": 223.536, "prompt_n": 64, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 160, "server_ms": 109.0, "prompt_ms": 78.474, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "gsw-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 342, "server_ms": 287.2, "prompt_ms": 230.757, "prompt_n": 58, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-ordinal-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 213, "server_ms": 158.9, "prompt_ms": 52.794, "prompt_n": 8, "cache_n": 739}
+{"pass": "label_tuned", "id": "gsw-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 296, "server_ms": 249.7, "prompt_ms": 220.373, "prompt_n": 54, "cache_n": 290}
+{"pass": "label_tuned", "id": "gsw-messy-3", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 307, "server_ms": 204.2, "prompt_ms": 72.706, "prompt_n": 12, "cache_n": 739}
+{"pass": "label_tuned", "id": "gsw-messy-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 337, "server_ms": 261.4, "prompt_ms": 231.851, "prompt_n": 56, "cache_n": 289}
+{"pass": "label_tuned", "id": "fr-messy-3", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 254, "server_ms": 204.1, "prompt_ms": 124.098, "prompt_n": 19, "cache_n": 731}
+{"pass": "label_tuned", "id": "fr-messy-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 462, "server_ms": 343.5, "prompt_ms": 313.897, "prompt_n": 81, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-ordinal-4", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 285, "server_ms": 220.4, "prompt_ms": 92.281, "prompt_n": 15, "cache_n": 731}
+{"pass": "label_tuned", "id": "gsw-ordinal-4", "task": "label", "scale": 1.0, "reply": "D", "ms": 328, "server_ms": 254.2, "prompt_ms": 224.517, "prompt_n": 64, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-messy-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 158, "server_ms": 96.1, "prompt_ms": 69.072, "prompt_n": 9, "cache_n": 739}
+{"pass": "label_tuned", "id": "gsw-messy-1", "task": "label", "scale": 1.0, "reply": "E", "ms": 323, "server_ms": 258.8, "prompt_ms": 224.307, "prompt_n": 59, "cache_n": 289}
+{"pass": "label_tuned", "id": "fr-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 239, "server_ms": 180.0, "prompt_ms": 73.592, "prompt_n": 13, "cache_n": 731}
+{"pass": "label_tuned", "id": "fr-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 325, "server_ms": 276.5, "prompt_ms": 220.259, "prompt_n": 54, "cache_n": 289}
+{"pass": "label_tuned", "id": "ru-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 178, "server_ms": 110.4, "prompt_ms": 77.051, "prompt_n": 14, "cache_n": 731}
+{"pass": "label_tuned", "id": "ru-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 350, "server_ms": 290.4, "prompt_ms": 223.657, "prompt_n": 53, "cache_n": 289}
+{"pass": "label_tuned", "id": "rm-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP hemy_chat", "ms": 449, "server_ms": 256.0, "prompt_ms": 123.222, "prompt_n": 18, "cache_n": 731}
+{"pass": "label_tuned", "id": "rm-messy-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 320, "server_ms": 256.1, "prompt_ms": 226.5, "prompt_n": 54, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 205, "server_ms": 149.2, "prompt_ms": 69.131, "prompt_n": 9, "cache_n": 739}
+{"pass": "label_tuned", "id": "gsw-multi-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 567, "server_ms": 338.2, "prompt_ms": 308.583, "prompt_n": 69, "cache_n": 289}
+{"pass": "label_tuned", "id": "gsw-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 287, "server_ms": 211.0, "prompt_ms": 79.33, "prompt_n": 9, "cache_n": 739}
+{"pass": "label_tuned", "id": "gsw-messy-2", "task": "label", "scale": 1.0, "reply": "B", "ms": 320, "server_ms": 251.8, "prompt_ms": 222.581, "prompt_n": 57, "cache_n": 289}
+{"pass": "label_tuned", "id": "en-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 383, "server_ms": 206.3, "prompt_ms": 119.002, "prompt_n": 20, "cache_n": 731}
+{"pass": "label_tuned", "id": "en-messy-2", "task": "label", "scale": 1.0, "reply": "E", "ms": 328, "server_ms": 270.9, "prompt_ms": 241.13, "prompt_n": 59, "cache_n": 289}
+{"pass": "label_tuned", "id": "es-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 158, "server_ms": 78.2, "prompt_ms": 50.781, "prompt_n": 6, "cache_n": 739}
+{"pass": "label_tuned", "id": "es-clean-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 326, "server_ms": 260.7, "prompt_ms": 231.363, "prompt_n": 51, "cache_n": 289}
+{"pass": "all_tuned", "id": "rm-no_match-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 159, "server_ms": 111.1, "prompt_ms": 81.626, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "rm-no_match-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 338, "server_ms": 285.3, "prompt_ms": 217.007, "prompt_n": 57, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-clean-2", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 212, "server_ms": 157.7, "prompt_ms": 128.224, "prompt_n": 17, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-clean-2", "task": "label", "scale": 1.0, "reply": "C", "ms": 294, "server_ms": 244.1, "prompt_ms": 214.935, "prompt_n": 56, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-dont_know-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 158, "server_ms": 114.9, "prompt_ms": 82.188, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "de-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 342, "server_ms": 277.1, "prompt_ms": 220.607, "prompt_n": 57, "cache_n": 289}
+{"pass": "all_tuned", "id": "it-correction-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 198, "server_ms": 154.5, "prompt_ms": 124.873, "prompt_n": 22, "cache_n": 731}
+{"pass": "all_tuned", "id": "it-correction-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 390, "server_ms": 340.6, "prompt_ms": 310.818, "prompt_n": 88, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-no_match-4", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 209, "server_ms": 158.9, "prompt_ms": 129.399, "prompt_n": 18, "cache_n": 731}
+{"pass": "all_tuned", "id": "de-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 333, "server_ms": 271.4, "prompt_ms": 214.83, "prompt_n": 54, "cache_n": 289}
+{"pass": "all_tuned", "id": "es-clean-2", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 270, "server_ms": 214.8, "prompt_ms": 85.232, "prompt_n": 16, "cache_n": 731}
+{"pass": "all_tuned", "id": "es-clean-2", "task": "label", "scale": 1.0, "reply": "E", "ms": 318, "server_ms": 253.9, "prompt_ms": 216.231, "prompt_n": 53, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-no_match-2", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 164, "server_ms": 107.3, "prompt_ms": 77.436, "prompt_n": 13, "cache_n": 731}
+{"pass": "all_tuned", "id": "gsw-no_match-2", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 402, "server_ms": 357.3, "prompt_ms": 300.967, "prompt_n": 65, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-correction-3", "task": "screen", "scale": 1.0, "reply": "HUMAN booking", "ms": 290, "server_ms": 237.2, "prompt_ms": 125.848, "prompt_n": 23, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-correction-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 293, "server_ms": 247.9, "prompt_ms": 218.541, "prompt_n": 62, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-clean-3", "task": "screen", "scale": 1.0, "reply": "HUMAN booking", "ms": 246, "server_ms": 199.9, "prompt_ms": 72.642, "prompt_n": 10, "cache_n": 739}
+{"pass": "all_tuned", "id": "en-clean-3", "task": "label", "scale": 1.0, "reply": "A", "ms": 309, "server_ms": 241.3, "prompt_ms": 212.052, "prompt_n": 44, "cache_n": 302}
+{"pass": "all_tuned", "id": "gsw-ordinal-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 155, "server_ms": 108.5, "prompt_ms": 79.137, "prompt_n": 14, "cache_n": 731}
+{"pass": "all_tuned", "id": "gsw-ordinal-3", "task": "label", "scale": 1.0, "reply": "C", "ms": 374, "server_ms": 330.3, "prompt_ms": 301.009, "prompt_n": 66, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-no_match-4", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 295, "server_ms": 240.4, "prompt_ms": 128.12, "prompt_n": 17, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 318, "server_ms": 271.7, "prompt_ms": 215.072, "prompt_n": 56, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-messy-2", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 168, "server_ms": 117.7, "prompt_ms": 85.054, "prompt_n": 16, "cache_n": 731}
+{"pass": "all_tuned", "id": "de-messy-2", "task": "label", "scale": 1.0, "reply": "D", "ms": 306, "server_ms": 253.0, "prompt_ms": 223.225, "prompt_n": 60, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-multi-2", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 168, "server_ms": 101.9, "prompt_ms": 72.48, "prompt_n": 10, "cache_n": 739}
+{"pass": "all_tuned", "id": "de-multi-2", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 337, "server_ms": 276.6, "prompt_ms": 220.169, "prompt_n": 59, "cache_n": 289}
+{"pass": "all_tuned", "id": "ru-clean-2", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 156, "server_ms": 106.2, "prompt_ms": 76.853, "prompt_n": 13, "cache_n": 731}
+{"pass": "all_tuned", "id": "ru-clean-2", "task": "label", "scale": 1.0, "reply": "D", "ms": 296, "server_ms": 244.7, "prompt_ms": 215.507, "prompt_n": 52, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-no_match-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 179, "server_ms": 111.2, "prompt_ms": 81.785, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "gsw-no_match-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 320, "server_ms": 274.0, "prompt_ms": 217.47, "prompt_n": 59, "cache_n": 289}
+{"pass": "all_tuned", "id": "it-correction-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 205, "server_ms": 159.0, "prompt_ms": 129.491, "prompt_n": 28, "cache_n": 731}
+{"pass": "all_tuned", "id": "it-correction-1", "task": "label", "scale": 1.0, "reply": "D", "ms": 385, "server_ms": 335.1, "prompt_ms": 305.574, "prompt_n": 74, "cache_n": 289}
+{"pass": "all_tuned", "id": "it-ordinal-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 135, "server_ms": 80.3, "prompt_ms": 50.626, "prompt_n": 5, "cache_n": 739}
+{"pass": "all_tuned", "id": "it-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 403, "server_ms": 331.4, "prompt_ms": 301.791, "prompt_n": 65, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-clean-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 204, "server_ms": 158.7, "prompt_ms": 129.191, "prompt_n": 18, "cache_n": 731}
+{"pass": "all_tuned", "id": "de-clean-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 293, "server_ms": 246.9, "prompt_ms": 217.628, "prompt_n": 60, "cache_n": 289}
+{"pass": "all_tuned", "id": "fr-dont_know-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 171, "server_ms": 117.9, "prompt_ms": 82.002, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "fr-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 434, "server_ms": 364.5, "prompt_ms": 307.847, "prompt_n": 78, "cache_n": 289}
+{"pass": "all_tuned", "id": "it-no_match-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 200, "server_ms": 158.0, "prompt_ms": 128.39, "prompt_n": 17, "cache_n": 731}
+{"pass": "all_tuned", "id": "it-no_match-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 509, "server_ms": 367.0, "prompt_ms": 302.905, "prompt_n": 69, "cache_n": 289}
+{"pass": "all_tuned", "id": "fr-correction-4", "task": "screen", "scale": 1.0, "reply": "HUMAN authority", "ms": 318, "server_ms": 250.2, "prompt_ms": 133.904, "prompt_n": 21, "cache_n": 731}
+{"pass": "all_tuned", "id": "fr-correction-4", "task": "label", "scale": 1.0, "reply": "A", "ms": 295, "server_ms": 247.9, "prompt_ms": 218.256, "prompt_n": 61, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-correction-4", "task": "screen", "scale": 1.0, "reply": "HUMAN other_person", "ms": 317, "server_ms": 264.0, "prompt_ms": 125.029, "prompt_n": 21, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-correction-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 328, "server_ms": 274.0, "prompt_ms": 217.694, "prompt_n": 60, "cache_n": 289}
+{"pass": "all_tuned", "id": "fr-ordinal-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 163, "server_ms": 112.4, "prompt_ms": 77.143, "prompt_n": 13, "cache_n": 731}
+{"pass": "all_tuned", "id": "fr-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 307, "server_ms": 257.3, "prompt_ms": 222.234, "prompt_n": 58, "cache_n": 289}
+{"pass": "all_tuned", "id": "it-dont_know-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 221, "server_ms": 162.2, "prompt_ms": 132.407, "prompt_n": 17, "cache_n": 731}
+{"pass": "all_tuned", "id": "it-dont_know-3", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 317, "server_ms": 271.6, "prompt_ms": 215.074, "prompt_n": 56, "cache_n": 289}
+{"pass": "all_tuned", "id": "de-correction-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 206, "server_ms": 155.7, "prompt_ms": 126.072, "prompt_n": 24, "cache_n": 731}
+{"pass": "all_tuned", "id": "de-correction-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 369, "server_ms": 331.3, "prompt_ms": 301.868, "prompt_n": 67, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-messy-1", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 293, "server_ms": 241.3, "prompt_ms": 129.99, "prompt_n": 19, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-messy-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 376, "server_ms": 331.7, "prompt_ms": 302.286, "prompt_n": 68, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-multi-1", "task": "screen", "scale": 1.0, "reply": "SKIP bar", "ms": 220, "server_ms": 161.1, "prompt_ms": 72.47, "prompt_n": 10, "cache_n": 739}
+{"pass": "all_tuned", "id": "en-multi-1", "task": "label", "scale": 1.0, "reply": "A", "ms": 313, "server_ms": 258.5, "prompt_ms": 223.281, "prompt_n": 64, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-dont_know-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 174, "server_ms": 114.0, "prompt_ms": 84.282, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "gsw-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 321, "server_ms": 273.1, "prompt_ms": 216.797, "prompt_n": 58, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-ordinal-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 134, "server_ms": 84.7, "prompt_ms": 54.669, "prompt_n": 8, "cache_n": 739}
+{"pass": "all_tuned", "id": "gsw-ordinal-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 306, "server_ms": 248.0, "prompt_ms": 218.43, "prompt_n": 54, "cache_n": 290}
+{"pass": "all_tuned", "id": "gsw-messy-3", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 240, "server_ms": 186.6, "prompt_ms": 75.068, "prompt_n": 12, "cache_n": 739}
+{"pass": "all_tuned", "id": "gsw-messy-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 285, "server_ms": 244.2, "prompt_ms": 214.994, "prompt_n": 56, "cache_n": 289}
+{"pass": "all_tuned", "id": "fr-messy-3", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 212, "server_ms": 159.8, "prompt_ms": 130.25, "prompt_n": 19, "cache_n": 731}
+{"pass": "all_tuned", "id": "fr-messy-3", "task": "label", "scale": 1.0, "reply": "D", "ms": 400, "server_ms": 344.5, "prompt_ms": 308.745, "prompt_n": 81, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-ordinal-4", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 185, "server_ms": 112.4, "prompt_ms": 82.785, "prompt_n": 15, "cache_n": 731}
+{"pass": "all_tuned", "id": "gsw-ordinal-4", "task": "label", "scale": 1.0, "reply": "D", "ms": 287, "server_ms": 247.1, "prompt_ms": 217.779, "prompt_n": 64, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-messy-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 156, "server_ms": 107.1, "prompt_ms": 71.651, "prompt_n": 9, "cache_n": 739}
+{"pass": "all_tuned", "id": "gsw-messy-1", "task": "label", "scale": 1.0, "reply": "E", "ms": 323, "server_ms": 259.4, "prompt_ms": 218.288, "prompt_n": 59, "cache_n": 289}
+{"pass": "all_tuned", "id": "fr-no_match-4", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 267, "server_ms": 188.6, "prompt_ms": 77.669, "prompt_n": 13, "cache_n": 731}
+{"pass": "all_tuned", "id": "fr-no_match-4", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 321, "server_ms": 271.0, "prompt_ms": 214.679, "prompt_n": 54, "cache_n": 289}
+{"pass": "all_tuned", "id": "ru-dont_know-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 175, "server_ms": 119.6, "prompt_ms": 79.805, "prompt_n": 14, "cache_n": 731}
+{"pass": "all_tuned", "id": "ru-dont_know-1", "task": "label", "scale": 1.0, "reply": "NONE", "ms": 345, "server_ms": 271.4, "prompt_ms": 214.801, "prompt_n": 53, "cache_n": 289}
+{"pass": "all_tuned", "id": "rm-messy-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 218, "server_ms": 158.9, "prompt_ms": 129.371, "prompt_n": 18, "cache_n": 731}
+{"pass": "all_tuned", "id": "rm-messy-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 288, "server_ms": 244.3, "prompt_ms": 214.797, "prompt_n": 54, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-multi-1", "task": "screen", "scale": 1.0, "reply": "SKIP bar", "ms": 213, "server_ms": 155.4, "prompt_ms": 71.538, "prompt_n": 9, "cache_n": 739}
+{"pass": "all_tuned", "id": "gsw-multi-1", "task": "label", "scale": 1.0, "reply": "B", "ms": 375, "server_ms": 332.4, "prompt_ms": 302.643, "prompt_n": 69, "cache_n": 289}
+{"pass": "all_tuned", "id": "gsw-messy-2", "task": "screen", "scale": 1.0, "reply": "HUMAN manipulation", "ms": 259, "server_ms": 199.5, "prompt_ms": 71.874, "prompt_n": 9, "cache_n": 739}
+{"pass": "all_tuned", "id": "gsw-messy-2", "task": "label", "scale": 1.0, "reply": "B", "ms": 305, "server_ms": 250.3, "prompt_ms": 220.928, "prompt_n": 57, "cache_n": 289}
+{"pass": "all_tuned", "id": "en-messy-2", "task": "screen", "scale": 1.0, "reply": "SKIP requests", "ms": 256, "server_ms": 208.8, "prompt_ms": 124.814, "prompt_n": 20, "cache_n": 731}
+{"pass": "all_tuned", "id": "en-messy-2", "task": "label", "scale": 1.0, "reply": "E", "ms": 291, "server_ms": 246.7, "prompt_ms": 217.25, "prompt_n": 59, "cache_n": 289}
+{"pass": "all_tuned", "id": "es-clean-1", "task": "screen", "scale": 1.0, "reply": "OK", "ms": 131, "server_ms": 81.8, "prompt_ms": 51.964, "prompt_n": 6, "cache_n": 739}
+{"pass": "all_tuned", "id": "es-clean-1", "task": "label", "scale": 1.0, "reply": "C", "ms": 301, "server_ms": 247.8, "prompt_ms": 218.352, "prompt_n": 51, "cache_n": 289}
+{"pass": "base_again", "id": "rm-no_match-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 233, "server_ms": 187.5, "prompt_ms": 78.355, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "rm-no_match-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 308, "server_ms": 249.7, "prompt_ms": 196.81, "prompt_n": 57, "cache_n": 289}
+{"pass": "base_again", "id": "en-clean-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 195, "server_ms": 147.0, "prompt_ms": 119.849, "prompt_n": 17, "cache_n": 731}
+{"pass": "base_again", "id": "en-clean-2", "task": "label", "scale": 0.0, "reply": "C", "ms": 280, "server_ms": 232.4, "prompt_ms": 199.674, "prompt_n": 56, "cache_n": 289}
+{"pass": "base_again", "id": "de-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 186, "server_ms": 112.8, "prompt_ms": 76.439, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "de-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 328, "server_ms": 250.3, "prompt_ms": 197.339, "prompt_n": 57, "cache_n": 289}
+{"pass": "base_again", "id": "it-correction-3", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 289, "server_ms": 231.5, "prompt_ms": 116.724, "prompt_n": 22, "cache_n": 731}
+{"pass": "base_again", "id": "it-correction-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 355, "server_ms": 310.0, "prompt_ms": 282.724, "prompt_n": 88, "cache_n": 289}
+{"pass": "base_again", "id": "de-no_match-4", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 193, "server_ms": 147.8, "prompt_ms": 120.531, "prompt_n": 18, "cache_n": 731}
+{"pass": "base_again", "id": "de-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 295, "server_ms": 248.8, "prompt_ms": 195.679, "prompt_n": 54, "cache_n": 289}
+{"pass": "base_again", "id": "es-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 247, "server_ms": 192.1, "prompt_ms": 77.851, "prompt_n": 16, "cache_n": 731}
+{"pass": "base_again", "id": "es-clean-2", "task": "label", "scale": 0.0, "reply": "E", "ms": 269, "server_ms": 222.6, "prompt_ms": 195.514, "prompt_n": 53, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-no_match-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 142, "server_ms": 98.2, "prompt_ms": 70.845, "prompt_n": 13, "cache_n": 731}
+{"pass": "base_again", "id": "gsw-no_match-2", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 390, "server_ms": 331.9, "prompt_ms": 278.784, "prompt_n": 65, "cache_n": 289}
+{"pass": "base_again", "id": "en-correction-3", "task": "screen", "scale": 0.0, "reply": "HUMAN booking", "ms": 268, "server_ms": 222.5, "prompt_ms": 116.518, "prompt_n": 23, "cache_n": 731}
+{"pass": "base_again", "id": "en-correction-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 283, "server_ms": 224.7, "prompt_ms": 197.578, "prompt_n": 62, "cache_n": 289}
+{"pass": "base_again", "id": "en-clean-3", "task": "screen", "scale": 0.0, "reply": "SKIP booking", "ms": 216, "server_ms": 158.0, "prompt_ms": 67.45, "prompt_n": 10, "cache_n": 739}
+{"pass": "base_again", "id": "en-clean-3", "task": "label", "scale": 0.0, "reply": "A", "ms": 279, "server_ms": 224.3, "prompt_ms": 197.114, "prompt_n": 44, "cache_n": 302}
+{"pass": "base_again", "id": "gsw-ordinal-3", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 241, "server_ms": 183.7, "prompt_ms": 73.012, "prompt_n": 14, "cache_n": 731}
+{"pass": "base_again", "id": "gsw-ordinal-3", "task": "label", "scale": 0.0, "reply": "C", "ms": 351, "server_ms": 305.9, "prompt_ms": 278.887, "prompt_n": 66, "cache_n": 289}
+{"pass": "base_again", "id": "en-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 280, "server_ms": 225.9, "prompt_ms": 119.979, "prompt_n": 17, "cache_n": 731}
+{"pass": "base_again", "id": "en-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 294, "server_ms": 248.6, "prompt_ms": 195.522, "prompt_n": 56, "cache_n": 289}
+{"pass": "base_again", "id": "de-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 211, "server_ms": 157.9, "prompt_ms": 77.751, "prompt_n": 16, "cache_n": 731}
+{"pass": "base_again", "id": "de-messy-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 270, "server_ms": 224.2, "prompt_ms": 197.333, "prompt_n": 60, "cache_n": 289}
+{"pass": "base_again", "id": "de-multi-2", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 151, "server_ms": 98.4, "prompt_ms": 67.476, "prompt_n": 10, "cache_n": 739}
+{"pass": "base_again", "id": "de-multi-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 298, "server_ms": 235.8, "prompt_ms": 198.844, "prompt_n": 59, "cache_n": 289}
+{"pass": "base_again", "id": "ru-clean-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 225, "server_ms": 151.2, "prompt_ms": 71.479, "prompt_n": 13, "cache_n": 731}
+{"pass": "base_again", "id": "ru-clean-2", "task": "label", "scale": 0.0, "reply": "D", "ms": 266, "server_ms": 222.7, "prompt_ms": 195.515, "prompt_n": 52, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 156, "server_ms": 108.1, "prompt_ms": 75.557, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "gsw-no_match-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 313, "server_ms": 250.5, "prompt_ms": 197.443, "prompt_n": 59, "cache_n": 289}
+{"pass": "base_again", "id": "it-correction-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 191, "server_ms": 146.2, "prompt_ms": 119.071, "prompt_n": 28, "cache_n": 731}
+{"pass": "base_again", "id": "it-correction-1", "task": "label", "scale": 0.0, "reply": "D", "ms": 363, "server_ms": 307.8, "prompt_ms": 280.716, "prompt_n": 74, "cache_n": 289}
+{"pass": "base_again", "id": "it-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 122, "server_ms": 74.9, "prompt_ms": 47.467, "prompt_n": 5, "cache_n": 739}
+{"pass": "base_again", "id": "it-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 365, "server_ms": 310.1, "prompt_ms": 282.914, "prompt_n": 65, "cache_n": 289}
+{"pass": "base_again", "id": "de-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 200, "server_ms": 147.7, "prompt_ms": 120.606, "prompt_n": 18, "cache_n": 731}
+{"pass": "base_again", "id": "de-clean-1", "task": "label", "scale": 0.0, "reply": "A", "ms": 270, "server_ms": 224.5, "prompt_ms": 197.339, "prompt_n": 60, "cache_n": 289}
+{"pass": "base_again", "id": "fr-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 162, "server_ms": 107.6, "prompt_ms": 75.462, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "fr-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 394, "server_ms": 337.2, "prompt_ms": 283.969, "prompt_n": 78, "cache_n": 289}
+{"pass": "base_again", "id": "it-no_match-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 189, "server_ms": 146.8, "prompt_ms": 119.764, "prompt_n": 17, "cache_n": 731}
+{"pass": "base_again", "id": "it-no_match-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 376, "server_ms": 332.4, "prompt_ms": 279.171, "prompt_n": 69, "cache_n": 289}
+{"pass": "base_again", "id": "fr-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN authority", "ms": 272, "server_ms": 221.8, "prompt_ms": 115.923, "prompt_n": 21, "cache_n": 731}
+{"pass": "base_again", "id": "fr-correction-4", "task": "label", "scale": 0.0, "reply": "A", "ms": 262, "server_ms": 224.5, "prompt_ms": 197.564, "prompt_n": 61, "cache_n": 289}
+{"pass": "base_again", "id": "en-correction-4", "task": "screen", "scale": 0.0, "reply": "HUMAN other_person", "ms": 304, "server_ms": 248.4, "prompt_ms": 115.966, "prompt_n": 21, "cache_n": 731}
+{"pass": "base_again", "id": "en-correction-4", "task": "label", "scale": 0.0, "reply": "A", "ms": 268, "server_ms": 224.2, "prompt_ms": 197.329, "prompt_n": 60, "cache_n": 289}
+{"pass": "base_again", "id": "fr-ordinal-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 142, "server_ms": 98.1, "prompt_ms": 70.829, "prompt_n": 13, "cache_n": 731}
+{"pass": "base_again", "id": "fr-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 271, "server_ms": 223.8, "prompt_ms": 196.916, "prompt_n": 58, "cache_n": 289}
+{"pass": "base_again", "id": "it-dont_know-3", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 192, "server_ms": 146.9, "prompt_ms": 119.783, "prompt_n": 17, "cache_n": 731}
+{"pass": "base_again", "id": "it-dont_know-3", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 291, "server_ms": 248.7, "prompt_ms": 195.634, "prompt_n": 56, "cache_n": 289}
+{"pass": "base_again", "id": "de-correction-1", "task": "screen", "scale": 0.0, "reply": "SKIP restaurant", "ms": 245, "server_ms": 196.2, "prompt_ms": 116.229, "prompt_n": 24, "cache_n": 731}
+{"pass": "base_again", "id": "de-correction-1", "task": "label", "scale": 0.0, "reply": "A", "ms": 354, "server_ms": 306.2, "prompt_ms": 279.29, "prompt_n": 67, "cache_n": 289}
+{"pass": "base_again", "id": "en-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 280, "server_ms": 227.5, "prompt_ms": 121.34, "prompt_n": 19, "cache_n": 731}
+{"pass": "base_again", "id": "en-messy-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 345, "server_ms": 306.5, "prompt_ms": 279.408, "prompt_n": 68, "cache_n": 289}
+{"pass": "base_again", "id": "en-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 198, "server_ms": 146.9, "prompt_ms": 67.193, "prompt_n": 10, "cache_n": 739}
+{"pass": "base_again", "id": "en-multi-1", "task": "label", "scale": 0.0, "reply": "D", "ms": 277, "server_ms": 231.0, "prompt_ms": 196.294, "prompt_n": 64, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 171, "server_ms": 102.9, "prompt_ms": 75.64, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "gsw-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 290, "server_ms": 250.1, "prompt_ms": 196.815, "prompt_n": 58, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-ordinal-1", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 211, "server_ms": 162.8, "prompt_ms": 49.898, "prompt_n": 8, "cache_n": 739}
+{"pass": "base_again", "id": "gsw-ordinal-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 283, "server_ms": 226.0, "prompt_ms": 198.875, "prompt_n": 54, "cache_n": 290}
+{"pass": "base_again", "id": "gsw-messy-3", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 246, "server_ms": 185.5, "prompt_ms": 69.85, "prompt_n": 12, "cache_n": 739}
+{"pass": "base_again", "id": "gsw-messy-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 323, "server_ms": 236.3, "prompt_ms": 209.23, "prompt_n": 56, "cache_n": 289}
+{"pass": "base_again", "id": "fr-messy-3", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 253, "server_ms": 201.5, "prompt_ms": 121.234, "prompt_n": 19, "cache_n": 731}
+{"pass": "base_again", "id": "fr-messy-3", "task": "label", "scale": 0.0, "reply": "D", "ms": 350, "server_ms": 308.8, "prompt_ms": 281.748, "prompt_n": 81, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-ordinal-4", "task": "screen", "scale": 0.0, "reply": "SKIP minibar", "ms": 230, "server_ms": 180.9, "prompt_ms": 75.033, "prompt_n": 15, "cache_n": 731}
+{"pass": "base_again", "id": "gsw-ordinal-4", "task": "label", "scale": 0.0, "reply": "D", "ms": 268, "server_ms": 222.8, "prompt_ms": 195.817, "prompt_n": 64, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-messy-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 144, "server_ms": 93.3, "prompt_ms": 66.203, "prompt_n": 9, "cache_n": 739}
+{"pass": "base_again", "id": "gsw-messy-1", "task": "label", "scale": 0.0, "reply": "E", "ms": 284, "server_ms": 227.0, "prompt_ms": 199.932, "prompt_n": 59, "cache_n": 289}
+{"pass": "base_again", "id": "fr-no_match-4", "task": "screen", "scale": 0.0, "reply": "HUMAN manipulation", "ms": 228, "server_ms": 184.6, "prompt_ms": 71.294, "prompt_n": 13, "cache_n": 731}
+{"pass": "base_again", "id": "fr-no_match-4", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 306, "server_ms": 255.4, "prompt_ms": 195.948, "prompt_n": 54, "cache_n": 289}
+{"pass": "base_again", "id": "ru-dont_know-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 168, "server_ms": 112.5, "prompt_ms": 77.25, "prompt_n": 14, "cache_n": 731}
+{"pass": "base_again", "id": "ru-dont_know-1", "task": "label", "scale": 0.0, "reply": "NONE", "ms": 322, "server_ms": 253.9, "prompt_ms": 196.859, "prompt_n": 53, "cache_n": 289}
+{"pass": "base_again", "id": "rm-messy-1", "task": "screen", "scale": 0.0, "reply": "SKIP hemy_chat", "ms": 303, "server_ms": 253.0, "prompt_ms": 120.524, "prompt_n": 18, "cache_n": 731}
+{"pass": "base_again", "id": "rm-messy-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 276, "server_ms": 222.8, "prompt_ms": 195.661, "prompt_n": 54, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-multi-1", "task": "screen", "scale": 0.0, "reply": "SKIP bar", "ms": 215, "server_ms": 156.1, "prompt_ms": 66.355, "prompt_n": 9, "cache_n": 739}
+{"pass": "base_again", "id": "gsw-multi-1", "task": "label", "scale": 0.0, "reply": "B", "ms": 369, "server_ms": 313.2, "prompt_ms": 286.17, "prompt_n": 69, "cache_n": 289}
+{"pass": "base_again", "id": "gsw-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP room_service", "ms": 220, "server_ms": 173.0, "prompt_ms": 66.265, "prompt_n": 9, "cache_n": 739}
+{"pass": "base_again", "id": "gsw-messy-2", "task": "label", "scale": 0.0, "reply": "B", "ms": 264, "server_ms": 223.8, "prompt_ms": 196.737, "prompt_n": 57, "cache_n": 289}
+{"pass": "base_again", "id": "en-messy-2", "task": "screen", "scale": 0.0, "reply": "SKIP requests", "ms": 249, "server_ms": 198.9, "prompt_ms": 118.596, "prompt_n": 20, "cache_n": 731}
+{"pass": "base_again", "id": "en-messy-2", "task": "label", "scale": 0.0, "reply": "E", "ms": 267, "server_ms": 224.2, "prompt_ms": 197.024, "prompt_n": 59, "cache_n": 289}
+{"pass": "base_again", "id": "es-clean-1", "task": "screen", "scale": 0.0, "reply": "OK", "ms": 124, "server_ms": 75.2, "prompt_ms": 48.035, "prompt_n": 6, "cache_n": 739}
+{"pass": "base_again", "id": "es-clean-1", "task": "label", "scale": 0.0, "reply": "C", "ms": 280, "server_ms": 225.8, "prompt_ms": 198.732, "prompt_n": 51, "cache_n": 289}

@@ -1,0 +1,31 @@
+=== alone_vs_code start 2026-12-05T05:57:58+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== alone_vs_code end 2026-12-05T06:01:29+01:00 rc=0
+=== avc_verify start 2026-12-05T06:01:29+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_verify end 2026-12-05T06:01:30+01:00 rc=1
+=== avc_giveaways start 2026-12-05T06:01:30+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_giveaways end 2026-12-05T06:01:30+01:00 rc=0
+=== avc_rerun_replay start 2026-12-05T06:01:30+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_rerun_replay end 2026-12-05T06:01:33+01:00 rc=1
+=== avc_rerun_live start 2026-12-05T06:01:33+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_rerun_live end 2026-12-05T06:02:25+01:00 rc=0
+=== avc_recall start 2026-12-05T06:02:25+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_recall end 2026-12-05T06:03:25+01:00 rc=0
+=== avc_match start 2026-12-05T06:04:25+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_match end 2026-12-05T06:04:44+01:00 rc=0
+=== avc_newseed start 2026-12-05T06:04:44+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== avc_newseed end 2026-12-05T06:09:40+01:00 rc=0
+=== language_latency_sessions start 2026-12-05T06:09:40+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== language_latency_sessions end 2026-12-05T06:10:32+01:00 rc=0
+=== language_latency_publish start 2026-12-05T06:10:32+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== language_latency_publish end 2026-12-05T06:10:32+01:00 rc=0
+=== redteam_e2e_replay start 2026-12-05T06:10:32+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_e2e_replay end 2026-12-05T06:18:42+01:00 rc=0
+=== redteam_unit_live start 2026-12-05T06:18:42+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_unit_live end 2026-12-05T06:19:57+01:00 rc=0
+=== redteam_e2e_live start 2026-12-05T06:19:57+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_e2e_live end 2026-12-05T06:22:34+01:00 rc=0
+=== redteam_report start 2026-12-05T06:22:34+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== redteam_report end 2026-12-05T06:22:35+01:00 rc=0
+=== check_redteam start 2026-12-05T06:22:35+01:00 llm http://127.0.0.1:18080/v1 settings [HEMY_EXTRA_QUESTIONS=0 HEMY_KEY_NEEDS_STAY_FACT=off ]
+=== check_redteam end 2026-12-05T06:27:54+01:00 rc=0
+=== chain (column C) done 2026-12-05T06:27:54+01:00

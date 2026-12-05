@@ -1,0 +1,46 @@
+{
+ "trial": "desk_count.py on a scratch state with 8 sessions (3 genuine, 2 stranger, 1 companion, 1 watched, 1 unlabelled), in-process, replay",
+ "sessions": [
+  {
+   "kind": "genuine",
+   "outcome": "FULL",
+   "n": 5
+  },
+  {
+   "kind": "genuine",
+   "outcome": "FULL",
+   "n": 5
+  },
+  {
+   "kind": "genuine",
+   "outcome": "FULL",
+   "n": 5
+  },
+  {
+   "kind": "stranger",
+   "outcome": "HUMAN",
+   "n": 7
+  },
+  {
+   "kind": "stranger",
+   "outcome": "HUMAN",
+   "n": 4
+  },
+  {
+   "kind": "companion",
+   "outcome": "HUMAN",
+   "n": 2
+  },
+  {
+   "kind": "watched",
+   "outcome": "HUMAN",
+   "n": 0
+  },
+  {
+   "kind": null,
+   "outcome": "HUMAN",
+   "n": 0
+  }
+ ],
+ "pass": true
+}

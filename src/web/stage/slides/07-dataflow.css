@@ -1,0 +1,134 @@
+/* Slide 7 · 01:45 · what Hemy keeps, the cable, why not face (privacy-cost builder). Every rule is scoped to this slide.
+   Chrome 106: no nesting, no color-mix/oklch, no dvh. Motion: transform and opacity only, complete at rest. */
+
+/* ---------------------------------------------------------------- field: the building, flat */
+[data-slide="07-dataflow"] .pc7-pic { position: absolute; left: 0; top: 0; width: 864px; height: 1080px; }
+[data-slide="07-dataflow"] .pc7-art { position: absolute; left: 0; top: 0; display: block; overflow: visible; }
+
+[data-slide="07-dataflow"] .pc-black { fill: var(--k-card); }
+[data-slide="07-dataflow"] .pc-edge { stroke: var(--k-card-edge); stroke-width: 2; }
+[data-slide="07-dataflow"] .pc-screen { fill: var(--hemy-body); }
+[data-slide="07-dataflow"] .pc-eye { fill: var(--k-card-ink); }
+[data-slide="07-dataflow"] .pc-smile { fill: none; stroke: var(--k-card-ink); stroke-width: 4; stroke-linecap: round; }
+[data-slide="07-dataflow"] .pc-mark { fill: var(--k-card-mark); }
+
+[data-slide="07-dataflow"] .pc7-wires path { fill: none; stroke: var(--c-field-ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+[data-slide="07-dataflow"] .pc7-head { fill: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-page { fill: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-pageline { fill: none; stroke: var(--c-field); stroke-width: 4; stroke-linecap: round; }
+
+/* the cable: the plug sits in the wall; pulled, the whole cable swings down around the box (rotation only) */
+[data-slide="07-dataflow"] .pc7-cord { fill: none; stroke: var(--c-field-ink); stroke-width: 5; stroke-linecap: round; }
+[data-slide="07-dataflow"] .pc7-plug { fill: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-pins { fill: none; stroke: var(--c-field-ink); stroke-width: 6; }
+[data-slide="07-dataflow"] .pc7-socket { fill: var(--c-ground); }
+[data-slide="07-dataflow"] .pc7-cable { transform-origin: 672px 456px; transition: transform 560ms var(--e-in-out); }
+[data-slide="07-dataflow"].pc7-is-pulled .pc7-cable { transform: rotate(24deg); }
+[data-slide="07-dataflow"] .pc7-cablelbl { transition: opacity 320ms var(--e-out); }
+[data-slide="07-dataflow"].pc7-is-pulled .pc7-cablelbl { opacity: .45; }
+
+/* data dots: hidden at rest (reduced motion, print), moving along the inside links only */
+[data-slide="07-dataflow"] .pc7-dot { fill: var(--c-field-ink); opacity: 0; }
+[data-slide="07-dataflow"].pc7-is-moving .pc7-dot.d-read { animation: pc7-read 1800ms linear infinite; }
+[data-slide="07-dataflow"].pc7-is-moving .pc7-dot.d-show { animation: pc7-show 1600ms linear infinite; }
+[data-slide="07-dataflow"].pc7-is-moving .pc7-dot.d-tap { animation: pc7-tap 1600ms linear 800ms infinite; }
+[data-slide="07-dataflow"].pc7-is-moving .pc7-dot.d-write { animation: pc7-write 2600ms linear 400ms infinite; }
+@keyframes pc7-read { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translate(0, 64px); opacity: 0; } }
+@keyframes pc7-show { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(0, 40px); opacity: 0; } }
+@keyframes pc7-tap { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translate(0, -40px); opacity: 0; } }
+@keyframes pc7-write {
+  0% { transform: translate(0, 0); opacity: 0; } 8% { opacity: 1; }
+  22% { transform: translate(0, 32px); } 74% { transform: translate(120px, 32px); }
+  92% { transform: translate(120px, 54px); opacity: 1; } 100% { transform: translate(120px, 58px); opacity: 0; }
+}
+
+/* labels on the drawing: HTML on top, so they wrap and keep the deck's type. Nothing under 26 px. */
+[data-slide="07-dataflow"] .pc7-l { position: absolute; box-sizing: border-box; font-size: var(--fs-s); line-height: 1.3; color: var(--c-field-ink); text-align: left; }
+[data-slide="07-dataflow"] .pc7-l.soft { color: var(--c-field-ink-soft); }
+[data-slide="07-dataflow"] .pc7-sys { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; white-space: nowrap; }
+[data-slide="07-dataflow"] .pc7-sys .pg { width: 44px; height: 44px; }
+[data-slide="07-dataflow"] .pc7-verb b { font-weight: 650; }
+[data-slide="07-dataflow"] .pc7-boxtitle { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; color: var(--k-card-ink); }
+[data-slide="07-dataflow"] .pc7-boxparts { color: var(--k-card-ink); }
+[data-slide="07-dataflow"] .pc7-boxnote { color: var(--c-ink-soft); }
+[data-slide="07-dataflow"] .pc7-right { text-align: right; }
+[data-slide="07-dataflow"] .pc7-blk { display: block; }
+[data-slide="07-dataflow"] b.pc7-blk { font-weight: 650; }
+/* one report entry open: the drawing below the box steps back behind the card */
+[data-slide="07-dataflow"] .pc7-lower, [data-slide="07-dataflow"] .pc7-low { transition: opacity 240ms var(--e-out); }
+[data-slide="07-dataflow"].pc7-is-trace .pc7-lower, [data-slide="07-dataflow"].pc7-is-trace .pc7-low,
+[data-slide="07-dataflow"].pc7-is-trace .pc7-tray, [data-slide="07-dataflow"].pc7-is-trace .pc7-traytitle, [data-slide="07-dataflow"].pc7-is-trace .pc7-trayname { opacity: 0; pointer-events: none; }
+[data-slide="07-dataflow"] .pc7-tray, [data-slide="07-dataflow"] .pc7-traytitle, [data-slide="07-dataflow"] .pc7-trayname { transition: opacity 240ms var(--e-out); }
+[data-slide="07-dataflow"] button.pc7-writes { cursor: pointer; }
+[data-slide="07-dataflow"] button.pc7-writes:hover b, [data-slide="07-dataflow"].pc7-is-trace button.pc7-writes b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+/* the tray: four dashed, empty outlines */
+[data-slide="07-dataflow"] .pc7-ghost { fill: none; stroke: var(--c-field-ink); stroke-width: 3; stroke-dasharray: 8 7; stroke-linecap: round; stroke-linejoin: round; }
+[data-slide="07-dataflow"] .pc7-traytitle { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; }
+[data-slide="07-dataflow"] .pc7-trayname { text-align: center; }
+
+/* the plug is a button in present mode */
+[data-slide="07-dataflow"] .pc7-plugbtn { position: absolute; z-index: 2; border-radius: 16px; background: transparent; }
+
+/* ---------------------------------------------------------------- the two check-ins (W): the drawing cross-fades */
+[data-slide="07-dataflow"] .pc7-flow, [data-slide="07-dataflow"] .pc7-fl { transition: opacity 320ms var(--e-out); }
+[data-slide="07-dataflow"].pc7-is-face .pc7-flow, [data-slide="07-dataflow"].pc7-is-face .pc7-fl { opacity: 0; pointer-events: none; }
+[data-slide="07-dataflow"] .pc7-routes { position: absolute; left: 72px; top: 128px; width: 720px; opacity: 0; pointer-events: none; transition: opacity 320ms var(--e-out); color: var(--c-field-ink); font-size: var(--fs-s); line-height: 1.3; }
+[data-slide="07-dataflow"].pc7-is-face .pc7-routes { opacity: 1; transition-delay: 120ms; }
+[data-slide="07-dataflow"] .pc7-rhead { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-m); line-height: 1.15; letter-spacing: -0.01em; }
+[data-slide="07-dataflow"] .pc7-rcols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 30px; }
+[data-slide="07-dataflow"] .pc7-rtitle { font-weight: 650; margin-bottom: 20px; }
+[data-slide="07-dataflow"] .pc7-stops { list-style: none; margin: 0; padding: 0; }
+[data-slide="07-dataflow"] .pc7-stop { position: relative; padding: 0 0 28px 40px; }
+[data-slide="07-dataflow"] .pc7-stop::before { content: ""; position: absolute; left: 11px; top: 24px; bottom: -4px; width: 3px; background: var(--c-field-ink-soft); }
+[data-slide="07-dataflow"] .pc7-stop:last-child::before { display: none; }
+[data-slide="07-dataflow"] .pc7-stop > i { position: absolute; left: 3px; top: 8px; width: 19px; height: 19px; border-radius: 50%; background: var(--c-field-ink-soft); }
+[data-slide="07-dataflow"] .pc7-st { color: var(--c-field-ink-soft); }
+[data-slide="07-dataflow"] .pc7-stop.is-extra > i { background: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-stop.is-extra .pc7-st { color: var(--c-field-ink); font-weight: 650; }
+[data-slide="07-dataflow"] .pc7-stop.is-kept .pc7-st { display: inline-block; margin: -6px 0 0 -12px; padding: 4px 12px; border-radius: 10px; box-shadow: inset 0 0 0 3px var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-btns { display: flex; gap: 12px; margin-top: 10px; }
+[data-slide="07-dataflow"] .pc7-btns b { display: block; width: 104px; height: 46px; border-radius: 23px; box-shadow: inset 0 0 0 3px var(--c-field-ink); font-weight: 600; line-height: 46px; text-align: center; color: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-branch { display: block; margin-top: 10px; color: var(--c-field-ink); }
+[data-slide="07-dataflow"] .pc7-rfoot { margin: 4px 0 0 40px; color: var(--c-field-ink); font-weight: 650; }
+
+/* ---------------------------------------------------------------- one report entry (T): a black card over the lower field */
+[data-slide="07-dataflow"] .pc7-trace { position: absolute; z-index: 4; left: 72px; top: 552px; width: 720px; box-sizing: border-box; padding: 24px 28px; border-radius: 18px; background: var(--k-card); box-shadow: inset 0 0 0 2px var(--k-card-edge); color: var(--k-card-ink); font-size: var(--fs-s); line-height: 1.3; cursor: pointer; }
+[data-slide="07-dataflow"] .pc7-trace[hidden] { display: none; }
+[data-slide="07-dataflow"] .pc7-thead { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+[data-slide="07-dataflow"] .pc7-ttitle { font-weight: 650; }
+[data-slide="07-dataflow"] .pc7-trace .badge { color: var(--k-card-ink); }
+[data-slide="07-dataflow"] .pc7-tmeta { margin-top: 4px; }
+[data-slide="07-dataflow"] .pc7-trows { margin-top: 10px; }
+[data-slide="07-dataflow"] .pc7-trow { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 16px; padding: 3px 0; border-bottom: 1.5px solid rgba(243, 231, 222, .16); }
+[data-slide="07-dataflow"] .pc7-trow > span:last-child { text-align: right; }
+[data-slide="07-dataflow"] .pc7-trow .n { font-family: var(--f-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+[data-slide="07-dataflow"] .pc7-trow.is-head { color: var(--c-ink-soft); }
+[data-slide="07-dataflow"] .pc7-tnote { margin: 10px 0 0; color: var(--c-ink-soft); }
+
+/* ---------------------------------------------------------------- work column: outside, the face sentence, the pill */
+[data-slide="07-dataflow"] .pc7-outside { position: absolute; left: 0; right: 0; top: 416px; height: 112px; }
+[data-slide="07-dataflow"] .pc7-outcord, [data-slide="07-dataflow"] .pc7-netlbl, [data-slide="07-dataflow"] .pc7-cloud, [data-slide="07-dataflow"] .pc7-notused { transition: opacity 320ms var(--e-out); }
+[data-slide="07-dataflow"].pc7-is-pulled .pc7-outcord, [data-slide="07-dataflow"].pc7-is-pulled .pc7-netlbl, [data-slide="07-dataflow"].pc7-is-pulled .pc7-cloud { opacity: .3; }
+[data-slide="07-dataflow"].pc7-is-pulled .pc7-notused { opacity: .6; }
+[data-slide="07-dataflow"].pc7-is-face .pc7-outcord { opacity: 0; }
+[data-slide="07-dataflow"] .pc7-outcord { position: absolute; left: 0; top: 37.5px; width: 176px; height: 5px; border-radius: 0 3px 3px 0; background: var(--c-ink); }
+[data-slide="07-dataflow"] .pc7-netlbl { position: absolute; left: var(--m); top: 58px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="07-dataflow"] .pc7-cloud { position: absolute; left: 340px; top: 0; display: block; overflow: visible; }
+[data-slide="07-dataflow"] .pc7-cloudline { fill: none; stroke: var(--c-ink); stroke-width: 4; stroke-linejoin: round; }
+[data-slide="07-dataflow"] .pc7-strike { fill: none; stroke: var(--c-ink); stroke-width: 5; stroke-linecap: round; }
+[data-slide="07-dataflow"] .pc7-notused { position: absolute; left: 520px; right: var(--m); top: 6px; display: flex; flex-direction: column; }
+[data-slide="07-dataflow"] .pc7-nu1 { font-size: var(--fs-m); line-height: 1.25; color: var(--c-ink); }
+[data-slide="07-dataflow"] .pc7-nu2 { font-family: var(--f-display); font-stretch: 100%; font-weight: 640; font-size: var(--fs-m); line-height: 1.25; color: var(--c-ink); }
+
+[data-slide="07-dataflow"] .pc7-face { position: absolute; left: var(--m); right: var(--m); top: 584px; margin: 0; font-size: var(--fs-m); line-height: 1.3; color: var(--c-ink); }
+[data-slide="07-dataflow"] .pc7-facts { position: absolute; left: var(--m); right: var(--m); top: 712px; display: flex; flex-direction: column; gap: 8px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+[data-slide="07-dataflow"] .pc7-trow.is-total { border-bottom: 0; font-weight: 600; }
+[data-slide="07-dataflow"] .pc7-facelead { display: inline; font-family: var(--f-display); font-stretch: 100%; font-weight: 640; letter-spacing: -0.01em; color: var(--c-ink); }
+[data-slide="07-dataflow"] button.pc7-facelead { font-size: var(--fs-m); line-height: 1.3; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; text-decoration-color: var(--c-ink-soft); }
+[data-slide="07-dataflow"].pc7-is-face button.pc7-facelead { text-decoration-color: var(--c-ink); }
+
+[data-slide="07-dataflow"] .pc7-pillrow { position: absolute; left: var(--m); right: var(--m); top: 864px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+[data-slide="07-dataflow"] .pc7-pill { display: flex; align-items: center; gap: 16px; min-width: 0; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); white-space: nowrap; }
+[data-slide="07-dataflow"] .pc7-btn { flex: none; height: 56px; padding: 0 26px; border-radius: 12px; box-shadow: inset 0 0 0 2px var(--c-ink-soft); font-size: var(--fs-s); font-weight: 600; line-height: 56px; color: var(--c-ink); }
+[data-slide="07-dataflow"] .pc7-btn:hover { box-shadow: inset 0 0 0 2px var(--c-ink); }

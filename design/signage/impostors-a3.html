@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Impostors wanted (A3)</title>
+<link rel="stylesheet" href="signs.css">
+<style>
+  @page { size: 297mm 420mm; margin: 0; }
+  html { --canvas: #151313; }
+  .page { width: 297mm; height: 420mm; }
+  .name.fit100 { font-stretch: 100%; }
+  .tilt { transform: rotate(-6deg); transform-origin: 50% 50%; }
+</style>
+</head>
+<body>
+<main class="page inverse" data-unit="mm">
+  <h1 class="name fit100 abs" data-fit="267.3" data-x="15" data-optical="0 -0.8" data-cap="15">IMPOSTORS<br>WANTED</h1>
+  <p class="say abs" style="font-size:25mm; line-height:1.05" data-x="15" data-optical="-0.3 -0.2" data-cap="101">Get into<br>someone else’s room.</p>
+
+  <p class="promise abs" style="font-size:26mm" data-x="15" data-optical="-0.6 0" data-base="380">Win the<br>prize.</p>
+
+  <div class="card tilt" style="--w:132mm; left:139.4mm; top:165.37mm">
+    <div class="card-top">
+      <div class="mark"><i></i><b>Apertus</b></div>
+      <svg class="nfc" viewBox="0 0 24 24"><path d="M7 8.5a5 5 0 0 1 0 7"/><path d="M10.8 5.8a8.6 8.6 0 0 1 0 12.4"/><path d="M14.6 3a12.6 12.6 0 0 1 0 18"/></svg>
+    </div>
+    <div class="card-label">Room</div>
+    <div class="dots"><i></i><i></i><i></i></div>
+  </div>
+
+  <p class="small abs" style="font-size:4.6mm" data-x="15" data-base="405">Hack Apertus Basel · Team SPARK · a test with invented rooms; we store a code, not your name.</p>
+</main>
+<script src="signs.js"></script>
+</body>
+</html>

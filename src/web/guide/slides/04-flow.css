@@ -1,0 +1,38 @@
+[data-slide="04-flow"] .f4-chain { margin-top: 44px; display: flex; align-items: stretch; gap: 0; }
+[data-slide="04-flow"] .f4-node { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 18px; border-radius: 16px; background: var(--c-surface); cursor: pointer; transition: transform 240ms var(--e-out); }
+[data-slide="04-flow"] .f4-node .pg { color: var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-node b { font-family: var(--f-display); font-weight: 640; font-size: 30px; line-height: 1.1; }
+[data-slide="04-flow"] .f4-who { font-size: 22px; line-height: 1.25; color: var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-node:hover { box-shadow: inset 0 0 0 2px var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-node.is-on { background: var(--c-ink); color: var(--c-ground); }
+[data-slide="04-flow"] .f4-node.is-on .pg, [data-slide="04-flow"] .f4-node.is-on .f4-who { color: #5C5653; }
+[data-slide="04-flow"] .f4-node.is-on .f4-who { color: #3F3531; }
+[data-slide="04-flow"] .f4-node:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 3px; }
+/* the arrow keeps 14 px clear of the steps on both sides: room for the focus ring around a step, 6 px from the arrow */
+[data-slide="04-flow"] .f4-arrow { flex: none; width: 54px; display: flex; align-items: center; justify-content: center; }
+[data-slide="04-flow"] .f4-arrow svg { width: 26px; height: 16px; fill: none; stroke: var(--c-ink-soft); stroke-width: 3.6; }
+[data-slide="04-flow"] .f4-detail { margin-top: 40px; display: grid; grid-template-columns: 480px minmax(0, 1fr); gap: 48px; align-items: start; }
+[data-slide="04-flow"] .f4-shot { position: relative; width: 480px; height: 300px; border-radius: 14px; overflow: hidden; background: #0C0A0A; box-shadow: inset 0 0 0 2px rgba(243,231,222,.14); }
+[data-slide="04-flow"] .f4-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+[data-slide="04-flow"] .f4-img[hidden], [data-slide="04-flow"] .f4-meter[hidden] { display: none; }
+[data-slide="04-flow"] .f4-meter { position: absolute; inset: 0; display: flex; gap: 22px; padding: 26px 30px; }
+[data-slide="04-flow"] .f4-m-bar { position: relative; width: 64px; height: 248px; border-radius: 8px; background: #2B2220; }
+[data-slide="04-flow"] .f4-m-fill { position: absolute; left: 0; right: 0; bottom: 70px; height: 120px; background: var(--c-accent); display: block; }
+[data-slide="04-flow"] .f4-m-l { position: absolute; left: -8px; right: -8px; height: 3px; background: var(--c-ink); display: block; }
+[data-slide="04-flow"] .f4-m-l.is-full { top: 14px; }
+[data-slide="04-flow"] .f4-m-l.is-lim { top: 60px; }
+[data-slide="04-flow"] .f4-m-l.is-start { bottom: 70px; background: var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-m-tx { position: relative; flex: 1; font-size: 22px; color: var(--c-ink); }
+[data-slide="04-flow"] .f4-m-tx span { position: absolute; left: 0; white-space: nowrap; }
+[data-slide="04-flow"] .f4-m-tx span:nth-child(1) { top: 2px; }
+[data-slide="04-flow"] .f4-m-tx span:nth-child(2) { top: 48px; }
+[data-slide="04-flow"] .f4-m-tx span:nth-child(3) { top: 166px; color: var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-m-tx span:nth-child(4) { top: 220px; color: var(--c-ink-soft); }
+[data-slide="04-flow"] .f4-dt { font-family: var(--f-display); font-weight: 640; font-size: 44px; line-height: 1.1; }
+[data-slide="04-flow"] .f4-whochips { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; color: var(--c-ink); }
+[data-slide="04-flow"] .f4-dd { margin-top: 18px; max-width: 1080px; font-size: var(--fs-m); line-height: 1.28; }
+[data-slide="04-flow"] .f4-dn { margin-top: 12px; font-size: 30px; color: var(--c-ink-soft); }
+/* tour: the bubble reads the step's full text, so the same paragraph is not shown under it a second time */
+html.is-tour [data-slide="04-flow"] .f4-dd { display: none; }
+/* the stage's plain text: one short line per idea */
+[data-slide="04-flow"] .f4-dd { white-space: pre-line; }

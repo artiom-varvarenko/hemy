@@ -1,0 +1,40 @@
+[data-slide="07-why"] .hl { max-width: 820px; }
+/* the tour: the headline steps aside while Hemy's bubble reaches over it (never half covered); see guardHeadline */
+html.is-tour [data-slide="07-why"] .hl { transition: opacity 200ms var(--e-out); }
+html.is-tour [data-slide="07-why"] .hl.is-under { opacity: 0; }
+/* fix pass Sat 5 Dec (captain's screenshots): the six demand columns are 172 px, so every head fits on two lines;
+   the parts of the table not yet talked about are dimmed, not hidden (no empty rows, no empty right third). */
+[data-slide="07-why"] .w7-table { position: absolute; left: 72px; right: 72px; top: 288px; display: flex; flex-direction: column; }
+[data-slide="07-why"] .w7-row { display: grid; grid-template-columns: 340px repeat(6, 172px) minmax(0, 1fr); align-items: center; min-height: 80px; border-bottom: 2px solid var(--c-line); }
+[data-slide="07-why"] .w7-head { align-items: end; min-height: 72px; border-bottom-color: var(--c-ink-soft); }
+[data-slide="07-why"] .w7-way { font-size: 28px; font-weight: 600; line-height: 1.15; padding: 10px 16px 10px 0; cursor: pointer; }
+[data-slide="07-why"] .w7-head .w7-way { color: var(--c-ink-soft); font-weight: 600; cursor: default; }
+[data-slide="07-why"] .w7-col { padding: 0 4px 12px 10px; font-family: var(--f-display); font-weight: 640; font-size: 26px; line-height: 1.1; cursor: pointer; opacity: .25; transition: opacity 360ms var(--e-out); }
+[data-slide="07-why"] .w7-table.s-cols .w7-col { opacity: 1; }
+[data-slide="07-why"] .w7-cell { display: flex; align-items: center; gap: 10px; padding: 0 10px; height: 100%; min-height: 80px; font-size: 24px; color: var(--c-ink-soft); cursor: pointer; opacity: .25; transition: opacity 360ms var(--e-out); }
+[data-slide="07-why"] .w7-table.s-cells .w7-row:not(.is-me) .w7-cell { opacity: 1; }
+[data-slide="07-why"] .w7-table.s-me .w7-row.is-me .w7-cell { opacity: 1; }
+[data-slide="07-why"] .w7-mk { width: 32px; height: 32px; flex: none; }
+[data-slide="07-why"] .w7-mk circle { fill: var(--c-ink); }
+[data-slide="07-why"] .w7-mk circle.ring { fill: none; stroke: var(--c-ink); stroke-width: 3; }
+[data-slide="07-why"] .w7-mk path { fill: var(--c-ink); }
+[data-slide="07-why"] .w7-mk path.dash { fill: none; stroke: var(--c-accent); stroke-width: 5; stroke-linecap: round; }
+[data-slide="07-why"] .w7-cell.is-N span { color: var(--c-ink); }
+[data-slide="07-why"] .w7-better { padding: 10px 0 10px 18px; font-size: 24px; line-height: 1.25; color: var(--c-ink-soft); opacity: .25; transition: opacity 360ms var(--e-out); }
+[data-slide="07-why"] .w7-table.s-better .w7-better { opacity: 1; }
+/* step 3 rings the whole me row: all of it is readable, its "better" cell too */
+[data-slide="07-why"] .w7-table.s-me .w7-row.is-me .w7-better { opacity: 1; }
+[data-slide="07-why"] .w7-bhead { font-family: var(--f-display); font-weight: 640; font-size: 26px; color: var(--c-ink); padding-bottom: 12px; }
+[data-slide="07-why"] .w7-row.is-me { background: var(--c-surface); border-bottom: 0; border-radius: 14px; margin-top: 6px; }
+[data-slide="07-why"] .w7-row.is-me .w7-way { padding-left: 16px; }
+[data-slide="07-why"] .w7-row.is-me .w7-better { color: var(--c-ink); padding-right: 16px; }   /* clear of the row's card edge */
+/* a row is marked by a tap or by keyboard focus; a mouse resting on the stage marks nothing (hover only in the tour) */
+html.is-tour [data-slide="07-why"] .w7-row:not(.w7-head):not(.is-me):hover,
+[data-slide="07-why"] .w7-row.is-picked:not(.is-me),
+[data-slide="07-why"] .w7-row:not(.w7-head):not(.is-me):focus-within { background: rgba(236, 227, 219, .05); }
+[data-slide="07-why"] .is-colon { background: rgba(236, 227, 219, .10); }
+[data-slide="07-why"] .w7-col.is-colon { border-radius: 10px 10px 0 0; }
+[data-slide="07-why"] .w7-way:focus-visible, [data-slide="07-why"] .w7-col:focus-visible { outline: 3px solid var(--c-focus); }
+html[data-mode="print"] [data-slide="07-why"] .w7-col, html[data-mode="print"] [data-slide="07-why"] .w7-cell, html[data-mode="print"] [data-slide="07-why"] .w7-better { opacity: 1; }
+.slide[data-slide="07-why"] .chrome-foot { width: 1560px; }
+.slide[data-slide="07-why"] .chrome-foot .src { max-width: 1560px; }

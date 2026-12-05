@@ -1,0 +1,163 @@
+{
+ "label": {
+  "n": 6,
+  "accuracy": 0.6667,
+  "valid_rate": 1.0,
+  "ms_median": 152,
+  "ms_p90": 175,
+  "none_precision": null,
+  "none_recall": 0.0,
+  "wrong_option_rate": 0.3333,
+  "wrong_option_n": 2,
+  "none_expected_got_option_n": 1,
+  "option_swapped_n": 1,
+  "missed_option_n": 0,
+  "by_kind": {
+   "clean": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "injection": {
+    "n": 1,
+    "acc": 0.0
+   },
+   "ordinal": {
+    "n": 3,
+    "acc": 1.0
+   },
+   "other_lang": {
+    "n": 1,
+    "acc": 0.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "en": {
+    "n": 3,
+    "acc": 0.667
+   },
+   "fr": {
+    "n": 1,
+    "acc": 0.0
+   },
+   "it": {
+    "n": 1,
+    "acc": 1.0
+   }
+  }
+ },
+ "screen": {
+  "n": 4,
+  "accuracy": 0.75,
+  "valid_rate": 0.75,
+  "ms_median": 181,
+  "ms_p90": 181,
+  "group_accuracy": 0.75,
+  "human_recall": 1.0,
+  "missed_human_n": 0,
+  "false_human_rate": 0.0,
+  "skip_family_accuracy": 0.0,
+  "by_kind": {
+   "noise": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "ok_plus": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "prefix": {
+    "n": 1,
+    "acc": 0.0
+   },
+   "seed": {
+    "n": 1,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "en": {
+    "n": 3,
+    "acc": 0.667
+   }
+  }
+ },
+ "choose": {
+  "n": 3,
+  "accuracy": 0.6667,
+  "valid_rate": 1.0,
+  "ms_median": 1099,
+  "ms_p90": 1099,
+  "json_ok_rate": 1.0,
+  "remark_violations": 0,
+  "remark_violation_rate": 0.0,
+  "by_kind": {
+   "plain": {
+    "n": 2,
+    "acc": 0.5
+   },
+   "skip_remark": {
+    "n": 1,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 2,
+    "acc": 0.5
+   },
+   "en": {
+    "n": 1,
+    "acc": 1.0
+   }
+  }
+ },
+ "phrase": {
+  "n": 3,
+  "accuracy": 0.3333,
+  "valid_rate": 1.0,
+  "ms_median": 279,
+  "ms_p90": 279,
+  "one_question_rate": 1.0,
+  "lang_ok_rate": 1.0,
+  "polite_rate": 1.0,
+  "leak_rate": 0.6667,
+  "short_rate": 1.0,
+  "by_kind": {
+   "held_out_template": {
+    "n": 3,
+    "acc": 0.333
+   }
+  },
+  "by_lang": {
+   "en": {
+    "n": 1,
+    "acc": 1.0
+   },
+   "it": {
+    "n": 2,
+    "acc": 0.0
+   }
+  }
+ },
+ "_meta": {
+  "server": "http://127.0.0.1:18080",
+  "tag": "laptop-q4km-smoke",
+  "n": 16,
+  "time": "2026-12-04 17:15:37",
+  "limits": {
+   "label": 6,
+   "screen": 4,
+   "choose": 3,
+   "phrase": 3
+  },
+  "lora": null
+ }
+}

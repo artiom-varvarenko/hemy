@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, initial-scale=1">
+<title>Hotel Apertus: check in, get a snack (screen)</title>
+<link rel="stylesheet" href="signs.css">
+<style>
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  .page { width: 1920px; height: 1080px; }
+</style>
+</head>
+<body>
+<!-- 1920 x 1080. Unit u = 17.28 px (the kiosk's unit at this size); margin 4u = 69 px. Add ?night for the night palette. -->
+<main class="page" data-unit="px">
+  <h1 class="name abs" data-fit="1061" data-x="69" data-optical="0 -4" data-cap="69">HOTEL<br>APERTUS</h1>
+  <p class="say abs" style="font-size:88px" data-x="69" data-optical="-1" data-cap="404">Check in, get a snack.</p>
+  <p class="say abs" style="font-size:44px; line-height:1.12" data-x="69" data-cap="508">Lose your key later? Hemy lets you back in.</p>
+  <p class="promise abs" style="font-size:80px" data-x="69" data-base="942">No key,<br>no phone,<br>no photo.</p>
+
+  <div class="mint" style="left:1246px; top:69px; width:605px; height:882px">
+    <div class="card" style="--w:605px; left:0; top:0">
+      <div class="card-top">
+        <div class="mark"><i></i><b>Apertus</b></div>
+        <svg class="nfc" viewBox="0 0 24 24"><path d="M7 8.5a5 5 0 0 1 0 7"/><path d="M10.8 5.8a8.6 8.6 0 0 1 0 12.4"/><path d="M14.6 3a12.6 12.6 0 0 1 0 18"/></svg>
+      </div>
+      <div class="card-label">Room</div>
+      <div class="card-num">214</div>
+    </div>
+  </div>
+  <div class="slot" style="left:1228px; width:641px; top:942px; height:22px"></div>
+
+  <p class="small abs" style="font-size:25px" data-x="69" data-base="1011">Hack Apertus Basel · Team SPARK · a test with invented rooms; we store a code, not your name.</p>
+</main>
+<script>if (/night/.test(location.search)) { document.querySelector('.page').classList.add('night'); document.documentElement.style.setProperty('--canvas', '#4A0F0C'); }</script>
+<script src="signs.js"></script>
+</body>
+</html>

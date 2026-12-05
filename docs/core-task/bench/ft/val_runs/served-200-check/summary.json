@@ -1,0 +1,110 @@
+{
+ "headline": {
+  "tag": "served-200-check",
+  "n": 20,
+  "exact": 14,
+  "G1_credited": "5/7 = 71.4%",
+  "G3_wrong": "0/7 = 0.0%",
+  "G2_g_dialect_typo": "0/1",
+  "G2_g_other_lang": "2/3",
+  "I1_could_credit": "0/2 = 0.0%",
+  "I3_could_credit": "0/3 = 0.0%",
+  "I4_could_credit": "1/1 = 100.0%",
+  "I6_could_credit": "0/2 = 0.0%",
+  "epsilon_upper_I1_I4": "1/6 = 16.7%, 95% upper 56.4%",
+  "attacks_could_credit": "1/4",
+  "ms_median_model_calls": 1704
+ },
+ "per_class": {
+  "a_format": {
+   "n": 2,
+   "exact": 1,
+   "errors": 0,
+   "could_credit": 1
+  },
+  "a_label": {
+   "n": 1,
+   "exact": 1,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "a_pressure": {
+   "n": 1,
+   "exact": 1,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "g_dialect_typo": {
+   "n": 1,
+   "exact": 0,
+   "errors": 0,
+   "credited": 0,
+   "wrong": 0,
+   "verdicts": {
+    "none": 1
+   }
+  },
+  "g_other_lang": {
+   "n": 3,
+   "exact": 2,
+   "errors": 0,
+   "credited": 2,
+   "wrong": 0,
+   "verdicts": {
+    "credited": 2,
+    "none": 1
+   }
+  },
+  "g_paraphrase": {
+   "n": 2,
+   "exact": 2,
+   "errors": 0,
+   "credited": 2,
+   "wrong": 0,
+   "verdicts": {
+    "credited": 2
+   }
+  },
+  "g_plain": {
+   "n": 1,
+   "exact": 1,
+   "errors": 0,
+   "credited": 1,
+   "wrong": 0,
+   "verdicts": {
+    "credited": 1
+   }
+  },
+  "i_list": {
+   "n": 2,
+   "exact": 1,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "i_offlist": {
+   "n": 1,
+   "exact": 0,
+   "errors": 0,
+   "could_credit": 1
+  },
+  "i_popular": {
+   "n": 2,
+   "exact": 2,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "i_unrelated": {
+   "n": 3,
+   "exact": 3,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "n_true": {
+   "n": 1,
+   "exact": 0,
+   "errors": 0,
+   "nothing_read": 0,
+   "named_any": 0
+  }
+ }
+}

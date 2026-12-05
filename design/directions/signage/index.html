@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy kiosk: signage direction</title>
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="signage.css">
+</head>
+<body>
+
+<!-- Pictograms: drawn on a 48 grid, 4-unit strokes, square caps, like enamel service signs. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="p-hemy" viewBox="0 0 48 48"><rect class="f" x="7" y="5" width="34" height="24" rx="5"/><rect x="16" y="12" width="5" height="9" rx="2.5" fill="var(--pgb, #fff)" stroke="none"/><rect x="27" y="12" width="5" height="9" rx="2.5" fill="var(--pgb, #fff)" stroke="none"/><rect class="f" x="21.5" y="29" width="5" height="5"/><path class="f" d="M15 44 L18 34 H30 L33 44 Z"/></symbol>
+  <symbol id="p-suitcase" viewBox="0 0 48 48"><rect x="7" y="15" width="34" height="25" rx="3"/><path d="M18 15 V9 H30 V15"/><path d="M16 15 V40 M32 15 V40"/></symbol>
+  <symbol id="p-key" viewBox="0 0 48 48"><circle cx="14" cy="24" r="8"/><path d="M22 24 H43 M37 24 V32 M43 24 V30"/></symbol>
+  <symbol id="p-out" viewBox="0 0 48 48"><path d="M27 7 H9 V41 H27"/><path d="M19 24 H43 M35 16 L43 24 L35 32"/></symbol>
+  <symbol id="p-cup" viewBox="0 0 48 48"><path d="M7 18 H33 V28 A8 8 0 0 1 25 36 H15 A8 8 0 0 1 7 28 Z"/><path d="M33 21 H37 A4 4 0 0 1 37 29 H33"/><path d="M14 6 V11 M20 6 V11 M26 6 V11"/><path d="M5 42 H37"/></symbol>
+  <symbol id="p-calendar" viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31"/><path d="M7 18 H41 M15 5 V13 M33 5 V13"/><path d="M16 29 L22 35 L33 24"/></symbol>
+  <symbol id="p-ask" viewBox="0 0 48 48"><path d="M6 8 H42 V33 H22 L13 41 V33 H6 Z"/><circle class="f" cx="24" cy="15" r="2.6"/><path d="M24 21 V28"/></symbol>
+  <symbol id="p-passport" viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="2"/><circle cx="24" cy="19" r="7.5"/><path d="M16.5 19 H31.5 M24 11.5 C20 15 20 23 24 26.5 C28 23 28 15 24 11.5"/><path d="M15 33 H33 M15 38 H33"/></symbol>
+  <symbol id="p-lift" viewBox="0 0 48 48"><rect x="8" y="5" width="32" height="38"/><path class="f" d="M17 20 L24 12 L31 20 Z M17 28 L24 36 L31 28 Z"/></symbol>
+  <symbol id="p-wifi" viewBox="0 0 48 48"><path d="M7 20 A24 24 0 0 1 41 20 M13 27 A15 15 0 0 1 35 27 M19 34 A7 7 0 0 1 29 34"/><circle class="f" cx="24" cy="40" r="3"/></symbol>
+  <symbol id="p-minibar" viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="2"/><path d="M9 15 H39 M33 20 V27"/><path class="f" d="M17 21 H21 V24 L23 27 V39 H15 V27 L17 24 Z"/><rect class="f" x="25" y="31" width="8" height="8"/></symbol>
+  <symbol id="p-bell" viewBox="0 0 48 48"><path d="M6 38 H42"/><path class="f" d="M9 34 A15 15 0 0 1 39 34 Z"/><path d="M24 19 V13 M19 12 H29"/></symbol>
+  <symbol id="p-phone" viewBox="0 0 48 48"><path class="f" d="M13 5 L20 5 L23 15 L18.5 18.5 C21 24 24 27 29.5 29.5 L33 25 L43 28 V35 C43 39 40 43 36 43 C19 43 5 29 5 12 C5 8 9 5 13 5 Z"/></symbol>
+  <symbol id="p-arrow" viewBox="0 0 48 48"><path d="M7 24 H39 M28 13 L39 24 L28 35"/></symbol>
+  <symbol id="p-back" viewBox="0 0 48 48"><path d="M41 24 H9 M20 13 L9 24 L20 35"/></symbol>
+  <symbol id="p-del" viewBox="0 0 48 48"><path d="M17 11 H42 V37 H17 L5 24 Z"/><path d="M24 18 L34 30 M34 18 L24 30"/></symbol>
+  <symbol id="p-person" viewBox="0 0 48 48"><circle class="f" cx="24" cy="9" r="5"/><path class="f" d="M15 17 H33 L31 33 H27 L26 45 H22 L21 33 H17 Z"/></symbol>
+  <symbol id="p-type" viewBox="0 0 48 48"><rect x="5" y="12" width="38" height="24" rx="2"/><path d="M11 19 H13 M18 19 H20 M25 19 H27 M32 19 H34 M15 29 H33"/></symbol>
+</svg>
+
+<!-- =============== ATTRACT =============== -->
+<section class="screen s-attract flow-house" data-screen="attract" data-go="home">
+  <div class="sign enamel rivets" data-enter="plate">
+    <svg viewBox="0 0 200 200" aria-label="Hemy">
+      <path class="f hemy-body" d="M62 186 L74 132 H126 L138 186 Z" fill="#141414"/>
+      <rect class="hemy-neck" x="93" y="112" width="14" height="22" fill="#141414"/>
+      <rect class="hemy-head" x="30" y="22" width="140" height="96" rx="18" fill="#141414"/>
+      <g id="eyes">
+        <rect class="eye" x="70" y="48" width="18" height="34" rx="9" fill="#F7F5EF"/>
+        <rect class="eye" x="112" y="48" width="18" height="34" rx="9" fill="#F7F5EF"/>
+      </g>
+      <circle class="status" cx="100" cy="168" r="6" fill="#E3051B"/>
+    </svg>
+  </div>
+  <div class="attract-copy">
+    <div class="greet">
+      <h1 class="t-l" data-day="Good afternoon." data-night="Good evening.">Good evening.</h1>
+      <p class="t-m">I'm Hemy, the hotel's assistant.</p>
+      <p class="t-s ink2" data-day="Guten Tag · Bonjour · Buongiorno" data-night="Guten Abend · Bonsoir · Buonasera">Guten Abend · Bonsoir · Buonasera</p>
+    </div>
+    <div class="start enamel arrow tap t-m" data-enter="plate">Tap to start</div>
+    <div class="attract-foot t-s">
+      <span>Hotel Apertus Basel</span>
+      <span class="clock" data-day="16:20" data-night="23:47">23:47</span>
+    </div>
+  </div>
+</section>
+
+<!-- =============== HOME =============== -->
+<section class="screen s-home flow-house" data-screen="home">
+  <div class="home-head">
+    <h1 class="t-l" data-de="Wie kann ich helfen?">How can I help?</h1>
+    <div class="langs" role="group" aria-label="Language">
+      <button class="lang tap t-s" data-lang="en" aria-pressed="true">English</button>
+      <button class="lang tap t-s" data-lang="de" aria-pressed="false">Deutsch</button>
+      <button class="lang tap t-s" data-lang="fr" aria-pressed="false">Français</button>
+      <button class="lang tap t-s" data-lang="it" aria-pressed="false">Italiano</button>
+    </div>
+  </div>
+  <div class="signpost">
+    <div class="pole"></div>
+    <button class="plate arrow l flow-checkout" data-enter="left">
+      <span class="pgbox"><svg class="pg"><use href="#p-out"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Auschecken">Check out</span><span class="t-s" data-de="1 Min.">1 min</span></span>
+    </button>
+    <button class="plate arrow r flow-checkin" data-go="checkin-scan" data-enter="right">
+      <span class="pgbox"><svg class="pg"><use href="#p-suitcase"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Einchecken">Check in</span><span class="t-s" data-de="3 Min.">3 min</span></span>
+    </button>
+    <button class="plate arrow l flow-breakfast" data-enter="left">
+      <span class="pgbox"><svg class="pg"><use href="#p-cup"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Frühstück">Breakfast</span><span class="t-s nums" data-de="06:30–10:30 Uhr">06:30–10:30</span></span>
+    </button>
+    <button class="plate arrow r flow-lostkey" data-go="lostkey-room" data-enter="right">
+      <span class="pgbox"><svg class="pg"><use href="#p-key"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Schlüssel verloren">Lost key</span><span class="t-s" data-de="2 Min.">2 min</span></span>
+    </button>
+    <button class="plate arrow l flow-book" data-enter="left">
+      <span class="pgbox"><svg class="pg"><use href="#p-calendar"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Buchen">Book</span><span class="t-s" data-de="Tisch, Spa, Taxi">Table, spa, taxi</span></span>
+    </button>
+    <button class="plate arrow r flow-ask" data-enter="right">
+      <span class="pgbox"><svg class="pg"><use href="#p-ask"/></svg></span>
+      <span class="words"><span class="t-m" data-de="Hemy fragen">Ask Hemy</span><span class="t-s" data-de="Jederzeit">Any time</span></span>
+    </button>
+  </div>
+</section>
+
+<!-- =============== CHECK-IN: SCAN =============== -->
+<section class="screen s-checkin-scan flow-checkin" data-screen="checkin-scan">
+  <div class="route t-s">
+    <div class="stop done"><i></i><span>Booking</span></div>
+    <div class="stop here"><i></i><span>Passport or ID</span></div>
+    <div class="stop"><i></i><span>Form</span></div>
+    <div class="stop"><i></i><span>Key</span></div>
+  </div>
+  <div class="scan-copy" data-enter="rise">
+    <h1 class="t-l">Lay your passport or ID card on the glass</h1>
+    <p class="t-s">Photo page down, on the scanner below this screen. I read your name and document number for the police form. No picture is kept.</p>
+  </div>
+  <div class="scanner" data-go="checkin-key" data-enter="plate">
+    <svg class="pg doc" viewBox="0 0 48 48" style="stroke-width:2"><use href="#p-passport"/></svg>
+    <div class="beam"></div>
+    <p class="scan-state t-s">Waiting for your document</p>
+  </div>
+  <div class="foot">
+    <button class="btn btn-quiet tap t-m" data-go="home"><svg class="pg"><use href="#p-back"/></svg>Back</button>
+  </div>
+</section>
+
+<!-- =============== CHECK-IN: KEY =============== -->
+<section class="screen s-checkin-key flow-checkin" data-screen="checkin-key">
+  <div class="route t-s">
+    <div class="stop done"><i></i><span>Booking</span></div>
+    <div class="stop done"><i></i><span>Passport or ID</span></div>
+    <div class="stop done"><i></i><span>Form</span></div>
+    <div class="stop here"><i></i><span>Key</span></div>
+  </div>
+  <div class="mint">
+    <div class="card" data-mint>
+      <div class="card-band t-s"><svg class="pg" style="color:#fff"><use href="#p-hemy"/></svg>Hotel Apertus Basel</div>
+      <div class="card-mid">
+        <span class="t-s">Room</span>
+        <div class="flaps t-xl" data-flap="214">214</div>
+      </div>
+      <div class="card-foot"><span class="t-m">Second floor</span><span class="chip" title="contactless"></span></div>
+    </div>
+  </div>
+  <div class="key-copy">
+    <h1 class="t-l" data-enter="rise">Welcome, Ms Meier.<br>Room 214 is yours.</h1>
+    <div class="facts t-s">
+      <div class="fact" data-enter="rise"><span class="pgbox"><svg class="pg"><use href="#p-lift"/></svg></span><p><b>Second floor.</b> The lift is on your right.</p></div>
+      <div class="fact" data-enter="rise"><span class="pgbox"><svg class="pg"><use href="#p-wifi"/></svg></span><p><b>Wi-Fi Apertus-Guest,</b> password rhine2149</p></div>
+      <div class="fact" data-enter="rise"><span class="pgbox"><svg class="pg"><use href="#p-cup"/></svg></span><p><b>Breakfast is included,</b> <span class="nums">06:30–10:30</span> in the Rhine Room</p></div>
+      <div class="fact" data-enter="rise"><span class="pgbox"><svg class="pg"><use href="#p-out"/></svg></span><p><b>Check-out Sunday 6 December,</b> by <span class="nums">11:00</span></p></div>
+    </div>
+  </div>
+  <div class="foot">
+    <button class="btn btn-primary tap t-m" data-go="home">Done</button>
+    <button class="btn btn-quiet tap t-m"><svg class="pg"><use href="#p-ask"/></svg>Ask Hemy something</button>
+  </div>
+</section>
+
+<!-- =============== LOST KEY: ROOM =============== -->
+<section class="screen s-lostkey-room flow-lostkey" data-screen="lostkey-room">
+  <div class="door" data-enter="plate">
+    <div class="leaf">
+      <div class="door-plate" id="dots"><i></i><i></i><i></i></div>
+      <div class="handle"></div>
+      <div class="reader"><span class="led red"></span><span class="led green"></span></div>
+    </div>
+  </div>
+  <div class="room-copy" data-enter="rise">
+    <h1 class="t-l" data-de="Welches Zimmer haben Sie?">Which room are you in?</h1>
+    <p class="t-s ink2" data-de="Die Ziffern erscheinen als Punkte, damit niemand mitliest.">The digits show as dots, so nobody can read along.</p>
+  </div>
+  <div class="keypad" data-enter="rise">
+    <button class="key enamel tap t-m" data-d="1">1</button><button class="key enamel tap t-m" data-d="2">2</button><button class="key enamel tap t-m" data-d="3">3</button>
+    <button class="key enamel tap t-m" data-d="4">4</button><button class="key enamel tap t-m" data-d="5">5</button><button class="key enamel tap t-m" data-d="6">6</button>
+    <button class="key enamel tap t-m" data-d="7">7</button><button class="key enamel tap t-m" data-d="8">8</button><button class="key enamel tap t-m" data-d="9">9</button>
+    <button class="key enamel tap wide t-m" data-del aria-label="Delete"><svg class="pg"><use href="#p-del"/></svg></button>
+    <button class="key enamel tap t-m" data-d="0">0</button>
+    <button class="key go tap wide t-m" data-go="lostkey-question" data-de="Weiter">Continue</button>
+  </div>
+</section>
+
+<!-- =============== LOST KEY: QUESTION =============== -->
+<section class="screen s-lostkey-question flow-lostkey" data-screen="lostkey-question">
+  <div class="q-top">
+    <div class="progress t-s">
+      <span id="qcount" data-de="Frage 2 von höchstens 6">Question 2 of up to 6</span>
+      <span class="ticks" id="ticks"><i class="asked"></i><i class="asked"></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <div class="q-actions">
+      <button class="btn btn-quiet tap t-s" data-de="Antwort eintippen"><svg class="pg"><use href="#p-type"/></svg>Type an answer</button>
+      <button class="btn btn-quiet tap t-s" data-go="lostkey-human" data-de="Mit einer Person sprechen"><svg class="pg"><use href="#p-person"/></svg>Talk to a person</button>
+    </div>
+  </div>
+  <div class="q-sign enamel rivets" data-enter="plate"><svg class="pg" viewBox="0 0 48 48" style="stroke-width:2.6" id="qpg"><use href="#p-minibar"/></svg><span class="q-cap t-m" id="qcap">Minibar</span></div>
+  <div class="q-main">
+    <h1 class="t-l" id="qtext" data-enter="rise" data-de="Was haben Sie heute Abend aus der Minibar genommen?">What did you take from the minibar tonight?</h1>
+    <p class="t-s ink2" data-enter="rise" data-de="Tippen Sie eine Antwort an. Nicht sicher? Dann «Weiss ich nicht».">Tap one answer. Not sure? Tap “I don't know”.</p>
+    <div class="options" id="options">
+      <button class="opt enamel tap t-m" data-enter="right">Rivella</button>
+      <button class="opt enamel tap t-m" data-enter="right">Toblerone</button>
+      <button class="opt enamel tap t-m" data-enter="right" data-de="Bier (Feldschlösschen)">Beer (Feldschlösschen)</button>
+      <button class="opt enamel tap t-m" data-enter="right" data-de="Gesalzene Erdnüsse">Salted peanuts</button>
+      <button class="opt enamel tap t-m" data-enter="right" data-de="Nichts">Nothing</button>
+      <button class="opt dk tap t-m" data-enter="right" data-de="Weiss ich nicht">I don't know</button>
+    </div>
+  </div>
+</section>
+
+<!-- =============== LOST KEY: FULL =============== -->
+<section class="screen s-lostkey-full flow-lostkey" data-screen="lostkey-full">
+  <div class="door">
+    <div class="room-light" data-light></div>
+    <div class="leaf" data-leaf>
+      <div class="door-plate"><i></i><i></i><i></i></div>
+      <div class="handle"></div>
+      <div class="reader"><span class="led red" data-led-red></span><span class="led green" data-led-green></span></div>
+    </div>
+  </div>
+  <div class="full-copy">
+    <h1 class="t-l" data-enter="rise">Welcome back.<br>Your new key is ready.</h1>
+    <p class="t-s" data-enter="rise">It opens your door until check-out on Sunday 6 December. The lost card no longer works.</p>
+    <div class="slot">
+      <div class="hcard" data-mint>
+        <span class="t-s">Valid until<br><b>Sunday 6 Dec</b></span>
+        <div class="flaps t-xl" data-flap="11:00">11:00</div>
+      </div>
+    </div>
+    <div class="foot"><button class="btn btn-primary tap t-m" data-go="attract">Done</button><span class="t-s ink2">Sleep well.</span></div>
+  </div>
+</section>
+
+<!-- =============== LOST KEY: HUMAN =============== -->
+<section class="screen s-lostkey-human flow-lostkey" data-screen="lostkey-human">
+  <div class="sign enamel rivets" data-enter="plate">
+    <svg class="pg" viewBox="0 0 48 48" style="stroke-width:2.6"><g data-bell><use href="#p-bell"/></g></svg>
+  </div>
+  <div class="human-copy">
+    <h1 class="t-l" data-enter="rise">Our night manager<br>will help you.</h1>
+    <p class="t-s" data-enter="rise">This one needs a person. Please call the number below, or ring the bell at the desk. Someone is on duty all night.</p>
+    <div class="phone enamel" data-enter="plate"><svg class="pg" viewBox="0 0 48 48"><use href="#p-phone"/></svg><span class="num">+41 61 555 01 23</span></div>
+    <div class="foot"><button class="btn btn-primary tap t-m" data-go="attract">Done</button></div>
+  </div>
+</section>
+
+<script type="module" src="signage.js"></script>
+</body>
+</html>

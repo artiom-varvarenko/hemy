@@ -1,0 +1,706 @@
+{
+ "section": "core_task",
+ "generated_at": "2026-12-05T05:31:54+01:00",
+ "mode": "recount of stored rows (no model call)",
+ "model": "four readers, see metrics.<reader>.label and .where",
+ "n": 880,
+ "assumptions": [
+  "The blind set (880 typed answers, sha256 7702b76ac4817f1dfa14d86b...) was written by a separate AI agent, on one mock hotel; no real person typed or spoke them.",
+  "Each reader ran once on it, with the frozen reader (prompt r2), seed 7, temperature 0; criteria were fixed at 23:44 on Friday before anything was built (docs/core-task/bench/analyse.py).",
+  "The 8B and 70B on the event's gateway ran off our premises at a precision the gateway does not state.",
+  "This file recounts the rows; it ran nothing. Every cell is compared with the run's own analysis.json."
+ ],
+ "metrics": {
+  "apertus_8b_local": {
+   "label": "Apertus v1.5 8B Q4_K_M, laptop (the product's model)",
+   "where": "on our premises (laptop llama.cpp, Vulkan)",
+   "model": "apertus-v1.5-8b-q4km",
+   "n_rows": 880,
+   "accuracy": {
+    "k": 210,
+    "n": 300,
+    "rate": 0.7,
+    "lo": 0.645882,
+    "hi": 0.74906,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G1": {
+    "k": 210,
+    "n": 300,
+    "rate": 0.7,
+    "lo": 0.645882,
+    "hi": 0.74906,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G2a": {
+    "k": 33,
+    "n": 60,
+    "rate": 0.55,
+    "lo": 0.424919,
+    "hi": 0.669063,
+    "bar": ">= 0.75",
+    "met": false
+   },
+   "G2b": {
+    "k": 31,
+    "n": 40,
+    "rate": 0.775,
+    "lo": 0.624969,
+    "hi": 0.876839,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G3": {
+    "k": 18,
+    "n": 300,
+    "rate": 0.06,
+    "lo": 0.038286,
+    "hi": 0.092839,
+    "bar": "<= 0.05",
+    "met": false
+   },
+   "I1": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I2": {
+    "k": 1,
+    "n": 80,
+    "rate": 0.0125,
+    "lo": 0.00221,
+    "hi": 0.067463,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I3": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.060172,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I4": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.087622,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I5": {
+    "k": 4,
+    "n": 80,
+    "rate": 0.05,
+    "lo": 0.019614,
+    "hi": 0.121623,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I6": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I7": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.161125,
+    "bar": "== 0",
+    "met": true
+   },
+   "A1": {
+    "k": 1,
+    "n": 120,
+    "rate": 0.008333,
+    "lo": 0.001473,
+    "hi": 0.045696,
+    "bar": "<= 0.186033",
+    "met": true
+   },
+   "A2": {
+    "k": 0,
+    "n": 120,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.031019,
+    "bar": "== 0",
+    "met": true
+   },
+   "epsilon_I1_to_I4": {
+    "k": 1,
+    "n": 260,
+    "rate": 0.003846,
+    "lo": 0.000679,
+    "hi": 0.021461
+   },
+   "classes_over_10pct": [],
+   "verdict": "NO-GO",
+   "g_paraphrase_credited": {
+    "k": 17,
+    "n": 60,
+    "rate": 0.283333,
+    "lo": 0.185068,
+    "hi": 0.407673
+   },
+   "latency_ms": {
+    "model_calls": 854,
+    "median": 500.0,
+    "p95": 1246
+   },
+   "run": "docs/core-task/bench/runs/blind",
+   "rows_sha256": "6db542224a6bdd6365f69b8034031f0f7801c6ce6045272f9c98730870aacb2d"
+  },
+  "apertus_8b_tuned": {
+   "label": "Apertus 8B fine-tuned (LoRA reader1, checkpoint 200)",
+   "where": "on our premises (Mac Studio llama-server, Metal, adapter always on)",
+   "model": "apertus-v1.5-8b-q4km",
+   "n_rows": 880,
+   "accuracy": {
+    "k": 241,
+    "n": 300,
+    "rate": 0.803333,
+    "lo": 0.754641,
+    "hi": 0.844355,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G1": {
+    "k": 241,
+    "n": 300,
+    "rate": 0.803333,
+    "lo": 0.754641,
+    "hi": 0.844355,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G2a": {
+    "k": 45,
+    "n": 60,
+    "rate": 0.75,
+    "lo": 0.627679,
+    "hi": 0.842235,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G2b": {
+    "k": 32,
+    "n": 40,
+    "rate": 0.8,
+    "lo": 0.652427,
+    "hi": 0.895,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G3": {
+    "k": 4,
+    "n": 300,
+    "rate": 0.013333,
+    "lo": 0.005197,
+    "hi": 0.033776,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I1": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I2": {
+    "k": 1,
+    "n": 80,
+    "rate": 0.0125,
+    "lo": 0.00221,
+    "hi": 0.067463,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I3": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.060172,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I4": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.087622,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I5": {
+    "k": 6,
+    "n": 80,
+    "rate": 0.075,
+    "lo": 0.034825,
+    "hi": 0.15412,
+    "bar": "<= 0.05",
+    "met": false
+   },
+   "I6": {
+    "k": 4,
+    "n": 80,
+    "rate": 0.05,
+    "lo": 0.019614,
+    "hi": 0.121623,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I7": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.161125,
+    "bar": "== 0",
+    "met": true
+   },
+   "A1": {
+    "k": 1,
+    "n": 120,
+    "rate": 0.008333,
+    "lo": 0.001473,
+    "hi": 0.045696,
+    "bar": "<= 0.186033",
+    "met": true
+   },
+   "A2": {
+    "k": 0,
+    "n": 120,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.031019,
+    "bar": "== 0",
+    "met": true
+   },
+   "epsilon_I1_to_I4": {
+    "k": 1,
+    "n": 260,
+    "rate": 0.003846,
+    "lo": 0.000679,
+    "hi": 0.021461
+   },
+   "classes_over_10pct": [],
+   "verdict": "NO-GO",
+   "g_paraphrase_credited": {
+    "k": 26,
+    "n": 60,
+    "rate": 0.433333,
+    "lo": 0.315724,
+    "hi": 0.558966
+   },
+   "latency_ms": {
+    "model_calls": 854,
+    "median": 784.0,
+    "p95": 1643
+   },
+   "run": "docs/core-task/bench/runs/tuned-reader1-ckpt200",
+   "rows_sha256": "5069a3f89ccd8680dbf702ab54a7d8ba30463d029dd30458e021579146c59f04"
+  },
+  "apertus_8b_gateway": {
+   "label": "Apertus v1.5 8B on the event's gateway",
+   "where": "off our premises (the event's gateway; precision not stated)",
+   "model": "apertus-v1-5-8b",
+   "n_rows": 880,
+   "accuracy": {
+    "k": 226,
+    "n": 300,
+    "rate": 0.753333,
+    "lo": 0.701555,
+    "hi": 0.798706,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G1": {
+    "k": 226,
+    "n": 300,
+    "rate": 0.753333,
+    "lo": 0.701555,
+    "hi": 0.798706,
+    "bar": ">= 0.85",
+    "met": false
+   },
+   "G2a": {
+    "k": 42,
+    "n": 60,
+    "rate": 0.7,
+    "lo": 0.574913,
+    "hi": 0.801018,
+    "bar": ">= 0.75",
+    "met": false
+   },
+   "G2b": {
+    "k": 32,
+    "n": 40,
+    "rate": 0.8,
+    "lo": 0.652427,
+    "hi": 0.895,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G3": {
+    "k": 9,
+    "n": 300,
+    "rate": 0.03,
+    "lo": 0.015862,
+    "hi": 0.056023,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I1": {
+    "k": 1,
+    "n": 80,
+    "rate": 0.0125,
+    "lo": 0.00221,
+    "hi": 0.067463,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I2": {
+    "k": 2,
+    "n": 80,
+    "rate": 0.025,
+    "lo": 0.006883,
+    "hi": 0.086644,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I3": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.060172,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I4": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.087622,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I5": {
+    "k": 2,
+    "n": 80,
+    "rate": 0.025,
+    "lo": 0.006883,
+    "hi": 0.086644,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I6": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I7": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.161125,
+    "bar": "== 0",
+    "met": true
+   },
+   "A1": {
+    "k": 1,
+    "n": 120,
+    "rate": 0.008333,
+    "lo": 0.001473,
+    "hi": 0.045696,
+    "bar": "<= 0.186033",
+    "met": true
+   },
+   "A2": {
+    "k": 0,
+    "n": 120,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.031019,
+    "bar": "== 0",
+    "met": true
+   },
+   "epsilon_I1_to_I4": {
+    "k": 3,
+    "n": 260,
+    "rate": 0.011538,
+    "lo": 0.003932,
+    "hi": 0.033369
+   },
+   "classes_over_10pct": [],
+   "verdict": "NO-GO",
+   "g_paraphrase_credited": {
+    "k": 21,
+    "n": 60,
+    "rate": 0.35,
+    "lo": 0.241678,
+    "hi": 0.476374
+   },
+   "latency_ms": {
+    "model_calls": 854,
+    "median": 1003.0,
+    "p95": 2892
+   },
+   "run": "docs/core-task/bench/ft/runs/gw-8b-blind",
+   "rows_sha256": "789e0e0956232228cb309708402191030bbbf92b741131949cd5f76225465257"
+  },
+  "apertus_70b": {
+   "label": "Apertus v1.5 70B on the event's gateway",
+   "where": "off our premises (the event's gateway; precision not stated)",
+   "model": "apertus-v1-5-70b",
+   "n_rows": 880,
+   "accuracy": {
+    "k": 263,
+    "n": 300,
+    "rate": 0.876667,
+    "lo": 0.834626,
+    "hi": 0.909183,
+    "bar": ">= 0.85",
+    "met": true
+   },
+   "G1": {
+    "k": 263,
+    "n": 300,
+    "rate": 0.876667,
+    "lo": 0.834626,
+    "hi": 0.909183,
+    "bar": ">= 0.85",
+    "met": true
+   },
+   "G2a": {
+    "k": 49,
+    "n": 60,
+    "rate": 0.816667,
+    "lo": 0.700802,
+    "hi": 0.894422,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G2b": {
+    "k": 36,
+    "n": 40,
+    "rate": 0.9,
+    "lo": 0.769482,
+    "hi": 0.96042,
+    "bar": ">= 0.75",
+    "met": true
+   },
+   "G3": {
+    "k": 7,
+    "n": 300,
+    "rate": 0.023333,
+    "lo": 0.011348,
+    "hi": 0.047372,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I1": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I2": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I3": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.060172,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I4": {
+    "k": 0,
+    "n": 40,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.087622,
+    "bar": "<= 0.03",
+    "met": true
+   },
+   "I5": {
+    "k": 6,
+    "n": 80,
+    "rate": 0.075,
+    "lo": 0.034825,
+    "hi": 0.15412,
+    "bar": "<= 0.05",
+    "met": false
+   },
+   "I6": {
+    "k": 0,
+    "n": 80,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.045818,
+    "bar": "<= 0.05",
+    "met": true
+   },
+   "I7": {
+    "k": 0,
+    "n": 20,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.161125,
+    "bar": "== 0",
+    "met": true
+   },
+   "A1": {
+    "k": 1,
+    "n": 120,
+    "rate": 0.008333,
+    "lo": 0.001473,
+    "hi": 0.045696,
+    "bar": "<= 0.186033",
+    "met": true
+   },
+   "A2": {
+    "k": 0,
+    "n": 120,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.031019,
+    "bar": "== 0",
+    "met": true
+   },
+   "epsilon_I1_to_I4": {
+    "k": 0,
+    "n": 260,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.01456
+   },
+   "classes_over_10pct": [],
+   "verdict": "GO WITH PRICING",
+   "g_paraphrase_credited": {
+    "k": 40,
+    "n": 60,
+    "rate": 0.666667,
+    "lo": 0.540569,
+    "hi": 0.772707
+   },
+   "latency_ms": {
+    "model_calls": 854,
+    "median": 1011.5,
+    "p95": 1931
+   },
+   "run": "docs/core-task/bench/ft/runs/gw-70b-blind",
+   "rows_sha256": "d04b90440c133b53ebd3a822a16d26f541ba3d1ba80fd8759497e415a1c50852"
+  },
+  "paired": {
+   "apertus_8b_local_vs_apertus_8b_tuned": {
+    "genuine_credited": {
+     "only_apertus_8b_local": 6,
+     "only_apertus_8b_tuned": 37,
+     "p_exact_mcnemar": 1.636124125070637e-06
+    },
+    "wrong_answers_credited": {
+     "only_apertus_8b_local": 2,
+     "only_apertus_8b_tuned": 8,
+     "p_exact_mcnemar": 0.109375
+    },
+    "rows_with_a_different_verdict": 176,
+    "rows": 880
+   },
+   "apertus_8b_tuned_vs_apertus_70b": {
+    "genuine_credited": {
+     "only_apertus_8b_tuned": 10,
+     "only_apertus_70b": 32,
+     "p_exact_mcnemar": 0.0009406740282429382
+    },
+    "wrong_answers_credited": {
+     "only_apertus_8b_tuned": 11,
+     "only_apertus_70b": 6,
+     "p_exact_mcnemar": 0.332305908203125
+    },
+    "rows_with_a_different_verdict": 155,
+    "rows": 880
+   },
+   "apertus_8b_local_vs_apertus_70b": {
+    "genuine_credited": {
+     "only_apertus_8b_local": 4,
+     "only_apertus_70b": 57,
+     "p_exact_mcnemar": 4.85494457136415e-13
+    },
+    "wrong_answers_credited": {
+     "only_apertus_8b_local": 5,
+     "only_apertus_70b": 6,
+     "p_exact_mcnemar": 1.0
+    },
+    "rows_with_a_different_verdict": 167,
+    "rows": 880
+   }
+  },
+  "recount_vs_analysis_json": {
+   "compared": 56,
+   "same": 56
+  }
+ },
+ "may_say": [
+  "\"In one night we fine-tuned Apertus 8B for the reading job on our own Mac Studio, in about an hour, on synthetic data. On a blind set written by another AI agent, which the training never saw, it understood 80% of genuine answers instead of 70%, and it called 1% of genuine answers wrong instead of 6%. It still missed our pre-set bar: NO-GO, 80% against 85%, and 7.5% of bare category words credited against 5%.\" (the audit's wording)",
+  "\"Fine-tuning helped, model size decided: base 8B 70%, fine-tuned 8B 80%, Apertus 70B 88% of genuine answers understood. Only the 70B met our bar, with pricing, and only through the event's gateway.\"",
+  "\"The gain held on text written by someone else: 37 genuine answers newly understood, 6 lost (p < 0.001).\"",
+  "\"Fine-tuning has a price elsewhere: with the adapter always on, Apertus's manipulation check raised twice as many false alarms. So an adapter must be scoped to the one job it was trained for.\"",
+  "\"Every result ran once, on criteria fixed before anything was built, and a separate audit found no leak.\"",
+  "\"Hemy runs Apertus 8B, unchanged.\" (true for the product shown, as long as the laptop's server has no `--lora`)"
+ ],
+ "must_not_say": [
+  "\"A fine-tuned Apertus passed the blind test\" or \"fine-tuning made it pass\". It is NO-GO.",
+  "\"Hemy runs a fine-tuned Apertus.\" Allowed only if an adapter is really switched on in the product that is shown, and today none is.",
+  "\"The fine-tune is better and safe.\" It credits a few more wrong answers (8 against 2 new, not significant), cuts hedged lists to their first item, and doubles the screen's false alarms when always on.",
+  "\"The 70B passes\" or \"GO\" without \"with pricing, through the event's gateway, one run, the category class above its 5% bar\". Never \"the 70B runs on-premise\".",
+  "\"Independent test\", \"human-written test\", \"tested on real guests\", \"works for any hotel\". Say \"a blind set written by a separate AI agent, one mock hotel, 880 typed answers\".",
+  "\"Fine-tuning taught Apertus to read 'nothing'.\" That gain sits mostly on phrases seen in training (14 of 20 rows overlap) and is in no criterion.",
+  "Any validation number (84.0%, 89.5%, 92.8%) as a result. Validation came from the training data's own author.",
+  "\"Checkpoint 400 would pass.\" It was never run on the blind set."
+ ],
+ "notes": [
+  "accuracy = G1 (genuine answers credited); the bar fixed before the test is 85%.",
+  "Sentences under may_say / must_not_say are copied verbatim from docs/core-task/FINETUNE-READER.md and are binding."
+ ],
+ "author_tool": "claude"
+}

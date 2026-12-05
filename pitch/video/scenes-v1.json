@@ -1,0 +1,254 @@
+{
+  "_about": "Binding scene list of the demo video (STORYBOARD.md). Times in seconds. 'clip' names the recording a scene is cut from; several scenes may share one clip and are cut at the markers the clip's script sets (marker = scene id). Captions are rendered with the repository's fonts and burned in at assembly; at most two lines, at least 2 s each. Narration: {{name}} or {{name.form}} placeholders are filled from facts.json at shoot time; a missing value makes the line use its 'pending' text. 'variants' replace captions when a scene ran in that variant (the shoot script reports it). 'narration' may be a string (spoken from 0.35 s into the scene) or a list of {at, text} (each spoken from 'at' seconds into the scene); 'narration_variants' replace it when the scene's clip ran in that variant (narrate.py runs after the shoot). The narrator's text is spelled for Piper only through 'say_as' (NARRATION.md and captions keep the real spelling).",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "max_total": 120,
+  "scenes": [
+    {
+      "id": "s1-title",
+      "clip": "title",
+      "len": 7,
+      "captions": [],
+      "narration": "One in the morning. Lena's key card is dead, her phone is in her room, and nobody is at the desk."
+    },
+    {
+      "id": "s2-lostkey",
+      "clip": "lena",
+      "len": 14,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 8.0,
+          "text": "She goes to Hemy, the hotel's robot, and taps “Lost key”."
+        },
+        {
+          "at": 8.0,
+          "until": 13.8,
+          "text": "She types her room: it shows as dots. No ID, no phone."
+        }
+      ],
+      "variants": {
+        "voice": [
+          {
+            "at": 0.3,
+            "until": 8.0,
+            "text": "Lena tells Hemy, the hotel's robot: “I lost my key.”"
+          },
+          {
+            "at": 8.0,
+            "until": 13.8,
+            "text": "She types her room: it shows as dots. No ID, no phone."
+          }
+        ],
+        "voice-replay": [
+          {
+            "at": 0.3,
+            "until": 8.0,
+            "text": "Lena tells Hemy, the hotel's robot: “I lost my key.”"
+          },
+          {
+            "at": 8.0,
+            "until": 13.8,
+            "text": "She types her room: it shows as dots. No ID, no phone."
+          }
+        ]
+      },
+      "narration": "She goes to Hemy, the hotel's robot. No ID, no phone. Just her room number.",
+      "narration_variants": {
+        "voice": [
+          {
+            "at": 0.35,
+            "text": "She goes to Hemy, the hotel's robot."
+          },
+          {
+            "at": 6.6,
+            "text": "No ID, no phone. Just her room number."
+          }
+        ],
+        "voice-replay": [
+          {
+            "at": 0.35,
+            "text": "She goes to Hemy, the hotel's robot."
+          },
+          {
+            "at": 6.6,
+            "text": "No ID, no phone. Just her room number."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3-questions",
+      "clip": "lena",
+      "len": 22,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 10.5,
+          "text": "Hemy asks about her evening, from what the hotel already logged."
+        },
+        {
+          "at": 10.5,
+          "until": 21.8,
+          "text": "One tap per answer; “I don't know” is always there. No right or wrong on screen."
+        }
+      ],
+      "variants": {
+        "voice": [
+          {
+            "at": 0.3,
+            "until": 5.5,
+            "text": "Hemy asks about her evening, from what the hotel already logged."
+          },
+          {
+            "at": 5.5,
+            "until": 21.8,
+            "text": "She answers out loud or taps. Apertus maps her words to one of the options."
+          }
+        ],
+        "voice-replay": [
+          {
+            "at": 0.3,
+            "until": 5.5,
+            "text": "Hemy asks about her evening, from what the hotel already logged."
+          },
+          {
+            "at": 5.5,
+            "until": 21.8,
+            "text": "She answers out loud or taps. In this replay, code matches her words; she confirms."
+          }
+        ]
+      },
+      "narration": "Hemy asks about her evening, from what the hotel already logged: the minibar, the bar, her wake-up call. She simply answers.",
+      "narration_variants": {
+        "voice": [
+          {
+            "at": 0.35,
+            "text": "Hemy asks about her evening, from what the hotel already logged."
+          },
+          {
+            "at": 10.0,
+            "text": "Apertus maps her words to an option, and she confirms. The rest she taps."
+          }
+        ],
+        "voice-replay": [
+          {
+            "at": 0.35,
+            "text": "Hemy asks about her evening, from what the hotel already logged."
+          },
+          {
+            "at": 10.0,
+            "text": "In this replay, code matches her words to an option, and she confirms. The rest she taps."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s4-key",
+      "clip": "lena",
+      "len": 7,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 6.8,
+          "text": "Enough evidence: a new key, until check-out. Her door opens."
+        }
+      ],
+      "narration": "Enough evidence. A new key, until check-out."
+    },
+    {
+      "id": "s5-stranger",
+      "clip": "stranger",
+      "len": 18,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 10.0,
+          "text": "Later, a stranger tries another guest's room. He guesses."
+        },
+        {
+          "at": 10.0,
+          "until": 17.8,
+          "text": "No right or wrong on screen. The night manager's phone lights up: “I'm coming.”"
+        }
+      ],
+      "narration": [
+        {
+          "at": 0.35,
+          "text": "Later, a stranger tries another guest's room. Hemy never says right or wrong. It alerts the night manager, who decides from a phone."
+        },
+        {
+          "at": 13.0,
+          "text": "On the manager's phone: I'm coming."
+        }
+      ]
+    },
+    {
+      "id": "s6-how",
+      "clip": "how",
+      "len": 15,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 7.6,
+          "text": "Apertus, with open weights, runs in the hotel. It asks, it understands, it screens."
+        },
+        {
+          "at": 7.6,
+          "until": 14.8,
+          "text": "Code adds up the evidence and decides. No answer or voice goes to a cloud or outside AI."
+        }
+      ],
+      "narration": "Apertus, with open weights, runs inside the hotel. It asks, understands guests, and screens manipulation. Code decides. No answer or voice goes to a cloud; only the alert goes out, to the night manager's phone."
+    },
+    {
+      "id": "s7-measured",
+      "clip": "measured",
+      "len": 16,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 8.0,
+          "text": "Both errors, measured: strangers who got a key, and guests who did not."
+        },
+        {
+          "at": 8.0,
+          "until": 15.8,
+          "text": "Our own cases and a simulation, written by us: not blind."
+        }
+      ],
+      "narration": "Both errors, in a simulation we wrote. Strangers: {{best_guesser.pct}} of {{best_guesser.n}} tries got a key. Genuine guests: {{sim_genuine_human.pct}} still end with the night manager.",
+      "narration_pending": "We measured both errors: strangers who got a key, and guests who did not. The numbers are on the screen."
+    },
+    {
+      "id": "s8-limits",
+      "clip": "limits",
+      "len": 13,
+      "captions": [
+        {
+          "at": 0.3,
+          "until": 6.5,
+          "text": "Where Apertus stops: it can be talked into things, so it never holds the key."
+        },
+        {
+          "at": 6.5,
+          "until": 12.8,
+          "text": "What stands beside it: code, her own confirmation, and a person for every no."
+        }
+      ],
+      "narration": "Where does Apertus stop? Alone, it gave a key to {{attacks_alone}} attack messages, so it never holds the key. Someone who shared her evening sometimes knows enough. So a person decides every no.",
+      "narration_pending": "Where does Apertus stop? It can be talked into things, so it never holds the key. Someone who shared her evening sometimes knows enough. So a person decides every no."
+    },
+    {
+      "id": "s9-close",
+      "clip": "close",
+      "len": 6,
+      "captions": [],
+      "narration": "The machine can say yes. Only a human can say no."
+    }
+  ],
+  "say_as": {
+    "Apertus": "Appertus"
+  }
+}

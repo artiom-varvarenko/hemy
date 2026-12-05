@@ -1,0 +1,19 @@
+=== alone_vs_code_replay (A) start 2026-12-05T07:36:21+01:00 llm none
+=== alone_vs_code_replay (A) end 2026-12-05T07:36:23+01:00 rc=0
+=== alone_vs_code_one_message (A) start 2026-12-05T07:42:23+01:00 llm http://127.0.0.1:18091/v1
+=== alone_vs_code_one_message (A) end 2026-12-05T07:44:23+01:00 rc=0
+=== avc_verify (A) start 2026-12-05T07:44:23+01:00 llm none
+=== avc_verify (A) end 2026-12-05T07:44:26+01:00 rc=0
+=== avc_giveaways (A) start 2026-12-05T07:44:26+01:00 llm none
+=== avc_giveaways (A) end 2026-12-05T07:44:26+01:00 rc=0
+=== avc_rerun_replay (A) start 2026-12-05T07:44:26+01:00 llm none
+=== avc_rerun_replay (A) end 2026-12-05T07:44:28+01:00 rc=0
+=== avc_rerun_live (A) start 2026-12-05T07:44:28+01:00 llm http://127.0.0.1:18091/v1
+=== avc_rerun_live (A) end 2026-12-05T07:45:23+01:00 rc=0
+=== avc_recall (A) start 2026-12-05T07:45:23+01:00 llm http://127.0.0.1:18091/v1
+=== avc_recall (A) end 2026-12-05T07:46:16+01:00 rc=0
+=== avc_match (A) start 2026-12-05T07:46:16+01:00 llm http://127.0.0.1:18091/v1
+=== avc_match (A) end 2026-12-05T07:46:44+01:00 rc=0
+=== avc_newseed (A) start 2026-12-05T07:46:44+01:00 llm http://127.0.0.1:18091/v1
+=== avc_newseed (A) end 2026-12-05T07:49:32+01:00 rc=0
+=== avc A done 2026-12-05T07:49:32+01:00

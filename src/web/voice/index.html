@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#DA291C">
+<title>Hemy · Language lab · Hotel Apertus Basel</title>
+<!-- The voice page (docs/voice/VOICE.md 6.3): the demo of the voice pipeline. URL options:
+     ?debug=1 (stage times and engine)  ?lang=de (screen language before a choice)  ?time=night
+     ?base=/api/voice (where the voice routes are; the default goes through the main server's proxy)
+     ?placeholder=1 (built-in Hemy) -->
+<link rel="preload" href="/static/shared/fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/shared/fonts/InstrumentSans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/voice/lab.css">
+</head>
+<body class="lab" data-phase="idle">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="p-mic" viewBox="0 0 48 48"><rect x="17" y="4" width="14" height="25" rx="7"/><path d="M10 22 A14 14 0 0 0 38 22"/><path d="M24 36 V44 M16 44 H32"/></symbol>
+  <symbol id="p-lock" viewBox="0 0 48 48"><rect x="10" y="21" width="28" height="21"/><path d="M16 21 V15 A8 8 0 0 1 32 15 V21"/></symbol>
+  <symbol id="p-arrow" viewBox="0 0 48 48"><path d="M6 24 H38 M28 13 L39 24 L28 35"/></symbol>
+  <symbol id="p-speaker" viewBox="0 0 48 48"><path d="M7 18 H15 L26 9 V39 L15 30 H7 Z"/><path d="M32 17 A10 10 0 0 1 32 31 M37 11 A17 17 0 0 1 37 37"/></symbol>
+</svg>
+<main id="lab">
+  <section class="field">
+    <div class="mark"><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <p class="lab-name" id="labName">Language lab</p>
+    <div id="hemy" aria-hidden="true"></div>
+    <div class="mic-zone" id="micZone">
+      <div class="corona" id="corona" aria-hidden="true"></div>
+      <div class="ring" id="ring" aria-hidden="true"></div>
+      <div class="spin" aria-hidden="true"></div>
+      <button class="mic" id="mic" type="button" aria-label="Microphone"><svg class="pg"><use href="#p-mic"/></svg></button>
+    </div>
+    <div class="say">
+      <p class="status" id="status" aria-live="polite"></p>
+      <p class="hint" id="hint"></p>
+    </div>
+    <p class="privacy" id="privacy"></p>
+  </section>
+  <section class="work">
+    <div class="langbar" id="langbar" role="group"></div>
+    <div class="heard" id="heard">
+      <div class="heard-main">
+        <p class="label" id="heardLabel"></p>
+        <p class="autonym" id="autonym" dir="auto"></p>
+        <p class="decision" id="decision"></p>
+        <p class="swiss" id="swiss" hidden></p>
+        <div class="offer" id="offerRow" hidden><button class="btn" id="offerBtn" type="button"></button></div>
+      </div>
+      <div class="bars" id="bars">
+        <div class="brow top" id="bTop"><span class="b-name" dir="auto"></span><div class="track"><i class="fill"></i><b class="tick"></b></div><span class="b-val n"></span></div>
+        <div id="alts"></div>
+        <div class="brow speech" id="bSpeech"><span class="b-name"></span><div class="track"><i class="fill"></i><b class="tick"></b></div><span class="b-val n"></span></div>
+        <p class="legend" id="legend"><i class="lg-tick"></i><span></span></p>
+      </div>
+      <div class="intro" id="intro">
+        <p class="intro-rule" id="introRule"></p>
+        <p class="intro-langs" id="introLangs"></p>
+      </div>
+    </div>
+    <div class="try" id="try">
+      <p class="label" id="tryLabel"></p>
+      <ul class="try-list" id="tryList"></ul>
+    </div>
+    <div class="said" id="said">
+      <p class="label" id="saidLabel"></p>
+      <p class="text" id="saidText" dir="auto"></p>
+    </div>
+    <div class="answer" id="answer">
+      <p class="label" id="answerLabel"><svg class="pg"><use href="#p-speaker"/></svg><span></span></p>
+      <p class="text" id="answerText" dir="auto"></p>
+      <p class="line2" id="answerLine2"></p>
+      <div class="ask" id="ask" hidden>
+        <p class="ask-q" id="askQ"></p>
+        <div class="ask-btns" id="askBtns"></div>
+      </div>
+    </div>
+    <div class="foot">
+      <button class="btn" id="newGuest" type="button"></button>
+      <ol class="history" id="history" aria-label="Turns"></ol>
+    </div>
+    <p class="debug" id="debug" hidden></p>
+    <p class="badge" id="engineBadge" hidden></p>
+  </section>
+</main>
+<script type="module" src="/static/voice/lab.js"></script>
+</body>
+</html>

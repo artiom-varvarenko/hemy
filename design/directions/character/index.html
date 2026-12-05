@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-time="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Hemy · character direction</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="character.css">
+</head>
+<body>
+<!-- Hemy's face: one persistent element. It flies between the face slots of each screen (FLIP, transform only). -->
+<div id="hemy" data-mood="idle" aria-hidden="true">
+  <div class="fi"><div class="fb">
+    <div class="eyes">
+      <div class="eye l"><i class="lid"></i></div><div class="eye r"><i class="lid"></i></div>
+      <svg class="happy" viewBox="0 0 500 300" preserveAspectRatio="none"><path d="M98 178 C112 96 188 96 202 178"/><path d="M298 178 C312 96 388 96 402 178"/></svg>
+    </div>
+  </div></div>
+</div>
+<main id="stage"></main>
+<div id="replay" hidden>Replay</div>
+<script type="module" src="character.js"></script>
+</body>
+</html>

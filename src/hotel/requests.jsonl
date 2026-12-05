@@ -1,0 +1,31 @@
+{"ts": "2026-12-02T17:34:06+01:00", "room": "309", "kind": "spa_booking", "detail": "16:00", "stay_id": "S0025"}
+{"ts": "2026-12-02T21:15:25+01:00", "room": "210", "kind": "extra_pillow", "detail": "", "stay_id": "S0038"}
+{"ts": "2026-12-02T21:37:32+01:00", "room": "106", "kind": "wake_up", "detail": "07:00", "stay_id": "S0037"}
+{"ts": "2026-12-03T15:05:59+01:00", "room": "106", "kind": "extra_towels", "detail": "", "stay_id": "S0037"}
+{"ts": "2026-12-03T16:56:40+01:00", "room": "106", "kind": "iron", "detail": "", "stay_id": "S0037"}
+{"ts": "2026-12-03T17:41:54+01:00", "room": "201", "kind": "spa_booking", "detail": "18:30", "stay_id": "S0009"}
+{"ts": "2026-12-03T18:07:50+01:00", "room": "108", "kind": "late_checkout", "detail": "13:00", "stay_id": "S0039"}
+{"ts": "2026-12-03T18:31:08+01:00", "room": "108", "kind": "taxi", "detail": "20:00 SBB station", "stay_id": "S0039"}
+{"ts": "2026-12-03T19:59:47+01:00", "room": "409", "kind": "taxi", "detail": "08:30 SBB station", "stay_id": "S0034"}
+{"ts": "2026-12-03T20:14:41+01:00", "room": "205", "kind": "taxi", "detail": "07:00 SBB station", "stay_id": "S0013"}
+{"ts": "2026-12-03T21:11:30+01:00", "room": "406", "kind": "wake_up", "detail": "07:15", "stay_id": "S0031"}
+{"ts": "2026-12-03T22:44:34+01:00", "room": "304", "kind": "wake_up", "detail": "06:15", "stay_id": "S0021"}
+{"ts": "2026-12-04T15:46:52+01:00", "room": "409", "kind": "table_booking", "detail": "19:30", "stay_id": "S0034"}
+{"ts": "2026-12-04T15:59:24+01:00", "room": "201", "kind": "extra_towels", "detail": "", "stay_id": "S0009"}
+{"ts": "2026-12-04T16:25:16+01:00", "room": "310", "kind": "parking", "detail": "", "stay_id": "S0026"}
+{"ts": "2026-12-04T16:35:18+01:00", "room": "102", "kind": "extra_pillow", "detail": "", "stay_id": "S0002"}
+{"ts": "2026-12-04T16:41:50+01:00", "room": "108", "kind": "spa_booking", "detail": "12:00", "stay_id": "S0007"}
+{"ts": "2026-12-04T16:42:16+01:00", "room": "104", "kind": "luggage_storage", "detail": "", "stay_id": "S0004"}
+{"ts": "2026-12-04T16:48:32+01:00", "room": "102", "kind": "taxi", "detail": "18:30 airport", "stay_id": "S0002"}
+{"ts": "2026-12-04T16:51:29+01:00", "room": "408", "kind": "taxi", "detail": "11:00 SBB station", "stay_id": "S0033"}
+{"ts": "2026-12-04T16:51:37+01:00", "room": "308", "kind": "taxi", "detail": "14:30 SBB station", "stay_id": "S0024"}
+{"ts": "2026-12-04T17:07:45+01:00", "room": "104", "kind": "table_booking", "detail": "18:30", "stay_id": "S0004"}
+{"ts": "2026-12-04T17:10:01+01:00", "room": "107", "kind": "taxi", "detail": "06:00 airport", "stay_id": "S0006"}
+{"ts": "2026-12-04T17:11:54+01:00", "room": "404", "kind": "extra_pillow", "detail": "", "stay_id": "S0029"}
+{"ts": "2026-12-04T17:13:36+01:00", "room": "105", "kind": "iron", "detail": "", "stay_id": "S0005"}
+{"ts": "2026-12-04T17:18:16+01:00", "room": "404", "kind": "luggage_storage", "detail": "", "stay_id": "S0029"}
+{"ts": "2026-12-04T17:19:49+01:00", "room": "306", "kind": "extra_pillow", "detail": "", "stay_id": "S0022"}
+{"ts": "2026-12-04T17:27:03+01:00", "room": "402", "kind": "table_booking", "detail": "19:00", "stay_id": "S0027"}
+{"ts": "2026-12-04T17:33:00+01:00", "room": "306", "kind": "taxi", "detail": "12:30 airport", "stay_id": "S0022"}
+{"ts": "2026-12-04T17:34:51+01:00", "room": "403", "kind": "extra_pillow", "detail": "", "stay_id": "S0028"}
+{"ts": "2026-12-04T17:38:18+01:00", "room": "404", "kind": "taxi", "detail": "12:30 city centre", "stay_id": "S0029"}

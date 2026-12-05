@@ -1,0 +1,51 @@
+/* Slide 1: the dark lobby. Every rule is scoped to this slide. Flat shapes, transform/opacity motion only. */
+
+[data-slide="01-lockout"] .c1-scene { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+
+/* the counter: one flat shape, darker than the night field */
+[data-slide="01-lockout"] .c1-counter { position: absolute; left: 0; right: 0; top: 712px; bottom: 0; z-index: 3; background: #260807; }
+
+[data-slide="01-lockout"] .c1-counter-top { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: #3A110D; }
+
+/* the desk bell, unlit: outline in the field's soft ink, dimmed */
+[data-slide="01-lockout"] .c1-bellbox { position: absolute; left: 96px; top: 622px; width: 128px; height: 90px; z-index: 4; }
+[data-slide="01-lockout"] .c1-bellbox { transform-origin: 50% 92%; }
+[data-slide="01-lockout"] .c1-ding { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; }
+[data-slide="01-lockout"] .c1-bell { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--c-field-ink); stroke-width: 5; stroke-linecap: square; stroke-linejoin: miter; opacity: .82; }
+
+/* the desk's paper sign, taped to the counter front: dim, as everything in the dark lobby */
+[data-slide="01-lockout"] .c1-sign {
+  position: absolute; left: 104px; top: 770px; z-index: 4; display: flex; flex-direction: column; gap: 4px;
+  padding: 14px 22px 16px; border-radius: 4px; background: #B7A79D; color: #171211; transform: rotate(-2.5deg);
+}
+[data-slide="01-lockout"] .c1-sign::before { content: ""; position: absolute; left: 50%; top: -11px; width: 66px; height: 22px; margin-left: -33px; background: rgba(236, 227, 219, .32); }
+[data-slide="01-lockout"] .c1-sign-k { font-size: var(--fs-s); font-weight: 600; line-height: 1.15; color: #3F3531; }
+[data-slide="01-lockout"] .c1-sign-t { font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.1; letter-spacing: -0.01em; white-space: nowrap; }
+
+/* Hemy, behind the counter (left and size are set from the art's aspect in JS) */
+[data-slide="01-lockout"] .c1-hemy { position: absolute; left: 190px; bottom: 248px; width: 560px; height: 560px; z-index: 2; }
+[data-slide="01-lockout"] .c1-hemy.is-card { left: 262px; bottom: 258px; }
+
+/* her key card, in her hand, held out toward the desk */
+[data-slide="01-lockout"] .c1-hand { position: absolute; left: 536px; top: 772px; z-index: 5; transform: rotate(-8deg); transform-origin: 50% 100%; }
+[data-slide="01-lockout"] .c1-card { box-shadow: inset 0 0 0 2px rgba(243, 231, 222, .24); }
+
+/* the work column */
+[data-slide="01-lockout"] .c1-clock { margin: 0 0 40px -0.045em; color: var(--c-ink); }
+[data-slide="01-lockout"] .c1-min { display: inline-block; transform-origin: 50% 62%; }
+[data-slide="01-lockout"] .c1-facts { margin-top: 48px; display: flex; flex-direction: column; gap: 26px; max-width: 860px; }
+[data-slide="01-lockout"] .c1-fact { font-size: var(--fs-m); line-height: 1.25; color: var(--c-ink); }
+[data-slide="01-lockout"] .c1-fact .n { font-weight: 640; }
+[data-slide="01-lockout"] .c1-src { margin-top: 2px; font-size: var(--fs-s); line-height: 1.3; color: var(--c-ink-soft); }
+
+/* With motion off (print, ?motion=0, reduced motion) the placeholder's z's would vanish: keep them, still. */
+html[data-mode="print"] [data-slide="01-lockout"] .hm-ph[data-s="sleep"] .hm-ph-z,
+html[data-motion="off"] [data-slide="01-lockout"] .hm-ph[data-s="sleep"] .hm-ph-z { opacity: .7; }
+html[data-mode="print"] [data-slide="01-lockout"] .hm-ph[data-s="sleep"] .hm-ph-z + .hm-ph-z,
+html[data-motion="off"] [data-slide="01-lockout"] .hm-ph[data-s="sleep"] .hm-ph-z + .hm-ph-z { opacity: .5; }
+@media (prefers-reduced-motion: reduce) {
+  [data-slide="01-lockout"] .hm-ph[data-s="sleep"] .hm-ph-z { opacity: .7; }
+}
+
+/* fix pass, Sat 03:00: print-only subtitle (the PDF has no narrator) */
+[data-slide="01-lockout"] .c1-printsub { margin: 28px 0 0; max-width: 860px; font-size: var(--fs-m); line-height: 1.3; font-weight: 600; color: var(--c-ink); }

@@ -1,0 +1,117 @@
+{
+ "ok": true,
+ "clip": "open",
+ "marks": {
+  "s1-open": 0.562
+ },
+ "end": 12.465,
+ "notes": [],
+ "errors": [],
+ "shot_at": "2026-12-05T11:08:56.739Z",
+ "anim": [
+  {
+   "t": 0.06,
+   "on": [
+    "hm-state-sleep"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 0.76,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-wake"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 2.36,
+   "on": [
+    "hm-state-sleep",
+    "hm-play-wake",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 2.37,
+   "on": [
+    "hm-state-sleep",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 2.37,
+   "on": [
+    "hm-state-sleep",
+    "hm-speaking",
+    "hm-play-greet"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 3.97,
+   "on": [
+    "hm-state-sleep",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 3.97,
+   "on": [
+    "hm-speaking",
+    "hm-state-listen"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 4.26,
+   "on": [
+    "hm-speaking",
+    "hm-state-talk"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 6.46,
+   "on": [
+    "hm-speaking",
+    "hm-state-listen"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 6.58,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 6.76,
+   "on": [
+    "hm-state-listen",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 6.96,
+   "on": [
+    "hm-speaking",
+    "hm-state-sad"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 11.8,
+   "on": [
+    "hm-state-sad"
+   ],
+   "where": "card"
+  }
+ ],
+ "apertus": []
+}

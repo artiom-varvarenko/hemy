@@ -1,0 +1,98 @@
+{
+  "assumptions": {
+    "tokens_per_dialogue": 5000,
+    "input_tokens": 4000.0,
+    "output_tokens": 1000,
+    "lockouts_per_month": 21.67,
+    "rooms": 20,
+    "checkins_per_month_EST": 210.0,
+    "tokens_per_checkin_EST": 3000,
+    "kwh_chf_EST": 0.3,
+    "amortisation_months_EST": 36,
+    "helbling_budget": "'two or three euros per room' / 'cannot charge more than 200 euros per month' for 20 rooms (workshop, said)"
+  },
+  "option_A_swiss_api": {
+    "keera_stepping_stone_apertus_v1.5_8b": {
+      "chf_per_verification": 0.00018,
+      "chf_per_month_lockouts_only": 0.0039,
+      "chf_per_month_incl_checkin_memory": 0.0266,
+      "chf_per_room_per_month": 0.0013,
+      "source": "https://keera.ch/models (read 4 Dec 2026)",
+      "tag": "READ"
+    },
+    "infomaniak_apertus_v1.5_70b": {
+      "chf_per_verification": 0.0053,
+      "chf_per_month_lockouts_only": 0.1148,
+      "chf_per_month_incl_checkin_memory": 0.7826,
+      "chf_per_room_per_month": 0.0391,
+      "source": "https://www.infomaniak.com/en/hosting/ai-services/prices (read 4 Dec 2026)",
+      "tag": "READ"
+    },
+    "keera_infomaniak_apertus_v1.5_70b": {
+      "chf_per_verification": 0.005936,
+      "chf_per_month_lockouts_only": 0.1286,
+      "chf_per_month_incl_checkin_memory": 0.8765,
+      "chf_per_room_per_month": 0.0438,
+      "source": "https://keera.ch/models (read 4 Dec 2026)",
+      "tag": "READ"
+    },
+    "phoeniqs_apertus_v1.5_70b_base_plan": {
+      "chf_per_verification": 0.0053,
+      "chf_per_month_lockouts_only": 0.1148,
+      "chf_per_month_incl_checkin_memory": 50.0,
+      "chf_per_room_per_month": 2.5,
+      "source": "https://phoeniqs.com/en/ai/phoeniqs-ai-model-service (read 4 Dec 2026)",
+      "tag": "READ fixed fee, EST token rate"
+    }
+  },
+  "option_B_onprem_box": {
+    "jetson_orin_nano_super_8gb": {
+      "capex_chf": 995.0,
+      "chf_per_month": 29.79,
+      "chf_per_room_per_month": 1.489,
+      "chf_per_verification_if_box_only_for_lockouts": 1.375,
+      "decode_tok_s": "~15-19 EST (Llama 3.1 8B 19.1 tok/s READ; Apertus Q4_K_M 5.06 GB in 8 GB shared RAM is tight)",
+      "price_tag": "READ CHF 920 excl. VAT guide price + 8.1 % VAT",
+      "source": "https://brevity.ch/en/robotics/ai-hardware/nvidia-jetson-orin-nano-super (read 4 Dec 2026)"
+    },
+    "mini_pc_plus_rtx3060_12gb": {
+      "capex_chf": 1029,
+      "chf_per_month": 38.3,
+      "chf_per_room_per_month": 1.915,
+      "chf_per_verification_if_box_only_for_lockouts": 1.768,
+      "decode_tok_s": "~40-50 EST (RTX 3060 360 GB/s; same bandwidth class as RX 7600 at 58-61 tok/s on 7B Q4_0)",
+      "price_tag": "READ GPU CHF 429 new minimum; EST CHF 600 for a small PC with PCIe slot and PSU",
+      "source": "https://gpupricehistory.com/ch/rtx-3060 (updated 27 Nov 2026)"
+    },
+    "mac_mini_m4_16gb": {
+      "capex_chf": 1009,
+      "chf_per_month": 29.76,
+      "chf_per_room_per_month": 1.488,
+      "chf_per_verification_if_box_only_for_lockouts": 1.373,
+      "decode_tok_s": "~15-20 EST (M4 120 GB/s; scaled from bandwidth)",
+      "price_tag": "READ toppreise.ch: 11 offers from CHF 1,009 excl. shipping (cheapest variant of the M4 series; RAM of that variant not shown)",
+      "source": "https://www.toppreise.ch/produktserie/Mac_mini_M4_Late_2024-pc-s80776 (read 4 Dec 2026)"
+    }
+  },
+  "option_C_cpu_only": {
+    "capex_chf": 0,
+    "extra_watts_during_dialogue": 45,
+    "minutes_per_dialogue": 4.0,
+    "decode_tok_s": "~6-10 EST (dual-channel DDR5 ~60-90 GB/s / 5.06 GB)",
+    "prompt_tok_s": "~40-100 EST",
+    "chf_per_month": 0.0195,
+    "chf_per_room_per_month": 0.00097,
+    "note": "Near-zero cost but 1,000 output tokens at ~8 tok/s = ~2 min of generation per lockout: too slow for a live dialogue unless outputs are short and the question bank is pre-generated."
+  },
+  "sources": {
+    "keera_models": "https://keera.ch/models (read 4 Dec 2026)",
+    "infomaniak_prices": "https://www.infomaniak.com/en/hosting/ai-services/prices (read 4 Dec 2026)",
+    "phoeniqs": "https://phoeniqs.com/en/ai/phoeniqs-ai-model-service (read 4 Dec 2026)",
+    "jetson_price": "https://brevity.ch/en/robotics/ai-hardware/nvidia-jetson-orin-nano-super (read 4 Dec 2026)",
+    "jetson_speed": "https://developer.nvidia.com/blog/nvidia-jetpack-6-2-brings-super-mode-to-nvidia-jetson-orin-nano-and-jetson-orin-nx-modules (Table 4)",
+    "rtx3060_price": "https://gpupricehistory.com/ch/rtx-3060 (updated 27 Nov 2026)",
+    "m1max_speed": "https://github.com/ggml-org/llama.cpp/discussions/4167",
+    "mac_mini_price": "https://www.toppreise.ch/produktserie/Mac_mini_M4_Late_2024-pc-s80776 (read 4 Dec 2026)",
+    "vulkan_speed": "https://github.com/ggml-org/llama.cpp/discussions/10879"
+  }
+}

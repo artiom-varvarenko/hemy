@@ -1,0 +1,1722 @@
+[
+ {
+  "stay_id": "S0001",
+  "booking_ref": "HAPCF5",
+  "room": "101",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Nina",
+    "last": "Becker"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "before 15:00",
+  "email_masked": "n•••@example.org",
+  "lang": "it",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T14:14:03+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0002",
+  "booking_ref": "HAMGNZ",
+  "room": "102",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Yves",
+    "last": "Fischer"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "y•••@mail.example.ch",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:20:29+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0003",
+  "booking_ref": "HAUEH4",
+  "room": "103",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Julia",
+    "last": "Moser"
+   },
+   {
+    "first": "Tim",
+    "last": "Moser"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "phone",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [
+   "high floor"
+  ],
+  "card_type": "cash deposit",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "j•••@example.org",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:48:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0004",
+  "booking_ref": "HA6U2Y",
+  "room": "104",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Reto",
+    "last": "Wyss"
+   },
+   {
+    "first": "Sara",
+    "last": "Wyss"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-07",
+  "nights": 3,
+  "channel": "Expedia",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "r•••@example.org",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:26:16+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0005",
+  "booking_ref": "HAQKFM",
+  "room": "105",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Ana",
+    "last": "Steiner"
+   },
+   {
+    "first": "Lukas",
+    "last": "Bonvin"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Expedia",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "TWINT",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "a•••@example.com",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:58:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0006",
+  "booking_ref": "HADNEP",
+  "room": "107",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Charlotte",
+    "last": "Sutter"
+   },
+   {
+    "first": "James",
+    "last": "Sutter"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "c•••@example.com",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:50:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0007",
+  "booking_ref": "HAKGXS",
+  "room": "108",
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Jonas",
+    "last": "Lefebvre"
+   },
+   {
+    "first": "Chiara",
+    "last": "Martin"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "j•••@example.net",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:06:48+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0008",
+  "booking_ref": "HAQNR3",
+  "room": "109",
+  "room_type": "Superior double, Rhine view",
+  "guests": [
+   {
+    "first": "Lars",
+    "last": "Gerber"
+   },
+   {
+    "first": "Nicole",
+    "last": "Gerber"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "company booking",
+  "booked_by": "company",
+  "price_band": "over CHF 260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "l•••@example.org",
+  "lang": "it",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:00:16+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0009",
+  "booking_ref": "HANXP8",
+  "room": "201",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Julia",
+    "last": "Rossi"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-02",
+  "departure": "2026-12-06",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [
+   "high floor"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "j•••@example.org",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-02T21:51:30+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0010",
+  "booking_ref": "HAJBK7",
+  "room": "202",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Julia",
+    "last": "Lombardi"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "company booking",
+  "booked_by": "company",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [
+   "parking space"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "j•••@example.net",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:05:00+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0011",
+  "booking_ref": "HAWS4J",
+  "room": "203",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Martin",
+    "last": "Baumann"
+   },
+   {
+    "first": "Noah",
+    "last": "Baumann"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-01",
+  "departure": "2026-12-05",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [
+   "early check-in"
+  ],
+  "card_type": "TWINT",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "m•••@mail.example.ch",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-01T15:33:34+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0012",
+  "booking_ref": "HADW8G",
+  "room": "204",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Gabriel",
+    "last": "Sutter"
+   },
+   {
+    "first": "Thomas",
+    "last": "Sutter"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Expedia",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "before 15:00",
+  "email_masked": "g•••@example.org",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T13:08:28+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0013",
+  "booking_ref": "HASN6J",
+  "room": "205",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Corinne",
+    "last": "Becker"
+   },
+   {
+    "first": "Silvia",
+    "last": "Silva"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-05",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "c•••@mail.example.ch",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T18:31:57+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0014",
+  "booking_ref": "HAQL53",
+  "room": "206",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Nicole",
+    "last": "Martin"
+   },
+   {
+    "first": "Nina",
+    "last": "Martin"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-05",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "American Express",
+  "arrival_window": "after 21:00",
+  "email_masked": "n•••@example.org",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T21:04:24+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0015",
+  "booking_ref": "HAMTJ5",
+  "room": "207",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Daniel",
+    "last": "Kälin"
+   },
+   {
+    "first": "Simon",
+    "last": "Kälin"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-08",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": false,
+  "special_requests": [
+   "high floor"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "after 21:00",
+  "email_masked": "d•••@mail.example.ch",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T14:28:11+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0016",
+  "booking_ref": "HA7AX4",
+  "room": "208",
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Nicole",
+    "last": "Huber"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "n•••@example.com",
+  "lang": "it",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:53:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0017",
+  "booking_ref": "HAABN8",
+  "room": "209",
+  "room_type": "Superior double, Rhine view",
+  "guests": [
+   {
+    "first": "Elena",
+    "last": "Bauer"
+   },
+   {
+    "first": "Lukas",
+    "last": "Bauer"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [
+   "early check-in"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "e•••@mail.example.ch",
+  "lang": "it",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:55:14+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0018",
+  "booking_ref": "HAS5LD",
+  "room": "301",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Luca",
+    "last": "Steiner"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [
+   "early check-in"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "l•••@example.com",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T15:40:17+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0019",
+  "booking_ref": "HA2F8T",
+  "room": "302",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Martin",
+    "last": "Roth"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-05",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "before 15:00",
+  "email_masked": "m•••@example.net",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T13:50:01+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0020",
+  "booking_ref": "HAKC5J",
+  "room": "303",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Oliver",
+    "last": "Kowalski"
+   },
+   {
+    "first": "Fabian",
+    "last": "Girard"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "TWINT",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "o•••@example.org",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:13:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0021",
+  "booking_ref": "HA7EFE",
+  "room": "304",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Anna",
+    "last": "Hofmann"
+   },
+   {
+    "first": "Mia",
+    "last": "García"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-01",
+  "departure": "2026-12-06",
+  "nights": 5,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [
+   "feather-free pillows"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "a•••@example.com",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-01T16:57:31+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0022",
+  "booking_ref": "HAVJA8",
+  "room": "306",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Manon",
+    "last": "Fischer"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [
+   "late arrival"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "m•••@example.net",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:01:16+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0023",
+  "booking_ref": "HAT2PP",
+  "room": "307",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Felix",
+    "last": "Müller"
+   },
+   {
+    "first": "Eva",
+    "last": "Müller"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [
+   "high floor"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "after 21:00",
+  "email_masked": "f•••@example.net",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:14:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0024",
+  "booking_ref": "HAAWX3",
+  "room": "308",
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Emma",
+    "last": "Costa"
+   },
+   {
+    "first": "Katarzyna",
+    "last": "Costa"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-01",
+  "departure": "2026-12-05",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [
+   "parking space"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "e•••@example.net",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-01T20:30:04+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0025",
+  "booking_ref": "HANZ5B",
+  "room": "309",
+  "room_type": "Superior double, Rhine view",
+  "guests": [
+   {
+    "first": "Hannah",
+    "last": "Novak"
+   },
+   {
+    "first": "Gabriel",
+    "last": "Novak"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-02",
+  "departure": "2026-12-06",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "over CHF 260",
+  "breakfast": false,
+  "special_requests": [
+   "parking space"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "h•••@example.org",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-02T16:55:39+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0026",
+  "booking_ref": "HA3RV8",
+  "room": "310",
+  "room_type": "Family room, courtyard",
+  "guests": [
+   {
+    "first": "Hugo",
+    "last": "Bianchi"
+   },
+   {
+    "first": "Hannah",
+    "last": "Bianchi"
+   },
+   {
+    "first": "Leo",
+    "last": "Bianchi"
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "company booking",
+  "booked_by": "company",
+  "price_band": "over CHF 260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "h•••@example.com",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:19:16+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0027",
+  "booking_ref": "HAZSNB",
+  "room": "402",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Hugo",
+    "last": "Brunner"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "h•••@mail.example.ch",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:07:17+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0028",
+  "booking_ref": "HAVBJC",
+  "room": "403",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Oliver",
+    "last": "Moser"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [
+   "parking space"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "o•••@example.org",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:15:54+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0029",
+  "booking_ref": "HA7FCA",
+  "room": "404",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Simon",
+    "last": "García"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "travel agent",
+  "booked_by": "agent",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [
+   "early check-in"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "s•••@example.com",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T17:02:16+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0030",
+  "booking_ref": "HA7TWR",
+  "room": "405",
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Lena",
+    "last": "Zimmermann"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-07",
+  "nights": 4,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "cash deposit",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "l•••@example.net",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T16:47:05+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0031",
+  "booking_ref": "HAAUEP",
+  "room": "406",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Tomasz",
+    "last": "Rochat"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-05",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [
+   "quiet room"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "t•••@example.net",
+  "lang": "fr",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T17:06:39+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0032",
+  "booking_ref": "HADDM3",
+  "room": "407",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Charlotte",
+    "last": "Fischer"
+   },
+   {
+    "first": "Anna",
+    "last": "Fischer"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-08",
+  "nights": 4,
+  "channel": "travel agent",
+  "booked_by": "agent",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "before 15:00",
+  "email_masked": "c•••@example.org",
+  "lang": "it",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T13:23:41+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0033",
+  "booking_ref": "HATFY4",
+  "room": "408",
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Pablo",
+    "last": "Rochat"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-06",
+  "nights": 3,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [
+   "quiet room",
+   "high floor"
+  ],
+  "card_type": "TWINT",
+  "arrival_window": "before 15:00",
+  "email_masked": "p•••@mail.example.ch",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T13:25:23+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0034",
+  "booking_ref": "HADSNE",
+  "room": "409",
+  "room_type": "Superior double, Rhine view",
+  "guests": [
+   {
+    "first": "Pascal",
+    "last": "Bianchi"
+   },
+   {
+    "first": "Amelia",
+    "last": "Bianchi"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-05",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "over CHF 260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "cash deposit",
+  "arrival_window": "before 15:00",
+  "email_masked": "p•••@example.org",
+  "lang": "de",
+  "status": "in_house",
+  "checked_in_at": "2026-12-03T13:40:59+01:00",
+  "checked_in_via": "hemy",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0035",
+  "booking_ref": "HA9J9M",
+  "room": "410",
+  "room_type": "Family room, courtyard",
+  "guests": [
+   {
+    "first": "Simon",
+    "last": "Zimmermann"
+   },
+   {
+    "first": "Corinne",
+    "last": "Martin"
+   },
+   {
+    "first": "Zoe",
+    "last": "Zimmermann"
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "company booking",
+  "booked_by": "company",
+  "price_band": "over CHF 260",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "American Express",
+  "arrival_window": "after 21:00",
+  "email_masked": "s•••@example.com",
+  "lang": "en",
+  "status": "in_house",
+  "checked_in_at": "2026-12-04T16:30:16+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0036",
+  "booking_ref": "HAL5GE",
+  "room": "401",
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Laura",
+    "last": "Weber"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-04",
+  "nights": 1,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "l•••@mail.example.ch",
+  "lang": "de",
+  "status": "checked_out",
+  "checked_in_at": "2026-12-03T22:00:47+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic",
+  "checked_out_at": "2026-12-04T07:49:00+01:00"
+ },
+ {
+  "stay_id": "S0037",
+  "booking_ref": "HAN6RM",
+  "room": "106",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Francesca",
+    "last": "de Vries"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-02",
+  "departure": "2026-12-04",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [
+   "early check-in"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "f•••@mail.example.ch",
+  "lang": "de",
+  "status": "checked_out",
+  "checked_in_at": "2026-12-02T20:14:14+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic",
+  "checked_out_at": "2026-12-04T07:41:00+01:00"
+ },
+ {
+  "stay_id": "S0038",
+  "booking_ref": "HACUQH",
+  "room": "210",
+  "room_type": "Family room, courtyard",
+  "guests": [
+   {
+    "first": "Lena",
+    "last": "Schneider"
+   },
+   {
+    "first": "Corinne",
+    "last": "Zimmermann"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-02",
+  "departure": "2026-12-04",
+  "nights": 2,
+  "channel": "phone",
+  "booked_by": "guest",
+  "price_band": "over CHF 260",
+  "breakfast": false,
+  "special_requests": [
+   "quiet room"
+  ],
+  "card_type": "Visa",
+  "arrival_window": "after 21:00",
+  "email_masked": "l•••@example.com",
+  "lang": "de",
+  "status": "checked_out",
+  "checked_in_at": "2026-12-02T21:01:06+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic",
+  "checked_out_at": "2026-12-04T09:13:00+01:00"
+ },
+ {
+  "stay_id": "S0039",
+  "booking_ref": "HAPAW4",
+  "room": "108",
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Elias",
+    "last": "Fischer"
+   },
+   {
+    "first": "Martin",
+    "last": "Schmid"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-04",
+  "nights": 1,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "e•••@mail.example.ch",
+  "lang": "en",
+  "status": "checked_out",
+  "checked_in_at": "2026-12-03T13:50:42+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic",
+  "checked_out_at": "2026-12-04T08:40:00+01:00"
+ },
+ {
+  "stay_id": "S0040",
+  "booking_ref": "HAVY44",
+  "room": "207",
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Francesca",
+    "last": "Ferrari"
+   },
+   {
+    "first": "Tomasz",
+    "last": "Novak"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-03",
+  "departure": "2026-12-04",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [
+   "late arrival"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "after 21:00",
+  "email_masked": "f•••@mail.example.ch",
+  "lang": "de",
+  "status": "checked_out",
+  "checked_in_at": "2026-12-03T16:48:07+01:00",
+  "checked_in_via": "desk",
+  "participant": null,
+  "source": "synthetic",
+  "checked_out_at": "2026-12-04T07:25:00+01:00"
+ },
+ {
+  "stay_id": "S0041",
+  "booking_ref": "HAK3FZ",
+  "room": null,
+  "room_type": "Single, courtyard",
+  "guests": [
+   {
+    "first": "Sophie",
+    "last": "Sutter"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "before 15:00",
+  "email_masked": "s•••@example.com",
+  "lang": "it",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0042",
+  "booking_ref": "HA8WD2",
+  "room": null,
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Andreas",
+    "last": "Ammann"
+   },
+   {
+    "first": "Tim",
+    "last": "Ammann"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "travel agent",
+  "booked_by": "agent",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [
+   "feather-free pillows"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "after 21:00",
+  "email_masked": "a•••@example.com",
+  "lang": "en",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0043",
+  "booking_ref": "HAL2YH",
+  "room": null,
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Thomas",
+    "last": "Lefebvre"
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "solo": true,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 150–200",
+  "breakfast": false,
+  "special_requests": [
+   "quiet room"
+  ],
+  "card_type": "Maestro/debit",
+  "arrival_window": "before 15:00",
+  "email_masked": "t•••@example.org",
+  "lang": "en",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0044",
+  "booking_ref": "HAZ66M",
+  "room": null,
+  "room_type": "Twin, street",
+  "guests": [
+   {
+    "first": "Tim",
+    "last": "Martin"
+   },
+   {
+    "first": "Katarzyna",
+    "last": "Martin"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-05",
+  "nights": 1,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "under CHF 150",
+  "breakfast": false,
+  "special_requests": [],
+  "card_type": "Visa",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "t•••@mail.example.ch",
+  "lang": "fr",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0045",
+  "booking_ref": "HACCJF",
+  "room": null,
+  "room_type": "Superior double, Rhine view",
+  "guests": [
+   {
+    "first": "Léa",
+    "last": "Weber"
+   },
+   {
+    "first": "Ingrid",
+    "last": "Weber"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-07",
+  "nights": 3,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "over CHF 260",
+  "breakfast": true,
+  "special_requests": [
+   "quiet room"
+  ],
+  "card_type": "American Express",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "l•••@mail.example.ch",
+  "lang": "en",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0046",
+  "booking_ref": "HALQEY",
+  "room": null,
+  "room_type": "Family room, courtyard",
+  "guests": [
+   {
+    "first": "Chiara",
+    "last": "Weber"
+   },
+   {
+    "first": "Andreas",
+    "last": "Weber"
+   },
+   {
+    "first": "Tim",
+    "last": "Weber"
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "Booking.com",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "18:00–21:00",
+  "email_masked": "c•••@mail.example.ch",
+  "lang": "de",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0047",
+  "booking_ref": "HA3LTW",
+  "room": null,
+  "room_type": "Double, street",
+  "guests": [
+   {
+    "first": "Alessandro",
+    "last": "Jansen"
+   },
+   {
+    "first": "Silvia",
+    "last": "Jansen"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-07",
+  "nights": 3,
+  "channel": "direct (hotel website)",
+  "booked_by": "guest",
+  "price_band": "CHF 200–260",
+  "breakfast": true,
+  "special_requests": [
+   "quiet room"
+  ],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "a•••@example.net",
+  "lang": "it",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ },
+ {
+  "stay_id": "S0048",
+  "booking_ref": "HA2ZKZ",
+  "room": null,
+  "room_type": "Double, courtyard",
+  "guests": [
+   {
+    "first": "Giulia",
+    "last": "Schneider"
+   },
+   {
+    "first": "Yves",
+    "last": "Ferrari"
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "solo": false,
+  "arrival": "2026-12-04",
+  "departure": "2026-12-06",
+  "nights": 2,
+  "channel": "company booking",
+  "booked_by": "company",
+  "price_band": "CHF 150–200",
+  "breakfast": true,
+  "special_requests": [],
+  "card_type": "Mastercard",
+  "arrival_window": "15:00–18:00",
+  "email_masked": "g•••@example.org",
+  "lang": "de",
+  "status": "booked",
+  "checked_in_at": null,
+  "checked_in_via": null,
+  "participant": null,
+  "source": "synthetic"
+ }
+]

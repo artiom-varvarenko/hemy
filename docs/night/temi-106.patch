@@ -1,0 +1,14 @@
+--- a/src/web/kiosk/kiosk.js
++++ b/src/web/kiosk/kiosk.js
+@@ -1511,7 +1511,10 @@
+   await sleep(REDUCED ? 0 : 180);
+   if (!REDUCED) {
+     const u = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--u')) || 12;
+-    try { await block.animate([{ transform: 'none', opacity: 1 }, { transform: `translateX(${-4 * u}px)`, opacity: 0 }], { duration: 220, easing: 'cubic-bezier(.4,0,1,1)', fill: 'forwards' }).finished; } catch (e) { /* ignore */ }
++    const away = block.animate([{ transform: 'none', opacity: 1 }, { transform: `translateX(${-4 * u}px)`, opacity: 0 }], { duration: 220, easing: 'cubic-bezier(.4,0,1,1)', fill: 'forwards' });
++    try { await away.finished; } catch (e) { /* ignore */ }
++    block.style.opacity = '0';
++    away.cancel();   // Chrome 106: a filled animation cancelled later at the next question can leave the block invisible
+   }
+   block.style.opacity = '0';
+   if (hemy) hemy.setState('think');

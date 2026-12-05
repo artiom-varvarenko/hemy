@@ -1,0 +1,12 @@
+{
+ "seed": 41,
+ "hotel_seed": 11,
+ "mode": "live",
+ "model": "apertus-v1-5-8b",
+ "base_url": "<KEERA_BASE_URL>",
+ "generations": 316,
+ "http_calls": 317,
+ "sessions": 86,
+ "wall_s": 53.9,
+ "finished": "2026-12-05T12:08:42+01:00"
+}

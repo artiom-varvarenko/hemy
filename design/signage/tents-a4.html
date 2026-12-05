@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hotel Apertus table tents: fold each A4 sheet in half</title>
+<link rel="stylesheet" href="signs.css">
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  .sheet { width: 210mm; height: 297mm; break-after: page; overflow: hidden; background: var(--red); }
+  .sheet:last-child { break-after: auto; }
+  .page { width: 210mm; height: 148.5mm; }
+  .page.top { transform: rotate(180deg); }
+  .lmark { position: absolute; left: 12mm; top: calc(12mm - 0.1 * 5.6mm); font-size: 5.6mm; }
+  .pict { position: absolute; color: var(--ink); }
+</style>
+</head>
+<body>
+<!-- Print at 100% on A4, fold along the middle, stand it on the table. -->
+<section class="sheet">
+<main class="page top" data-unit="mm">
+  <div class="mark lmark"><i></i><span>Hotel</span><b>Apertus</b><span>Basel</span></div>
+  <svg class="pg pict" viewBox="7 2 34 44" style="width:calc(34 * 1.583mm); height:calc(44 * 1.583mm); right:12mm; top:12mm">
+    <rect x="9" y="4" width="30" height="40" rx="2"/><path d="M11 15 H37 M33 20 V27"/><path class="f" d="M17 21 H21 V24 L23 27 V39 H15 V27 L17 24 Z"/><rect class="f" x="25" y="31" width="8" height="8"/>
+  </svg>
+  <h1 class="name abs" data-fit="186 label" data-x="12" data-base="136">MINIBAR</h1>
+</main>
+<main class="page" data-unit="mm">
+  <div class="mark lmark"><i></i><span>Hotel</span><b>Apertus</b><span>Basel</span></div>
+  <svg class="pg pict" viewBox="7 2 34 44" style="width:calc(34 * 1.583mm); height:calc(44 * 1.583mm); right:12mm; top:12mm">
+    <rect x="9" y="4" width="30" height="40" rx="2"/><path d="M11 15 H37 M33 20 V27"/><path class="f" d="M17 21 H21 V24 L23 27 V39 H15 V27 L17 24 Z"/><rect class="f" x="25" y="31" width="8" height="8"/>
+  </svg>
+  <h1 class="name abs" data-fit="186 label" data-x="12" data-base="136">MINIBAR</h1>
+</main>
+</section>
+<section class="sheet">
+<main class="page top" data-unit="mm">
+  <div class="mark lmark"><i></i><span>Hotel</span><b>Apertus</b><span>Basel</span></div>
+  <svg class="pg pict" viewBox="8 4 32 40" style="width:calc(32 * 1.583mm); height:calc(40 * 1.583mm); right:12mm; top:12mm">
+    <path class="f" d="M8 4 H40 L26 21 V40 H34 V44 H14 V40 H22 V21 Z"/>
+  </svg>
+  <h1 class="name abs" data-fit="186 label" data-x="12" data-base="136">BAR</h1>
+</main>
+<main class="page" data-unit="mm">
+  <div class="mark lmark"><i></i><span>Hotel</span><b>Apertus</b><span>Basel</span></div>
+  <svg class="pg pict" viewBox="8 4 32 40" style="width:calc(32 * 1.583mm); height:calc(40 * 1.583mm); right:12mm; top:12mm">
+    <path class="f" d="M8 4 H40 L26 21 V40 H34 V44 H14 V40 H22 V21 Z"/>
+  </svg>
+  <h1 class="name abs" data-fit="186 label" data-x="12" data-base="136">BAR</h1>
+</main>
+</section>
+<script src="signs.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+[
+ {
+  "template": "room_service_time",
+  "lang": "en",
+  "guest_sees": "At about what time did you order room service?",
+  "reference": "At about what time did you order room service?",
+  "model_raw": "At about what time did you order room service?"
+ },
+ {
+  "template": "party",
+  "lang": "en",
+  "guest_sees": "Who is registered in your room?",
+  "reference": "Who is registered in your room?",
+  "model_raw": "Who is registered in your room?"
+ },
+ {
+  "template": "restaurant_dish",
+  "lang": "en",
+  "guest_sees": "Which of these did you have in our restaurant?",
+  "reference": "Which of these did you have in our restaurant?",
+  "model_raw": "Which of these did you have in our restaurant?"
+ },
+ {
+  "template": "minibar_drink",
+  "lang": "en",
+  "guest_sees": "Which drink did you take from the minibar?",
+  "reference": "Which drink did you take from the minibar?",
+  "model_raw": "Which drink did you take from the minibar?"
+ },
+ {
+  "template": "checkout_day",
+  "lang": "en",
+  "guest_sees": "On which day do you check out?",
+  "reference": "On which day do you check out?",
+  "model_raw": "On which day do you check out?"
+ },
+ {
+  "template": "taxi_destination",
+  "lang": "de",
+  "guest_sees": "Wohin fährt das bestellte Taxi Sie hin?",
+  "reference": "Wohin fährt Sie das bestellte Taxi?",
+  "model_raw": "Wohin fährt das bestellte Taxi Sie hin?"
+ },
+ {
+  "template": "card_type",
+  "lang": "de",
+  "guest_sees": "Welches Zahlungsmittel haben Sie bei uns als Kaution hinterlegt?",
+  "reference": "Welches Zahlungsmittel haben Sie bei uns als Depot hinterlegt?",
+  "model_raw": "Welches Zahlungsmittel haben Sie bei uns als Kaution hinterlegt?"
+ },
+ {
+  "template": "room_service_time",
+  "lang": "de",
+  "guest_sees": "Um welche Zeit etwa haben Sie beim Zimmerservice bestellt?",
+  "reference": "Um welche Zeit etwa haben Sie beim Zimmerservice bestellt?",
+  "model_raw": "Um welche Zeit etwa haben Sie beim Zimmerservice bestellt?"
+ },
+ {
+  "template": "party",
+  "lang": "de",
+  "guest_sees": "Wer ist in Ihrem Zimmer angemeldet?",
+  "reference": "Wer ist in Ihrem Zimmer angemeldet?",
+  "model_raw": "Wer ist in Ihrem Zimmer angemeldet?"
+ },
+ {
+  "template": "minibar_drink",
+  "lang": "de",
+  "guest_sees": "Welches Getränk haben Sie aus der Minibar genommen?",
+  "reference": "Welches Getränk haben Sie aus der Minibar genommen?",
+  "model_raw": "Welches Getränk haben Sie aus der Minibar genommen?"
+ },
+ {
+  "template": "card_type",
+  "lang": "fr",
+  "guest_sees": "Quel moyen de paiement avez-vous laissé en garantie ?",
+  "reference": "Quel moyen de paiement nous avez-vous laissé en garantie ?",
+  "model_raw": "Quel moyen de paiement avez-vous laissé en garantie ?"
+ },
+ {
+  "template": "checkout_day",
+  "lang": "fr",
+  "guest_sees": "Quel jour prévoyez-vous de partir ?",
+  "reference": "Quel jour partez-vous ?",
+  "model_raw": "Quel jour prévoyez-vous de partir ?"
+ },
+ {
+  "template": "room_service_time",
+  "lang": "fr",
+  "guest_sees": "Vers quelle heure avez-vous commandé au service en chambre ?",
+  "reference": "Vers quelle heure avez-vous commandé au service en chambre ?",
+  "model_raw": "Vers quelle heure avez-vous commandé au service en chambre ?"
+ },
+ {
+  "template": "hemy_topic",
+  "lang": "fr",
+  "guest_sees": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?",
+  "reference": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?",
+  "model_raw": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?"
+ },
+ {
+  "template": "bar_count",
+  "lang": "fr",
+  "guest_sees": "Combien d'articles figuraient sur votre dernière note au bar ?",
+  "reference": "Combien d'articles figuraient sur votre dernière note au bar ?",
+  "model_raw": "Combien d'articles figuraient sur votre dernière note au bar ?"
+ },
+ {
+  "template": "restaurant_dish",
+  "lang": "it",
+  "guest_sees": "Quale di questi piatti ha ordinato nel nostro ristorante?",
+  "reference": "Quale di questi piatti ha preso nel nostro ristorante?",
+  "model_raw": "Quale di questi piatti ha ordinato nel nostro ristorante?"
+ },
+ {
+  "template": "card_type",
+  "lang": "it",
+  "guest_sees": "Quale metodo di pagamento ha lasciato con noi come deposito?",
+  "reference": "Quale metodo di pagamento ci ha lasciato come deposito?",
+  "model_raw": "Quale metodo di pagamento ha lasciato con noi come deposito?"
+ },
+ {
+  "template": "party",
+  "lang": "it",
+  "guest_sees": "Chi è registrato nella Sua camera?",
+  "reference": "Chi è registrato nella Sua camera?",
+  "model_raw": "Chi è registrato nella Sua camera?"
+ },
+ {
+  "template": "taxi_destination",
+  "lang": "it",
+  "guest_sees": "Dove La porta il taxi che ha prenotato?",
+  "reference": "Dove La porta il taxi che ha prenotato?",
+  "model_raw": "Dove La porta il taxi che ha prenotato?"
+ },
+ {
+  "template": "room_service_time",
+  "lang": "it",
+  "guest_sees": "A che ora circa ha ordinato al servizio in camera?",
+  "reference": "A che ora circa ha ordinato al servizio in camera?",
+  "model_raw": "A che ora circa ha ordinato al servizio in camera?"
+ }
+]

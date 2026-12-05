@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemy · key card direction</title>
+<link rel="preload" href="fonts/Archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/InstrumentSans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="day">
+
+<!-- ============ attract: nobody there, Hemy invites ============ -->
+<section class="screen full" id="attract" data-time="day">
+  <div class="field" data-go="home">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="a-left">
+      <div class="t-xl clock js-clock" data-in style="--i:1">17:42</div>
+      <h1 class="t-l" data-in style="--i:2" data-t="attract.h">Hello, I’m Hemy.</h1>
+      <p class="t-m" data-in style="--i:3" data-t="attract.p">Tap the screen to start.</p>
+      <div class="langs" data-in style="--i:4">
+        <button class="lang on" data-lang="en">English</button>
+        <button class="lang" data-lang="de">Deutsch</button>
+        <button class="lang" data-lang="fr">Français</button>
+        <button class="lang" data-lang="it">Italiano</button>
+      </div>
+    </div>
+    <div class="card hemy" style="--w:29">
+      <div class="eyes"><i class="eye"></i><i class="eye"></i></div>
+      <div class="card-foot"><div class="mark"><i></i><span><b>Hemy</b></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ home: the hub ============ -->
+<section class="screen" id="home" data-time="day">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="card hemy" style="--w:17">
+      <div class="eyes"><i class="eye"></i><i class="eye"></i></div>
+    </div>
+    <div class="greet">
+      <h1 class="t-l" data-in style="--i:1" data-t="home.h">How can I help?</h1>
+    </div>
+    <div class="langs" data-in style="--i:3">
+      <button class="lang on" data-lang="en">English</button>
+      <button class="lang" data-lang="de">Deutsch</button>
+      <button class="lang" data-lang="fr">Français</button>
+      <button class="lang" data-lang="it">Italiano</button>
+    </div>
+  </div>
+  <div class="work">
+    <div class="tiles">
+      <button class="tile primary" data-in style="--i:1" data-go="checkin-scan"><span class="t-l" data-t="home.ci">Check in</span><span class="t-m" data-t="home.ci2">Your key in about two minutes</span></button>
+      <button class="tile primary" data-in style="--i:2" data-go="lostkey-room"><span class="t-l" data-t="home.lk">Lost key</span><span class="t-m" data-t="home.lk2">Back into your room, day or night</span></button>
+      <button class="tile" data-in style="--i:3" data-react><span class="t-l" data-t="home.co">Check out</span><span class="t-m" data-t="home.co2">Any time until 11:00</span></button>
+      <button class="tile" data-in style="--i:4" data-react><span class="t-l" data-t="home.bf">Breakfast</span><span class="t-m" data-t="home.bf2">06:30 to 10:30 in the Salon</span></button>
+      <button class="tile" data-in style="--i:5" data-react><span class="t-l" data-t="home.bk">Book</span><span class="t-m" data-t="home.bk2">A table, the spa or a taxi</span></button>
+      <button class="tile" data-in style="--i:6" data-react><span class="t-l" data-t="home.ask">Ask Hemy</span><span class="t-m" data-t="home.ask2">Wi-Fi, parking, the city</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ check-in: scan passport or ID ============ -->
+<section class="screen" id="checkin-scan" data-time="day">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="doc" data-in style="--i:1">
+      <div class="bar" style="width:30%"></div>
+      <div class="bar" style="width:62%"></div>
+      <div class="bar" style="width:22%;margin-top:calc(var(--u)*1)"></div>
+      <div class="bar" style="width:54%"></div>
+      <div class="bar" style="width:26%;margin-top:calc(var(--u)*1)"></div>
+      <div class="bar" style="width:70%"></div>
+      <div class="bar" style="width:18%;margin-top:calc(var(--u)*1)"></div>
+      <div class="bar" style="width:44%"></div>
+      <div class="bar" style="width:24%;margin-top:calc(var(--u)*1)"></div>
+      <div class="bar" style="width:36%"></div>
+      <div class="gap"></div>
+      <div class="mrz"></div>
+      <div class="mrz"></div>
+      <div class="scanline"></div>
+    </div>
+    <p class="t-m field-note" data-in style="--i:2">Hold still for a moment.</p>
+  </div>
+  <div class="work">
+    <h1 class="t-l" data-in>Place your passport on the glass.</h1>
+    <p class="t-m soft" data-in style="--i:1;margin-top:calc(var(--u)*1.4)">Photo page down. I read your name and document number for the police registration. No picture is kept.</p>
+    <dl class="read t-m">
+      <div data-in style="--i:3"><dt class="t-s soft">Surname</dt><dd>Meier</dd></div>
+      <div data-in style="--i:4"><dt class="t-s soft">Given names</dt><dd>Lena</dd></div>
+      <div data-in style="--i:5"><dt class="t-s soft">Nationality</dt><dd>Switzerland</dd></div>
+      <div data-in style="--i:6"><dt class="t-s soft">Document</dt><dd class="num">••••• 4821, valid to 03/2031</dd></div>
+    </dl>
+    <div class="row push" data-in style="--i:7">
+      <button class="btn" data-go="home">Back</button>
+      <button class="btn">Use an ID card</button>
+      <span class="grow"></span>
+      <button class="btn primary" data-go="checkin-key">That’s me</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ check-in: the key card is minted ============ -->
+<section class="screen" id="checkin-key" data-time="day">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="mint">
+      <div class="card">
+        <div class="card-top"><div class="mark"><i></i><span><b>Apertus</b></span></div>
+          <svg class="nfc" viewBox="0 0 24 24"><path d="M7 8.5a5 5 0 0 1 0 7"/><path d="M10.8 5.8a8.6 8.6 0 0 1 0 12.4"/><path d="M14.6 3a12.6 12.6 0 0 1 0 18"/></svg></div>
+        <div class="card-label first" data-t="key.room">Room</div>
+        <div class="card-num"><span>2</span><span>1</span><span>4</span></div>
+        <div class="card-foot">
+          <div class="card-label" data-t="key.valid">Valid until</div>
+          <div class="t-m" data-t="key.until">Sun 6 Dec, 11:00</div>
+        </div>
+        <div class="sheen"></div>
+      </div>
+    </div>
+    <div class="slot"></div>
+  </div>
+  <div class="work">
+    <h1 class="t-l" data-in><span data-t="key.h1">Welcome, Lena.</span><br><span data-t="key.h2">Your room is ready.</span></h1>
+    <dl class="facts">
+      <div data-in style="--i:2"><dt data-t="key.r">Room</dt><dd><b>214</b>, <span data-t="key.r2">second floor. The lift is on your left.</span></dd></div>
+      <div data-in style="--i:3"><dt data-t="key.w">Wi-Fi</dt><dd><b>Apertus Guest</b>, <span data-t="key.w2">password</span> <b>rheinbruecke</b></dd></div>
+      <div data-in style="--i:4"><dt data-t="key.b">Breakfast</dt><dd data-t="key.b2">Included. 06:30 to 10:30 in the Salon, ground floor.</dd></div>
+      <div data-in style="--i:5"><dt data-t="key.c">Check-out</dt><dd data-t="key.c2">Sunday 6 December, by 11:00</dd></div>
+      <div data-in style="--i:6"><dt data-t="key.k">Your key</dt><dd data-t="key.k2">Hold it to the lock until the light turns green.</dd></div>
+    </dl>
+    <div class="row push" data-in style="--i:7">
+      <button class="btn" data-t="key.ask">Ask Hemy something</button>
+      <span class="grow"></span>
+      <button class="btn primary" data-go="attract" data-t="key.done">Done</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ lost key: room number as dots ============ -->
+<section class="screen" id="lostkey-room" data-time="night">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="t-l dots-label" data-in style="--i:1">Room</div>
+    <div class="dots" aria-label="room number, hidden"></div>
+    <p class="t-m dots-note" data-in style="--i:2">Shown as dots, so nobody behind you can read it.</p>
+  </div>
+  <div class="work">
+    <h1 class="t-l" data-in>Which room is yours?</h1>
+    <p class="t-m soft" data-in style="--i:1;margin-top:calc(var(--u)*1.4)">Type the number on your door. Then I’ll ask a few questions about your stay.</p>
+    <div class="pad" data-in style="--i:2">
+      <button class="key" data-d="1">1</button><button class="key" data-d="2">2</button><button class="key" data-d="3">3</button>
+      <button class="key" data-d="4">4</button><button class="key" data-d="5">5</button><button class="key" data-d="6">6</button>
+      <button class="key" data-d="7">7</button><button class="key" data-d="8">8</button><button class="key" data-d="9">9</button>
+      <button class="key word" data-clear>Clear</button><button class="key" data-d="0">0</button><button class="key word go" data-go="lostkey-question">Continue</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ lost key: a question about the stay ============ -->
+<section class="screen" id="lostkey-question" data-time="night">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="card hemy listen">
+      <div class="eyes"><i class="eye"></i><i class="eye"></i></div>
+    </div>
+    <div class="qcount">
+      <h2 class="t-l js-qn" data-in style="--i:1">Question 2</h2>
+      <p class="t-m" data-in style="--i:2" data-t="q.note">About your stay, never about you.</p>
+    </div>
+    <div class="ticks js-ticks" data-in style="--i:3"></div>
+  </div>
+  <div class="work">
+    <div class="qcard deal">
+      <h1 class="t-l js-qtext">What did you take from the minibar tonight?</h1>
+      <div class="options js-options"></div>
+    </div>
+    <div class="row">
+      <button class="btn" data-go="lostkey-human" data-t="q.human">Talk to the night manager instead</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ lost key: key until checkout ============ -->
+<section class="screen" id="lostkey-full" data-time="night">
+  <div class="field">
+    <div class="slot"></div>
+    <div class="mint">
+      <div class="card">
+        <div class="card-top"><div class="mark"><i></i><span><b>Apertus</b></span></div>
+          <svg class="nfc" viewBox="0 0 24 24"><path d="M7 8.5a5 5 0 0 1 0 7"/><path d="M10.8 5.8a8.6 8.6 0 0 1 0 12.4"/><path d="M14.6 3a12.6 12.6 0 0 1 0 18"/></svg></div>
+        <div class="card-label first">New key, valid until</div>
+        <div class="card-num"><span>1</span><span>1</span><span>:</span><span>0</span><span>0</span></div>
+        <div class="card-foot"><div class="t-m">Sunday 6 December</div></div>
+        <div class="card-room"><span class="card-label">Room</span><span class="mini-dots"><i></i><i></i><i></i></span></div>
+        <div class="sheen"></div>
+      </div>
+    </div>
+    <p class="t-m field-note" data-in style="--i:6">Hold it to your door lock.</p>
+  </div>
+  <div class="work">
+    <h1 class="t-l" data-in>Here is your new key.</h1>
+    <p class="t-m soft" data-in style="--i:1;margin-top:calc(var(--u)*1.4)">It opens your door until you check out on Sunday at 11:00. Your lost card no longer works.</p>
+    <dl class="facts">
+      <div data-in style="--i:2"><dt>Your door</dt><dd>Hold the card to the lock until the light turns green.</dd></div>
+      <div data-in style="--i:3"><dt>Breakfast</dt><dd>From 06:30 in the Salon, ground floor.</dd></div>
+      <div data-in style="--i:4"><dt>At night</dt><dd>The night manager is here until 07:00.</dd></div>
+      <div data-in style="--i:5"><dt>Check-out</dt><dd>Sunday 6 December, by 11:00</dd></div>
+    </dl>
+    <div class="row push" data-in style="--i:6">
+      <span class="grow"></span>
+      <button class="btn primary" data-go="attract">Good night</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ lost key: calm hand-over to a person ============ -->
+<section class="screen" id="lostkey-human" data-time="night">
+  <div class="field">
+    <div class="mark" data-in><i></i><span>Hotel <b>Apertus</b> Basel</span></div>
+    <div class="card hemy calm">
+      <div class="eyes"><i class="eye"></i><i class="eye"></i></div>
+    </div>
+  </div>
+  <div class="work">
+    <h1 class="t-l" data-in>The night manager is on the way.</h1>
+    <p class="t-m soft" data-in style="--i:1;margin-top:calc(var(--u)*1.4)">This is routine when I can’t be sure on my own. Nothing is wrong.</p>
+    <dl class="facts">
+      <div data-in style="--i:2"><dt>Meanwhile</dt><dd>Please take a seat in the lobby. Someone will be with you in a few minutes.</dd></div>
+      <div data-in style="--i:3"><dt>Your room</dt><dd>Stays locked until you are back inside.</dd></div>
+      <div data-in style="--i:4" class="phone-row"><dt>Night number</dt><dd class="t-l num">+41 61 555 01 23</dd></div>
+    </dl>
+    <div class="row push" data-in style="--i:5">
+      <span class="grow"></span>
+      <button class="btn" data-go="attract">Back to start</button>
+    </div>
+  </div>
+</section>
+
+<nav class="mocknav">
+  <a href="?screen=attract">attract</a><a href="?screen=home">home</a><a href="?screen=checkin-scan">scan</a><a href="?screen=checkin-key">key</a>
+  <a href="?screen=lostkey-room">room</a><a href="?screen=lostkey-question">question</a><a href="?screen=lostkey-full">full</a><a href="?screen=lostkey-human">human</a>
+  <a href="#" data-toggle-time>day/night</a>
+</nav>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

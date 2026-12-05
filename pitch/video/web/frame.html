@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-time="night">
+<head>
+<meta charset="utf-8">
+<title>Hemy video: robot-screen frame</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/video/video.css">
+<style>
+  body { background: #0d0a09; }
+  .robot { position: absolute; left: 60px; top: 56px; width: 1280px; height: 800px; border-radius: 18px; overflow: hidden;
+           box-shadow: 0 0 0 10px #241c1a, 0 30px 80px rgba(0,0,0,.6); background: #000; }
+  .robot iframe { width: 1280px; height: 800px; border: 0; display: block; }
+  .label { position: absolute; font: 600 20px/1.2 var(--f-text); color: #A3958C; letter-spacing: .02em; }
+  .label b { color: #ECE3DB; font-weight: 600; }
+  .side { position: absolute; left: 1420px; top: 56px; width: 440px; height: 800px; opacity: 0; transform: translateY(16px);
+          transition: opacity .5s var(--e-out), transform .5s var(--e-out); }
+  .side.on { opacity: 1; transform: none; }
+  .side .dev { position: absolute; left: 25px; top: 44px; width: 390px; height: 740px; border-radius: 30px; overflow: hidden;
+               box-shadow: 0 0 0 9px #241c1a, 0 30px 80px rgba(0,0,0,.6); background: #000; }
+  .side iframe { width: 390px; height: 740px; border: 0; display: block; }
+  .side .label { left: 25px; top: 0; }
+  .mask { position: absolute; display: none; background: inherit; }
+</style>
+</head>
+<body>
+  <div class="label" style="left:60px; top:16px"><b>Hemy</b> · the robot's screen (temi V2, 16:10), as tested in a browser</div>
+  <div class="robot"><iframe id="kiosk" allow="microphone; autoplay"></iframe></div>
+  <div class="side" id="side"><div class="label" id="sideLabel"></div><div class="dev"><iframe id="sideFrame"></iframe></div></div>
+  <div id="caption" class="caption"></div>
+  <div id="taps"></div>
+  <div id="badge" class="badge"></div>
+<script src="/video/video.js"></script>
+</body>
+</html>

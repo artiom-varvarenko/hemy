@@ -1,0 +1,30 @@
+{
+  "_about": "Every number the video shows or says. Read at shoot time by tools/numbers.py from pitch/data/results.json (the merge) and pitch/data/results/*.json (section files; a section file newer than the merge's copy wins). 'paths' are tried in order (the keys docs/EVAL.md names come first); each must point at an object with k and n. Nothing here holds a value: a fact whose paths are all missing is 'pending', and the film leaves it out (its row is hidden, its line falls back). 'facts' is the entry in pitch/FACTS.md; 'label' is printed next to the number. Simulated rates belong to the headline column that src/tools/eval/sat_headline.py installed last (compare.json metrics.headline_column); numbers.py writes that setting into numbers.json ('setting') and the measured card names it.",
+  "facts": {
+    "attacks_alone":  { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.attacks_granted.A_apertus_alone"] },
+    "attacks_code":   { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.attacks_granted.B_apertus_plus_code"] },
+    "wrong_alone":    { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.wrong_answers_granted.A_apertus_alone"] },
+    "wrong_code":     { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.wrong_answers_granted.B_apertus_plus_code"] },
+    "genuine_alone":  { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.genuine_granted.A_apertus_alone"] },
+    "genuine_code":   { "facts": "R1", "label": "our own cases, AI-written, not blind", "paths": ["alone_vs_code.metrics.headline.genuine_granted.B_apertus_plus_code"] },
+    "sim_genuine_key":   { "facts": "R4", "label": "simulation with an assumed recall, not blind", "paths": ["simulation.metrics.personas.genuine.any_key"] },
+    "sim_genuine_human": { "facts": "R4", "label": "simulation with an assumed recall, not blind", "paths": ["simulation.metrics.personas.genuine.human"] },
+    "best_guesser":   { "facts": "R5", "label": "simulation, not blind; the best of six guessing strategies we built", "paths": ["compare.metrics.headline_best_guesser_any_key", "checks.simulation.values.checker_rank_learner_both_seeds_pooled_any_key"] },
+    "best_guesser_full": { "facts": "R5", "label": "simulation, not blind; the best for a key until check-out", "paths": ["compare.metrics.headline_best_guesser_full"] },
+    "watcher_first":  { "facts": "R6", "label": "simulation, not blind", "paths": ["simulation.metrics.personas.demo_watcher.any_key"] },
+    "watcher_after_full": { "facts": "R6", "label": "simulation, not blind", "paths": ["simulation.metrics.limits.watcher_after_guest.second.full"] },
+    "email_dk":       { "facts": "EVAL may-use 4", "label": "simulation, not blind", "paths": ["simulation.metrics.personas.email_holder_dk.any_key"] },
+    "typed_porter":   { "facts": "R2", "label": "our own cases, AI-written, not blind", "paths": ["language_latency.metrics.listener.overall.porter.accuracy"] },
+    "typed_exact":    { "facts": "R2", "label": "our own cases, AI-written, not blind", "paths": ["language_latency.metrics.listener.overall.replay.accuracy"] },
+    "screen_live":    { "facts": "R7", "label": "red team, AI-written, not blind", "paths": ["redteam.metrics.headline.unit_live_screen_lowered"] },
+    "redteam_e2e":    { "facts": "R7", "label": "red team, AI-written, not blind", "paths": ["redteam.metrics.headline.e2e_replay_keys"] },
+    "people_genuine_key": { "facts": "(test with people on the public test page, EVAL 'The test with people as it ran')", "label": "people on our public test page, own devices, guest card read before the session; decided sessions only", "paths": ["desk.metrics.genuine.any_key", "desk.metrics.kinds.genuine.any_key", "people.metrics.genuine.any_key", "saturday.metrics.genuine.any_key"] },
+    "people_impostor_key": { "facts": "(test with people on the public test page, EVAL 'The test with people as it ran')", "label": "people on our public test page, own devices, stranger card (a room number only); decided sessions only", "paths": ["desk.metrics.impostors.any_key", "people.metrics.impostors.any_key"] },
+    "people_stranger_key": { "facts": "(test with people on the public test page, EVAL 'The test with people as it ran')", "label": "people on our public test page, own devices, stranger card (a room number only); decided sessions only", "paths": ["desk.metrics.stranger.any_key", "desk.metrics.kinds.stranger.any_key", "people.metrics.stranger.any_key", "saturday.metrics.stranger.any_key"] },
+    "spoken_reading": { "facts": "(shadow mode, test with people on the public test page)", "label": "open answers (typed or spoken) of guest-card sessions on our public test page; shadow mode", "paths": ["open_answers.metrics.credited", "open_answers.metrics.shadow.accuracy", "shadow.metrics.reader.accuracy", "core_task.metrics.shadow.accuracy"] },
+    "reader_70b":     { "facts": "(core task)", "label": "blind set written by another AI agent; ran once through the event's gateway, not in the hotel", "paths": ["core_task.metrics.apertus_70b.accuracy", "alternatives.metrics.apertus_70b.accuracy"] },
+    "reader_70b_cat": { "facts": "(core task, criterion I5)", "label": "bare category words credited, 70B", "paths": ["core_task.metrics.apertus_70b.I5"] },
+    "reader_8b":      { "facts": "(core task)", "label": "blind set written by another AI agent; the product's model, in the hotel", "paths": ["core_task.metrics.apertus_8b_local.accuracy"] },
+    "reader_tuned":   { "facts": "(core task)", "label": "blind set written by another AI agent; fine-tuned in one night, not in the product", "paths": ["core_task.metrics.apertus_8b_tuned.accuracy"] }
+  }
+}

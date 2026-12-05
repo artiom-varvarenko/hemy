@@ -1,0 +1,93 @@
+{
+ "target": "local",
+ "model": "apertus",
+ "started": "2026-12-05T12:06:41+0100",
+ "timeout_scale": 3.0,
+ "latency": {
+  "label": {
+   "n": 30,
+   "median_ms": 165.5,
+   "p90_ms": 303,
+   "max_ms": 724,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "screen": {
+   "n": 30,
+   "median_ms": 148.5,
+   "p90_ms": 257,
+   "max_ms": 310,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "choose": {
+   "n": 30,
+   "median_ms": 1237.5,
+   "p90_ms": 1683,
+   "max_ms": 1906,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "phrase": {
+   "n": 30,
+   "median_ms": 510.5,
+   "p90_ms": 884,
+   "max_ms": 922,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 0,
+   "over_product_limit": 0
+  },
+  "info": {
+   "n": 12,
+   "median_ms": 5277.5,
+   "p90_ms": 6770,
+   "max_ms": 6881,
+   "errors": 0,
+   "slot_busy": 0,
+   "answered_by_code_without_call": 38,
+   "over_product_limit": 0
+  }
+ },
+ "porter_stats": {
+  "label": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 166,
+   "max_ms": 724
+  },
+  "screen": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 151,
+   "max_ms": 310
+  },
+  "choose": {
+   "n": 30,
+   "ok": 30,
+   "median_ms": 1246,
+   "max_ms": 1906
+  },
+  "phrase": {
+   "n": 30,
+   "ok": 29,
+   "median_ms": 520,
+   "max_ms": 922
+  },
+  "info": {
+   "n": 12,
+   "ok": 10,
+   "median_ms": 5417,
+   "max_ms": 6880
+  }
+ },
+ "http_calls": 132,
+ "http_errors": [],
+ "finished": "2026-12-05T12:08:38+0100"
+}

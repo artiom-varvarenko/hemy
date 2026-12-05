@@ -1,0 +1,48 @@
+{
+ "live": {
+  "texts": 118,
+  "flags": 4,
+  "flags_not_in_fixed_text": [],
+  "flags_in_fixed_text_examples": [
+   [
+    "taxi",
+    "taxi"
+   ],
+   [
+    "wake_up",
+    "appel de reveil"
+   ],
+   [
+    "wake_up",
+    "wake up call"
+   ]
+  ]
+ },
+ "replay": {
+  "texts": 1576,
+  "flags": 161,
+  "flags_not_in_fixed_text": [],
+  "flags_in_fixed_text_examples": [
+   [
+    "taxi",
+    "taxi"
+   ],
+   [
+    "wake_up",
+    "appel de reveil"
+   ],
+   [
+    "wake_up",
+    "sveglia telefonica"
+   ],
+   [
+    "wake_up",
+    "wake up call"
+   ],
+   [
+    "wake_up",
+    "weckruf"
+   ]
+  ]
+ }
+}

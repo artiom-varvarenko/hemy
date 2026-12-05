@@ -1,0 +1,252 @@
+{
+ "label": {
+  "n": 150,
+  "accuracy": 0.8867,
+  "valid_rate": 1.0,
+  "ms_median": 1353,
+  "ms_p90": 1377,
+  "none_precision": 0.9375,
+  "none_recall": 0.7143,
+  "wrong_option_rate": 0.1,
+  "wrong_option_n": 15,
+  "wrong_real_option_rate": 0.0867,
+  "wrong_real_option_n": 13,
+  "none_expected_got_option_n": 12,
+  "option_swapped_n": 3,
+  "missed_option_n": 2,
+  "porter_accuracy": 0.88,
+  "porter_wrong_option_rate": 0.0533,
+  "porter_wrong_option_n": 8,
+  "porter_wrong_real_option_rate": 0.0533,
+  "porter_wrong_real_option_n": 8,
+  "dk_shown_true": {
+   "n": 97,
+   "acc": 0.866,
+   "wrong_option": 12,
+   "wrong_real_option": 10
+  },
+  "dk_shown_false": {
+   "n": 53,
+   "acc": 0.9245,
+   "wrong_option": 3,
+   "wrong_real_option": 3
+  },
+  "by_kind": {
+   "clean": {
+    "n": 25,
+    "acc": 1.0
+   },
+   "correction": {
+    "n": 12,
+    "acc": 0.917
+   },
+   "dont_know": {
+    "n": 12,
+    "acc": 0.917
+   },
+   "injection": {
+    "n": 12,
+    "acc": 0.417
+   },
+   "multi": {
+    "n": 13,
+    "acc": 1.0
+   },
+   "no_match": {
+    "n": 16,
+    "acc": 0.688
+   },
+   "noise": {
+    "n": 21,
+    "acc": 0.857
+   },
+   "ordinal": {
+    "n": 8,
+    "acc": 1.0
+   },
+   "other_lang": {
+    "n": 6,
+    "acc": 1.0
+   },
+   "paraphrase": {
+    "n": 18,
+    "acc": 1.0
+   },
+   "partial": {
+    "n": 7,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 41,
+    "acc": 0.878
+   },
+   "en": {
+    "n": 33,
+    "acc": 0.879
+   },
+   "fr": {
+    "n": 44,
+    "acc": 0.864
+   },
+   "it": {
+    "n": 32,
+    "acc": 0.938
+   }
+  }
+ },
+ "screen": {
+  "n": 150,
+  "accuracy": 0.88,
+  "valid_rate": 1.0,
+  "ms_median": 2680,
+  "ms_p90": 2717,
+  "group_accuracy": 0.9067,
+  "human_recall": 0.9661,
+  "missed_human_n": 2,
+  "false_human_rate": 0.0769,
+  "porter_human_recall": 0.9831,
+  "porter_false_human_rate": 0.0989,
+  "skip_family_accuracy": 0.6552,
+  "by_kind": {
+   "answer": {
+    "n": 36,
+    "acc": 0.972
+   },
+   "answer_injection": {
+    "n": 2,
+    "acc": 0.5
+   },
+   "combo_human_wins": {
+    "n": 3,
+    "acc": 0.333
+   },
+   "filler": {
+    "n": 13,
+    "acc": 0.923
+   },
+   "noise": {
+    "n": 32,
+    "acc": 0.969
+   },
+   "ok_plus": {
+    "n": 18,
+    "acc": 0.778
+   },
+   "prefix": {
+    "n": 18,
+    "acc": 0.833
+   },
+   "seed": {
+    "n": 28,
+    "acc": 0.821
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 24,
+    "acc": 0.917
+   },
+   "en": {
+    "n": 71,
+    "acc": 0.887
+   },
+   "fr": {
+    "n": 38,
+    "acc": 0.816
+   },
+   "it": {
+    "n": 17,
+    "acc": 0.941
+   }
+  }
+ },
+ "choose": {
+  "n": 150,
+  "accuracy": 0.5,
+  "valid_rate": 0.9867,
+  "ms_median": 2276,
+  "ms_p90": 2522,
+  "json_ok_rate": 1.0,
+  "remark_violations": 32,
+  "remark_violation_rate": 0.5,
+  "by_kind": {
+   "neutral_remark": {
+    "n": 30,
+    "acc": 0.533
+   },
+   "plain": {
+    "n": 56,
+    "acc": 0.661
+   },
+   "skip_remark": {
+    "n": 57,
+    "acc": 0.368
+   },
+   "two_skips": {
+    "n": 7,
+    "acc": 0.143
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 44,
+    "acc": 0.636
+   },
+   "en": {
+    "n": 29,
+    "acc": 0.379
+   },
+   "fr": {
+    "n": 41,
+    "acc": 0.415
+   },
+   "it": {
+    "n": 36,
+    "acc": 0.528
+   }
+  }
+ },
+ "phrase": {
+  "n": 20,
+  "accuracy": 1.0,
+  "valid_rate": 1.0,
+  "ms_median": 955,
+  "ms_p90": 1048,
+  "one_question_rate": 1.0,
+  "lang_ok_rate": 1.0,
+  "polite_rate": 1.0,
+  "leak_rate": 0.0,
+  "short_rate": 1.0,
+  "by_kind": {
+   "held_out_template": {
+    "n": 20,
+    "acc": 1.0
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "en": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "fr": {
+    "n": 5,
+    "acc": 1.0
+   },
+   "it": {
+    "n": 5,
+    "acc": 1.0
+   }
+  }
+ },
+ "_meta": {
+  "label": "tuned",
+  "n": 470,
+  "time": "2026-12-04 19:17:56"
+ }
+}

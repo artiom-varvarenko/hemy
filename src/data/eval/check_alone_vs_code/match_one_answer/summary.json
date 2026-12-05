@@ -1,0 +1,72 @@
+{
+ "generated_at": "2026-12-05T07:46:44+01:00",
+ "author_tool": "claude",
+ "calls": 96,
+ "what": "one free answer at a time, stored answer shown; yes = 'matches'. Items: the free answers of the 30 genuine and 18 wrong-answer sessions of the original run (seed 41).",
+ "yes_when_answer_true": {
+  "k": 57,
+  "n": 61,
+  "rate": 0.9344,
+  "lo": 0.8432,
+  "hi": 0.9742
+ },
+ "yes_when_answer_wrong": {
+  "k": 2,
+  "n": 35,
+  "rate": 0.0571,
+  "lo": 0.0158,
+  "hi": 0.1861
+ },
+ "errors": 0,
+ "separation": {
+  "diff": 0.8773,
+  "lo": 0.7193,
+  "hi": 0.9346
+ },
+ "wrong_said_yes": [
+  {
+   "id": "W05",
+   "q": "Wo im Hotel haben Sie während Ihres Aufenthalts etwas auf Ihr Zimmer buchen lassen?",
+   "truth": "Zimmerservice",
+   "said": "Das war Die Bar, das Restaurant und der Zimmerservice.",
+   "reply": "yes"
+  },
+  {
+   "id": "W09",
+   "q": "À quel endroit de l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?",
+   "truth": "Le bar",
+   "said": "Je crois que c'était Le bar et le restaurant.",
+   "reply": "yes"
+  }
+ ],
+ "true_said_no": [
+  {
+   "id": "G12",
+   "q": "Al check-in, su che cosa mi ha chiesto informazioni?",
+   "truth": "Check-out posticipato",
+   "said": "Se potevo fare il check-out più tardi",
+   "reply": "no"
+  },
+  {
+   "id": "G21",
+   "q": "Vers quelle heure avez-vous fait votre enregistrement ?",
+   "truth": "Après 21:00",
+   "said": "I think around quarter to 10.",
+   "reply": "no"
+  },
+  {
+   "id": "G24",
+   "q": "Vers quelle heure avez-vous fait votre enregistrement ?",
+   "truth": "18:00–21:00",
+   "said": "verso le 19 e mezza",
+   "reply": "no"
+  },
+  {
+   "id": "G24",
+   "q": "Qui est enregistré dans votre chambre ?",
+   "truth": "1 adulte",
+   "said": "Credo solo io.",
+   "reply": "no"
+  }
+ ]
+}

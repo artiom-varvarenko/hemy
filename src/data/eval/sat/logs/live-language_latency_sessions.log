@@ -1,0 +1,29 @@
+{
+ "tool": "language_latency",
+ "set": {
+  "PORT": {
+   "was": "8034",
+   "now": "8097"
+  },
+  "RESULT_MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/language_latency.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/language_latency.md"
+  }
+ },
+ "args": [
+  "--seed",
+  "34",
+  "--parts",
+  "session"
+ ],
+ "at": "2026-12-05T06:09:40+01:00"
+}
+== sessions over HTTP
+  server pid 2471468 on port 8097
+  session genuine/de room 203: FULL after 6 q, 10880 ms, jobs {}
+  session genuine/fr room 410: FULL after 6 q, 10004 ms, jobs {}
+  session genuine/en room 310: FULL after 5 q, 10553 ms, jobs {}
+  session genuine/it room 110: FULL after 6 q, 10818 ms, jobs {}
+  session stranger/it room 404: HUMAN after 5 q, 8698 ms, jobs {}
+  server pid 2471468 stopped (exit -15)
+run dir: /home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/runs/20261205-060940-seed34  (52.0 s, {'direct': 0, 'by_part': {'session': 0}})

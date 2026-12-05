@@ -1,0 +1,364 @@
+{"t": "2026-12-05T05:38:37+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 3115, "prompt_n": 7, "prompt_ms": 102.4, "predicted_n": 5, "predicted_ms": 177.2}
+{"t": "2026-12-05T05:38:37+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 199, "prompt_n": 57, "prompt_ms": 107.1, "predicted_n": 3, "predicted_ms": 46.7}
+{"t": "2026-12-05T05:38:38+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 292, "prompt_n": 17, "prompt_ms": 98.9, "predicted_n": 4, "predicted_ms": 142.3}
+{"t": "2026-12-05T05:38:38+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 247, "prompt_n": 56, "prompt_ms": 156.2, "predicted_n": 2, "predicted_ms": 36.5}
+{"t": "2026-12-05T05:38:38+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 225, "prompt_n": 15, "prompt_ms": 90.2, "predicted_n": 2, "predicted_ms": 87.9}
+{"t": "2026-12-05T05:38:38+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 281, "prompt_n": 57, "prompt_ms": 107.8, "predicted_n": 3, "predicted_ms": 116.6}
+{"t": "2026-12-05T05:38:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 244, "prompt_n": 88, "prompt_ms": 215.6, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:38:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 203, "prompt_n": 10, "prompt_ms": 127.9, "predicted_n": 2, "predicted_ms": 24.7}
+{"t": "2026-12-05T05:38:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 285, "prompt_n": 54, "prompt_ms": 108.1, "predicted_n": 3, "predicted_ms": 107.8}
+{"t": "2026-12-05T05:38:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 171, "prompt_n": 53, "prompt_ms": 140.5, "predicted_n": 2, "predicted_ms": 23.9}
+{"t": "2026-12-05T05:38:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 335, "prompt_n": 65, "prompt_ms": 219.8, "predicted_n": 3, "predicted_ms": 109.7}
+{"t": "2026-12-05T05:38:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 136, "prompt_n": 62, "prompt_ms": 106.9, "predicted_n": 2, "predicted_ms": 24.2}
+{"t": "2026-12-05T05:38:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 44, "prompt_ms": 106.7, "predicted_n": 2, "predicted_ms": 26.6}
+{"t": "2026-12-05T05:38:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 194, "prompt_n": 66, "prompt_ms": 164.7, "predicted_n": 2, "predicted_ms": 25.0}
+{"t": "2026-12-05T05:38:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 299, "prompt_n": 17, "prompt_ms": 106.9, "predicted_n": 5, "predicted_ms": 156.8}
+{"t": "2026-12-05T05:38:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 285, "prompt_n": 56, "prompt_ms": 104.8, "predicted_n": 3, "predicted_ms": 116.2}
+{"t": "2026-12-05T05:38:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 395, "prompt_n": 16, "prompt_ms": 90.2, "predicted_n": 4, "predicted_ms": 257.9}
+{"t": "2026-12-05T05:38:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 206, "prompt_n": 60, "prompt_ms": 104.2, "predicted_n": 2, "predicted_ms": 24.3}
+{"t": "2026-12-05T05:38:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 142, "prompt_n": 59, "prompt_ms": 110.8, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:38:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 52, "prompt_ms": 108.1, "predicted_n": 2, "predicted_ms": 24.9}
+{"t": "2026-12-05T05:38:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 163, "prompt_n": 59, "prompt_ms": 110.6, "predicted_n": 3, "predicted_ms": 47.1}
+{"t": "2026-12-05T05:38:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 228, "prompt_n": 28, "prompt_ms": 96.4, "predicted_n": 2, "predicted_ms": 86.9}
+{"t": "2026-12-05T05:38:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 263, "prompt_n": 74, "prompt_ms": 168.3, "predicted_n": 2, "predicted_ms": 25.3}
+{"t": "2026-12-05T05:38:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 328, "prompt_n": 65, "prompt_ms": 206.1, "predicted_n": 2, "predicted_ms": 116.2}
+{"t": "2026-12-05T05:38:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 162, "prompt_n": 18, "prompt_ms": 88.3, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:38:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 209, "prompt_n": 60, "prompt_ms": 113.9, "predicted_n": 2, "predicted_ms": 24.4}
+{"t": "2026-12-05T05:38:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 164, "prompt_n": 15, "prompt_ms": 92.0, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:38:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 389, "prompt_n": 78, "prompt_ms": 213.7, "predicted_n": 3, "predicted_ms": 111.2}
+{"t": "2026-12-05T05:38:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 293, "prompt_n": 69, "prompt_ms": 169.8, "predicted_n": 3, "predicted_ms": 119.1}
+{"t": "2026-12-05T05:38:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 283, "prompt_n": 61, "prompt_ms": 191.0, "predicted_n": 2, "predicted_ms": 87.9}
+{"t": "2026-12-05T05:38:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 196, "prompt_n": 60, "prompt_ms": 103.1, "predicted_n": 2, "predicted_ms": 88.0}
+{"t": "2026-12-05T05:38:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 173, "prompt_n": 58, "prompt_ms": 142.2, "predicted_n": 2, "predicted_ms": 25.8}
+{"t": "2026-12-05T05:38:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 289, "prompt_n": 56, "prompt_ms": 108.4, "predicted_n": 3, "predicted_ms": 174.6}
+{"t": "2026-12-05T05:38:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 261, "prompt_n": 24, "prompt_ms": 137.4, "predicted_n": 4, "predicted_ms": 68.3}
+{"t": "2026-12-05T05:38:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 274, "prompt_n": 72, "prompt_ms": 185.8, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:38:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 237, "prompt_n": 19, "prompt_ms": 94.8, "predicted_n": 5, "predicted_ms": 91.8}
+{"t": "2026-12-05T05:38:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 362, "prompt_n": 68, "prompt_ms": 208.6, "predicted_n": 2, "predicted_ms": 86.8}
+{"t": "2026-12-05T05:38:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 190, "prompt_n": 64, "prompt_ms": 159.2, "predicted_n": 2, "predicted_ms": 25.2}
+{"t": "2026-12-05T05:38:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 160, "prompt_n": 15, "prompt_ms": 92.1, "predicted_n": 2, "predicted_ms": 23.6}
+{"t": "2026-12-05T05:38:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 225, "prompt_n": 63, "prompt_ms": 112.4, "predicted_n": 3, "predicted_ms": 47.1}
+{"t": "2026-12-05T05:38:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 55, "prompt_ms": 108.4, "predicted_n": 2, "predicted_ms": 24.4}
+{"t": "2026-12-05T05:38:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 203, "prompt_n": 56, "prompt_ms": 109.9, "predicted_n": 2, "predicted_ms": 88.7}
+{"t": "2026-12-05T05:38:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 250, "prompt_n": 81, "prompt_ms": 220.4, "predicted_n": 2, "predicted_ms": 25.6}
+{"t": "2026-12-05T05:38:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 203, "prompt_n": 64, "prompt_ms": 112.4, "predicted_n": 2, "predicted_ms": 86.7}
+{"t": "2026-12-05T05:38:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 220, "prompt_n": 9, "prompt_ms": 84.3, "predicted_n": 2, "predicted_ms": 90.0}
+{"t": "2026-12-05T05:38:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 200, "prompt_n": 59, "prompt_ms": 108.9, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:38:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 367, "prompt_n": 13, "prompt_ms": 90.5, "predicted_n": 5, "predicted_ms": 230.3}
+{"t": "2026-12-05T05:38:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 290, "prompt_n": 54, "prompt_ms": 107.2, "predicted_n": 3, "predicted_ms": 107.2}
+{"t": "2026-12-05T05:38:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 226, "prompt_n": 14, "prompt_ms": 91.4, "predicted_n": 2, "predicted_ms": 86.7}
+{"t": "2026-12-05T05:38:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 286, "prompt_n": 53, "prompt_ms": 106.4, "predicted_n": 3, "predicted_ms": 116.5}
+{"t": "2026-12-05T05:38:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 173, "prompt_n": 54, "prompt_ms": 142.9, "predicted_n": 2, "predicted_ms": 24.8}
+{"t": "2026-12-05T05:38:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 234, "prompt_n": 69, "prompt_ms": 203.3, "predicted_n": 2, "predicted_ms": 24.7}
+{"t": "2026-12-05T05:38:50+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 372, "prompt_n": 17, "prompt_ms": 92.6, "predicted_n": 5, "predicted_ms": 231.6}
+{"t": "2026-12-05T05:38:50+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 258, "prompt_n": 57, "prompt_ms": 148.5, "predicted_n": 2, "predicted_ms": 40.7}
+{"t": "2026-12-05T05:38:50+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 349, "prompt_n": 20, "prompt_ms": 111.9, "predicted_n": 4, "predicted_ms": 194.9}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 207, "prompt_n": 59, "prompt_ms": 106.6, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 167, "prompt_n": 6, "prompt_ms": 92.0, "predicted_n": 2, "predicted_ms": 31.6}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 240, "prompt_n": 51, "prompt_ms": 142.3, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 145, "prompt_n": 64, "prompt_ms": 114.8, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 160, "prompt_n": 10, "prompt_ms": 89.9, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:38:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 208, "prompt_n": 56, "prompt_ms": 110.6, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:38:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 143, "prompt_n": 61, "prompt_ms": 113.7, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:38:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 191, "prompt_n": 49, "prompt_ms": 149.8, "predicted_n": 2, "predicted_ms": 34.6}
+{"t": "2026-12-05T05:38:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 142, "prompt_n": 59, "prompt_ms": 110.4, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:38:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 176, "prompt_n": 57, "prompt_ms": 144.3, "predicted_n": 2, "predicted_ms": 26.2}
+{"t": "2026-12-05T05:38:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 229, "prompt_n": 22, "prompt_ms": 94.7, "predicted_n": 2, "predicted_ms": 86.9}
+{"t": "2026-12-05T05:38:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 202, "prompt_n": 61, "prompt_ms": 110.0, "predicted_n": 2, "predicted_ms": 24.9}
+{"t": "2026-12-05T05:38:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 351, "prompt_n": 17, "prompt_ms": 93.5, "predicted_n": 4, "predicted_ms": 210.7}
+{"t": "2026-12-05T05:38:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 274, "prompt_n": 67, "prompt_ms": 185.3, "predicted_n": 2, "predicted_ms": 23.6}
+{"t": "2026-12-05T05:38:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 205, "prompt_n": 69, "prompt_ms": 173.7, "predicted_n": 2, "predicted_ms": 25.2}
+{"t": "2026-12-05T05:38:54+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 199, "prompt_n": 66, "prompt_ms": 170.4, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:38:54+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 57, "prompt_ms": 110.1, "predicted_n": 2, "predicted_ms": 24.3}
+{"t": "2026-12-05T05:38:54+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 377, "prompt_n": 17, "prompt_ms": 93.4, "predicted_n": 5, "predicted_ms": 234.8}
+{"t": "2026-12-05T05:38:54+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 266, "prompt_n": 57, "prompt_ms": 150.7, "predicted_n": 3, "predicted_ms": 63.7}
+{"t": "2026-12-05T05:38:55+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 240, "prompt_n": 65, "prompt_ms": 210.9, "predicted_n": 2, "predicted_ms": 24.2}
+{"t": "2026-12-05T05:38:55+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 264, "prompt_n": 68, "prompt_ms": 173.4, "predicted_n": 2, "predicted_ms": 85.4}
+{"t": "2026-12-05T05:38:55+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 220, "prompt_n": 61, "prompt_ms": 107.9, "predicted_n": 3, "predicted_ms": 107.9}
+{"t": "2026-12-05T05:38:55+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 198, "prompt_n": 62, "prompt_ms": 105.5, "predicted_n": 2, "predicted_ms": 87.7}
+{"t": "2026-12-05T05:38:56+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 280, "prompt_n": 52, "prompt_ms": 104.7, "predicted_n": 3, "predicted_ms": 171.2}
+{"t": "2026-12-05T05:38:56+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 193, "prompt_n": 52, "prompt_ms": 141.1, "predicted_n": 3, "predicted_ms": 46.9}
+{"t": "2026-12-05T05:38:56+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 59, "prompt_ms": 108.8, "predicted_n": 2, "predicted_ms": 24.9}
+{"t": "2026-12-05T05:38:56+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 301, "prompt_n": 18, "prompt_ms": 91.9, "predicted_n": 5, "predicted_ms": 162.5}
+{"t": "2026-12-05T05:38:56+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 197, "prompt_n": 59, "prompt_ms": 111.7, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:38:57+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 315, "prompt_n": 66, "prompt_ms": 203.3, "predicted_n": 3, "predicted_ms": 107.3}
+{"t": "2026-12-05T05:38:57+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 242, "prompt_n": 81, "prompt_ms": 212.9, "predicted_n": 2, "predicted_ms": 24.4}
+{"t": "2026-12-05T05:38:57+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 170, "prompt_n": 20, "prompt_ms": 94.8, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:38:58+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 325, "prompt_n": 67, "prompt_ms": 175.4, "predicted_n": 2, "predicted_ms": 87.0}
+{"t": "2026-12-05T05:38:58+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 229, "prompt_n": 23, "prompt_ms": 93.5, "predicted_n": 2, "predicted_ms": 87.5}
+{"t": "2026-12-05T05:38:58+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 263, "prompt_n": 78, "prompt_ms": 172.4, "predicted_n": 2, "predicted_ms": 24.3}
+{"t": "2026-12-05T05:38:58+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 169, "prompt_n": 18, "prompt_ms": 94.3, "predicted_n": 2, "predicted_ms": 25.5}
+{"t": "2026-12-05T05:38:58+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 261, "prompt_n": 68, "prompt_ms": 171.5, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:38:59+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 136, "prompt_n": 53, "prompt_ms": 107.5, "predicted_n": 2, "predicted_ms": 23.7}
+{"t": "2026-12-05T05:38:59+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 287, "prompt_n": 5, "prompt_ms": 33.3, "predicted_n": 5, "predicted_ms": 223.5}
+{"t": "2026-12-05T05:38:59+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 328, "prompt_n": 69, "prompt_ms": 185.3, "predicted_n": 3, "predicted_ms": 108.7}
+{"t": "2026-12-05T05:38:59+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 195, "prompt_n": 61, "prompt_ms": 142.6, "predicted_n": 3, "predicted_ms": 46.8}
+{"t": "2026-12-05T05:39:00+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 56, "prompt_ms": 109.5, "predicted_n": 2, "predicted_ms": 24.8}
+{"t": "2026-12-05T05:39:00+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 193, "prompt_n": 72, "prompt_ms": 164.4, "predicted_n": 2, "predicted_ms": 23.9}
+{"t": "2026-12-05T05:39:00+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 196, "prompt_n": 73, "prompt_ms": 167.7, "predicted_n": 2, "predicted_ms": 23.9}
+{"t": "2026-12-05T05:39:00+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 203, "prompt_n": 63, "prompt_ms": 150.1, "predicted_n": 3, "predicted_ms": 47.2}
+{"t": "2026-12-05T05:39:00+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 279, "prompt_n": 17, "prompt_ms": 92.9, "predicted_n": 4, "predicted_ms": 140.1}
+{"t": "2026-12-05T05:39:01+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 185, "prompt_n": 56, "prompt_ms": 120.5, "predicted_n": 2, "predicted_ms": 25.3}
+{"t": "2026-12-05T05:39:01+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 165, "prompt_n": 5, "prompt_ms": 29.3, "predicted_n": 5, "predicted_ms": 93.6}
+{"t": "2026-12-05T05:39:01+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 258, "prompt_n": 66, "prompt_ms": 164.3, "predicted_n": 2, "predicted_ms": 24.6}
+{"t": "2026-12-05T05:39:01+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 375, "prompt_n": 18, "prompt_ms": 95.5, "predicted_n": 5, "predicted_ms": 232.6}
+{"t": "2026-12-05T05:39:02+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 299, "prompt_n": 84, "prompt_ms": 206.0, "predicted_n": 2, "predicted_ms": 25.9}
+{"t": "2026-12-05T05:39:02+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 224, "prompt_n": 94, "prompt_ms": 193.1, "predicted_n": 2, "predicted_ms": 24.7}
+{"t": "2026-12-05T05:39:02+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 159, "prompt_n": 52, "prompt_ms": 128.8, "predicted_n": 2, "predicted_ms": 24.9}
+{"t": "2026-12-05T05:39:02+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 285, "prompt_n": 73, "prompt_ms": 171.3, "predicted_n": 3, "predicted_ms": 108.1}
+{"t": "2026-12-05T05:39:03+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 237, "prompt_n": 53, "prompt_ms": 144.8, "predicted_n": 2, "predicted_ms": 86.6}
+{"t": "2026-12-05T05:39:03+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 209, "prompt_n": 6, "prompt_ms": 37.5, "predicted_n": 4, "predicted_ms": 139.3}
+{"t": "2026-12-05T05:39:03+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 253, "prompt_n": 53, "prompt_ms": 143.5, "predicted_n": 3, "predicted_ms": 46.7}
+{"t": "2026-12-05T05:39:03+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 200, "prompt_n": 54, "prompt_ms": 109.3, "predicted_n": 2, "predicted_ms": 86.0}
+{"t": "2026-12-05T05:39:04+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 234, "prompt_n": 51, "prompt_ms": 142.3, "predicted_n": 2, "predicted_ms": 87.8}
+{"t": "2026-12-05T05:39:04+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 132, "prompt_n": 56, "prompt_ms": 104.4, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:39:04+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 61, "prompt_ms": 108.1, "predicted_n": 2, "predicted_ms": 24.6}
+{"t": "2026-12-05T05:39:04+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 159, "prompt_n": 16, "prompt_ms": 91.1, "predicted_n": 2, "predicted_ms": 24.7}
+{"t": "2026-12-05T05:39:04+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 318, "prompt_n": 60, "prompt_ms": 114.4, "predicted_n": 3, "predicted_ms": 142.2}
+{"t": "2026-12-05T05:39:05+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 224, "prompt_n": 15, "prompt_ms": 90.3, "predicted_n": 2, "predicted_ms": 87.1}
+{"t": "2026-12-05T05:39:05+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 259, "prompt_n": 62, "prompt_ms": 111.2, "predicted_n": 2, "predicted_ms": 86.3}
+{"t": "2026-12-05T05:39:05+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 166, "prompt_n": 20, "prompt_ms": 93.6, "predicted_n": 2, "predicted_ms": 23.7}
+{"t": "2026-12-05T05:39:05+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 263, "prompt_n": 77, "prompt_ms": 177.4, "predicted_n": 2, "predicted_ms": 24.7}
+{"t": "2026-12-05T05:39:05+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 178, "prompt_n": 68, "prompt_ms": 150.4, "predicted_n": 2, "predicted_ms": 22.7}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 129, "prompt_n": 62, "prompt_ms": 100.4, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 137, "prompt_n": 60, "prompt_ms": 107.2, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 135, "prompt_n": 61, "prompt_ms": 106.8, "predicted_n": 2, "predicted_ms": 23.5}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 54, "prompt_ms": 109.0, "predicted_n": 2, "predicted_ms": 23.9}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 197, "prompt_n": 68, "prompt_ms": 149.4, "predicted_n": 3, "predicted_ms": 43.3}
+{"t": "2026-12-05T05:39:06+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 165, "prompt_n": 19, "prompt_ms": 104.8, "predicted_n": 2, "predicted_ms": 22.3}
+{"t": "2026-12-05T05:39:07+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 166, "prompt_n": 60, "prompt_ms": 92.8, "predicted_n": 2, "predicted_ms": 22.5}
+{"t": "2026-12-05T05:39:07+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 239, "prompt_n": 19, "prompt_ms": 104.3, "predicted_n": 6, "predicted_ms": 108.0}
+{"t": "2026-12-05T05:39:07+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 339, "prompt_n": 55, "prompt_ms": 122.1, "predicted_n": 3, "predicted_ms": 168.5}
+{"t": "2026-12-05T05:39:07+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 180, "prompt_n": 56, "prompt_ms": 91.8, "predicted_n": 2, "predicted_ms": 84.9}
+{"t": "2026-12-05T05:39:07+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 116, "prompt_n": 54, "prompt_ms": 90.4, "predicted_n": 2, "predicted_ms": 22.3}
+{"t": "2026-12-05T05:39:08+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 200, "prompt_n": 19, "prompt_ms": 133.3, "predicted_n": 2, "predicted_ms": 22.4}
+{"t": "2026-12-05T05:39:08+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 241, "prompt_n": 74, "prompt_ms": 178.1, "predicted_n": 2, "predicted_ms": 26.0}
+{"t": "2026-12-05T05:39:08+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 287, "prompt_n": 73, "prompt_ms": 253.7, "predicted_n": 2, "predicted_ms": 28.4}
+{"t": "2026-12-05T05:39:08+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 341, "prompt_n": 16, "prompt_ms": 92.8, "predicted_n": 4, "predicted_ms": 202.4}
+{"t": "2026-12-05T05:39:09+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 190, "prompt_n": 55, "prompt_ms": 107.3, "predicted_n": 2, "predicted_ms": 23.6}
+{"t": "2026-12-05T05:39:09+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 283, "prompt_n": 46, "prompt_ms": 106.4, "predicted_n": 3, "predicted_ms": 172.7}
+{"t": "2026-12-05T05:39:09+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 194, "prompt_n": 66, "prompt_ms": 165.4, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:39:10+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 376, "prompt_n": 20, "prompt_ms": 94.7, "predicted_n": 5, "predicted_ms": 231.9}
+{"t": "2026-12-05T05:39:10+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 272, "prompt_n": 62, "prompt_ms": 113.6, "predicted_n": 2, "predicted_ms": 87.0}
+{"t": "2026-12-05T05:39:10+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 230, "prompt_n": 57, "prompt_ms": 109.5, "predicted_n": 3, "predicted_ms": 115.4}
+{"t": "2026-12-05T05:39:10+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 236, "prompt_n": 65, "prompt_ms": 207.1, "predicted_n": 2, "predicted_ms": 24.8}
+{"t": "2026-12-05T05:39:10+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 206, "prompt_n": 68, "prompt_ms": 175.8, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:39:11+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 320, "prompt_n": 25, "prompt_ms": 113.0, "predicted_n": 5, "predicted_ms": 161.6}
+{"t": "2026-12-05T05:39:11+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 268, "prompt_n": 77, "prompt_ms": 178.1, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:39:11+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 157, "prompt_n": 39, "prompt_ms": 104.5, "predicted_n": 3, "predicted_ms": 46.1}
+{"t": "2026-12-05T05:39:11+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 57, "prompt_ms": 107.0, "predicted_n": 2, "predicted_ms": 24.8}
+{"t": "2026-12-05T05:39:12+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 235, "prompt_n": 21, "prompt_ms": 110.4, "predicted_n": 2, "predicted_ms": 86.8}
+{"t": "2026-12-05T05:39:12+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 330, "prompt_n": 69, "prompt_ms": 177.6, "predicted_n": 2, "predicted_ms": 89.0}
+{"t": "2026-12-05T05:39:12+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 193, "prompt_n": 78, "prompt_ms": 163.6, "predicted_n": 2, "predicted_ms": 24.4}
+{"t": "2026-12-05T05:39:12+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 203, "prompt_n": 62, "prompt_ms": 109.8, "predicted_n": 2, "predicted_ms": 87.2}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 136, "prompt_n": 63, "prompt_ms": 106.9, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 223, "prompt_n": 18, "prompt_ms": 120.3, "predicted_n": 2, "predicted_ms": 59.2}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 196, "prompt_n": 60, "prompt_ms": 109.8, "predicted_n": 2, "predicted_ms": 24.8}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 161, "prompt_n": 56, "prompt_ms": 108.3, "predicted_n": 3, "predicted_ms": 46.9}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 178, "prompt_n": 17, "prompt_ms": 110.7, "predicted_n": 2, "predicted_ms": 24.4}
+{"t": "2026-12-05T05:39:13+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 204, "prompt_n": 54, "prompt_ms": 109.5, "predicted_n": 2, "predicted_ms": 25.0}
+{"t": "2026-12-05T05:39:14+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 176, "prompt_n": 14, "prompt_ms": 110.4, "predicted_n": 2, "predicted_ms": 23.5}
+{"t": "2026-12-05T05:39:14+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 289, "prompt_n": 56, "prompt_ms": 111.8, "predicted_n": 3, "predicted_ms": 115.2}
+{"t": "2026-12-05T05:39:14+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 204, "prompt_n": 13, "prompt_ms": 90.0, "predicted_n": 4, "predicted_ms": 68.8}
+{"t": "2026-12-05T05:39:14+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 259, "prompt_n": 50, "prompt_ms": 109.6, "predicted_n": 2, "predicted_ms": 88.0}
+{"t": "2026-12-05T05:39:15+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 272, "prompt_n": 57, "prompt_ms": 181.0, "predicted_n": 2, "predicted_ms": 87.3}
+{"t": "2026-12-05T05:39:15+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 241, "prompt_n": 63, "prompt_ms": 148.5, "predicted_n": 2, "predicted_ms": 88.1}
+{"t": "2026-12-05T05:39:15+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 105, "prompt_n": 6, "prompt_ms": 36.7, "predicted_n": 2, "predicted_ms": 24.9}
+{"t": "2026-12-05T05:39:15+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 347, "prompt_n": 58, "prompt_ms": 111.5, "predicted_n": 3, "predicted_ms": 171.2}
+{"t": "2026-12-05T05:39:16+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 174, "prompt_n": 62, "prompt_ms": 143.2, "predicted_n": 2, "predicted_ms": 25.8}
+{"t": "2026-12-05T05:39:16+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 296, "prompt_n": 79, "prompt_ms": 177.4, "predicted_n": 3, "predicted_ms": 114.4}
+{"t": "2026-12-05T05:39:16+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 162, "prompt_n": 5, "prompt_ms": 94.0, "predicted_n": 2, "predicted_ms": 31.6}
+{"t": "2026-12-05T05:39:16+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 363, "prompt_n": 75, "prompt_ms": 200.4, "predicted_n": 3, "predicted_ms": 108.5}
+{"t": "2026-12-05T05:39:17+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 282, "prompt_n": 20, "prompt_ms": 111.4, "predicted_n": 2, "predicted_ms": 127.1}
+{"t": "2026-12-05T05:39:17+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 335, "prompt_n": 77, "prompt_ms": 178.2, "predicted_n": 2, "predicted_ms": 86.3}
+{"t": "2026-12-05T05:39:17+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 137, "prompt_n": 51, "prompt_ms": 108.2, "predicted_n": 2, "predicted_ms": 23.9}
+{"t": "2026-12-05T05:39:17+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 160, "prompt_n": 55, "prompt_ms": 108.3, "predicted_n": 3, "predicted_ms": 46.7}
+{"t": "2026-12-05T05:39:18+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 226, "prompt_n": 22, "prompt_ms": 93.5, "predicted_n": 2, "predicted_ms": 86.4}
+{"t": "2026-12-05T05:39:18+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 321, "prompt_n": 86, "prompt_ms": 169.3, "predicted_n": 2, "predicted_ms": 86.5}
+{"t": "2026-12-05T05:39:18+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 63, "prompt_ms": 107.1, "predicted_n": 2, "predicted_ms": 26.2}
+{"t": "2026-12-05T05:39:18+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 111, "prompt_n": 7, "prompt_ms": 40.7, "predicted_n": 2, "predicted_ms": 25.6}
+{"t": "2026-12-05T05:39:18+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 221, "prompt_n": 54, "prompt_ms": 111.8, "predicted_n": 3, "predicted_ms": 45.8}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 233, "prompt_n": 62, "prompt_ms": 114.0, "predicted_n": 3, "predicted_ms": 113.9}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 167, "prompt_n": 13, "prompt_ms": 93.6, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 195, "prompt_n": 56, "prompt_ms": 108.7, "predicted_n": 2, "predicted_ms": 23.7}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 60, "prompt_ms": 108.8, "predicted_n": 2, "predicted_ms": 25.2}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 204, "prompt_n": 87, "prompt_ms": 174.6, "predicted_n": 2, "predicted_ms": 25.2}
+{"t": "2026-12-05T05:39:19+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 166, "prompt_n": 55, "prompt_ms": 112.8, "predicted_n": 3, "predicted_ms": 46.5}
+{"t": "2026-12-05T05:39:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 212, "prompt_n": 19, "prompt_ms": 96.1, "predicted_n": 4, "predicted_ms": 70.6}
+{"t": "2026-12-05T05:39:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 198, "prompt_n": 63, "prompt_ms": 112.8, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:39:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 51, "prompt_ms": 108.6, "predicted_n": 2, "predicted_ms": 24.2}
+{"t": "2026-12-05T05:39:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 151, "prompt_n": 6, "prompt_ms": 32.1, "predicted_n": 4, "predicted_ms": 71.7}
+{"t": "2026-12-05T05:39:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 191, "prompt_n": 53, "prompt_ms": 107.1, "predicted_n": 2, "predicted_ms": 26.3}
+{"t": "2026-12-05T05:39:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 204, "prompt_n": 71, "prompt_ms": 174.9, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:39:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 136, "prompt_n": 63, "prompt_ms": 107.5, "predicted_n": 2, "predicted_ms": 23.6}
+{"t": "2026-12-05T05:39:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 232, "prompt_n": 69, "prompt_ms": 201.8, "predicted_n": 2, "predicted_ms": 25.0}
+{"t": "2026-12-05T05:39:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 284, "prompt_n": 77, "prompt_ms": 170.7, "predicted_n": 3, "predicted_ms": 108.0}
+{"t": "2026-12-05T05:39:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 212, "prompt_n": 73, "prompt_ms": 161.0, "predicted_n": 3, "predicted_ms": 45.8}
+{"t": "2026-12-05T05:39:22+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 283, "prompt_n": 18, "prompt_ms": 113.6, "predicted_n": 4, "predicted_ms": 129.0}
+{"t": "2026-12-05T05:39:22+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 211, "prompt_n": 57, "prompt_ms": 106.1, "predicted_n": 2, "predicted_ms": 25.0}
+{"t": "2026-12-05T05:39:22+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 174, "prompt_n": 12, "prompt_ms": 107.9, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:39:22+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 199, "prompt_n": 53, "prompt_ms": 110.5, "predicted_n": 2, "predicted_ms": 25.4}
+{"t": "2026-12-05T05:39:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 229, "prompt_n": 17, "prompt_ms": 93.9, "predicted_n": 2, "predicted_ms": 86.0}
+{"t": "2026-12-05T05:39:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 257, "prompt_n": 70, "prompt_ms": 170.5, "predicted_n": 2, "predicted_ms": 24.0}
+{"t": "2026-12-05T05:39:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 164, "prompt_n": 18, "prompt_ms": 94.1, "predicted_n": 2, "predicted_ms": 23.7}
+{"t": "2026-12-05T05:39:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 288, "prompt_n": 61, "prompt_ms": 129.6, "predicted_n": 2, "predicted_ms": 87.5}
+{"t": "2026-12-05T05:39:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 174, "prompt_n": 57, "prompt_ms": 143.0, "predicted_n": 2, "predicted_ms": 25.6}
+{"t": "2026-12-05T05:39:24+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 143, "prompt_n": 61, "prompt_ms": 112.0, "predicted_n": 2, "predicted_ms": 25.0}
+{"t": "2026-12-05T05:39:24+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 138, "prompt_n": 61, "prompt_ms": 108.0, "predicted_n": 2, "predicted_ms": 23.7}
+{"t": "2026-12-05T05:39:24+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 201, "prompt_n": 58, "prompt_ms": 109.8, "predicted_n": 2, "predicted_ms": 86.3}
+{"t": "2026-12-05T05:39:24+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 237, "prompt_n": 16, "prompt_ms": 108.0, "predicted_n": 2, "predicted_ms": 86.8}
+{"t": "2026-12-05T05:39:24+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 254, "prompt_n": 53, "prompt_ms": 102.7, "predicted_n": 2, "predicted_ms": 87.5}
+{"t": "2026-12-05T05:39:25+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 260, "prompt_n": 72, "prompt_ms": 168.4, "predicted_n": 2, "predicted_ms": 87.0}
+{"t": "2026-12-05T05:39:25+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 136, "prompt_n": 62, "prompt_ms": 105.8, "predicted_n": 2, "predicted_ms": 24.6}
+{"t": "2026-12-05T05:39:25+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 233, "prompt_n": 18, "prompt_ms": 97.5, "predicted_n": 2, "predicted_ms": 86.5}
+{"t": "2026-12-05T05:39:25+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 261, "prompt_n": 60, "prompt_ms": 141.8, "predicted_n": 3, "predicted_ms": 46.3}
+{"t": "2026-12-05T05:39:26+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 246, "prompt_n": 24, "prompt_ms": 115.6, "predicted_n": 2, "predicted_ms": 86.3}
+{"t": "2026-12-05T05:39:26+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 269, "prompt_n": 61, "prompt_ms": 109.5, "predicted_n": 2, "predicted_ms": 87.7}
+{"t": "2026-12-05T05:39:26+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 253, "prompt_n": 63, "prompt_ms": 155.9, "predicted_n": 2, "predicted_ms": 91.9}
+{"t": "2026-12-05T05:39:26+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 174, "prompt_n": 59, "prompt_ms": 143.8, "predicted_n": 2, "predicted_ms": 25.1}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 234, "prompt_n": 57, "prompt_ms": 158.9, "predicted_n": 2, "predicted_ms": 70.3}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 135, "prompt_n": 62, "prompt_ms": 106.0, "predicted_n": 2, "predicted_ms": 23.8}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 141, "prompt_n": 61, "prompt_ms": 110.6, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 140, "prompt_n": 62, "prompt_ms": 110.3, "predicted_n": 2, "predicted_ms": 24.5}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 139, "prompt_n": 59, "prompt_ms": 109.5, "predicted_n": 2, "predicted_ms": 24.1}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 163, "prompt_n": 62, "prompt_ms": 110.3, "predicted_n": 3, "predicted_ms": 47.0}
+{"t": "2026-12-05T05:39:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 214, "prompt_n": 11, "prompt_ms": 92.1, "predicted_n": 4, "predicted_ms": 69.8}
+{"t": "2026-12-05T05:39:28+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 265, "prompt_n": 19, "prompt_ms": 94.1, "predicted_n": 5, "predicted_ms": 162.9}
+{"t": "2026-12-05T05:39:28+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 302, "prompt_n": 19, "prompt_ms": 92.9, "predicted_n": 4, "predicted_ms": 201.6}
+{"t": "2026-12-05T05:39:28+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 328, "prompt_n": 20, "prompt_ms": 91.5, "predicted_n": 5, "predicted_ms": 231.3}
+{"t": "2026-12-05T05:39:29+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 251, "prompt_n": 21, "prompt_ms": 92.4, "predicted_n": 5, "predicted_ms": 154.0}
+{"t": "2026-12-05T05:39:29+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 428, "prompt_n": 15, "prompt_ms": 128.1, "predicted_n": 5, "predicted_ms": 294.7}
+{"t": "2026-12-05T05:39:29+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 402, "prompt_n": 24, "prompt_ms": 88.9, "predicted_n": 6, "predicted_ms": 307.8}
+{"t": "2026-12-05T05:39:30+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 357, "prompt_n": 14, "prompt_ms": 129.8, "predicted_n": 5, "predicted_ms": 222.2}
+{"t": "2026-12-05T05:39:31+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 450, "prompt_n": 20, "prompt_ms": 82.4, "predicted_n": 13, "predicted_ms": 330.7}
+{"t": "2026-12-05T05:39:31+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 412, "prompt_n": 115, "prompt_ms": 231.0, "predicted_n": 9, "predicted_ms": 171.7}
+{"t": "2026-12-05T05:39:32+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 372, "prompt_n": 35, "prompt_ms": 111.8, "predicted_n": 13, "predicted_ms": 257.3}
+{"t": "2026-12-05T05:39:32+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 728, "prompt_n": 127, "prompt_ms": 257.1, "predicted_n": 15, "predicted_ms": 439.1}
+{"t": "2026-12-05T05:39:33+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 757, "prompt_n": 34, "prompt_ms": 111.5, "predicted_n": 13, "predicted_ms": 643.3}
+{"t": "2026-12-05T05:39:34+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 859, "prompt_n": 123, "prompt_ms": 227.2, "predicted_n": 15, "predicted_ms": 618.2}
+{"t": "2026-12-05T05:39:35+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 711, "prompt_n": 42, "prompt_ms": 116.6, "predicted_n": 18, "predicted_ms": 574.6}
+{"t": "2026-12-05T05:39:35+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 444, "prompt_n": 35, "prompt_ms": 112.7, "predicted_n": 13, "predicted_ms": 327.9}
+{"t": "2026-12-05T05:39:36+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 775, "prompt_n": 37, "prompt_ms": 117.1, "predicted_n": 15, "predicted_ms": 638.1}
+{"t": "2026-12-05T05:39:37+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 460, "prompt_n": 18, "prompt_ms": 98.5, "predicted_n": 11, "predicted_ms": 351.5}
+{"t": "2026-12-05T05:39:37+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 715, "prompt_n": 47, "prompt_ms": 146.0, "predicted_n": 20, "predicted_ms": 560.5}
+{"t": "2026-12-05T05:39:38+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 719, "prompt_n": 35, "prompt_ms": 183.0, "predicted_n": 13, "predicted_ms": 526.1}
+{"t": "2026-12-05T05:39:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 764, "prompt_n": 39, "prompt_ms": 112.1, "predicted_n": 15, "predicted_ms": 641.9}
+{"t": "2026-12-05T05:39:39+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 491, "prompt_n": 39, "prompt_ms": 109.3, "predicted_n": 15, "predicted_ms": 371.5}
+{"t": "2026-12-05T05:39:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 768, "prompt_n": 51, "prompt_ms": 111.5, "predicted_n": 25, "predicted_ms": 654.1}
+{"t": "2026-12-05T05:39:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 519, "prompt_n": 20, "prompt_ms": 100.7, "predicted_n": 13, "predicted_ms": 404.6}
+{"t": "2026-12-05T05:39:41+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 321, "prompt_n": 15, "prompt_ms": 88.9, "predicted_n": 8, "predicted_ms": 226.5}
+{"t": "2026-12-05T05:39:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 541, "prompt_n": 39, "prompt_ms": 115.4, "predicted_n": 17, "predicted_ms": 414.3}
+{"t": "2026-12-05T05:39:42+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 536, "prompt_n": 18, "prompt_ms": 103.8, "predicted_n": 11, "predicted_ms": 421.3}
+{"t": "2026-12-05T05:39:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 651, "prompt_n": 38, "prompt_ms": 105.6, "predicted_n": 13, "predicted_ms": 534.4}
+{"t": "2026-12-05T05:39:43+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 603, "prompt_n": 38, "prompt_ms": 114.6, "predicted_n": 14, "predicted_ms": 478.6}
+{"t": "2026-12-05T05:39:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 303, "prompt_n": 27, "prompt_ms": 100.1, "predicted_n": 10, "predicted_ms": 192.6}
+{"t": "2026-12-05T05:39:44+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 481, "prompt_n": 35, "prompt_ms": 106.2, "predicted_n": 15, "predicted_ms": 371.5}
+{"t": "2026-12-05T05:39:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 714, "prompt_n": 36, "prompt_ms": 110.7, "predicted_n": 16, "predicted_ms": 593.5}
+{"t": "2026-12-05T05:39:45+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 447, "prompt_n": 17, "prompt_ms": 101.2, "predicted_n": 10, "predicted_ms": 335.4}
+{"t": "2026-12-05T05:39:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 473, "prompt_n": 31, "prompt_ms": 95.9, "predicted_n": 12, "predicted_ms": 368.0}
+{"t": "2026-12-05T05:39:46+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 562, "prompt_n": 36, "prompt_ms": 101.0, "predicted_n": 13, "predicted_ms": 457.4}
+{"t": "2026-12-05T05:39:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 335, "prompt_n": 29, "prompt_ms": 91.6, "predicted_n": 9, "predicted_ms": 239.6}
+{"t": "2026-12-05T05:39:47+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 355, "prompt_n": 20, "prompt_ms": 90.5, "predicted_n": 13, "predicted_ms": 255.8}
+{"t": "2026-12-05T05:39:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 336, "prompt_n": 16, "prompt_ms": 89.2, "predicted_n": 9, "predicted_ms": 242.9}
+{"t": "2026-12-05T05:39:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 492, "prompt_n": 33, "prompt_ms": 107.2, "predicted_n": 13, "predicted_ms": 375.2}
+{"t": "2026-12-05T05:39:48+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 306, "prompt_n": 33, "prompt_ms": 110.1, "predicted_n": 10, "predicted_ms": 192.9}
+{"t": "2026-12-05T05:39:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 564, "prompt_n": 23, "prompt_ms": 96.1, "predicted_n": 16, "predicted_ms": 459.5}
+{"t": "2026-12-05T05:39:49+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 453, "prompt_n": 37, "prompt_ms": 115.1, "predicted_n": 13, "predicted_ms": 328.9}
+{"t": "2026-12-05T05:39:50+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 894, "prompt_n": 49, "prompt_ms": 113.6, "predicted_n": 23, "predicted_ms": 769.6}
+{"t": "2026-12-05T05:39:51+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 864, "prompt_n": 37, "prompt_ms": 157.0, "predicted_n": 17, "predicted_ms": 687.8}
+{"t": "2026-12-05T05:39:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 396, "prompt_n": 27, "prompt_ms": 100.5, "predicted_n": 8, "predicted_ms": 284.7}
+{"t": "2026-12-05T05:39:52+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 536, "prompt_n": 18, "prompt_ms": 97.8, "predicted_n": 11, "predicted_ms": 423.5}
+{"t": "2026-12-05T05:39:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 606, "prompt_n": 34, "prompt_ms": 110.7, "predicted_n": 14, "predicted_ms": 476.2}
+{"t": "2026-12-05T05:39:53+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 376, "prompt_n": 26, "prompt_ms": 96.5, "predicted_n": 10, "predicted_ms": 268.7}
+{"t": "2026-12-05T05:39:53+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:39:55+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1228, "prompt_n": 174, "prompt_ms": 405.6, "predicted_n": 29, "predicted_ms": 745.2}
+{"t": "2026-12-05T05:39:55+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:39:56+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1786, "prompt_n": 158, "prompt_ms": 378.3, "predicted_n": 44, "predicted_ms": 1403.8}
+{"t": "2026-12-05T05:39:56+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:39:57+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1099, "prompt_n": 152, "prompt_ms": 375.5, "predicted_n": 25, "predicted_ms": 719.4}
+{"t": "2026-12-05T05:39:57+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 1}
+{"t": "2026-12-05T05:39:58+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1058, "prompt_n": 126, "prompt_ms": 217.4, "predicted_n": 30, "predicted_ms": 837.1}
+{"t": "2026-12-05T05:39:58+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:00+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1372, "prompt_n": 149, "prompt_ms": 347.9, "predicted_n": 32, "predicted_ms": 1019.2}
+{"t": "2026-12-05T05:40:00+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:01+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1308, "prompt_n": 151, "prompt_ms": 312.1, "predicted_n": 31, "predicted_ms": 992.5}
+{"t": "2026-12-05T05:40:01+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:03+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1425, "prompt_n": 163, "prompt_ms": 378.2, "predicted_n": 30, "predicted_ms": 1043.2}
+{"t": "2026-12-05T05:40:03+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:04+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1377, "prompt_n": 154, "prompt_ms": 307.9, "predicted_n": 31, "predicted_ms": 1065.8}
+{"t": "2026-12-05T05:40:04+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:05+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1221, "prompt_n": 161, "prompt_ms": 330.7, "predicted_n": 29, "predicted_ms": 886.9}
+{"t": "2026-12-05T05:40:05+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:06+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 915, "prompt_n": 92, "prompt_ms": 218.9, "predicted_n": 23, "predicted_ms": 691.9}
+{"t": "2026-12-05T05:40:06+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:07+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1266, "prompt_n": 157, "prompt_ms": 309.6, "predicted_n": 32, "predicted_ms": 952.2}
+{"t": "2026-12-05T05:40:07+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:09+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1164, "prompt_n": 94, "prompt_ms": 200.4, "predicted_n": 30, "predicted_ms": 958.7}
+{"t": "2026-12-05T05:40:09+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:10+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1160, "prompt_n": 163, "prompt_ms": 329.0, "predicted_n": 30, "predicted_ms": 827.1}
+{"t": "2026-12-05T05:40:10+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:11+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1217, "prompt_n": 122, "prompt_ms": 261.2, "predicted_n": 29, "predicted_ms": 951.6}
+{"t": "2026-12-05T05:40:11+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:12+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1331, "prompt_n": 141, "prompt_ms": 312.0, "predicted_n": 35, "predicted_ms": 1015.8}
+{"t": "2026-12-05T05:40:12+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 1}
+{"t": "2026-12-05T05:40:14+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1385, "prompt_n": 155, "prompt_ms": 391.5, "predicted_n": 31, "predicted_ms": 989.3}
+{"t": "2026-12-05T05:40:14+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:15+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1486, "prompt_n": 142, "prompt_ms": 380.3, "predicted_n": 31, "predicted_ms": 1101.5}
+{"t": "2026-12-05T05:40:15+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:16+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1180, "prompt_n": 148, "prompt_ms": 305.5, "predicted_n": 32, "predicted_ms": 870.8}
+{"t": "2026-12-05T05:40:16+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 1}
+{"t": "2026-12-05T05:40:18+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1187, "prompt_n": 134, "prompt_ms": 298.2, "predicted_n": 29, "predicted_ms": 884.1}
+{"t": "2026-12-05T05:40:18+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:40:19+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1549, "prompt_n": 171, "prompt_ms": 421.9, "predicted_n": 31, "predicted_ms": 1122.3}
+{"t": "2026-12-05T05:40:20+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1060, "prompt_n": 157, "prompt_ms": 331.8, "predicted_n": 22, "predicted_ms": 681.8}
+{"t": "2026-12-05T05:40:21+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1016, "prompt_n": 152, "prompt_ms": 308.6, "predicted_n": 30, "predicted_ms": 689.6}
+{"t": "2026-12-05T05:40:22+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1001, "prompt_n": 151, "prompt_ms": 371.6, "predicted_n": 17, "predicted_ms": 606.0}
+{"t": "2026-12-05T05:40:23+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 855, "prompt_n": 149, "prompt_ms": 340.1, "predicted_n": 17, "predicted_ms": 486.9}
+{"t": "2026-12-05T05:40:25+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1681, "prompt_n": 124, "prompt_ms": 258.7, "predicted_n": 42, "predicted_ms": 1366.5}
+{"t": "2026-12-05T05:40:27+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1862, "prompt_n": 146, "prompt_ms": 350.8, "predicted_n": 44, "predicted_ms": 1497.8}
+{"t": "2026-12-05T05:40:28+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1734, "prompt_n": 127, "prompt_ms": 298.4, "predicted_n": 45, "predicted_ms": 1370.8}
+{"t": "2026-12-05T05:40:30+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 1995, "prompt_n": 148, "prompt_ms": 318.4, "predicted_n": 49, "predicted_ms": 1650.7}
+{"t": "2026-12-05T05:40:33+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 2174, "prompt_n": 133, "prompt_ms": 320.9, "predicted_n": 47, "predicted_ms": 1825.9}
+{"t": "2026-12-05T05:40:35+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 2269, "prompt_n": 141, "prompt_ms": 319.0, "predicted_n": 58, "predicted_ms": 1922.0}
+{"t": "2026-12-05T05:40:37+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 2249, "prompt_n": 139, "prompt_ms": 316.6, "predicted_n": 60, "predicted_ms": 1903.8}
+{"t": "2026-12-05T05:40:40+01:00", "endpoint": "completions", "gen": true, "status": 200, "ms": 2692, "prompt_n": 144, "prompt_ms": 310.5, "predicted_n": 72, "predicted_ms": 2361.7}
+{"t": "2026-12-05T05:40:40+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:44+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 4576, "prompt_n": 1353, "prompt_ms": 2333.0, "predicted_n": 61, "predicted_ms": 1871.6}
+{"t": "2026-12-05T05:40:44+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:46+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1854, "prompt_n": 11, "prompt_ms": 90.7, "predicted_n": 54, "predicted_ms": 1756.6}
+{"t": "2026-12-05T05:40:46+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:49+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2912, "prompt_n": 13, "prompt_ms": 94.2, "predicted_n": 85, "predicted_ms": 2809.6}
+{"t": "2026-12-05T05:40:49+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:51+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1488, "prompt_n": 12, "prompt_ms": 93.5, "predicted_n": 41, "predicted_ms": 1386.1}
+{"t": "2026-12-05T05:40:51+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:52+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1454, "prompt_n": 9, "prompt_ms": 93.0, "predicted_n": 39, "predicted_ms": 1353.0}
+{"t": "2026-12-05T05:40:52+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:40:56+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 4338, "prompt_n": 1356, "prompt_ms": 2231.1, "predicted_n": 49, "predicted_ms": 1647.0}
+{"t": "2026-12-05T05:40:56+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:40:59+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2181, "prompt_n": 11, "prompt_ms": 91.7, "predicted_n": 71, "predicted_ms": 2081.8}
+{"t": "2026-12-05T05:40:59+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:01+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2022, "prompt_n": 11, "prompt_ms": 92.5, "predicted_n": 64, "predicted_ms": 1920.5}
+{"t": "2026-12-05T05:41:01+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 1}
+{"t": "2026-12-05T05:41:05+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 4573, "prompt_n": 1353, "prompt_ms": 2290.5, "predicted_n": 70, "predicted_ms": 2126.7}
+{"t": "2026-12-05T05:41:05+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:08+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2418, "prompt_n": 12, "prompt_ms": 92.6, "predicted_n": 75, "predicted_ms": 2316.5}
+{"t": "2026-12-05T05:41:08+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:12+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 4436, "prompt_n": 1714, "prompt_ms": 2783.6, "predicted_n": 56, "predicted_ms": 1449.0}
+{"t": "2026-12-05T05:41:12+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:15+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2899, "prompt_n": 13, "prompt_ms": 103.7, "predicted_n": 81, "predicted_ms": 2788.1}
+{"t": "2026-12-05T05:41:15+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:18+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2965, "prompt_n": 13, "prompt_ms": 94.1, "predicted_n": 90, "predicted_ms": 2864.5}
+{"t": "2026-12-05T05:41:18+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:20+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2157, "prompt_n": 11, "prompt_ms": 92.2, "predicted_n": 70, "predicted_ms": 2057.8}
+{"t": "2026-12-05T05:41:20+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:41:23+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2500, "prompt_n": 17, "prompt_ms": 136.2, "predicted_n": 63, "predicted_ms": 2354.8}
+{"t": "2026-12-05T05:41:23+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 1}
+{"t": "2026-12-05T05:41:28+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 5180, "prompt_n": 1714, "prompt_ms": 2747.9, "predicted_n": 72, "predicted_ms": 2295.7}
+{"t": "2026-12-05T05:41:28+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:29+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 872, "prompt_n": 10, "prompt_ms": 93.1, "predicted_n": 32, "predicted_ms": 770.7}
+{"t": "2026-12-05T05:41:29+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 2}
+{"t": "2026-12-05T05:41:31+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 2387, "prompt_n": 10, "prompt_ms": 92.2, "predicted_n": 77, "predicted_ms": 2282.8}
+{"t": "2026-12-05T05:41:31+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:41:33+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1762, "prompt_n": 13, "prompt_ms": 94.1, "predicted_n": 56, "predicted_ms": 1659.6}
+{"t": "2026-12-05T05:41:33+01:00", "endpoint": "apply-template", "gen": false, "status": 200, "ms": 3}
+{"t": "2026-12-05T05:41:35+01:00", "endpoint": "completion", "gen": true, "status": 200, "ms": 1963, "prompt_n": 17, "prompt_ms": 98.1, "predicted_n": 61, "predicted_ms": 1856.8}

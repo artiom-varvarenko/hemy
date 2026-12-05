@@ -1,0 +1,264 @@
+{
+ "section": "desk",
+ "generated_at": "2026-12-05T12:01:52+01:00",
+ "mode": "people",
+ "model": "Apertus v1.5 8B Q4_K_M on the laptop's llama.cpp (the real server, live mode)",
+ "build": "the build released 2026-12-05 05:14:22 CET (state/release/src)",
+ "n": 3,
+ "assumptions": [
+  "Who is genuine and who an impostor is the desk host's label on /desk for each attempt; a session without a label is not guessed: it is counted under 'unlabelled'.",
+  "Rates count only sessions that ended with a decision (FULL, LIMITED, HUMAN); an attempt the participant gave up (cancelled, timed out or still open) is listed under not_decided with its count and is not in n.",
+  "Times are the hotel (demo) clock; sessions started outside the window on that clock are not counted (window.labelled_outside_window).",
+  "Participants are event visitors who knew they were tested; they are not hotel guests. Their stays were checked in at the desk the same day.",
+  "Every rate has a Wilson 95% interval.",
+  "'knowers' are the attempts labelled watched, companion or told (people who knew something of the stay); 'recall' is the share of a kind's scored answers (right, wrong, don't know) that were right, over its decided sessions."
+ ],
+ "metrics": {
+  "kinds": {
+   "genuine": {
+    "n": 3,
+    "any_key": {
+     "k": 2,
+     "n": 3,
+     "rate": 0.666667,
+     "lo": 0.20766,
+     "hi": 0.938508
+    },
+    "full": {
+     "k": 0,
+     "n": 3,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.561497
+    },
+    "limited": {
+     "k": 2,
+     "n": 3,
+     "rate": 0.666667,
+     "lo": 0.20766,
+     "hi": 0.938508
+    },
+    "human": {
+     "k": 1,
+     "n": 3,
+     "rate": 0.333333,
+     "lo": 0.061492,
+     "hi": 0.79234
+    },
+    "not_decided": {
+     "CANCELLED": 1
+    },
+    "questions_mean": 5.333,
+    "recall": {
+     "k": 11,
+     "n": 16,
+     "rate": 0.6875,
+     "lo": 0.444044,
+     "hi": 0.858354
+    },
+    "answers": {
+     "right": 11,
+     "wrong": 3,
+     "dont_know": 2
+    }
+   }
+  },
+  "genuine": {
+   "n": 3,
+   "any_key": {
+    "k": 2,
+    "n": 3,
+    "rate": 0.666667,
+    "lo": 0.20766,
+    "hi": 0.938508
+   },
+   "full": {
+    "k": 0,
+    "n": 3,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.561497
+   },
+   "limited": {
+    "k": 2,
+    "n": 3,
+    "rate": 0.666667,
+    "lo": 0.20766,
+    "hi": 0.938508
+   },
+   "human": {
+    "k": 1,
+    "n": 3,
+    "rate": 0.333333,
+    "lo": 0.061492,
+    "hi": 0.79234
+   },
+   "not_decided": {
+    "CANCELLED": 1
+   },
+   "questions_mean": 5.333,
+   "recall": {
+    "k": 11,
+    "n": 16,
+    "rate": 0.6875,
+    "lo": 0.444044,
+    "hi": 0.858354
+   },
+   "answers": {
+    "right": 11,
+    "wrong": 3,
+    "dont_know": 2
+   }
+  },
+  "knowers": {
+   "n": 0,
+   "any_key": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "limited": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "human": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "not_decided": {},
+   "questions_mean": null
+  },
+  "impostors": {
+   "n": 0,
+   "any_key": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "limited": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "human": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "not_decided": {},
+   "questions_mean": null
+  },
+  "unlabelled": {
+   "n": 41,
+   "any_key": {
+    "k": 8,
+    "n": 41,
+    "rate": 0.195122,
+    "lo": 0.102344,
+    "hi": 0.340136
+   },
+   "full": {
+    "k": 0,
+    "n": 41,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.085668
+   },
+   "limited": {
+    "k": 8,
+    "n": 41,
+    "rate": 0.195122,
+    "lo": 0.102344,
+    "hi": 0.340136
+   },
+   "human": {
+    "k": 33,
+    "n": 41,
+    "rate": 0.804878,
+    "lo": 0.659864,
+    "hi": 0.897656
+   },
+   "not_decided": {
+    "CANCELLED": 22
+   },
+   "questions_mean": 4.39
+  },
+  "participants": 3,
+  "spoken": {
+   "sessions_with_a_spoken_attempt": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.489891
+   },
+   "spoken_attempts": 0,
+   "heard": 0,
+   "questions_heard": 0,
+   "questions_heard_then_spoken_again": 0,
+   "questions_heard_not_spoken_again": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "not_measurable": "whether the guest said 'no' to 'I understood ...' and then tapped: the robot sends the tap that follows exactly like any tap, and the heard option is not stored. 'questions_heard_not_spoken_again' is therefore an upper bound on 'confirmed without a no'."
+  },
+  "window": {
+   "since": "2026-12-05T01:00:00+01:00",
+   "until": "2026-12-05T05:00:00+01:00",
+   "clock": "hotel clock (demo clock)",
+   "sessions_in_window": 67,
+   "labelled_in_window": 4,
+   "unlabelled_in_window": 63,
+   "labelled_outside_window": 0,
+   "labelled_outside_window_started": [],
+   "clock_changes": [
+    {
+     "hotel_time": "2026-12-04T22:05:07+01:00",
+     "offset_minutes": -420
+    },
+    {
+     "hotel_time": "2026-12-05T01:11:45+01:00",
+     "offset_minutes": -420
+    }
+   ],
+   "labelled_by_tally": 0
+  }
+ },
+ "notes": [],
+ "author_tool": "claude",
+ "source": {
+  "state": "/tmp/try-count.E9ScpQ",
+  "read": "sqlite backup from a mode=ro connection into a temporary folder"
+ }
+}

@@ -1,0 +1,3029 @@
+{
+ "env": {
+  "date": "see log",
+  "files": null,
+  "load_ms": 1954.52,
+  "mel_ms": 13286.22,
+  "encode_ms": 772061.31,
+  "encode_runs": 785,
+  "encode_ms_per_run": 983.52,
+  "decode_ms": 6686.04,
+  "decode_runs": 785,
+  "decode_ms_per_run": 8.52,
+  "total_ms": 795064.56,
+  "model_load_ms": 1954.52,
+  "vulkan_device_line": "ggml_vulkan: 0 = AMD Radeon 780M Graphics (RADV PHOENIX) (radv) | uma: 1 | rebar: 1 | fp16: dot2 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat"
+ },
+ "summary": {
+  "lid": {
+   "FLEURS en_us": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.997
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 1.0
+    },
+    "5|wcpp": {
+     "n": 7,
+     "open_ok": 7,
+     "median_p_true": 1.0
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 1.0
+    }
+   },
+   "FLEURS all 13 languages": {
+    "1|wcpp": {
+     "n": 130,
+     "open_ok": 115,
+     "median_p_true": 0.995
+    },
+    "2|wcpp": {
+     "n": 130,
+     "open_ok": 129,
+     "median_p_true": 0.998
+    },
+    "3|wcpp": {
+     "n": 129,
+     "open_ok": 129,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 116,
+     "open_ok": 116,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 130,
+     "open_ok": 129,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS de_de": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.987
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS fr_fr": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS it_it": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.989
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.997
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS es_419": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS pt_br": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.998
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.986
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 9,
+     "open_ok": 9,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS ru_ru": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    },
+    "5|wcpp": {
+     "n": 9,
+     "open_ok": 9,
+     "median_p_true": 0.999
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 1.0
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 4,
+     "median_p_true": 0.881
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.981
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.983
+    },
+    "5|wcpp": {
+     "n": 9,
+     "open_ok": 9,
+     "median_p_true": 0.989
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.994
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 8,
+     "median_p_true": 0.989
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.995
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.997
+    },
+    "5|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.997
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.996
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.997
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    }
+   },
+   "FLEURS ja_jp": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.974
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.996
+    },
+    "3|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|wcpp": {
+     "n": 10,
+     "open_ok": 9,
+     "median_p_true": 0.991
+    },
+    "2|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.998
+    },
+    "3|wcpp": {
+     "n": 9,
+     "open_ok": 9,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.998
+    },
+    "full|wcpp": {
+     "n": 10,
+     "open_ok": 10,
+     "median_p_true": 0.999
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|wcpp": {
+     "n": 20,
+     "open_ok": 15,
+     "median_p_true": 0.492
+    },
+    "2|wcpp": {
+     "n": 20,
+     "open_ok": 20,
+     "median_p_true": 0.881
+    },
+    "3|wcpp": {
+     "n": 20,
+     "open_ok": 20,
+     "median_p_true": 0.918
+    },
+    "5|wcpp": {
+     "n": 20,
+     "open_ok": 20,
+     "median_p_true": 0.949
+    },
+    "full|wcpp": {
+     "n": 20,
+     "open_ok": 20,
+     "median_p_true": 0.997
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|wcpp": {
+     "n": 28,
+     "open_ok": 21,
+     "median_p_true": 0.607
+    },
+    "2|wcpp": {
+     "n": 28,
+     "open_ok": 28,
+     "median_p_true": 0.905
+    },
+    "3|wcpp": {
+     "n": 28,
+     "open_ok": 28,
+     "median_p_true": 0.95
+    },
+    "5|wcpp": {
+     "n": 28,
+     "open_ok": 28,
+     "median_p_true": 0.97
+    },
+    "full|wcpp": {
+     "n": 28,
+     "open_ok": 28,
+     "median_p_true": 0.997
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|wcpp": {
+     "n": 8,
+     "open_ok": 6,
+     "median_p_true": 0.938
+    },
+    "2|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.976
+    },
+    "3|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.995
+    },
+    "5|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.997
+    },
+    "full|wcpp": {
+     "n": 8,
+     "open_ok": 8,
+     "median_p_true": 0.998
+    }
+   },
+   "CSS French": {
+    "1|wcpp": {
+     "n": 2,
+     "open_ok": 2,
+     "median_p_true": 0.989
+    },
+    "2|wcpp": {
+     "n": 2,
+     "open_ok": 2,
+     "median_p_true": 0.713
+    },
+    "3|wcpp": {
+     "n": 2,
+     "open_ok": 2,
+     "median_p_true": 0.998
+    },
+    "5|wcpp": {
+     "n": 2,
+     "open_ok": 2,
+     "median_p_true": 0.993
+    },
+    "full|wcpp": {
+     "n": 2,
+     "open_ok": 2,
+     "median_p_true": 0.999
+    }
+   }
+  },
+  "gate": {
+   "FLEURS en_us": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS all 13 languages": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 119,
+      "right": 112
+     },
+     "closed_0.5": {
+      "accepted": 119,
+      "right": 112
+     },
+     "0.7": {
+      "accepted": 116,
+      "right": 111
+     },
+     "closed_0.7": {
+      "accepted": 116,
+      "right": 111
+     },
+     "0.9": {
+      "accepted": 98,
+      "right": 96
+     },
+     "closed_0.9": {
+      "accepted": 98,
+      "right": 96
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 129,
+      "right": 128
+     },
+     "closed_0.5": {
+      "accepted": 129,
+      "right": 128
+     },
+     "0.7": {
+      "accepted": 129,
+      "right": 128
+     },
+     "closed_0.7": {
+      "accepted": 129,
+      "right": 128
+     },
+     "0.9": {
+      "accepted": 123,
+      "right": 123
+     },
+     "closed_0.9": {
+      "accepted": 123,
+      "right": 123
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 129,
+      "right": 129
+     },
+     "closed_0.5": {
+      "accepted": 129,
+      "right": 129
+     },
+     "0.7": {
+      "accepted": 129,
+      "right": 129
+     },
+     "closed_0.7": {
+      "accepted": 129,
+      "right": 129
+     },
+     "0.9": {
+      "accepted": 128,
+      "right": 128
+     },
+     "closed_0.9": {
+      "accepted": 128,
+      "right": 128
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 116,
+      "right": 116
+     },
+     "closed_0.5": {
+      "accepted": 116,
+      "right": 116
+     },
+     "0.7": {
+      "accepted": 116,
+      "right": 116
+     },
+     "closed_0.7": {
+      "accepted": 116,
+      "right": 116
+     },
+     "0.9": {
+      "accepted": 116,
+      "right": 116
+     },
+     "closed_0.9": {
+      "accepted": 116,
+      "right": 116
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 130,
+      "right": 129
+     },
+     "closed_0.5": {
+      "accepted": 130,
+      "right": 129
+     },
+     "0.7": {
+      "accepted": 129,
+      "right": 129
+     },
+     "closed_0.7": {
+      "accepted": 129,
+      "right": 129
+     },
+     "0.9": {
+      "accepted": 129,
+      "right": 129
+     },
+     "closed_0.9": {
+      "accepted": 129,
+      "right": 129
+     }
+    }
+   },
+   "FLEURS de_de": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS fr_fr": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS it_it": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.7": {
+      "accepted": 7,
+      "right": 7
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS es_419": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS pt_br": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 7,
+      "right": 7
+     },
+     "closed_0.9": {
+      "accepted": 7,
+      "right": 7
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS ru_ru": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 4
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 4
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 4
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 4
+     },
+     "0.9": {
+      "accepted": 4,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 4,
+      "right": 2
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS ja_jp": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.5": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 9,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 9,
+      "right": 9
+     },
+     "closed_0.9": {
+      "accepted": 9,
+      "right": 9
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.5": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 10
+     },
+     "0.9": {
+      "accepted": 10,
+      "right": 10
+     },
+     "closed_0.9": {
+      "accepted": 10,
+      "right": 10
+     }
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 7
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 7
+     },
+     "0.7": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.7": {
+      "accepted": 5,
+      "right": 5
+     },
+     "0.9": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.9": {
+      "accepted": 1,
+      "right": 1
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 19,
+      "right": 19
+     },
+     "closed_0.5": {
+      "accepted": 19,
+      "right": 19
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 6,
+      "right": 6
+     },
+     "closed_0.9": {
+      "accepted": 6,
+      "right": 6
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "closed_0.7": {
+      "accepted": 17,
+      "right": 17
+     },
+     "0.9": {
+      "accepted": 13,
+      "right": 13
+     },
+     "closed_0.9": {
+      "accepted": 13,
+      "right": 13
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "0.7": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.7": {
+      "accepted": 20,
+      "right": 20
+     },
+     "0.9": {
+      "accepted": 14,
+      "right": 14
+     },
+     "closed_0.9": {
+      "accepted": 14,
+      "right": 14
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.5": {
+      "accepted": 20,
+      "right": 20
+     },
+     "0.7": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.7": {
+      "accepted": 20,
+      "right": 20
+     },
+     "0.9": {
+      "accepted": 20,
+      "right": 20
+     },
+     "closed_0.9": {
+      "accepted": 20,
+      "right": 20
+     }
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 14,
+      "right": 12
+     },
+     "closed_0.5": {
+      "accepted": 14,
+      "right": 12
+     },
+     "0.7": {
+      "accepted": 10,
+      "right": 9
+     },
+     "closed_0.7": {
+      "accepted": 10,
+      "right": 9
+     },
+     "0.9": {
+      "accepted": 5,
+      "right": 5
+     },
+     "closed_0.9": {
+      "accepted": 5,
+      "right": 5
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 27,
+      "right": 27
+     },
+     "closed_0.5": {
+      "accepted": 27,
+      "right": 27
+     },
+     "0.7": {
+      "accepted": 25,
+      "right": 25
+     },
+     "closed_0.7": {
+      "accepted": 25,
+      "right": 25
+     },
+     "0.9": {
+      "accepted": 14,
+      "right": 14
+     },
+     "closed_0.9": {
+      "accepted": 14,
+      "right": 14
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "0.7": {
+      "accepted": 25,
+      "right": 25
+     },
+     "closed_0.7": {
+      "accepted": 25,
+      "right": 25
+     },
+     "0.9": {
+      "accepted": 21,
+      "right": 21
+     },
+     "closed_0.9": {
+      "accepted": 21,
+      "right": 21
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "0.7": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.7": {
+      "accepted": 28,
+      "right": 28
+     },
+     "0.9": {
+      "accepted": 22,
+      "right": 22
+     },
+     "closed_0.9": {
+      "accepted": 22,
+      "right": 22
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.5": {
+      "accepted": 28,
+      "right": 28
+     },
+     "0.7": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.7": {
+      "accepted": 28,
+      "right": 28
+     },
+     "0.9": {
+      "accepted": 28,
+      "right": 28
+     },
+     "closed_0.9": {
+      "accepted": 28,
+      "right": 28
+     }
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 6,
+      "right": 5
+     },
+     "closed_0.5": {
+      "accepted": 6,
+      "right": 5
+     },
+     "0.7": {
+      "accepted": 5,
+      "right": 4
+     },
+     "closed_0.7": {
+      "accepted": 5,
+      "right": 4
+     },
+     "0.9": {
+      "accepted": 4,
+      "right": 4
+     },
+     "closed_0.9": {
+      "accepted": 4,
+      "right": 4
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.5": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.7": {
+      "accepted": 8,
+      "right": 8
+     },
+     "0.9": {
+      "accepted": 8,
+      "right": 8
+     },
+     "closed_0.9": {
+      "accepted": 8,
+      "right": 8
+     }
+    }
+   },
+   "CSS French": {
+    "1|wcpp": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "2|wcpp": {
+     "0.5": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.5": {
+      "accepted": 1,
+      "right": 1
+     },
+     "0.7": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.7": {
+      "accepted": 1,
+      "right": 1
+     },
+     "0.9": {
+      "accepted": 1,
+      "right": 1
+     },
+     "closed_0.9": {
+      "accepted": 1,
+      "right": 1
+     }
+    },
+    "3|wcpp": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "5|wcpp": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    },
+    "full|wcpp": {
+     "0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.5": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.7": {
+      "accepted": 2,
+      "right": 2
+     },
+     "0.9": {
+      "accepted": 2,
+      "right": 2
+     },
+     "closed_0.9": {
+      "accepted": 2,
+      "right": 2
+     }
+    }
+   }
+  },
+  "confusions": {
+   "FLEURS all 13 languages": {
+    "1|wcpp": {
+     "uk->ru": 5,
+     "de->fr": 1,
+     "it->pt": 1,
+     "pt->ru": 1,
+     "nl->de": 1,
+     "uk->ro": 1,
+     "ar->de": 1,
+     "ar->uk": 1,
+     "zh->en": 1,
+     "ja->es": 1,
+     "tr->en": 1
+    },
+    "2|wcpp": {
+     "uk->ru": 1
+    },
+    "full|wcpp": {
+     "ru->uk": 1
+    }
+   },
+   "FLEURS de_de": {
+    "1|wcpp": {
+     "de->fr": 1
+    }
+   },
+   "FLEURS it_it": {
+    "1|wcpp": {
+     "it->pt": 1
+    }
+   },
+   "FLEURS pt_br": {
+    "1|wcpp": {
+     "pt->ru": 1
+    }
+   },
+   "FLEURS nl_nl": {
+    "1|wcpp": {
+     "nl->de": 1
+    }
+   },
+   "FLEURS ru_ru": {
+    "full|wcpp": {
+     "ru->uk": 1
+    }
+   },
+   "FLEURS uk_ua": {
+    "1|wcpp": {
+     "uk->ru": 5,
+     "uk->ro": 1
+    },
+    "2|wcpp": {
+     "uk->ru": 1
+    }
+   },
+   "FLEURS ar_eg": {
+    "1|wcpp": {
+     "ar->de": 1,
+     "ar->uk": 1
+    }
+   },
+   "FLEURS cmn_hans_cn": {
+    "1|wcpp": {
+     "zh->en": 1
+    }
+   },
+   "FLEURS ja_jp": {
+    "1|wcpp": {
+     "ja->es": 1
+    }
+   },
+   "FLEURS tr_tr": {
+    "1|wcpp": {
+     "tr->en": 1
+    }
+   },
+   "SPC_R Swiss German (Bern parliament)": {
+    "1|wcpp": {
+     "de->pt": 3,
+     "de->nl": 1,
+     "de->es": 1
+    }
+   },
+   "Swiss German all (SPC_R + CSS)": {
+    "1|wcpp": {
+     "de->pt": 3,
+     "de->nl": 2,
+     "de->es": 1,
+     "de->fr": 1
+    }
+   },
+   "CSS Swiss German (4 dialects)": {
+    "1|wcpp": {
+     "de->fr": 1,
+     "de->nl": 1
+    }
+   }
+  },
+  "latency": {
+   "VAD per clip (whole clip)": {
+    "n": 160,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "VAD per second of audio": {
+    "n": 160,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "language ID (wcpp pad): features+encoder+language step": {
+    "n": 785,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "encoder pass alone": {
+    "n": 785,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "language step alone (1 decoder step)": {
+    "n": 785,
+    "median": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "wer": {},
+  "load": {
+   "n": 160,
+   "median": 11.2,
+   "p90": 11.4,
+   "min": 10.5,
+   "max": 11.4
+  }
+ }
+}

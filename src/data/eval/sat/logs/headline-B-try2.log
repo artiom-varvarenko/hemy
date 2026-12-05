@@ -1,0 +1,28 @@
+installed pitch/data/results/simulation.json
+installed src/data/eval/simulation/
+installed src/data/eval/check-simulation/attack-* (8 files)
+wrote pitch/data/results/compare.json: columns A, B, C, D, friday
+$ check_simulation.py --seed 1 recompute
+$ editor_recount.py
+recount: 194 values, 122 compared with a section value, 121 the same, 1 different; failed parts: none
+  DIFFERENT alone_vs_code | latency: Apertus alone, judge call, median ms (statistics.median) | recount 1604.0 | stated 1600
+wrote /home/user/projects/hack-apertus-basel/hemy/src/data/eval/editor/recount.json
+editorial: 81 headline entries; left out (path not in the files yet): desk.metrics.genuine.any_key, desk.metrics.genuine.full, desk.metrics.genuine.human, desk.metrics.impostors.any_key, desk.metrics.stranger.any_key, open_answers.metrics.credited, open_answers.metrics.impostors_credited
+wrote /home/user/projects/hack-apertus-basel/hemy/src/data/eval/editor/editorial.json
+$ /home/user/projects/hack-apertus-basel/hemy/.venv/bin/python tools/eval/merge_results.py --doc
+merge_results: 8 sections: alone_vs_code, compare, core_task, finetune, language_latency, redteam, simulation, voice
+  alone_vs_code      mode live   n      86  generated 2026-12-05T07:44:23+01:00  recount 15/16 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  compare            mode replay n   61750  generated 2026-12-05T07:56:07+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  core_task          mode recount of stored rows (no model call) n     880  generated 2026-12-05T05:31:54+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  finetune           mode live   n     470  generated 2026-12-04T21:57:29+01:00  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  language_latency   mode live   n     164  generated 2026-12-05T07:37:02+01:00  recount 18/18 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  redteam            mode live   n     261  generated 2026-12-05T07:53:06+01:00  recount 22/22 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  simulation         mode replay n  538796  generated 2026-12-05T06:03:46+01:00  recount 66/66 the same  |  checked, but the section file holds no checker entry: the checker's findings are only in its own folder
+  voice              mode live   n    2385  generated 2026-12-05T02:06:18+0100  recount 0/0 the same  |  NO CHECKER ENTRY: no second role re-derived these numbers
+  Wilson check: 3677 rates, 0 differ
+  headline numbers: 81, missing: 0
+  wrote pitch/data/results.json (761,808 bytes)
+  wrote src/web/stage/data/results.json (same bytes)
+  docs/EVAL.md blocks rewritten: sections table, code table, headline table, short version, product column, got worse, got better limits, live before after, sentences ok, sentences not ok, not shown, corrections, settings table, before after table, live timeline
+$ bash /home/user/projects/hack-apertus-basel/hemy/pitch/tools/sync_results.sh
+results: copied pitch/data/results.json -> src/web/stage/data/results.json

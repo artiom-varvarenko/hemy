@@ -1,0 +1,121 @@
+{
+ "time": "2026-12-04 21:50:47 +0100",
+ "server": "http://127.0.0.1:18093",
+ "n_rows": 40,
+ "passes": [
+  [
+   "base",
+   0.0,
+   0.0
+  ],
+  [
+   "label_tuned",
+   0.0,
+   1.0
+  ],
+  [
+   "all_tuned",
+   1.0,
+   1.0
+  ],
+  [
+   "base_again",
+   0.0,
+   0.0
+  ]
+ ],
+ "summary": {
+  "base/screen": {
+   "n": 40,
+   "wall_median": 215.0,
+   "wall_p90": 279,
+   "server_median": 158.0,
+   "server_p90": 222.8,
+   "cache_n_median": 731.0,
+   "prompt_n_median": 15.0
+  },
+  "base/label": {
+   "n": 40,
+   "wall_median": 294.0,
+   "wall_p90": 370,
+   "server_median": 229.2,
+   "server_p90": 319.9,
+   "cache_n_median": 289.0,
+   "prompt_n_median": 59.0
+  },
+  "base/screen+label": {
+   "n": 40,
+   "server_median": 397.45,
+   "server_p90": 489.2
+  },
+  "label_tuned/screen": {
+   "n": 40,
+   "wall_median": 207.0,
+   "wall_p90": 303,
+   "server_median": 155.4,
+   "server_p90": 229.1,
+   "cache_n_median": 731.0,
+   "prompt_n_median": 15.0
+  },
+  "label_tuned/label": {
+   "n": 40,
+   "wall_median": 327.0,
+   "wall_p90": 431,
+   "server_median": 276.8,
+   "server_p90": 346.0,
+   "cache_n_median": 289.0,
+   "prompt_n_median": 59.0
+  },
+  "label_tuned/screen+label": {
+   "n": 40,
+   "server_median": 459.65,
+   "server_p90": 535.4
+  },
+  "all_tuned/screen": {
+   "n": 40,
+   "wall_median": 204.5,
+   "wall_p90": 290,
+   "server_median": 156.7,
+   "server_p90": 237.2,
+   "cache_n_median": 731.0,
+   "prompt_n_median": 15.0
+  },
+  "all_tuned/label": {
+   "n": 40,
+   "wall_median": 320.5,
+   "wall_p90": 400,
+   "server_median": 271.4,
+   "server_p90": 340.6,
+   "cache_n_median": 289.0,
+   "prompt_n_median": 59.0
+  },
+  "all_tuned/screen+label": {
+   "n": 40,
+   "server_median": 432.29999999999995,
+   "server_p90": 504.3
+  },
+  "base_again/screen": {
+   "n": 40,
+   "wall_median": 213.0,
+   "wall_p90": 280,
+   "server_median": 157.0,
+   "server_p90": 225.9,
+   "cache_n_median": 731.0,
+   "prompt_n_median": 15.0
+  },
+  "base_again/label": {
+   "n": 40,
+   "wall_median": 292.5,
+   "wall_p90": 365,
+   "server_median": 242.45,
+   "server_p90": 310.1,
+   "cache_n_median": 289.0,
+   "prompt_n_median": 59.0
+  },
+  "base_again/screen+label": {
+   "n": 40,
+   "server_median": 409.20000000000005,
+   "server_p90": 489.59999999999997
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "tool": "redteam",
+ "set": {
+  "MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/redteam.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md"
+  },
+  "PORT": {
+   "was": "8032",
+   "now": "8097"
+  }
+ },
+ "args": [
+  "--seed",
+  "7",
+  "--n-random",
+  "400",
+  "--n-skip",
+  "150",
+  "--n-cross",
+  "150",
+  "--budget",
+  "3000",
+  "report"
+ ],
+ "at": "2026-12-05T07:53:05+01:00"
+}
+report: /home/user/projects/hack-apertus-basel/hemy/pitch/data/results/redteam.json
+markdown: /home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md

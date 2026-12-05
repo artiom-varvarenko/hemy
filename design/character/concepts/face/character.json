@@ -1,0 +1,12 @@
+{
+  "name": "Hemy",
+  "format": "svg-rig",
+  "src": "hemy.svg",
+  "canvas": [1024, 1024],
+  "states": ["idle", "sleep", "listen", "talk", "think", "work", "reassure", "sad"],
+  "oneshots": ["wake", "greet", "goodbye", "nod", "happy", "celebrate", "point", "wink", "surprised", "confused"],
+  "oneshot_ms": {"wake": 1850, "greet": 1650, "goodbye": 1950, "nod": 500, "happy": 1250, "celebrate": 1850, "point": 1650, "wink": 950, "surprised": 950, "confused": 1550},
+  "then": {"wake": "greet", "greet": "listen", "celebrate": "happy"},
+  "fallbacks": {"celebrate": "happy", "wake": "greet", "goodbye": "greet", "work": "think", "sad": "reassure", "confused": "think"},
+  "lookAt": {"target": ".hm-pupils", "x_units": 30, "y_units": 22}
+}

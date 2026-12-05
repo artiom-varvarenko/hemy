@@ -1,0 +1,36 @@
+{
+ "set": "/home/user/projects/hack-apertus-basel/hemy/docs/core-task/bench/dev_set.jsonl",
+ "set_sha256": "cc1458bbdea300459313631b7df860bba03d8b27540d42a1e1cb647f1d55f934",
+ "n_rows": 216,
+ "seed": 7,
+ "base": "http://127.0.0.1:18091/v1",
+ "model": "apertus-v1.5-8b-q4km",
+ "prompt_version": "r3",
+ "health": "{\"status\":\"ok\"}",
+ "settings": {
+  "ORDERINGS": 1,
+  "CONF_BAR": 0.0,
+  "EXACT_LIST_RULE": true,
+  "CATEGORY_EXACT_RULE": true,
+  "MAX_TEXT": 300,
+  "MAX_TOKENS": 48
+ },
+ "sha256": {
+  "prompts.py": "e4e8aa460aeb39c51e6ef5e267a8ee5689a92ec332316d5ad81d3e01495b92b5",
+  "reader.py": "390c8989025acdbfcfeb148e63fb32ffdd2ebb981603702317ea14a34d8181c6",
+  "baseline.py": "0007d7d22ebf205e593735c9b5476296d1834729329f76f4c9ddb4f6160eb3ff",
+  "run.py": "5fa0971a972962d6dc6dc5e101cb8a958a3fee66e57f982e7a74455dd198e042",
+  "analyse.py": "532fd961e7211e035027865c829c5f32cec69e73345f90b8ce23f5e53aee1a64"
+ },
+ "catalog_sha256": "bb59334281eace6a1ca8d1068f8bd46331d76309310fd4ea802f12541831e249",
+ "list_sizes": {
+  "bar": 13,
+  "minibar": 14,
+  "restaurant": 10,
+  "room_service": 5,
+  "request_kinds": 10,
+  "special_requests": 8
+ },
+ "started": "2026-12-04T23:57:27",
+ "finished": "2026-12-05T00:00:41"
+}

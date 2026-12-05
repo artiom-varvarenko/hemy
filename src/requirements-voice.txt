@@ -1,0 +1,26 @@
+# Hemy voice (speech in/out), on top of requirements.txt. Install into the project venv:
+#   uv pip install --python .venv/bin/python -r src/requirements-voice.txt
+# Models are not Python packages: fetch them with src/tools/voice/fetch_models.sh into ~/models/hemy-voice/.
+# Versions below are the ones installed and measured on 4 Dec 2026 (docs/voice/bench.md).
+
+# Speech-to-text and spoken-language ID: Whisper large-v3-turbo through CTranslate2 (CPU, int8). MIT.
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+# Pulled in by faster-whisper (faster_whisper.audio imports it): PyAV, BSD-3-Clause, but its wheel bundles FFmpeg
+# libraries (LGPL-2.1+), gnutls (LGPL-2.1+) and gmp (LGPL-3.0+ / GPL-2.0+), dynamically linked, not shipped in the repo.
+av==19.0.2
+# Silero VAD v6.3 runs as plain ONNX. MIT (onnxruntime), MIT (model).
+onnxruntime==1.32.0
+# Reading WAV/FLAC test audio in the benchmark and the eval (not imported by the service). BSD-3-Clause; its wheel
+# bundles libsndfile (LGPL-2.1), dynamically linked, not shipped in the repo.
+soundfile==0.14.0
+numpy>=2.0
+# Multipart uploads, parsed in memory by the voice service (MultipartParser callbacks, no temporary files). Apache-2.0.
+python-multipart==0.0.34
+# Optional text language ID (GlotLID v4), off unless HEMY_VOICE_TEXTLID=1. MIT.
+fasttext-turbo==0.1.1
+
+# Piper (text-to-speech) is GPL-3.0-or-later and never goes into this venv: it runs unmodified in its own venv and
+# process, started by src/tools/voice/run_voice.sh. fetch_models.sh --with-piper builds it:
+#   uv venv ~/models/hemy-voice/piper-venv --python 3.12 && uv pip install --python ~/models/hemy-voice/piper-venv/bin/python \
+#     "piper-tts[http]==1.9.0"

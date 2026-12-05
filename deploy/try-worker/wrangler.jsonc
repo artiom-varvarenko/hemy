@@ -1,0 +1,18 @@
+{
+  // Front door of Hemy's public TEST instance. See src/worker.js and README.md.
+  "name": "hemy-try",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "hemy.vexeralabs.com", "custom_domain": true }],
+  "kv_namespaces": [{ "binding": "KV", "id": "c69f9d4cab164a4983cfd166d94573a6" }],
+  // Private path to the team machine: a Workers VPC service on the Cloudflare Tunnel "hemy-try"
+  // (127.0.0.1:8200 on that machine). Nothing on the machine is reachable from the internet directly.
+  "vpc_services": [{ "binding": "ORIGIN", "service_id": "01a24363-edd3-7f32-b7ba-a4667dfa78c7", "remote": true }],
+  // The pitch deck's static files (tools/deck_site.sh builds the folder; it is not in the repository). A request whose
+  // path is a file there (/deck/guide/..., /deck/stage/..., /deck/shared/...) is answered by Cloudflare itself;
+  // everything else reaches src/worker.js as before.
+  "assets": { "directory": "./deck-site", "html_handling": "none", "not_found_handling": "none" },
+  "observability": { "enabled": true }
+}

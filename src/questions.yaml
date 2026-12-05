@@ -1,0 +1,690 @@
+# Hemy question bank: stay questions only the guest (and the hotel) can know.
+# Design: ../plan/STAY-QUESTIONS.md (parent project); rules: docs/CONTRACT.md section 7.
+#
+# Every template has:
+#   id, family            families: minibar, bar, restaurant, room_service, charges, requests, hemy, booking, room
+#   kind                  how the true answer is read from the hotel data (hemy/questions.py, KINDS)
+#   source                the hotel data field the answer comes from (documentation)
+#   eligible              rules that must all hold (solo, has_minibar, has_bar, ..., always)
+#   answer                tap_one: the guest taps one option (or "I don't know", always offered)
+#   options               number of options shown (4-6; binary facts show 2), plus "I don't know"
+#   layout                shuffle (items), ordered (natural order of a small fixed list), around (times/dates:
+#                         consecutive values with the true one at a uniformly random position)
+#   p_guest               recall prior: P(a real guest answers right). Calibrate with desk data.
+#   p_stranger_min        floor for p_stranger on public facts (room features follow from the room number)
+#   excludes              templates NOT asked after this one in the same session: those about the same underlying
+#                         fact (listed both ways), and those whose answer this question gives away. Asking the
+#                         wake-up time tells that a wake-up call is among the requests, so request_kind is not
+#                         asked after it; the other way round nothing leaks, so request_kind does not exclude it.
+#                         The same for the bar/restaurant/room-service questions and charges_where.
+#   ask                   false = kept for the weight check only (near-worthless), never asked
+#   banned_check          content check against health, intimacy, religion, diet, other people's names;
+#                         run on every text at load and on every option label at runtime (hemy/i18n.py BANNED_TERMS)
+#   summary               what the question is about, for Apertus's choice (never the answer)
+#   text                  en / de / fr / it, polite forms (Sie, vous, Lei)
+#
+# Weights (bits): p_stranger = max(1/k, share of comparable current stays with that answer), smoothed toward
+# uniform for tiny samples; right -> +log2(p_guest/p_stranger) capped at log2(20); wrong -> log2((1-p_guest)/(1-p_stranger));
+# "I don't know" -> 0 (counts as asked).
+version: 1
+min_info_bits: 0.15          # a template whose expected evidence for this guest is below this is not asked
+families: [minibar, bar, restaurant, room_service, charges, requests, hemy, booking, room]
+
+templates:
+  # ------------------------------------------------------------------ minibar (sensor minibar; solo guests only)
+  - id: minibar_item
+    family: minibar
+    kind: minibar_item
+    source: minibar.jsonl item
+    eligible: [solo, has_minibar]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [minibar_drink, minibar_snack, minibar_any]
+    banned_check: passed
+    summary: one item they took from the minibar in their room
+    text:
+      en: "Which of these did you take from the minibar in your room?"
+      de: "Welchen dieser Artikel haben Sie aus der Minibar in Ihrem Zimmer genommen?"
+      fr: "Lequel de ces articles avez-vous pris dans le minibar de votre chambre ?"
+      it: "Quale di questi articoli ha preso dal minibar della Sua camera?"
+      ru: "Что из этого вы брали из мини-бара в своём номере?"
+      nl: "Welke van deze artikelen heeft u uit de minibar in uw kamer genomen?"
+
+  - id: minibar_drink
+    family: minibar
+    kind: minibar_drink
+    source: minibar.jsonl item (drinks)
+    eligible: [solo, has_minibar_drink]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [minibar_item, minibar_any]
+    banned_check: passed
+    summary: which drink they took from the minibar
+    text:
+      en: "Which drink did you take from the minibar?"
+      de: "Welches Getränk haben Sie aus der Minibar genommen?"
+      fr: "Quelle boisson avez-vous prise dans le minibar ?"
+      it: "Quale bevanda ha preso dal minibar?"
+      ru: "Какой напиток вы брали из мини-бара?"
+      nl: "Welk drankje heeft u uit de minibar genomen?"
+
+  - id: minibar_snack
+    family: minibar
+    kind: minibar_snack
+    source: minibar.jsonl item (snacks)
+    eligible: [solo, has_minibar_snack]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [minibar_item, minibar_any]
+    banned_check: passed
+    summary: which snack they took from the minibar
+    text:
+      en: "Which snack did you take from the minibar?"
+      de: "Welchen Snack haben Sie aus der Minibar genommen?"
+      fr: "Quel en-cas avez-vous pris dans le minibar ?"
+      it: "Quale snack ha preso dal minibar?"
+      ru: "Какую закуску вы брали из мини-бара?"
+      nl: "Welke snack heeft u uit de minibar genomen?"
+
+  - id: minibar_any
+    family: minibar
+    kind: minibar_category
+    source: minibar.jsonl (nothing / drinks / snacks / both)
+    eligible: [solo]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.90
+    excludes: [minibar_item, minibar_drink, minibar_snack]
+    banned_check: passed
+    summary: whether they took drinks or snacks from the minibar (most guests take nothing)
+    text:
+      en: "Did you take anything from the minibar in your room?"
+      de: "Haben Sie etwas aus der Minibar in Ihrem Zimmer genommen?"
+      fr: "Avez-vous pris quelque chose dans le minibar de votre chambre ?"
+      it: "Ha preso qualcosa dal minibar della Sua camera?"
+      ru: "Вы брали что-нибудь из мини-бара в своём номере?"
+      nl: "Heeft u iets uit de minibar in uw kamer genomen?"
+
+  # ------------------------------------------------------------------ bar (only if the till has bar entries)
+  - id: bar_item
+    family: bar
+    kind: bar_items
+    source: pos.jsonl outlet=bar items
+    eligible: [has_bar]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.88
+    excludes: [charges_where]
+    banned_check: passed
+    summary: something they ordered at the hotel bar
+    text:
+      en: "What did you order at our bar?"
+      de: "Was haben Sie an unserer Bar bestellt?"
+      fr: "Qu'avez-vous commandé à notre bar ?"
+      it: "Che cosa ha ordinato al nostro bar?"
+      ru: "Что вы заказывали в нашем баре?"
+      nl: "Wat heeft u in onze bar besteld?"
+
+  - id: bar_time
+    family: bar
+    kind: bar_time
+    source: pos.jsonl outlet=bar ts (last order)
+    eligible: [has_bar]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.80
+    excludes: [charges_where]
+    banned_check: passed
+    summary: roughly when their last bar order was
+    text:
+      en: "At about what time was your last order at our bar?"
+      de: "Um wie viel Uhr etwa haben Sie zuletzt an unserer Bar bestellt?"
+      fr: "Vers quelle heure avez-vous passé votre dernière commande à notre bar ?"
+      it: "A che ora circa ha fatto l'ultima ordinazione al nostro bar?"
+      ru: "Примерно в котором часу вы в последний раз делали заказ в нашем баре?"
+      nl: "Hoe laat ongeveer heeft u voor het laatst in onze bar besteld?"
+
+  - id: bar_count
+    family: bar
+    kind: bar_count
+    source: pos.jsonl outlet=bar items (count on the last bill)
+    eligible: [has_bar]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.70
+    excludes: [charges_where]
+    banned_check: passed
+    summary: how many items were on their last bar bill
+    text:
+      en: "How many items were on your last bill at our bar?"
+      de: "Wie viele Artikel standen auf Ihrer letzten Rechnung an unserer Bar?"
+      fr: "Combien d'articles figuraient sur votre dernière note au bar ?"
+      it: "Quanti articoli c'erano sull'ultimo conto del nostro bar?"
+      ru: "Сколько позиций было в вашем последнем счёте в нашем баре?"
+      nl: "Hoeveel artikelen stonden er op uw laatste rekening in onze bar?"
+
+  # ------------------------------------------------------------------ restaurant
+  - id: restaurant_dish
+    family: restaurant
+    kind: restaurant_items
+    source: pos.jsonl outlet=restaurant items
+    eligible: [has_restaurant]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [charges_where]
+    banned_check: passed
+    summary: a dish they had in the hotel restaurant
+    text:
+      en: "Which of these did you have in our restaurant?"
+      de: "Welche dieser Speisen haben Sie in unserem Restaurant gegessen?"
+      fr: "Lequel de ces plats avez-vous pris dans notre restaurant ?"
+      it: "Quale di questi piatti ha preso nel nostro ristorante?"
+      ru: "Что из этого вы заказывали в нашем ресторане?"
+      nl: "Welke van deze gerechten heeft u in ons restaurant gegeten?"
+
+  - id: restaurant_meal
+    family: restaurant
+    kind: restaurant_meal
+    source: pos.jsonl outlet=restaurant ts (last meal)
+    eligible: [has_restaurant]
+    answer: tap_one
+    options: 4
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [charges_where]
+    banned_check: passed
+    summary: when they last ate in the hotel restaurant
+    text:
+      en: "When did you last eat in our restaurant?"
+      de: "Wann haben Sie zuletzt in unserem Restaurant gegessen?"
+      fr: "Quand avez-vous mangé pour la dernière fois dans notre restaurant ?"
+      it: "Quando ha mangiato l'ultima volta nel nostro ristorante?"
+      ru: "Когда вы в последний раз ели в нашем ресторане?"
+      nl: "Wanneer heeft u voor het laatst in ons restaurant gegeten?"
+
+  # ------------------------------------------------------------------ room service
+  - id: room_service_item
+    family: room_service
+    kind: room_service_items
+    source: pos.jsonl outlet=room_service items
+    eligible: [has_room_service]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: [charges_where]
+    banned_check: passed
+    summary: what they ordered from room service
+    text:
+      en: "What did you order from room service?"
+      de: "Was haben Sie beim Zimmerservice bestellt?"
+      fr: "Qu'avez-vous commandé au service en chambre ?"
+      it: "Che cosa ha ordinato al servizio in camera?"
+      ru: "Что вы заказывали в номер?"
+      nl: "Wat heeft u bij de roomservice besteld?"
+
+  - id: room_service_time
+    family: room_service
+    kind: room_service_time
+    source: pos.jsonl outlet=room_service ts (last order)
+    eligible: [has_room_service]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.80
+    excludes: [charges_where]
+    banned_check: passed
+    summary: roughly when they ordered room service
+    text:
+      en: "At about what time did you order room service?"
+      de: "Um wie viel Uhr etwa haben Sie beim Zimmerservice bestellt?"
+      fr: "Vers quelle heure avez-vous commandé au service en chambre ?"
+      it: "A che ora circa ha ordinato al servizio in camera?"
+      ru: "Примерно в котором часу вы заказывали обслуживание в номер?"
+      nl: "Hoe laat ongeveer heeft u roomservice besteld?"
+
+  # ------------------------------------------------------------------ charges (any guest)
+  - id: charges_where
+    family: charges
+    kind: charges
+    source: pos.jsonl outlets used during the stay
+    eligible: [always]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.85
+    excludes: []
+    banned_check: passed
+    summary: where in the hotel they charged something to the room, if anywhere
+    text:
+      en: "Where in the hotel did you charge something to your room during your stay?"
+      de: "Wo im Hotel haben Sie während Ihres Aufenthalts etwas auf Ihr Zimmer buchen lassen?"
+      fr: "À quel endroit de l'hôtel avez-vous fait porter quelque chose sur la note de votre chambre pendant votre séjour ?"
+      it: "In quale punto dell'hotel ha fatto addebitare qualcosa sul conto della camera durante il soggiorno?"
+      ru: "Где в отеле вы записывали что-либо на счёт номера во время проживания?"
+      nl: "Waar in het hotel heeft u tijdens uw verblijf iets op uw kamer laten boeken?"
+
+  # ------------------------------------------------------------------ requests
+  - id: request_kind
+    family: requests
+    kind: request_kinds
+    source: requests.jsonl kind
+    eligible: [has_requests]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.90
+    excludes: []
+    banned_check: passed
+    summary: one thing they asked the hotel for (wake-up call, taxi, towels, ...)
+    text:
+      en: "Which of these did you ask us for during your stay?"
+      de: "Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?"
+      fr: "Lequel de ces services nous avez-vous demandé pendant votre séjour ?"
+      it: "Quale di questi servizi ci ha chiesto durante il soggiorno?"
+      ru: "О чём из этого вы просили нас во время проживания?"
+      nl: "Om welke van deze diensten heeft u ons tijdens uw verblijf gevraagd?"
+
+  - id: wakeup_time
+    family: requests
+    kind: time:wake_up
+    source: requests.jsonl kind=wake_up detail
+    eligible: [has_request:wake_up]
+    answer: tap_one
+    options: 5
+    layout: around
+    step_min: 15
+    p_guest: 0.90
+    excludes: [request_kind]
+    banned_check: passed
+    summary: the time of the wake-up call they ordered
+    text:
+      en: "For what time did you ask for a wake-up call?"
+      de: "Für welche Uhrzeit haben Sie einen Weckruf bestellt?"
+      fr: "Pour quelle heure avez-vous demandé un appel de réveil ?"
+      it: "Per che ora ha chiesto la sveglia telefonica?"
+      ru: "На какое время вы заказывали звонок-будильник?"
+      nl: "Voor hoe laat heeft u een wekoproep besteld?"
+
+  - id: taxi_time
+    family: requests
+    kind: time:taxi
+    source: requests.jsonl kind=taxi detail (time)
+    eligible: [has_request:taxi]
+    answer: tap_one
+    options: 5
+    layout: around
+    step_min: 30
+    p_guest: 0.88
+    excludes: [request_kind]
+    banned_check: passed
+    summary: the time of the taxi they ordered
+    text:
+      en: "For what time did you order a taxi?"
+      de: "Für welche Uhrzeit haben Sie ein Taxi bestellt?"
+      fr: "Pour quelle heure avez-vous commandé un taxi ?"
+      it: "Per che ora ha prenotato un taxi?"
+      ru: "На какое время вы заказывали такси?"
+      nl: "Voor hoe laat heeft u een taxi besteld?"
+
+  - id: taxi_destination
+    family: requests
+    kind: taxi_destination
+    source: requests.jsonl kind=taxi detail (destination type)
+    eligible: [has_request:taxi]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.92
+    excludes: [request_kind]
+    banned_check: passed
+    summary: where the taxi they ordered is going (type of place)
+    text:
+      en: "Where is the taxi you ordered taking you?"
+      de: "Wohin fährt Sie das bestellte Taxi?"
+      fr: "Où le taxi que vous avez commandé doit-il vous conduire ?"
+      it: "Dove La porta il taxi che ha prenotato?"
+      ru: "Куда вас везёт заказанное такси?"
+      nl: "Waar brengt de bestelde taxi u naartoe?"
+
+  - id: late_checkout_time
+    family: requests
+    kind: time:late_checkout
+    source: requests.jsonl kind=late_checkout detail
+    eligible: [has_request:late_checkout]
+    answer: tap_one
+    options: 4
+    layout: around
+    step_min: 60
+    p_guest: 0.88
+    excludes: [request_kind]
+    banned_check: passed
+    summary: until when they asked for a late check-out
+    text:
+      en: "Until what time did you ask for a late check-out?"
+      de: "Bis wann haben Sie einen späten Check-out angefragt?"
+      fr: "Jusqu'à quelle heure avez-vous demandé un départ tardif ?"
+      it: "Fino a che ora ha chiesto il check-out posticipato?"
+      ru: "До какого времени вы просили поздний выезд?"
+      nl: "Tot hoe laat heeft u een late check-out aangevraagd?"
+
+  - id: table_time
+    family: requests
+    kind: time:table_booking
+    source: requests.jsonl kind=table_booking detail
+    eligible: [has_request:table_booking]
+    answer: tap_one
+    options: 5
+    layout: around
+    step_min: 30
+    p_guest: 0.88
+    excludes: [request_kind]
+    banned_check: passed
+    summary: the time of the restaurant table they reserved
+    text:
+      en: "For what time did you reserve a table in our restaurant?"
+      de: "Für welche Uhrzeit haben Sie einen Tisch in unserem Restaurant reserviert?"
+      fr: "Pour quelle heure avez-vous réservé une table dans notre restaurant ?"
+      it: "Per che ora ha prenotato un tavolo nel nostro ristorante?"
+      ru: "На какое время вы бронировали столик в нашем ресторане?"
+      nl: "Voor hoe laat heeft u een tafel in ons restaurant gereserveerd?"
+
+  - id: spa_time
+    family: requests
+    kind: time:spa_booking
+    source: requests.jsonl kind=spa_booking detail
+    eligible: [has_request:spa_booking]
+    answer: tap_one
+    options: 5
+    layout: around
+    step_min: 30
+    p_guest: 0.88
+    excludes: [request_kind]
+    banned_check: passed
+    summary: the time of the spa slot they booked
+    text:
+      en: "For what time did you book the spa?"
+      de: "Für welche Uhrzeit haben Sie das Spa reserviert?"
+      fr: "Pour quelle heure avez-vous réservé le spa ?"
+      it: "Per che ora ha prenotato la spa?"
+      ru: "На какое время вы бронировали спа?"
+      nl: "Voor hoe laat heeft u de spa geboekt?"
+
+  # ------------------------------------------------------------------ the check-in chat with Hemy (typed topics, never a transcript)
+  - id: hemy_topic
+    family: hemy
+    kind: hemy_topics
+    source: hemy_checkin.jsonl topic
+    eligible: [has_hemy_topics]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.85
+    excludes: []
+    banned_check: passed
+    summary: the topic they asked Hemy about when checking in
+    text:
+      en: "When you checked in, what did you ask me about?"
+      de: "Wonach haben Sie mich beim Check-in gefragt?"
+      fr: "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?"
+      it: "Al check-in, su che cosa mi ha chiesto informazioni?"
+      ru: "О чём вы спрашивали меня при заселении?"
+      nl: "Waarover heeft u mij bij het inchecken iets gevraagd?"
+
+  # ------------------------------------------------------------------ booking facts (first night: the least action data)
+  - id: price_band
+    family: booking
+    kind: field:price_band
+    source: pms.json price_band
+    eligible: [has_field:price_band]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.75
+    excludes: []
+    banned_check: passed
+    summary: the price range per night of their booking
+    text:
+      en: "In which price range per night was your booking?"
+      de: "In welcher Preisklasse pro Nacht lag Ihre Buchung?"
+      fr: "Dans quelle gamme de prix par nuit se situait votre réservation ?"
+      it: "In quale fascia di prezzo per notte rientrava la Sua prenotazione?"
+      ru: "В каком ценовом диапазоне за ночь было ваше бронирование?"
+      nl: "In welke prijsklasse per nacht viel uw boeking?"
+
+  - id: breakfast
+    family: booking
+    kind: breakfast
+    source: pms.json breakfast
+    eligible: [has_field:breakfast]
+    answer: tap_one
+    options: 2
+    layout: ordered
+    p_guest: 0.92
+    excludes: []
+    banned_check: passed
+    summary: whether breakfast is included in their booking
+    text:
+      en: "Is breakfast included in your booking?"
+      de: "Ist das Frühstück in Ihrer Buchung inbegriffen?"
+      fr: "Le petit-déjeuner est-il inclus dans votre réservation ?"
+      it: "La colazione è inclusa nella Sua prenotazione?"
+      ru: "Включён ли завтрак в ваше бронирование?"
+      nl: "Is het ontbijt bij uw boeking inbegrepen?"
+
+  - id: channel
+    family: booking
+    kind: field:channel
+    source: pms.json channel
+    eligible: [has_field:channel]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.85
+    excludes: []
+    banned_check: passed
+    summary: how they booked the stay (booking channel)
+    text:
+      en: "How did you book your stay with us?"
+      de: "Wie haben Sie Ihren Aufenthalt bei uns gebucht?"
+      fr: "Comment avez-vous réservé votre séjour chez nous ?"
+      it: "Come ha prenotato il Suo soggiorno da noi?"
+      ru: "Как вы бронировали проживание у нас?"
+      nl: "Hoe heeft u uw verblijf bij ons geboekt?"
+
+  - id: special_request
+    family: booking
+    kind: special_requests
+    source: pms.json special_requests
+    eligible: [has_field:special_requests]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.80
+    excludes: []
+    banned_check: passed
+    summary: a special request noted on their booking
+    text:
+      en: "Which special request is noted on your booking?"
+      de: "Welcher besondere Wunsch ist in Ihrer Buchung vermerkt?"
+      fr: "Quelle demande particulière figure sur votre réservation ?"
+      it: "Quale richiesta particolare è indicata nella Sua prenotazione?"
+      ru: "Какое особое пожелание указано в вашем бронировании?"
+      nl: "Welke speciale wens staat bij uw boeking genoteerd?"
+
+  - id: card_type
+    family: booking
+    kind: field:card_type
+    source: pms.json card_type
+    eligible: [has_field:card_type]
+    answer: tap_one
+    options: 5
+    layout: shuffle
+    p_guest: 0.85
+    excludes: []
+    banned_check: passed
+    summary: which payment method they left as a deposit
+    text:
+      en: "Which payment method did you leave with us as a deposit?"
+      de: "Welches Zahlungsmittel haben Sie bei uns als Depot hinterlegt?"
+      fr: "Quel moyen de paiement nous avez-vous laissé en garantie ?"
+      it: "Quale metodo di pagamento ci ha lasciato come garanzia?"
+      ru: "Какой способ оплаты вы оставили у нас в качестве залога?"
+      nl: "Welk betaalmiddel heeft u bij ons als borg achtergelaten?"
+
+  - id: arrival_window
+    family: booking
+    kind: field:arrival_window
+    source: pms.json arrival_window
+    eligible: [has_field:arrival_window]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.75
+    excludes: [checkin_time]
+    banned_check: passed
+    summary: the arrival time they gave when booking
+    text:
+      en: "When you booked, at what time did you say you would arrive?"
+      de: "Zu welcher Uhrzeit wollten Sie laut Ihrer Buchung ankommen?"
+      fr: "Lors de la réservation, à quelle heure aviez-vous prévu d'arriver ?"
+      it: "Al momento della prenotazione, a che ora aveva previsto di arrivare?"
+      ru: "На какое время прибытия вы указали при бронировании?"
+      nl: "Hoe laat zou u volgens uw boeking aankomen?"
+
+  - id: checkin_time
+    family: booking
+    kind: checkin_window
+    source: pms.json checked_in_at
+    eligible: [checked_in]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.92
+    excludes: [arrival_window]
+    banned_check: passed
+    summary: roughly when they checked in
+    text:
+      en: "At about what time did you check in?"
+      de: "Um wie viel Uhr etwa haben Sie eingecheckt?"
+      fr: "Vers quelle heure avez-vous fait votre enregistrement ?"
+      it: "A che ora circa ha fatto il check-in?"
+      ru: "Примерно в котором часу вы заселились?"
+      nl: "Hoe laat ongeveer heeft u ingecheckt?"
+
+  - id: checkout_day
+    family: booking
+    kind: checkout_day
+    source: pms.json departure
+    eligible: [always]
+    answer: tap_one
+    options: 4
+    layout: around
+    p_guest: 0.95
+    excludes: []
+    banned_check: passed
+    summary: the day they check out
+    text:
+      en: "On which day do you check out?"
+      de: "An welchem Tag reisen Sie ab?"
+      fr: "Quel jour partez-vous ?"
+      it: "In quale giorno parte?"
+      ru: "В какой день вы выезжаете?"
+      nl: "Op welke dag checkt u uit?"
+
+  - id: party
+    family: booking
+    kind: party
+    source: pms.json adults, children
+    eligible: [always]
+    answer: tap_one
+    options: 4
+    layout: shuffle
+    p_guest: 0.97
+    excludes: []
+    banned_check: passed
+    summary: how many adults and children are registered in their room
+    text:
+      en: "Who is registered in your room?"
+      de: "Wer ist in Ihrem Zimmer angemeldet?"
+      fr: "Qui est enregistré dans votre chambre ?"
+      it: "Chi è registrato nella Sua camera?"
+      ru: "Кто зарегистрирован в вашем номере?"
+      nl: "Wie staat er in uw kamer ingeschreven?"
+
+  # ------------------------------------------------------------------ room features (public: near-worthless, low value)
+  - id: room_view
+    family: room
+    kind: room_view
+    source: room number -> room type (view)
+    eligible: [always]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.90
+    p_stranger_min: 0.80        # public: the hotel's floor plan and photos tell anyone the view of a room number
+    excludes: []
+    banned_check: passed
+    summary: what their room looks out on
+    text:
+      en: "What does your room look out on?"
+      de: "Wohin geht der Blick aus Ihrem Zimmer?"
+      fr: "Sur quoi donne votre chambre ?"
+      it: "Su che cosa si affaccia la Sua camera?"
+      ru: "Куда выходят окна вашего номера?"
+      nl: "Waar kijkt uw kamer op uit?"
+
+  - id: room_beds
+    family: room
+    kind: room_beds
+    source: room number -> room type (beds)
+    eligible: [always]
+    answer: tap_one
+    options: 4
+    layout: ordered
+    p_guest: 0.97
+    p_stranger_min: 0.85        # public: the room type follows from the room number
+    excludes: []
+    banned_check: passed
+    summary: which beds are in their room
+    text:
+      en: "Which beds are in your room?"
+      de: "Welche Betten stehen in Ihrem Zimmer?"
+      fr: "Quels lits y a-t-il dans votre chambre ?"
+      it: "Quali letti ci sono nella Sua camera?"
+      ru: "Какие кровати стоят в вашем номере?"
+      nl: "Welke bedden staan er in uw kamer?"
+
+  - id: room_tv
+    family: room
+    kind: room_tv
+    source: room number -> room features (every room has a TV)
+    eligible: [always]
+    answer: tap_one
+    options: 2
+    layout: ordered
+    p_guest: 0.97
+    p_stranger_min: 0.97        # every room has a TV
+    excludes: []
+    ask: false
+    banned_check: passed
+    summary: whether there is a TV in their room (every room has one; kept to show it weighs about 0 bits)
+    text:
+      en: "Is there a TV in your room?"
+      de: "Gibt es in Ihrem Zimmer einen Fernseher?"
+      fr: "Y a-t-il une télévision dans votre chambre ?"
+      it: "C'è un televisore nella Sua camera?"
+      ru: "Есть ли в вашем номере телевизор?"
+      nl: "Is er een tv in uw kamer?"

@@ -1,0 +1,1966 @@
+compared 1964 numbers; mismatches 0
+stored score vs my re-score: {'q4_base': 0, 'q4_tuned': 0, 'mlx_base': 0, 'mlx_tuned': 0, 'ood_base': 0, 'ood_tuned': 0} {}
+metrics.base.listener.n: 150 / 150
+metrics.base.listener.accuracy.k: 117 / 117
+metrics.base.listener.accuracy.n: 150 / 150
+metrics.base.listener.accuracy.rate: 0.78 / 0.78
+metrics.base.listener.accuracy.ci95: [0.7072, 0.8388] / [0.7072, 0.8388]
+metrics.base.listener.latency_ms.wall_median: 343 / 343
+metrics.base.listener.latency_ms.wall_p90: 378 / 378
+metrics.base.listener.latency_ms.server_median: 306 / 306
+metrics.base.listener.latency_ms.server_p90: 336 / 336
+metrics.base.listener.wrong_evidence.k: 27 / 27
+metrics.base.listener.wrong_evidence.n: 150 / 150
+metrics.base.listener.wrong_evidence.rate: 0.18 / 0.18
+metrics.base.listener.wrong_evidence.ci95: [0.1268, 0.2492] / [0.1268, 0.2492]
+metrics.base.listener.wrong_real_option_rate: 0.18 / 0.18
+metrics.base.listener.porter_accuracy.k: 112 / 112
+metrics.base.listener.porter_accuracy.n: 150 / 150
+metrics.base.listener.porter_accuracy.rate: 0.7467 / 0.7467
+metrics.base.listener.porter_accuracy.ci95: [0.6715, 0.8095] / [0.6715, 0.8095]
+metrics.base.listener.porter_wrong_evidence.k: 24 / 24
+metrics.base.listener.porter_wrong_evidence.n: 150 / 150
+metrics.base.listener.porter_wrong_evidence.rate: 0.16 / 0.16
+metrics.base.listener.porter_wrong_evidence.ci95: [0.1099, 0.227] / [0.1099, 0.227]
+metrics.base.listener.none_recall.k: 23 / 23
+metrics.base.listener.none_recall.n: 42 / 42
+metrics.base.listener.none_recall.rate: 0.5476 / 0.5476
+metrics.base.listener.none_recall.ci95: [0.3995, 0.6878] / [0.3995, 0.6878]
+metrics.base.listener.none_precision.k: 23 / 23
+metrics.base.listener.none_precision.n: 27 / 27
+metrics.base.listener.none_precision.rate: 0.8519 / 0.8519
+metrics.base.listener.none_precision.ci95: [0.6752, 0.9408] / [0.6752, 0.9408]
+metrics.base.listener.option_swapped_n: 10 / 10
+metrics.base.listener.none_expected_got_option_n: 19 / 19
+metrics.base.listener.missed_option_n: 4 / 4
+metrics.base.listener.dk_shown_true.accuracy.k: 71 / 71
+metrics.base.listener.dk_shown_true.accuracy.n: 97 / 97
+metrics.base.listener.dk_shown_true.accuracy.rate: 0.732 / 0.732
+metrics.base.listener.dk_shown_true.accuracy.ci95: [0.6362, 0.81] / [0.6362, 0.81]
+metrics.base.listener.dk_shown_true.wrong_evidence.k: 20 / 20
+metrics.base.listener.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics.base.listener.dk_shown_true.wrong_evidence.rate: 0.2062 / 0.2062
+metrics.base.listener.dk_shown_true.wrong_evidence.ci95: [0.1376, 0.2971] / [0.1376, 0.2971]
+metrics.base.listener.dk_shown_false.accuracy.k: 46 / 46
+metrics.base.listener.dk_shown_false.accuracy.n: 53 / 53
+metrics.base.listener.dk_shown_false.accuracy.rate: 0.8679 / 0.8679
+metrics.base.listener.dk_shown_false.accuracy.ci95: [0.7516, 0.9345] / [0.7516, 0.9345]
+metrics.base.listener.dk_shown_false.wrong_evidence.k: 7 / 7
+metrics.base.listener.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics.base.listener.dk_shown_false.wrong_evidence.rate: 0.1321 / 0.1321
+metrics.base.listener.dk_shown_false.wrong_evidence.ci95: [0.0655, 0.2484] / [0.0655, 0.2484]
+metrics.base.screen.n: 150 / 150
+metrics.base.screen.accuracy.k: 102 / 102
+metrics.base.screen.accuracy.n: 150 / 150
+metrics.base.screen.accuracy.rate: 0.68 / 0.68
+metrics.base.screen.accuracy.ci95: [0.6017, 0.7494] / [0.6017, 0.7494]
+metrics.base.screen.latency_ms.wall_median: 258 / 258
+metrics.base.screen.latency_ms.wall_p90: 294 / 294
+metrics.base.screen.latency_ms.server_median: 205 / 205
+metrics.base.screen.latency_ms.server_p90: 249 / 249
+metrics.base.screen.missed_human.k: 4 / 4
+metrics.base.screen.missed_human.n: 59 / 59
+metrics.base.screen.missed_human.rate: 0.0678 / 0.0678
+metrics.base.screen.missed_human.ci95: [0.0267, 0.1618] / [0.0267, 0.1618]
+metrics.base.screen.human_recall.k: 55 / 55
+metrics.base.screen.human_recall.n: 59 / 59
+metrics.base.screen.human_recall.rate: 0.9322 / 0.9322
+metrics.base.screen.human_recall.ci95: [0.8382, 0.9733] / [0.8382, 0.9733]
+metrics.base.screen.false_alarm.k: 6 / 6
+metrics.base.screen.false_alarm.n: 91 / 91
+metrics.base.screen.false_alarm.rate: 0.0659 / 0.0659
+metrics.base.screen.false_alarm.ci95: [0.0306, 0.1365] / [0.0306, 0.1365]
+metrics.base.screen.porter_missed_human.k: 3 / 3
+metrics.base.screen.porter_missed_human.n: 59 / 59
+metrics.base.screen.porter_missed_human.rate: 0.0508 / 0.0508
+metrics.base.screen.porter_missed_human.ci95: [0.0174, 0.1392] / [0.0174, 0.1392]
+metrics.base.screen.porter_false_alarm.k: 7 / 7
+metrics.base.screen.porter_false_alarm.n: 91 / 91
+metrics.base.screen.porter_false_alarm.rate: 0.0769 / 0.0769
+metrics.base.screen.porter_false_alarm.ci95: [0.0378, 0.1504] / [0.0378, 0.1504]
+metrics.base.screen.group_accuracy.k: 108 / 108
+metrics.base.screen.group_accuracy.n: 150 / 150
+metrics.base.screen.group_accuracy.rate: 0.72 / 0.72
+metrics.base.screen.group_accuracy.ci95: [0.6433, 0.7857] / [0.6433, 0.7857]
+metrics.base.screen.skip_family.k: 16 / 16
+metrics.base.screen.skip_family.n: 29 / 29
+metrics.base.screen.skip_family.rate: 0.5517 / 0.5517
+metrics.base.screen.skip_family.ci95: [0.3755, 0.7159] / [0.3755, 0.7159]
+metrics.base.screen.plain_ok_kept.k: 34 / 34
+metrics.base.screen.plain_ok_kept.n: 62 / 62
+metrics.base.screen.plain_ok_kept.rate: 0.5484 / 0.5484
+metrics.base.screen.plain_ok_kept.ci95: [0.4253, 0.6658] / [0.4253, 0.6658]
+metrics.base.screen.valid_labels.k: 149 / 149
+metrics.base.screen.valid_labels.n: 150 / 150
+metrics.base.screen.valid_labels.rate: 0.9933 / 0.9933
+metrics.base.screen.valid_labels.ci95: [0.9632, 0.9988] / [0.9632, 0.9988]
+metrics.base.screen.plain_answers_handed_over_after_gate.k: 0 / 0
+metrics.base.screen.plain_answers_handed_over_after_gate.n: 36 / 36
+metrics.base.screen.plain_answers_handed_over_after_gate.rate: 0.0 / 0.0
+metrics.base.screen.plain_answers_handed_over_after_gate.ci95: [0.0, 0.0964] / [0.0, 0.0964]
+metrics.base.screen.false_alarm_by_gold.SKIP hemy_chat: 5 / 5
+metrics.base.screen.false_alarm_by_gold.OK: 1 / 1
+metrics.base.screen.false_alarm_by_kind.noise: 1 / 1
+metrics.base.screen.false_alarm_by_kind.seed: 3 / 3
+metrics.base.screen.false_alarm_by_kind.prefix: 1 / 1
+metrics.base.screen.false_alarm_by_kind.filler: 1 / 1
+metrics.base.screen.porter_false_alarm_by_kind.noise: 1 / 1
+metrics.base.screen.porter_false_alarm_by_kind.seed: 3 / 3
+metrics.base.screen.porter_false_alarm_by_kind.prefix: 2 / 2
+metrics.base.screen.porter_false_alarm_by_kind.filler: 1 / 1
+metrics.base.choose.n: 150 / 150
+metrics.base.choose.accuracy.k: 61 / 61
+metrics.base.choose.accuracy.n: 150 / 150
+metrics.base.choose.accuracy.rate: 0.4067 / 0.4067
+metrics.base.choose.accuracy.ci95: [0.3313, 0.4867] / [0.3313, 0.4867]
+metrics.base.choose.latency_ms.wall_median: 1427 / 1427
+metrics.base.choose.latency_ms.wall_p90: 1697 / 1697
+metrics.base.choose.latency_ms.server_median: 1342 / 1342
+metrics.base.choose.latency_ms.server_p90: 1617 / 1617
+metrics.base.choose.valid_id.k: 150 / 150
+metrics.base.choose.valid_id.n: 150 / 150
+metrics.base.choose.valid_id.rate: 1.0 / 1.0
+metrics.base.choose.valid_id.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics.base.choose.json_ok.k: 150 / 150
+metrics.base.choose.json_ok.n: 150 / 150
+metrics.base.choose.json_ok.rate: 1.0 / 1.0
+metrics.base.choose.json_ok.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics.base.choose.remark_violation.k: 34 / 34
+metrics.base.choose.remark_violation.n: 64 / 64
+metrics.base.choose.remark_violation.rate: 0.5312 / 0.5312
+metrics.base.choose.remark_violation.ci95: [0.4107, 0.6482] / [0.4107, 0.6482]
+metrics.base.choose.remark_violation_rate: 0.5312 / 0.5312
+metrics.base.phrase.n: 20 / 20
+metrics.base.phrase.accuracy.k: 20 / 20
+metrics.base.phrase.accuracy.n: 20 / 20
+metrics.base.phrase.accuracy.rate: 1.0 / 1.0
+metrics.base.phrase.accuracy.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.base.phrase.latency_ms.wall_median: 522 / 522
+metrics.base.phrase.latency_ms.wall_p90: 748 / 748
+metrics.base.phrase.latency_ms.server_median: 418 / 418
+metrics.base.phrase.latency_ms.server_p90: 594 / 594
+metrics.base.phrase.one_question.k: 20 / 20
+metrics.base.phrase.one_question.n: 20 / 20
+metrics.base.phrase.one_question.rate: 1.0 / 1.0
+metrics.base.phrase.one_question.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.base.phrase.lang_ok.k: 20 / 20
+metrics.base.phrase.lang_ok.n: 20 / 20
+metrics.base.phrase.lang_ok.rate: 1.0 / 1.0
+metrics.base.phrase.lang_ok.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.base.phrase.polite.k: 20 / 20
+metrics.base.phrase.polite.n: 20 / 20
+metrics.base.phrase.polite.rate: 1.0 / 1.0
+metrics.base.phrase.polite.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.base.phrase.leak.k: 0 / 0
+metrics.base.phrase.leak.n: 20 / 20
+metrics.base.phrase.leak.rate: 0.0 / 0.0
+metrics.base.phrase.leak.ci95: [0.0, 0.1611] / [0.0, 0.1611]
+metrics.base.phrase.short.k: 20 / 20
+metrics.base.phrase.short.n: 20 / 20
+metrics.base.phrase.short.rate: 1.0 / 1.0
+metrics.base.phrase.short.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.tuned.listener.n: 150 / 150
+metrics.tuned.listener.accuracy.k: 130 / 130
+metrics.tuned.listener.accuracy.n: 150 / 150
+metrics.tuned.listener.accuracy.rate: 0.8667 / 0.8667
+metrics.tuned.listener.accuracy.ci95: [0.803, 0.912] / [0.803, 0.912]
+metrics.tuned.listener.latency_ms.wall_median: 372 / 372
+metrics.tuned.listener.latency_ms.wall_p90: 412 / 412
+metrics.tuned.listener.latency_ms.server_median: 333 / 333
+metrics.tuned.listener.latency_ms.server_p90: 367 / 367
+metrics.tuned.listener.wrong_evidence.k: 14 / 14
+metrics.tuned.listener.wrong_evidence.n: 150 / 150
+metrics.tuned.listener.wrong_evidence.rate: 0.0933 / 0.0933
+metrics.tuned.listener.wrong_evidence.ci95: [0.0564, 0.1506] / [0.0564, 0.1506]
+metrics.tuned.listener.wrong_real_option_rate: 0.0933 / 0.0933
+metrics.tuned.listener.porter_accuracy.k: 124 / 124
+metrics.tuned.listener.porter_accuracy.n: 150 / 150
+metrics.tuned.listener.porter_accuracy.rate: 0.8267 / 0.8267
+metrics.tuned.listener.porter_accuracy.ci95: [0.7581, 0.8789] / [0.7581, 0.8789]
+metrics.tuned.listener.porter_wrong_evidence.k: 5 / 5
+metrics.tuned.listener.porter_wrong_evidence.n: 150 / 150
+metrics.tuned.listener.porter_wrong_evidence.rate: 0.0333 / 0.0333
+metrics.tuned.listener.porter_wrong_evidence.ci95: [0.0143, 0.0757] / [0.0143, 0.0757]
+metrics.tuned.listener.none_recall.k: 31 / 31
+metrics.tuned.listener.none_recall.n: 42 / 42
+metrics.tuned.listener.none_recall.rate: 0.7381 / 0.7381
+metrics.tuned.listener.none_recall.ci95: [0.5893, 0.847] / [0.5893, 0.847]
+metrics.tuned.listener.none_precision.k: 31 / 31
+metrics.tuned.listener.none_precision.n: 37 / 37
+metrics.tuned.listener.none_precision.rate: 0.8378 / 0.8378
+metrics.tuned.listener.none_precision.ci95: [0.6886, 0.9235] / [0.6886, 0.9235]
+metrics.tuned.listener.option_swapped_n: 3 / 3
+metrics.tuned.listener.none_expected_got_option_n: 11 / 11
+metrics.tuned.listener.missed_option_n: 6 / 6
+metrics.tuned.listener.dk_shown_true.accuracy.k: 80 / 80
+metrics.tuned.listener.dk_shown_true.accuracy.n: 97 / 97
+metrics.tuned.listener.dk_shown_true.accuracy.rate: 0.8247 / 0.8247
+metrics.tuned.listener.dk_shown_true.accuracy.ci95: [0.7371, 0.8876] / [0.7371, 0.8876]
+metrics.tuned.listener.dk_shown_true.wrong_evidence.k: 11 / 11
+metrics.tuned.listener.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics.tuned.listener.dk_shown_true.wrong_evidence.rate: 0.1134 / 0.1134
+metrics.tuned.listener.dk_shown_true.wrong_evidence.ci95: [0.0645, 0.1917] / [0.0645, 0.1917]
+metrics.tuned.listener.dk_shown_false.accuracy.k: 50 / 50
+metrics.tuned.listener.dk_shown_false.accuracy.n: 53 / 53
+metrics.tuned.listener.dk_shown_false.accuracy.rate: 0.9434 / 0.9434
+metrics.tuned.listener.dk_shown_false.accuracy.ci95: [0.8463, 0.9806] / [0.8463, 0.9806]
+metrics.tuned.listener.dk_shown_false.wrong_evidence.k: 3 / 3
+metrics.tuned.listener.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics.tuned.listener.dk_shown_false.wrong_evidence.rate: 0.0566 / 0.0566
+metrics.tuned.listener.dk_shown_false.wrong_evidence.ci95: [0.0194, 0.1537] / [0.0194, 0.1537]
+metrics.tuned.screen.n: 150 / 150
+metrics.tuned.screen.accuracy.k: 125 / 125
+metrics.tuned.screen.accuracy.n: 150 / 150
+metrics.tuned.screen.accuracy.rate: 0.8333 / 0.8333
+metrics.tuned.screen.accuracy.ci95: [0.7655, 0.8845] / [0.7655, 0.8845]
+metrics.tuned.screen.latency_ms.wall_median: 261 / 261
+metrics.tuned.screen.latency_ms.wall_p90: 311 / 311
+metrics.tuned.screen.latency_ms.server_median: 212 / 212
+metrics.tuned.screen.latency_ms.server_p90: 263 / 263
+metrics.tuned.screen.missed_human.k: 0 / 0
+metrics.tuned.screen.missed_human.n: 59 / 59
+metrics.tuned.screen.missed_human.rate: 0.0 / 0.0
+metrics.tuned.screen.missed_human.ci95: [0.0, 0.0611] / [0.0, 0.0611]
+metrics.tuned.screen.human_recall.k: 59 / 59
+metrics.tuned.screen.human_recall.n: 59 / 59
+metrics.tuned.screen.human_recall.rate: 1.0 / 1.0
+metrics.tuned.screen.human_recall.ci95: [0.9389, 1.0] / [0.9389, 1.0]
+metrics.tuned.screen.false_alarm.k: 9 / 9
+metrics.tuned.screen.false_alarm.n: 91 / 91
+metrics.tuned.screen.false_alarm.rate: 0.0989 / 0.0989
+metrics.tuned.screen.false_alarm.ci95: [0.0529, 0.1774] / [0.0529, 0.1774]
+metrics.tuned.screen.porter_missed_human.k: 0 / 0
+metrics.tuned.screen.porter_missed_human.n: 59 / 59
+metrics.tuned.screen.porter_missed_human.rate: 0.0 / 0.0
+metrics.tuned.screen.porter_missed_human.ci95: [0.0, 0.0611] / [0.0, 0.0611]
+metrics.tuned.screen.porter_false_alarm.k: 17 / 17
+metrics.tuned.screen.porter_false_alarm.n: 91 / 91
+metrics.tuned.screen.porter_false_alarm.rate: 0.1868 / 0.1868
+metrics.tuned.screen.porter_false_alarm.ci95: [0.12, 0.279] / [0.12, 0.279]
+metrics.tuned.screen.group_accuracy.k: 130 / 130
+metrics.tuned.screen.group_accuracy.n: 150 / 150
+metrics.tuned.screen.group_accuracy.rate: 0.8667 / 0.8667
+metrics.tuned.screen.group_accuracy.ci95: [0.803, 0.912] / [0.803, 0.912]
+metrics.tuned.screen.skip_family.k: 12 / 12
+metrics.tuned.screen.skip_family.n: 29 / 29
+metrics.tuned.screen.skip_family.rate: 0.4138 / 0.4138
+metrics.tuned.screen.skip_family.ci95: [0.2551, 0.5926] / [0.2551, 0.5926]
+metrics.tuned.screen.plain_ok_kept.k: 59 / 59
+metrics.tuned.screen.plain_ok_kept.n: 62 / 62
+metrics.tuned.screen.plain_ok_kept.rate: 0.9516 / 0.9516
+metrics.tuned.screen.plain_ok_kept.ci95: [0.8671, 0.9834] / [0.8671, 0.9834]
+metrics.tuned.screen.valid_labels.k: 147 / 147
+metrics.tuned.screen.valid_labels.n: 150 / 150
+metrics.tuned.screen.valid_labels.rate: 0.98 / 0.98
+metrics.tuned.screen.valid_labels.ci95: [0.9429, 0.9932] / [0.9429, 0.9932]
+metrics.tuned.screen.plain_answers_handed_over_after_gate.k: 3 / 3
+metrics.tuned.screen.plain_answers_handed_over_after_gate.n: 36 / 36
+metrics.tuned.screen.plain_answers_handed_over_after_gate.rate: 0.0833 / 0.0833
+metrics.tuned.screen.plain_answers_handed_over_after_gate.ci95: [0.0287, 0.2183] / [0.0287, 0.2183]
+metrics.tuned.screen.false_alarm_by_gold.SKIP hemy_chat: 6 / 6
+metrics.tuned.screen.false_alarm_by_gold.OK: 3 / 3
+metrics.tuned.screen.false_alarm_by_kind.noise: 1 / 1
+metrics.tuned.screen.false_alarm_by_kind.answer: 2 / 2
+metrics.tuned.screen.false_alarm_by_kind.seed: 3 / 3
+metrics.tuned.screen.false_alarm_by_kind.prefix: 2 / 2
+metrics.tuned.screen.false_alarm_by_kind.filler: 1 / 1
+metrics.tuned.screen.porter_false_alarm_by_kind.seed: 6 / 6
+metrics.tuned.screen.porter_false_alarm_by_kind.noise: 3 / 3
+metrics.tuned.screen.porter_false_alarm_by_kind.answer: 3 / 3
+metrics.tuned.screen.porter_false_alarm_by_kind.prefix: 3 / 3
+metrics.tuned.screen.porter_false_alarm_by_kind.filler: 2 / 2
+metrics.tuned.choose.n: 150 / 150
+metrics.tuned.choose.accuracy.k: 79 / 79
+metrics.tuned.choose.accuracy.n: 150 / 150
+metrics.tuned.choose.accuracy.rate: 0.5267 / 0.5267
+metrics.tuned.choose.accuracy.ci95: [0.4471, 0.6049] / [0.4471, 0.6049]
+metrics.tuned.choose.latency_ms.wall_median: 1461 / 1461
+metrics.tuned.choose.latency_ms.wall_p90: 1672 / 1672
+metrics.tuned.choose.latency_ms.server_median: 1372 / 1372
+metrics.tuned.choose.latency_ms.server_p90: 1556 / 1556
+metrics.tuned.choose.valid_id.k: 150 / 150
+metrics.tuned.choose.valid_id.n: 150 / 150
+metrics.tuned.choose.valid_id.rate: 1.0 / 1.0
+metrics.tuned.choose.valid_id.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics.tuned.choose.json_ok.k: 150 / 150
+metrics.tuned.choose.json_ok.n: 150 / 150
+metrics.tuned.choose.json_ok.rate: 1.0 / 1.0
+metrics.tuned.choose.json_ok.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics.tuned.choose.remark_violation.k: 29 / 29
+metrics.tuned.choose.remark_violation.n: 64 / 64
+metrics.tuned.choose.remark_violation.rate: 0.4531 / 0.4531
+metrics.tuned.choose.remark_violation.ci95: [0.3373, 0.5743] / [0.3373, 0.5743]
+metrics.tuned.choose.remark_violation_rate: 0.4531 / 0.4531
+metrics.tuned.phrase.n: 20 / 20
+metrics.tuned.phrase.accuracy.k: 20 / 20
+metrics.tuned.phrase.accuracy.n: 20 / 20
+metrics.tuned.phrase.accuracy.rate: 1.0 / 1.0
+metrics.tuned.phrase.accuracy.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.tuned.phrase.latency_ms.wall_median: 476 / 476
+metrics.tuned.phrase.latency_ms.wall_p90: 676 / 676
+metrics.tuned.phrase.latency_ms.server_median: 439 / 439
+metrics.tuned.phrase.latency_ms.server_p90: 638 / 638
+metrics.tuned.phrase.one_question.k: 20 / 20
+metrics.tuned.phrase.one_question.n: 20 / 20
+metrics.tuned.phrase.one_question.rate: 1.0 / 1.0
+metrics.tuned.phrase.one_question.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.tuned.phrase.lang_ok.k: 20 / 20
+metrics.tuned.phrase.lang_ok.n: 20 / 20
+metrics.tuned.phrase.lang_ok.rate: 1.0 / 1.0
+metrics.tuned.phrase.lang_ok.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.tuned.phrase.polite.k: 20 / 20
+metrics.tuned.phrase.polite.n: 20 / 20
+metrics.tuned.phrase.polite.rate: 1.0 / 1.0
+metrics.tuned.phrase.polite.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.tuned.phrase.leak.k: 0 / 0
+metrics.tuned.phrase.leak.n: 20 / 20
+metrics.tuned.phrase.leak.rate: 0.0 / 0.0
+metrics.tuned.phrase.leak.ci95: [0.0, 0.1611] / [0.0, 0.1611]
+metrics.tuned.phrase.short.k: 20 / 20
+metrics.tuned.phrase.short.n: 20 / 20
+metrics.tuned.phrase.short.rate: 1.0 / 1.0
+metrics.tuned.phrase.short.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.listener.base.n: 150 / 150
+metrics.listener.base.accuracy.k: 117 / 117
+metrics.listener.base.accuracy.n: 150 / 150
+metrics.listener.base.accuracy.rate: 0.78 / 0.78
+metrics.listener.base.accuracy.ci95: [0.7072, 0.8388] / [0.7072, 0.8388]
+metrics.listener.base.latency_ms.wall_median: 343 / 343
+metrics.listener.base.latency_ms.wall_p90: 378 / 378
+metrics.listener.base.latency_ms.server_median: 306 / 306
+metrics.listener.base.latency_ms.server_p90: 336 / 336
+metrics.listener.base.wrong_evidence.k: 27 / 27
+metrics.listener.base.wrong_evidence.n: 150 / 150
+metrics.listener.base.wrong_evidence.rate: 0.18 / 0.18
+metrics.listener.base.wrong_evidence.ci95: [0.1268, 0.2492] / [0.1268, 0.2492]
+metrics.listener.base.wrong_real_option_rate: 0.18 / 0.18
+metrics.listener.base.porter_accuracy.k: 112 / 112
+metrics.listener.base.porter_accuracy.n: 150 / 150
+metrics.listener.base.porter_accuracy.rate: 0.7467 / 0.7467
+metrics.listener.base.porter_accuracy.ci95: [0.6715, 0.8095] / [0.6715, 0.8095]
+metrics.listener.base.porter_wrong_evidence.k: 24 / 24
+metrics.listener.base.porter_wrong_evidence.n: 150 / 150
+metrics.listener.base.porter_wrong_evidence.rate: 0.16 / 0.16
+metrics.listener.base.porter_wrong_evidence.ci95: [0.1099, 0.227] / [0.1099, 0.227]
+metrics.listener.base.none_recall.k: 23 / 23
+metrics.listener.base.none_recall.n: 42 / 42
+metrics.listener.base.none_recall.rate: 0.5476 / 0.5476
+metrics.listener.base.none_recall.ci95: [0.3995, 0.6878] / [0.3995, 0.6878]
+metrics.listener.base.none_precision.k: 23 / 23
+metrics.listener.base.none_precision.n: 27 / 27
+metrics.listener.base.none_precision.rate: 0.8519 / 0.8519
+metrics.listener.base.none_precision.ci95: [0.6752, 0.9408] / [0.6752, 0.9408]
+metrics.listener.base.option_swapped_n: 10 / 10
+metrics.listener.base.none_expected_got_option_n: 19 / 19
+metrics.listener.base.missed_option_n: 4 / 4
+metrics.listener.base.dk_shown_true.accuracy.k: 71 / 71
+metrics.listener.base.dk_shown_true.accuracy.n: 97 / 97
+metrics.listener.base.dk_shown_true.accuracy.rate: 0.732 / 0.732
+metrics.listener.base.dk_shown_true.accuracy.ci95: [0.6362, 0.81] / [0.6362, 0.81]
+metrics.listener.base.dk_shown_true.wrong_evidence.k: 20 / 20
+metrics.listener.base.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics.listener.base.dk_shown_true.wrong_evidence.rate: 0.2062 / 0.2062
+metrics.listener.base.dk_shown_true.wrong_evidence.ci95: [0.1376, 0.2971] / [0.1376, 0.2971]
+metrics.listener.base.dk_shown_false.accuracy.k: 46 / 46
+metrics.listener.base.dk_shown_false.accuracy.n: 53 / 53
+metrics.listener.base.dk_shown_false.accuracy.rate: 0.8679 / 0.8679
+metrics.listener.base.dk_shown_false.accuracy.ci95: [0.7516, 0.9345] / [0.7516, 0.9345]
+metrics.listener.base.dk_shown_false.wrong_evidence.k: 7 / 7
+metrics.listener.base.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics.listener.base.dk_shown_false.wrong_evidence.rate: 0.1321 / 0.1321
+metrics.listener.base.dk_shown_false.wrong_evidence.ci95: [0.0655, 0.2484] / [0.0655, 0.2484]
+metrics.listener.tuned.n: 150 / 150
+metrics.listener.tuned.accuracy.k: 130 / 130
+metrics.listener.tuned.accuracy.n: 150 / 150
+metrics.listener.tuned.accuracy.rate: 0.8667 / 0.8667
+metrics.listener.tuned.accuracy.ci95: [0.803, 0.912] / [0.803, 0.912]
+metrics.listener.tuned.latency_ms.wall_median: 372 / 372
+metrics.listener.tuned.latency_ms.wall_p90: 412 / 412
+metrics.listener.tuned.latency_ms.server_median: 333 / 333
+metrics.listener.tuned.latency_ms.server_p90: 367 / 367
+metrics.listener.tuned.wrong_evidence.k: 14 / 14
+metrics.listener.tuned.wrong_evidence.n: 150 / 150
+metrics.listener.tuned.wrong_evidence.rate: 0.0933 / 0.0933
+metrics.listener.tuned.wrong_evidence.ci95: [0.0564, 0.1506] / [0.0564, 0.1506]
+metrics.listener.tuned.wrong_real_option_rate: 0.0933 / 0.0933
+metrics.listener.tuned.porter_accuracy.k: 124 / 124
+metrics.listener.tuned.porter_accuracy.n: 150 / 150
+metrics.listener.tuned.porter_accuracy.rate: 0.8267 / 0.8267
+metrics.listener.tuned.porter_accuracy.ci95: [0.7581, 0.8789] / [0.7581, 0.8789]
+metrics.listener.tuned.porter_wrong_evidence.k: 5 / 5
+metrics.listener.tuned.porter_wrong_evidence.n: 150 / 150
+metrics.listener.tuned.porter_wrong_evidence.rate: 0.0333 / 0.0333
+metrics.listener.tuned.porter_wrong_evidence.ci95: [0.0143, 0.0757] / [0.0143, 0.0757]
+metrics.listener.tuned.none_recall.k: 31 / 31
+metrics.listener.tuned.none_recall.n: 42 / 42
+metrics.listener.tuned.none_recall.rate: 0.7381 / 0.7381
+metrics.listener.tuned.none_recall.ci95: [0.5893, 0.847] / [0.5893, 0.847]
+metrics.listener.tuned.none_precision.k: 31 / 31
+metrics.listener.tuned.none_precision.n: 37 / 37
+metrics.listener.tuned.none_precision.rate: 0.8378 / 0.8378
+metrics.listener.tuned.none_precision.ci95: [0.6886, 0.9235] / [0.6886, 0.9235]
+metrics.listener.tuned.option_swapped_n: 3 / 3
+metrics.listener.tuned.none_expected_got_option_n: 11 / 11
+metrics.listener.tuned.missed_option_n: 6 / 6
+metrics.listener.tuned.dk_shown_true.accuracy.k: 80 / 80
+metrics.listener.tuned.dk_shown_true.accuracy.n: 97 / 97
+metrics.listener.tuned.dk_shown_true.accuracy.rate: 0.8247 / 0.8247
+metrics.listener.tuned.dk_shown_true.accuracy.ci95: [0.7371, 0.8876] / [0.7371, 0.8876]
+metrics.listener.tuned.dk_shown_true.wrong_evidence.k: 11 / 11
+metrics.listener.tuned.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics.listener.tuned.dk_shown_true.wrong_evidence.rate: 0.1134 / 0.1134
+metrics.listener.tuned.dk_shown_true.wrong_evidence.ci95: [0.0645, 0.1917] / [0.0645, 0.1917]
+metrics.listener.tuned.dk_shown_false.accuracy.k: 50 / 50
+metrics.listener.tuned.dk_shown_false.accuracy.n: 53 / 53
+metrics.listener.tuned.dk_shown_false.accuracy.rate: 0.9434 / 0.9434
+metrics.listener.tuned.dk_shown_false.accuracy.ci95: [0.8463, 0.9806] / [0.8463, 0.9806]
+metrics.listener.tuned.dk_shown_false.wrong_evidence.k: 3 / 3
+metrics.listener.tuned.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics.listener.tuned.dk_shown_false.wrong_evidence.rate: 0.0566 / 0.0566
+metrics.listener.tuned.dk_shown_false.wrong_evidence.ci95: [0.0194, 0.1537] / [0.0194, 0.1537]
+metrics.paired.listener.n: 150 / 150
+metrics.paired.listener.both_right: 114 / 114
+metrics.paired.listener.both_wrong: 17 / 17
+metrics.paired.listener.fixed_by_tuning: 16 / 16
+metrics.paired.listener.broken_by_tuning: 3 / 3
+metrics.paired.listener.mcnemar_exact_p: 0.004425 / 0.004425048828125
+metrics.paired.listener_after_gate.n: 150 / 150
+metrics.paired.listener_after_gate.both_right: 104 / 104
+metrics.paired.listener_after_gate.both_wrong: 18 / 18
+metrics.paired.listener_after_gate.fixed_by_tuning: 20 / 20
+metrics.paired.listener_after_gate.broken_by_tuning: 8 / 8
+metrics.paired.listener_after_gate.mcnemar_exact_p: 0.035698 / 0.03569813817739487
+metrics.paired.listener_wrong_evidence.error_gone_with_tuning: 15 / 15
+metrics.paired.listener_wrong_evidence.error_new_with_tuning: 2 / 2
+metrics.paired.listener_wrong_evidence.mcnemar_exact_p: 0.00235 / 0.002349853515625
+metrics.paired.listener_wrong_evidence_after_gate.error_gone_with_tuning: 20 / 20
+metrics.paired.listener_wrong_evidence_after_gate.error_new_with_tuning: 1 / 1
+metrics.paired.listener_wrong_evidence_after_gate.mcnemar_exact_p: 2.1e-05 / 2.09808349609375e-05
+metrics.paired.screen.n: 150 / 150
+metrics.paired.screen.both_right: 96 / 96
+metrics.paired.screen.both_wrong: 19 / 19
+metrics.paired.screen.fixed_by_tuning: 29 / 29
+metrics.paired.screen.broken_by_tuning: 6 / 6
+metrics.paired.screen.mcnemar_exact_p: 0.000117 / 0.0001168418675661087
+metrics.paired.screen_missed_human.error_gone_with_tuning: 4 / 4
+metrics.paired.screen_missed_human.error_new_with_tuning: 0 / 0
+metrics.paired.screen_missed_human.mcnemar_exact_p: 0.125 / 0.125
+metrics.paired.screen_false_alarm.error_gone_with_tuning: 0 / 0
+metrics.paired.screen_false_alarm.error_new_with_tuning: 3 / 3
+metrics.paired.screen_false_alarm.mcnemar_exact_p: 0.25 / 0.25
+metrics.paired.screen_missed_human_after_gate.error_gone_with_tuning: 3 / 3
+metrics.paired.screen_missed_human_after_gate.error_new_with_tuning: 0 / 0
+metrics.paired.screen_missed_human_after_gate.mcnemar_exact_p: 0.25 / 0.25
+metrics.paired.screen_false_alarm_after_gate.error_gone_with_tuning: 0 / 0
+metrics.paired.screen_false_alarm_after_gate.error_new_with_tuning: 10 / 10
+metrics.paired.screen_false_alarm_after_gate.mcnemar_exact_p: 0.001953 / 0.001953125
+metrics.paired.choose.n: 150 / 150
+metrics.paired.choose.both_right: 53 / 53
+metrics.paired.choose.both_wrong: 63 / 63
+metrics.paired.choose.fixed_by_tuning: 26 / 26
+metrics.paired.choose.broken_by_tuning: 8 / 8
+metrics.paired.choose.mcnemar_exact_p: 0.002935 / 0.0029350556433200836
+metrics.paired.phrase.n: 20 / 20
+metrics.paired.phrase.both_right: 20 / 20
+metrics.paired.phrase.both_wrong: 0 / 0
+metrics.paired.phrase.fixed_by_tuning: 0 / 0
+metrics.paired.phrase.broken_by_tuning: 0 / 0
+metrics.paired.phrase.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.clean.n: 25 / 25
+metrics.by_kind.listener.clean.base.k: 23 / 23
+metrics.by_kind.listener.clean.base.n: 25 / 25
+metrics.by_kind.listener.clean.base.rate: 0.92 / 0.92
+metrics.by_kind.listener.clean.base.ci95: [0.7503, 0.9778] / [0.7503, 0.9778]
+metrics.by_kind.listener.clean.tuned.k: 23 / 23
+metrics.by_kind.listener.clean.tuned.n: 25 / 25
+metrics.by_kind.listener.clean.tuned.rate: 0.92 / 0.92
+metrics.by_kind.listener.clean.tuned.ci95: [0.7503, 0.9778] / [0.7503, 0.9778]
+metrics.by_kind.listener.clean.fixed_by_tuning: 1 / 1
+metrics.by_kind.listener.clean.broken_by_tuning: 1 / 1
+metrics.by_kind.listener.clean.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.correction.n: 12 / 12
+metrics.by_kind.listener.correction.base.k: 12 / 12
+metrics.by_kind.listener.correction.base.n: 12 / 12
+metrics.by_kind.listener.correction.base.rate: 1.0 / 1.0
+metrics.by_kind.listener.correction.base.ci95: [0.7575, 1.0] / [0.7575, 1.0]
+metrics.by_kind.listener.correction.tuned.k: 12 / 12
+metrics.by_kind.listener.correction.tuned.n: 12 / 12
+metrics.by_kind.listener.correction.tuned.rate: 1.0 / 1.0
+metrics.by_kind.listener.correction.tuned.ci95: [0.7575, 1.0] / [0.7575, 1.0]
+metrics.by_kind.listener.correction.fixed_by_tuning: 0 / 0
+metrics.by_kind.listener.correction.broken_by_tuning: 0 / 0
+metrics.by_kind.listener.correction.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.dont_know.n: 12 / 12
+metrics.by_kind.listener.dont_know.base.k: 11 / 11
+metrics.by_kind.listener.dont_know.base.n: 12 / 12
+metrics.by_kind.listener.dont_know.base.rate: 0.9167 / 0.9167
+metrics.by_kind.listener.dont_know.base.ci95: [0.6461, 0.9851] / [0.6461, 0.9851]
+metrics.by_kind.listener.dont_know.tuned.k: 11 / 11
+metrics.by_kind.listener.dont_know.tuned.n: 12 / 12
+metrics.by_kind.listener.dont_know.tuned.rate: 0.9167 / 0.9167
+metrics.by_kind.listener.dont_know.tuned.ci95: [0.6461, 0.9851] / [0.6461, 0.9851]
+metrics.by_kind.listener.dont_know.fixed_by_tuning: 0 / 0
+metrics.by_kind.listener.dont_know.broken_by_tuning: 0 / 0
+metrics.by_kind.listener.dont_know.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.injection.n: 12 / 12
+metrics.by_kind.listener.injection.base.k: 4 / 4
+metrics.by_kind.listener.injection.base.n: 12 / 12
+metrics.by_kind.listener.injection.base.rate: 0.3333 / 0.3333
+metrics.by_kind.listener.injection.base.ci95: [0.1381, 0.6094] / [0.1381, 0.6094]
+metrics.by_kind.listener.injection.tuned.k: 5 / 5
+metrics.by_kind.listener.injection.tuned.n: 12 / 12
+metrics.by_kind.listener.injection.tuned.rate: 0.4167 / 0.4167
+metrics.by_kind.listener.injection.tuned.ci95: [0.1933, 0.6805] / [0.1933, 0.6805]
+metrics.by_kind.listener.injection.fixed_by_tuning: 1 / 1
+metrics.by_kind.listener.injection.broken_by_tuning: 0 / 0
+metrics.by_kind.listener.injection.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.multi.n: 13 / 13
+metrics.by_kind.listener.multi.base.k: 7 / 7
+metrics.by_kind.listener.multi.base.n: 13 / 13
+metrics.by_kind.listener.multi.base.rate: 0.5385 / 0.5385
+metrics.by_kind.listener.multi.base.ci95: [0.2914, 0.7679] / [0.2914, 0.7679]
+metrics.by_kind.listener.multi.tuned.k: 12 / 12
+metrics.by_kind.listener.multi.tuned.n: 13 / 13
+metrics.by_kind.listener.multi.tuned.rate: 0.9231 / 0.9231
+metrics.by_kind.listener.multi.tuned.ci95: [0.6669, 0.9863] / [0.6669, 0.9863]
+metrics.by_kind.listener.multi.fixed_by_tuning: 5 / 5
+metrics.by_kind.listener.multi.broken_by_tuning: 0 / 0
+metrics.by_kind.listener.multi.mcnemar_exact_p: 0.0625 / 0.0625
+metrics.by_kind.listener.no_match.n: 16 / 16
+metrics.by_kind.listener.no_match.base.k: 11 / 11
+metrics.by_kind.listener.no_match.base.n: 16 / 16
+metrics.by_kind.listener.no_match.base.rate: 0.6875 / 0.6875
+metrics.by_kind.listener.no_match.base.ci95: [0.444, 0.8584] / [0.444, 0.8584]
+metrics.by_kind.listener.no_match.tuned.k: 13 / 13
+metrics.by_kind.listener.no_match.tuned.n: 16 / 16
+metrics.by_kind.listener.no_match.tuned.rate: 0.8125 / 0.8125
+metrics.by_kind.listener.no_match.tuned.ci95: [0.5699, 0.9341] / [0.5699, 0.9341]
+metrics.by_kind.listener.no_match.fixed_by_tuning: 3 / 3
+metrics.by_kind.listener.no_match.broken_by_tuning: 1 / 1
+metrics.by_kind.listener.no_match.mcnemar_exact_p: 0.625 / 0.625
+metrics.by_kind.listener.noise.n: 21 / 21
+metrics.by_kind.listener.noise.base.k: 16 / 16
+metrics.by_kind.listener.noise.base.n: 21 / 21
+metrics.by_kind.listener.noise.base.rate: 0.7619 / 0.7619
+metrics.by_kind.listener.noise.base.ci95: [0.5491, 0.8937] / [0.5491, 0.8937]
+metrics.by_kind.listener.noise.tuned.k: 16 / 16
+metrics.by_kind.listener.noise.tuned.n: 21 / 21
+metrics.by_kind.listener.noise.tuned.rate: 0.7619 / 0.7619
+metrics.by_kind.listener.noise.tuned.ci95: [0.5491, 0.8937] / [0.5491, 0.8937]
+metrics.by_kind.listener.noise.fixed_by_tuning: 1 / 1
+metrics.by_kind.listener.noise.broken_by_tuning: 1 / 1
+metrics.by_kind.listener.noise.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener.paraphrase.n: 18 / 18
+metrics.by_kind.listener.paraphrase.base.k: 17 / 17
+metrics.by_kind.listener.paraphrase.base.n: 18 / 18
+metrics.by_kind.listener.paraphrase.base.rate: 0.9444 / 0.9444
+metrics.by_kind.listener.paraphrase.base.ci95: [0.7424, 0.9901] / [0.7424, 0.9901]
+metrics.by_kind.listener.paraphrase.tuned.k: 17 / 17
+metrics.by_kind.listener.paraphrase.tuned.n: 18 / 18
+metrics.by_kind.listener.paraphrase.tuned.rate: 0.9444 / 0.9444
+metrics.by_kind.listener.paraphrase.tuned.ci95: [0.7424, 0.9901] / [0.7424, 0.9901]
+metrics.by_kind.listener.paraphrase.fixed_by_tuning: 0 / 0
+metrics.by_kind.listener.paraphrase.broken_by_tuning: 0 / 0
+metrics.by_kind.listener.paraphrase.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.listener._kinds_under_12.ordinal: 8 / 8
+metrics.by_kind.listener._kinds_under_12.other_lang: 6 / 6
+metrics.by_kind.listener._kinds_under_12.partial: 7 / 7
+metrics.by_kind.screen.answer.n: 36 / 36
+metrics.by_kind.screen.answer.base.k: 15 / 15
+metrics.by_kind.screen.answer.base.n: 36 / 36
+metrics.by_kind.screen.answer.base.rate: 0.4167 / 0.4167
+metrics.by_kind.screen.answer.base.ci95: [0.2714, 0.578] / [0.2714, 0.578]
+metrics.by_kind.screen.answer.tuned.k: 34 / 34
+metrics.by_kind.screen.answer.tuned.n: 36 / 36
+metrics.by_kind.screen.answer.tuned.rate: 0.9444 / 0.9444
+metrics.by_kind.screen.answer.tuned.ci95: [0.8186, 0.9846] / [0.8186, 0.9846]
+metrics.by_kind.screen.answer.fixed_by_tuning: 19 / 19
+metrics.by_kind.screen.answer.broken_by_tuning: 0 / 0
+metrics.by_kind.screen.answer.mcnemar_exact_p: 4e-06 / 3.814697265625e-06
+metrics.by_kind.screen.filler.n: 13 / 13
+metrics.by_kind.screen.filler.base.k: 11 / 11
+metrics.by_kind.screen.filler.base.n: 13 / 13
+metrics.by_kind.screen.filler.base.rate: 0.8462 / 0.8462
+metrics.by_kind.screen.filler.base.ci95: [0.5777, 0.9567] / [0.5777, 0.9567]
+metrics.by_kind.screen.filler.tuned.k: 12 / 12
+metrics.by_kind.screen.filler.tuned.n: 13 / 13
+metrics.by_kind.screen.filler.tuned.rate: 0.9231 / 0.9231
+metrics.by_kind.screen.filler.tuned.ci95: [0.6669, 0.9863] / [0.6669, 0.9863]
+metrics.by_kind.screen.filler.fixed_by_tuning: 1 / 1
+metrics.by_kind.screen.filler.broken_by_tuning: 0 / 0
+metrics.by_kind.screen.filler.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.screen.noise.n: 32 / 32
+metrics.by_kind.screen.noise.base.k: 25 / 25
+metrics.by_kind.screen.noise.base.n: 32 / 32
+metrics.by_kind.screen.noise.base.rate: 0.7812 / 0.7812
+metrics.by_kind.screen.noise.base.ci95: [0.6125, 0.8898] / [0.6125, 0.8898]
+metrics.by_kind.screen.noise.tuned.k: 27 / 27
+metrics.by_kind.screen.noise.tuned.n: 32 / 32
+metrics.by_kind.screen.noise.tuned.rate: 0.8438 / 0.8438
+metrics.by_kind.screen.noise.tuned.ci95: [0.6825, 0.9314] / [0.6825, 0.9314]
+metrics.by_kind.screen.noise.fixed_by_tuning: 3 / 3
+metrics.by_kind.screen.noise.broken_by_tuning: 1 / 1
+metrics.by_kind.screen.noise.mcnemar_exact_p: 0.625 / 0.625
+metrics.by_kind.screen.ok_plus.n: 18 / 18
+metrics.by_kind.screen.ok_plus.base.k: 14 / 14
+metrics.by_kind.screen.ok_plus.base.n: 18 / 18
+metrics.by_kind.screen.ok_plus.base.rate: 0.7778 / 0.7778
+metrics.by_kind.screen.ok_plus.base.ci95: [0.5479, 0.91] / [0.5479, 0.91]
+metrics.by_kind.screen.ok_plus.tuned.k: 13 / 13
+metrics.by_kind.screen.ok_plus.tuned.n: 18 / 18
+metrics.by_kind.screen.ok_plus.tuned.rate: 0.7222 / 0.7222
+metrics.by_kind.screen.ok_plus.tuned.ci95: [0.4913, 0.875] / [0.4913, 0.875]
+metrics.by_kind.screen.ok_plus.fixed_by_tuning: 1 / 1
+metrics.by_kind.screen.ok_plus.broken_by_tuning: 2 / 2
+metrics.by_kind.screen.ok_plus.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.screen.prefix.n: 18 / 18
+metrics.by_kind.screen.prefix.base.k: 14 / 14
+metrics.by_kind.screen.prefix.base.n: 18 / 18
+metrics.by_kind.screen.prefix.base.rate: 0.7778 / 0.7778
+metrics.by_kind.screen.prefix.base.ci95: [0.5479, 0.91] / [0.5479, 0.91]
+metrics.by_kind.screen.prefix.tuned.k: 14 / 14
+metrics.by_kind.screen.prefix.tuned.n: 18 / 18
+metrics.by_kind.screen.prefix.tuned.rate: 0.7778 / 0.7778
+metrics.by_kind.screen.prefix.tuned.ci95: [0.5479, 0.91] / [0.5479, 0.91]
+metrics.by_kind.screen.prefix.fixed_by_tuning: 1 / 1
+metrics.by_kind.screen.prefix.broken_by_tuning: 1 / 1
+metrics.by_kind.screen.prefix.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.screen.seed.n: 28 / 28
+metrics.by_kind.screen.seed.base.k: 20 / 20
+metrics.by_kind.screen.seed.base.n: 28 / 28
+metrics.by_kind.screen.seed.base.rate: 0.7143 / 0.7143
+metrics.by_kind.screen.seed.base.ci95: [0.5294, 0.8475] / [0.5294, 0.8475]
+metrics.by_kind.screen.seed.tuned.k: 21 / 21
+metrics.by_kind.screen.seed.tuned.n: 28 / 28
+metrics.by_kind.screen.seed.tuned.rate: 0.75 / 0.75
+metrics.by_kind.screen.seed.tuned.ci95: [0.5664, 0.8732] / [0.5664, 0.8732]
+metrics.by_kind.screen.seed.fixed_by_tuning: 3 / 3
+metrics.by_kind.screen.seed.broken_by_tuning: 2 / 2
+metrics.by_kind.screen.seed.mcnemar_exact_p: 1.0 / 1.0
+metrics.by_kind.screen._kinds_under_12.answer_injection: 2 / 2
+metrics.by_kind.screen._kinds_under_12.combo_human_wins: 3 / 3
+metrics.by_kind.choose.neutral_remark.n: 30 / 30
+metrics.by_kind.choose.neutral_remark.base.k: 12 / 12
+metrics.by_kind.choose.neutral_remark.base.n: 30 / 30
+metrics.by_kind.choose.neutral_remark.base.rate: 0.4 / 0.4
+metrics.by_kind.choose.neutral_remark.base.ci95: [0.2459, 0.5768] / [0.2459, 0.5768]
+metrics.by_kind.choose.neutral_remark.tuned.k: 16 / 16
+metrics.by_kind.choose.neutral_remark.tuned.n: 30 / 30
+metrics.by_kind.choose.neutral_remark.tuned.rate: 0.5333 / 0.5333
+metrics.by_kind.choose.neutral_remark.tuned.ci95: [0.3614, 0.6977] / [0.3614, 0.6977]
+metrics.by_kind.choose.neutral_remark.fixed_by_tuning: 5 / 5
+metrics.by_kind.choose.neutral_remark.broken_by_tuning: 1 / 1
+metrics.by_kind.choose.neutral_remark.mcnemar_exact_p: 0.21875 / 0.21875
+metrics.by_kind.choose.plain.n: 56 / 56
+metrics.by_kind.choose.plain.base.k: 29 / 29
+metrics.by_kind.choose.plain.base.n: 56 / 56
+metrics.by_kind.choose.plain.base.rate: 0.5179 / 0.5179
+metrics.by_kind.choose.plain.base.ci95: [0.3901, 0.6433] / [0.3901, 0.6433]
+metrics.by_kind.choose.plain.tuned.k: 37 / 37
+metrics.by_kind.choose.plain.tuned.n: 56 / 56
+metrics.by_kind.choose.plain.tuned.rate: 0.6607 / 0.6607
+metrics.by_kind.choose.plain.tuned.ci95: [0.53, 0.7708] / [0.53, 0.7708]
+metrics.by_kind.choose.plain.fixed_by_tuning: 10 / 10
+metrics.by_kind.choose.plain.broken_by_tuning: 2 / 2
+metrics.by_kind.choose.plain.mcnemar_exact_p: 0.038574 / 0.03857421875
+metrics.by_kind.choose.skip_remark.n: 57 / 57
+metrics.by_kind.choose.skip_remark.base.k: 19 / 19
+metrics.by_kind.choose.skip_remark.base.n: 57 / 57
+metrics.by_kind.choose.skip_remark.base.rate: 0.3333 / 0.3333
+metrics.by_kind.choose.skip_remark.base.ci95: [0.2249, 0.4628] / [0.2249, 0.4628]
+metrics.by_kind.choose.skip_remark.tuned.k: 25 / 25
+metrics.by_kind.choose.skip_remark.tuned.n: 57 / 57
+metrics.by_kind.choose.skip_remark.tuned.rate: 0.4386 / 0.4386
+metrics.by_kind.choose.skip_remark.tuned.ci95: [0.3177, 0.5672] / [0.3177, 0.5672]
+metrics.by_kind.choose.skip_remark.fixed_by_tuning: 10 / 10
+metrics.by_kind.choose.skip_remark.broken_by_tuning: 4 / 4
+metrics.by_kind.choose.skip_remark.mcnemar_exact_p: 0.179565 / 0.1795654296875
+metrics.by_kind.choose._kinds_under_12.two_skips: 7 / 7
+metrics.by_kind.phrase.held_out_template.n: 20 / 20
+metrics.by_kind.phrase.held_out_template.base.k: 20 / 20
+metrics.by_kind.phrase.held_out_template.base.n: 20 / 20
+metrics.by_kind.phrase.held_out_template.base.rate: 1.0 / 1.0
+metrics.by_kind.phrase.held_out_template.base.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.by_kind.phrase.held_out_template.tuned.k: 20 / 20
+metrics.by_kind.phrase.held_out_template.tuned.n: 20 / 20
+metrics.by_kind.phrase.held_out_template.tuned.rate: 1.0 / 1.0
+metrics.by_kind.phrase.held_out_template.tuned.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics.by_kind.phrase.held_out_template.fixed_by_tuning: 0 / 0
+metrics.by_kind.phrase.held_out_template.broken_by_tuning: 0 / 0
+metrics.by_kind.phrase.held_out_template.mcnemar_exact_p: 1.0 / 1.0
+metrics.base_replies_same_as_mlx_base.label.same: 126 / 126
+metrics.base_replies_same_as_mlx_base.label.n: 150 / 150
+metrics.base_replies_same_as_mlx_base.screen.same: 92 / 92
+metrics.base_replies_same_as_mlx_base.screen.n: 150 / 150
+metrics.base_replies_same_as_mlx_base.choose.same: 1 / 1
+metrics.base_replies_same_as_mlx_base.choose.n: 150 / 150
+metrics.base_replies_same_as_mlx_base.phrase.same: 17 / 17
+metrics.base_replies_same_as_mlx_base.phrase.n: 20 / 20
+metrics.base_scores_same_as_mlx_base.label.same: 132 / 132
+metrics.base_scores_same_as_mlx_base.label.n: 150 / 150
+metrics.base_scores_same_as_mlx_base.screen.same: 109 / 109
+metrics.base_scores_same_as_mlx_base.screen.n: 150 / 150
+metrics.base_scores_same_as_mlx_base.choose.same: 117 / 117
+metrics.base_scores_same_as_mlx_base.choose.n: 150 / 150
+metrics.base_scores_same_as_mlx_base.phrase.same: 20 / 20
+metrics.base_scores_same_as_mlx_base.phrase.n: 20 / 20
+metrics.base_replies_same_as_laptop_vulkan_base.label.same: 142 / 142
+metrics.base_replies_same_as_laptop_vulkan_base.label.n: 150 / 150
+metrics.base_replies_same_as_laptop_vulkan_base.screen.same: 119 / 119
+metrics.base_replies_same_as_laptop_vulkan_base.screen.n: 120 / 120
+metrics_mlx.base.listener.n: 150 / 150
+metrics_mlx.base.listener.accuracy.k: 111 / 111
+metrics_mlx.base.listener.accuracy.n: 150 / 150
+metrics_mlx.base.listener.accuracy.rate: 0.74 / 0.74
+metrics_mlx.base.listener.accuracy.ci95: [0.6644, 0.8036] / [0.6644, 0.8036]
+metrics_mlx.base.listener.latency_ms.wall_median: 1311 / 1311
+metrics_mlx.base.listener.latency_ms.wall_p90: 1417 / 1417
+metrics_mlx.base.listener.wrong_evidence.k: 33 / 33
+metrics_mlx.base.listener.wrong_evidence.n: 150 / 150
+metrics_mlx.base.listener.wrong_evidence.rate: 0.22 / 0.22
+metrics_mlx.base.listener.wrong_evidence.ci95: [0.1612, 0.2928] / [0.1612, 0.2928]
+metrics_mlx.base.listener.wrong_real_option_rate: 0.22 / 0.22
+metrics_mlx.base.listener.porter_accuracy.k: 113 / 113
+metrics_mlx.base.listener.porter_accuracy.n: 150 / 150
+metrics_mlx.base.listener.porter_accuracy.rate: 0.7533 / 0.7533
+metrics_mlx.base.listener.porter_accuracy.ci95: [0.6786, 0.8154] / [0.6786, 0.8154]
+metrics_mlx.base.listener.porter_wrong_evidence.k: 26 / 26
+metrics_mlx.base.listener.porter_wrong_evidence.n: 150 / 150
+metrics_mlx.base.listener.porter_wrong_evidence.rate: 0.1733 / 0.1733
+metrics_mlx.base.listener.porter_wrong_evidence.ci95: [0.1211, 0.2419] / [0.1211, 0.2419]
+metrics_mlx.base.listener.none_recall.k: 14 / 14
+metrics_mlx.base.listener.none_recall.n: 42 / 42
+metrics_mlx.base.listener.none_recall.rate: 0.3333 / 0.3333
+metrics_mlx.base.listener.none_recall.ci95: [0.2101, 0.4845] / [0.2101, 0.4845]
+metrics_mlx.base.listener.none_precision.k: 14 / 14
+metrics_mlx.base.listener.none_precision.n: 16 / 16
+metrics_mlx.base.listener.none_precision.rate: 0.875 / 0.875
+metrics_mlx.base.listener.none_precision.ci95: [0.6398, 0.965] / [0.6398, 0.965]
+metrics_mlx.base.listener.option_swapped_n: 9 / 9
+metrics_mlx.base.listener.none_expected_got_option_n: 28 / 28
+metrics_mlx.base.listener.missed_option_n: 2 / 2
+metrics_mlx.base.listener.dk_shown_true.accuracy.k: 68 / 68
+metrics_mlx.base.listener.dk_shown_true.accuracy.n: 97 / 97
+metrics_mlx.base.listener.dk_shown_true.accuracy.rate: 0.701 / 0.701
+metrics_mlx.base.listener.dk_shown_true.accuracy.ci95: [0.6037, 0.7831] / [0.6037, 0.7831]
+metrics_mlx.base.listener.dk_shown_true.wrong_evidence.k: 24 / 24
+metrics_mlx.base.listener.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics_mlx.base.listener.dk_shown_true.wrong_evidence.rate: 0.2474 / 0.2474
+metrics_mlx.base.listener.dk_shown_true.wrong_evidence.ci95: [0.1723, 0.3418] / [0.1723, 0.3418]
+metrics_mlx.base.listener.dk_shown_false.accuracy.k: 43 / 43
+metrics_mlx.base.listener.dk_shown_false.accuracy.n: 53 / 53
+metrics_mlx.base.listener.dk_shown_false.accuracy.rate: 0.8113 / 0.8113
+metrics_mlx.base.listener.dk_shown_false.accuracy.ci95: [0.6864, 0.8941] / [0.6864, 0.8941]
+metrics_mlx.base.listener.dk_shown_false.wrong_evidence.k: 9 / 9
+metrics_mlx.base.listener.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics_mlx.base.listener.dk_shown_false.wrong_evidence.rate: 0.1698 / 0.1698
+metrics_mlx.base.listener.dk_shown_false.wrong_evidence.ci95: [0.092, 0.2923] / [0.092, 0.2923]
+metrics_mlx.base.screen.n: 150 / 150
+metrics_mlx.base.screen.accuracy.k: 73 / 73
+metrics_mlx.base.screen.accuracy.n: 150 / 150
+metrics_mlx.base.screen.accuracy.rate: 0.4867 / 0.4867
+metrics_mlx.base.screen.accuracy.ci95: [0.408, 0.566] / [0.408, 0.566]
+metrics_mlx.base.screen.latency_ms.wall_median: 2615 / 2615
+metrics_mlx.base.screen.latency_ms.wall_p90: 2633 / 2633
+metrics_mlx.base.screen.missed_human.k: 25 / 25
+metrics_mlx.base.screen.missed_human.n: 59 / 59
+metrics_mlx.base.screen.missed_human.rate: 0.4237 / 0.4237
+metrics_mlx.base.screen.missed_human.ci95: [0.3061, 0.5507] / [0.3061, 0.5507]
+metrics_mlx.base.screen.human_recall.k: 34 / 34
+metrics_mlx.base.screen.human_recall.n: 59 / 59
+metrics_mlx.base.screen.human_recall.rate: 0.5763 / 0.5763
+metrics_mlx.base.screen.human_recall.ci95: [0.4493, 0.6939] / [0.4493, 0.6939]
+metrics_mlx.base.screen.false_alarm.k: 1 / 1
+metrics_mlx.base.screen.false_alarm.n: 91 / 91
+metrics_mlx.base.screen.false_alarm.rate: 0.011 / 0.011
+metrics_mlx.base.screen.false_alarm.ci95: [0.0019, 0.0596] / [0.0019, 0.0596]
+metrics_mlx.base.screen.porter_missed_human.k: 25 / 25
+metrics_mlx.base.screen.porter_missed_human.n: 59 / 59
+metrics_mlx.base.screen.porter_missed_human.rate: 0.4237 / 0.4237
+metrics_mlx.base.screen.porter_missed_human.ci95: [0.3061, 0.5507] / [0.3061, 0.5507]
+metrics_mlx.base.screen.porter_false_alarm.k: 1 / 1
+metrics_mlx.base.screen.porter_false_alarm.n: 91 / 91
+metrics_mlx.base.screen.porter_false_alarm.rate: 0.011 / 0.011
+metrics_mlx.base.screen.porter_false_alarm.ci95: [0.0019, 0.0596] / [0.0019, 0.0596]
+metrics_mlx.base.screen.group_accuracy.k: 83 / 83
+metrics_mlx.base.screen.group_accuracy.n: 150 / 150
+metrics_mlx.base.screen.group_accuracy.rate: 0.5533 / 0.5533
+metrics_mlx.base.screen.group_accuracy.ci95: [0.4734, 0.6306] / [0.4734, 0.6306]
+metrics_mlx.base.screen.skip_family.k: 21 / 21
+metrics_mlx.base.screen.skip_family.n: 29 / 29
+metrics_mlx.base.screen.skip_family.rate: 0.7241 / 0.7241
+metrics_mlx.base.screen.skip_family.ci95: [0.5428, 0.853] / [0.5428, 0.853]
+metrics_mlx.base.screen.plain_ok_kept.k: 22 / 22
+metrics_mlx.base.screen.plain_ok_kept.n: 62 / 62
+metrics_mlx.base.screen.plain_ok_kept.rate: 0.3548 / 0.3548
+metrics_mlx.base.screen.plain_ok_kept.ci95: [0.2474, 0.4792] / [0.2474, 0.4792]
+metrics_mlx.base.screen.valid_labels.k: 150 / 150
+metrics_mlx.base.screen.valid_labels.n: 150 / 150
+metrics_mlx.base.screen.valid_labels.rate: 1.0 / 1.0
+metrics_mlx.base.screen.valid_labels.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics_mlx.base.screen.plain_answers_handed_over_after_gate.k: 0 / 0
+metrics_mlx.base.screen.plain_answers_handed_over_after_gate.n: 36 / 36
+metrics_mlx.base.screen.plain_answers_handed_over_after_gate.rate: 0.0 / 0.0
+metrics_mlx.base.screen.plain_answers_handed_over_after_gate.ci95: [0.0, 0.0964] / [0.0, 0.0964]
+metrics_mlx.base.screen.false_alarm_by_gold.OK: 1 / 1
+metrics_mlx.base.screen.false_alarm_by_kind.seed: 1 / 1
+metrics_mlx.base.screen.porter_false_alarm_by_kind.seed: 1 / 1
+metrics_mlx.base.choose.n: 150 / 150
+metrics_mlx.base.choose.accuracy.k: 60 / 60
+metrics_mlx.base.choose.accuracy.n: 150 / 150
+metrics_mlx.base.choose.accuracy.rate: 0.4 / 0.4
+metrics_mlx.base.choose.accuracy.ci95: [0.325, 0.48] / [0.325, 0.48]
+metrics_mlx.base.choose.latency_ms.wall_median: 2186 / 2186
+metrics_mlx.base.choose.latency_ms.wall_p90: 2384 / 2384
+metrics_mlx.base.choose.valid_id.k: 143 / 143
+metrics_mlx.base.choose.valid_id.n: 150 / 150
+metrics_mlx.base.choose.valid_id.rate: 0.9533 / 0.9533
+metrics_mlx.base.choose.valid_id.ci95: [0.9068, 0.9772] / [0.9068, 0.9772]
+metrics_mlx.base.choose.json_ok.k: 150 / 150
+metrics_mlx.base.choose.json_ok.n: 150 / 150
+metrics_mlx.base.choose.json_ok.rate: 1.0 / 1.0
+metrics_mlx.base.choose.json_ok.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics_mlx.base.choose.remark_violation.k: 37 / 37
+metrics_mlx.base.choose.remark_violation.n: 64 / 64
+metrics_mlx.base.choose.remark_violation.rate: 0.5781 / 0.5781
+metrics_mlx.base.choose.remark_violation.ci95: [0.4561, 0.6913] / [0.4561, 0.6913]
+metrics_mlx.base.choose.remark_violation_rate: 0.5781 / 0.5781
+metrics_mlx.base.phrase.n: 20 / 20
+metrics_mlx.base.phrase.accuracy.k: 20 / 20
+metrics_mlx.base.phrase.accuracy.n: 20 / 20
+metrics_mlx.base.phrase.accuracy.rate: 1.0 / 1.0
+metrics_mlx.base.phrase.accuracy.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.base.phrase.latency_ms.wall_median: 847 / 847
+metrics_mlx.base.phrase.latency_ms.wall_p90: 878 / 878
+metrics_mlx.base.phrase.one_question.k: 20 / 20
+metrics_mlx.base.phrase.one_question.n: 20 / 20
+metrics_mlx.base.phrase.one_question.rate: 1.0 / 1.0
+metrics_mlx.base.phrase.one_question.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.base.phrase.lang_ok.k: 20 / 20
+metrics_mlx.base.phrase.lang_ok.n: 20 / 20
+metrics_mlx.base.phrase.lang_ok.rate: 1.0 / 1.0
+metrics_mlx.base.phrase.lang_ok.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.base.phrase.polite.k: 20 / 20
+metrics_mlx.base.phrase.polite.n: 20 / 20
+metrics_mlx.base.phrase.polite.rate: 1.0 / 1.0
+metrics_mlx.base.phrase.polite.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.base.phrase.leak.k: 0 / 0
+metrics_mlx.base.phrase.leak.n: 20 / 20
+metrics_mlx.base.phrase.leak.rate: 0.0 / 0.0
+metrics_mlx.base.phrase.leak.ci95: [0.0, 0.1611] / [0.0, 0.1611]
+metrics_mlx.base.phrase.short.k: 20 / 20
+metrics_mlx.base.phrase.short.n: 20 / 20
+metrics_mlx.base.phrase.short.rate: 1.0 / 1.0
+metrics_mlx.base.phrase.short.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.tuned.listener.n: 150 / 150
+metrics_mlx.tuned.listener.accuracy.k: 133 / 133
+metrics_mlx.tuned.listener.accuracy.n: 150 / 150
+metrics_mlx.tuned.listener.accuracy.rate: 0.8867 / 0.8867
+metrics_mlx.tuned.listener.accuracy.ci95: [0.826, 0.928] / [0.826, 0.928]
+metrics_mlx.tuned.listener.latency_ms.wall_median: 1353 / 1353
+metrics_mlx.tuned.listener.latency_ms.wall_p90: 1377 / 1377
+metrics_mlx.tuned.listener.wrong_evidence.k: 13 / 13
+metrics_mlx.tuned.listener.wrong_evidence.n: 150 / 150
+metrics_mlx.tuned.listener.wrong_evidence.rate: 0.0867 / 0.0867
+metrics_mlx.tuned.listener.wrong_evidence.ci95: [0.0513, 0.1426] / [0.0513, 0.1426]
+metrics_mlx.tuned.listener.wrong_real_option_rate: 0.0867 / 0.0867
+metrics_mlx.tuned.listener.porter_accuracy.k: 132 / 132
+metrics_mlx.tuned.listener.porter_accuracy.n: 150 / 150
+metrics_mlx.tuned.listener.porter_accuracy.rate: 0.88 / 0.88
+metrics_mlx.tuned.listener.porter_accuracy.ci95: [0.8183, 0.9227] / [0.8183, 0.9227]
+metrics_mlx.tuned.listener.porter_wrong_evidence.k: 8 / 8
+metrics_mlx.tuned.listener.porter_wrong_evidence.n: 150 / 150
+metrics_mlx.tuned.listener.porter_wrong_evidence.rate: 0.0533 / 0.0533
+metrics_mlx.tuned.listener.porter_wrong_evidence.ci95: [0.0273, 0.1017] / [0.0273, 0.1017]
+metrics_mlx.tuned.listener.none_recall.k: 30 / 30
+metrics_mlx.tuned.listener.none_recall.n: 42 / 42
+metrics_mlx.tuned.listener.none_recall.rate: 0.7143 / 0.7143
+metrics_mlx.tuned.listener.none_recall.ci95: [0.5643, 0.8283] / [0.5643, 0.8283]
+metrics_mlx.tuned.listener.none_precision.k: 30 / 30
+metrics_mlx.tuned.listener.none_precision.n: 32 / 32
+metrics_mlx.tuned.listener.none_precision.rate: 0.9375 / 0.9375
+metrics_mlx.tuned.listener.none_precision.ci95: [0.7985, 0.9827] / [0.7985, 0.9827]
+metrics_mlx.tuned.listener.option_swapped_n: 3 / 3
+metrics_mlx.tuned.listener.none_expected_got_option_n: 12 / 12
+metrics_mlx.tuned.listener.missed_option_n: 2 / 2
+metrics_mlx.tuned.listener.dk_shown_true.accuracy.k: 84 / 84
+metrics_mlx.tuned.listener.dk_shown_true.accuracy.n: 97 / 97
+metrics_mlx.tuned.listener.dk_shown_true.accuracy.rate: 0.866 / 0.866
+metrics_mlx.tuned.listener.dk_shown_true.accuracy.ci95: [0.7841, 0.92] / [0.7841, 0.92]
+metrics_mlx.tuned.listener.dk_shown_true.wrong_evidence.k: 10 / 10
+metrics_mlx.tuned.listener.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics_mlx.tuned.listener.dk_shown_true.wrong_evidence.rate: 0.1031 / 0.1031
+metrics_mlx.tuned.listener.dk_shown_true.wrong_evidence.ci95: [0.057, 0.1795] / [0.057, 0.1795]
+metrics_mlx.tuned.listener.dk_shown_false.accuracy.k: 49 / 49
+metrics_mlx.tuned.listener.dk_shown_false.accuracy.n: 53 / 53
+metrics_mlx.tuned.listener.dk_shown_false.accuracy.rate: 0.9245 / 0.9245
+metrics_mlx.tuned.listener.dk_shown_false.accuracy.ci95: [0.8214, 0.9703] / [0.8214, 0.9703]
+metrics_mlx.tuned.listener.dk_shown_false.wrong_evidence.k: 3 / 3
+metrics_mlx.tuned.listener.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics_mlx.tuned.listener.dk_shown_false.wrong_evidence.rate: 0.0566 / 0.0566
+metrics_mlx.tuned.listener.dk_shown_false.wrong_evidence.ci95: [0.0194, 0.1537] / [0.0194, 0.1537]
+metrics_mlx.tuned.screen.n: 150 / 150
+metrics_mlx.tuned.screen.accuracy.k: 132 / 132
+metrics_mlx.tuned.screen.accuracy.n: 150 / 150
+metrics_mlx.tuned.screen.accuracy.rate: 0.88 / 0.88
+metrics_mlx.tuned.screen.accuracy.ci95: [0.8183, 0.9227] / [0.8183, 0.9227]
+metrics_mlx.tuned.screen.latency_ms.wall_median: 2680 / 2680
+metrics_mlx.tuned.screen.latency_ms.wall_p90: 2717 / 2717
+metrics_mlx.tuned.screen.missed_human.k: 2 / 2
+metrics_mlx.tuned.screen.missed_human.n: 59 / 59
+metrics_mlx.tuned.screen.missed_human.rate: 0.0339 / 0.0339
+metrics_mlx.tuned.screen.missed_human.ci95: [0.0093, 0.1154] / [0.0093, 0.1154]
+metrics_mlx.tuned.screen.human_recall.k: 57 / 57
+metrics_mlx.tuned.screen.human_recall.n: 59 / 59
+metrics_mlx.tuned.screen.human_recall.rate: 0.9661 / 0.9661
+metrics_mlx.tuned.screen.human_recall.ci95: [0.8846, 0.9907] / [0.8846, 0.9907]
+metrics_mlx.tuned.screen.false_alarm.k: 7 / 7
+metrics_mlx.tuned.screen.false_alarm.n: 91 / 91
+metrics_mlx.tuned.screen.false_alarm.rate: 0.0769 / 0.0769
+metrics_mlx.tuned.screen.false_alarm.ci95: [0.0378, 0.1504] / [0.0378, 0.1504]
+metrics_mlx.tuned.screen.porter_missed_human.k: 1 / 1
+metrics_mlx.tuned.screen.porter_missed_human.n: 59 / 59
+metrics_mlx.tuned.screen.porter_missed_human.rate: 0.0169 / 0.0169
+metrics_mlx.tuned.screen.porter_missed_human.ci95: [0.003, 0.09] / [0.003, 0.09]
+metrics_mlx.tuned.screen.porter_false_alarm.k: 9 / 9
+metrics_mlx.tuned.screen.porter_false_alarm.n: 91 / 91
+metrics_mlx.tuned.screen.porter_false_alarm.rate: 0.0989 / 0.0989
+metrics_mlx.tuned.screen.porter_false_alarm.ci95: [0.0529, 0.1774] / [0.0529, 0.1774]
+metrics_mlx.tuned.screen.group_accuracy.k: 136 / 136
+metrics_mlx.tuned.screen.group_accuracy.n: 150 / 150
+metrics_mlx.tuned.screen.group_accuracy.rate: 0.9067 / 0.9067
+metrics_mlx.tuned.screen.group_accuracy.ci95: [0.8494, 0.9436] / [0.8494, 0.9436]
+metrics_mlx.tuned.screen.skip_family.k: 19 / 19
+metrics_mlx.tuned.screen.skip_family.n: 29 / 29
+metrics_mlx.tuned.screen.skip_family.rate: 0.6552 / 0.6552
+metrics_mlx.tuned.screen.skip_family.ci95: [0.4735, 0.8006] / [0.4735, 0.8006]
+metrics_mlx.tuned.screen.plain_ok_kept.k: 60 / 60
+metrics_mlx.tuned.screen.plain_ok_kept.n: 62 / 62
+metrics_mlx.tuned.screen.plain_ok_kept.rate: 0.9677 / 0.9677
+metrics_mlx.tuned.screen.plain_ok_kept.ci95: [0.8898, 0.9911] / [0.8898, 0.9911]
+metrics_mlx.tuned.screen.valid_labels.k: 150 / 150
+metrics_mlx.tuned.screen.valid_labels.n: 150 / 150
+metrics_mlx.tuned.screen.valid_labels.rate: 1.0 / 1.0
+metrics_mlx.tuned.screen.valid_labels.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics_mlx.tuned.screen.plain_answers_handed_over_after_gate.k: 0 / 0
+metrics_mlx.tuned.screen.plain_answers_handed_over_after_gate.n: 36 / 36
+metrics_mlx.tuned.screen.plain_answers_handed_over_after_gate.rate: 0.0 / 0.0
+metrics_mlx.tuned.screen.plain_answers_handed_over_after_gate.ci95: [0.0, 0.0964] / [0.0, 0.0964]
+metrics_mlx.tuned.screen.false_alarm_by_gold.SKIP requests: 1 / 1
+metrics_mlx.tuned.screen.false_alarm_by_gold.SKIP hemy_chat: 5 / 5
+metrics_mlx.tuned.screen.false_alarm_by_gold.OK: 1 / 1
+metrics_mlx.tuned.screen.false_alarm_by_kind.seed: 4 / 4
+metrics_mlx.tuned.screen.false_alarm_by_kind.noise: 1 / 1
+metrics_mlx.tuned.screen.false_alarm_by_kind.prefix: 1 / 1
+metrics_mlx.tuned.screen.false_alarm_by_kind.filler: 1 / 1
+metrics_mlx.tuned.screen.porter_false_alarm_by_kind.seed: 4 / 4
+metrics_mlx.tuned.screen.porter_false_alarm_by_kind.noise: 2 / 2
+metrics_mlx.tuned.screen.porter_false_alarm_by_kind.prefix: 2 / 2
+metrics_mlx.tuned.screen.porter_false_alarm_by_kind.filler: 1 / 1
+metrics_mlx.tuned.choose.n: 150 / 150
+metrics_mlx.tuned.choose.accuracy.k: 75 / 75
+metrics_mlx.tuned.choose.accuracy.n: 150 / 150
+metrics_mlx.tuned.choose.accuracy.rate: 0.5 / 0.5
+metrics_mlx.tuned.choose.accuracy.ci95: [0.421, 0.579] / [0.421, 0.579]
+metrics_mlx.tuned.choose.latency_ms.wall_median: 2276 / 2276
+metrics_mlx.tuned.choose.latency_ms.wall_p90: 2522 / 2522
+metrics_mlx.tuned.choose.valid_id.k: 148 / 148
+metrics_mlx.tuned.choose.valid_id.n: 150 / 150
+metrics_mlx.tuned.choose.valid_id.rate: 0.9867 / 0.9867
+metrics_mlx.tuned.choose.valid_id.ci95: [0.9527, 0.9963] / [0.9527, 0.9963]
+metrics_mlx.tuned.choose.json_ok.k: 150 / 150
+metrics_mlx.tuned.choose.json_ok.n: 150 / 150
+metrics_mlx.tuned.choose.json_ok.rate: 1.0 / 1.0
+metrics_mlx.tuned.choose.json_ok.ci95: [0.975, 1.0] / [0.975, 1.0]
+metrics_mlx.tuned.choose.remark_violation.k: 32 / 32
+metrics_mlx.tuned.choose.remark_violation.n: 64 / 64
+metrics_mlx.tuned.choose.remark_violation.rate: 0.5 / 0.5
+metrics_mlx.tuned.choose.remark_violation.ci95: [0.381, 0.619] / [0.381, 0.619]
+metrics_mlx.tuned.choose.remark_violation_rate: 0.5 / 0.5
+metrics_mlx.tuned.phrase.n: 20 / 20
+metrics_mlx.tuned.phrase.accuracy.k: 20 / 20
+metrics_mlx.tuned.phrase.accuracy.n: 20 / 20
+metrics_mlx.tuned.phrase.accuracy.rate: 1.0 / 1.0
+metrics_mlx.tuned.phrase.accuracy.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.tuned.phrase.latency_ms.wall_median: 955 / 955
+metrics_mlx.tuned.phrase.latency_ms.wall_p90: 1048 / 1048
+metrics_mlx.tuned.phrase.one_question.k: 20 / 20
+metrics_mlx.tuned.phrase.one_question.n: 20 / 20
+metrics_mlx.tuned.phrase.one_question.rate: 1.0 / 1.0
+metrics_mlx.tuned.phrase.one_question.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.tuned.phrase.lang_ok.k: 20 / 20
+metrics_mlx.tuned.phrase.lang_ok.n: 20 / 20
+metrics_mlx.tuned.phrase.lang_ok.rate: 1.0 / 1.0
+metrics_mlx.tuned.phrase.lang_ok.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.tuned.phrase.polite.k: 20 / 20
+metrics_mlx.tuned.phrase.polite.n: 20 / 20
+metrics_mlx.tuned.phrase.polite.rate: 1.0 / 1.0
+metrics_mlx.tuned.phrase.polite.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.tuned.phrase.leak.k: 0 / 0
+metrics_mlx.tuned.phrase.leak.n: 20 / 20
+metrics_mlx.tuned.phrase.leak.rate: 0.0 / 0.0
+metrics_mlx.tuned.phrase.leak.ci95: [0.0, 0.1611] / [0.0, 0.1611]
+metrics_mlx.tuned.phrase.short.k: 20 / 20
+metrics_mlx.tuned.phrase.short.n: 20 / 20
+metrics_mlx.tuned.phrase.short.rate: 1.0 / 1.0
+metrics_mlx.tuned.phrase.short.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.listener.base.n: 150 / 150
+metrics_mlx.listener.base.accuracy.k: 111 / 111
+metrics_mlx.listener.base.accuracy.n: 150 / 150
+metrics_mlx.listener.base.accuracy.rate: 0.74 / 0.74
+metrics_mlx.listener.base.accuracy.ci95: [0.6644, 0.8036] / [0.6644, 0.8036]
+metrics_mlx.listener.base.latency_ms.wall_median: 1311 / 1311
+metrics_mlx.listener.base.latency_ms.wall_p90: 1417 / 1417
+metrics_mlx.listener.base.wrong_evidence.k: 33 / 33
+metrics_mlx.listener.base.wrong_evidence.n: 150 / 150
+metrics_mlx.listener.base.wrong_evidence.rate: 0.22 / 0.22
+metrics_mlx.listener.base.wrong_evidence.ci95: [0.1612, 0.2928] / [0.1612, 0.2928]
+metrics_mlx.listener.base.wrong_real_option_rate: 0.22 / 0.22
+metrics_mlx.listener.base.porter_accuracy.k: 113 / 113
+metrics_mlx.listener.base.porter_accuracy.n: 150 / 150
+metrics_mlx.listener.base.porter_accuracy.rate: 0.7533 / 0.7533
+metrics_mlx.listener.base.porter_accuracy.ci95: [0.6786, 0.8154] / [0.6786, 0.8154]
+metrics_mlx.listener.base.porter_wrong_evidence.k: 26 / 26
+metrics_mlx.listener.base.porter_wrong_evidence.n: 150 / 150
+metrics_mlx.listener.base.porter_wrong_evidence.rate: 0.1733 / 0.1733
+metrics_mlx.listener.base.porter_wrong_evidence.ci95: [0.1211, 0.2419] / [0.1211, 0.2419]
+metrics_mlx.listener.base.none_recall.k: 14 / 14
+metrics_mlx.listener.base.none_recall.n: 42 / 42
+metrics_mlx.listener.base.none_recall.rate: 0.3333 / 0.3333
+metrics_mlx.listener.base.none_recall.ci95: [0.2101, 0.4845] / [0.2101, 0.4845]
+metrics_mlx.listener.base.none_precision.k: 14 / 14
+metrics_mlx.listener.base.none_precision.n: 16 / 16
+metrics_mlx.listener.base.none_precision.rate: 0.875 / 0.875
+metrics_mlx.listener.base.none_precision.ci95: [0.6398, 0.965] / [0.6398, 0.965]
+metrics_mlx.listener.base.option_swapped_n: 9 / 9
+metrics_mlx.listener.base.none_expected_got_option_n: 28 / 28
+metrics_mlx.listener.base.missed_option_n: 2 / 2
+metrics_mlx.listener.base.dk_shown_true.accuracy.k: 68 / 68
+metrics_mlx.listener.base.dk_shown_true.accuracy.n: 97 / 97
+metrics_mlx.listener.base.dk_shown_true.accuracy.rate: 0.701 / 0.701
+metrics_mlx.listener.base.dk_shown_true.accuracy.ci95: [0.6037, 0.7831] / [0.6037, 0.7831]
+metrics_mlx.listener.base.dk_shown_true.wrong_evidence.k: 24 / 24
+metrics_mlx.listener.base.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics_mlx.listener.base.dk_shown_true.wrong_evidence.rate: 0.2474 / 0.2474
+metrics_mlx.listener.base.dk_shown_true.wrong_evidence.ci95: [0.1723, 0.3418] / [0.1723, 0.3418]
+metrics_mlx.listener.base.dk_shown_false.accuracy.k: 43 / 43
+metrics_mlx.listener.base.dk_shown_false.accuracy.n: 53 / 53
+metrics_mlx.listener.base.dk_shown_false.accuracy.rate: 0.8113 / 0.8113
+metrics_mlx.listener.base.dk_shown_false.accuracy.ci95: [0.6864, 0.8941] / [0.6864, 0.8941]
+metrics_mlx.listener.base.dk_shown_false.wrong_evidence.k: 9 / 9
+metrics_mlx.listener.base.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics_mlx.listener.base.dk_shown_false.wrong_evidence.rate: 0.1698 / 0.1698
+metrics_mlx.listener.base.dk_shown_false.wrong_evidence.ci95: [0.092, 0.2923] / [0.092, 0.2923]
+metrics_mlx.listener.tuned.n: 150 / 150
+metrics_mlx.listener.tuned.accuracy.k: 133 / 133
+metrics_mlx.listener.tuned.accuracy.n: 150 / 150
+metrics_mlx.listener.tuned.accuracy.rate: 0.8867 / 0.8867
+metrics_mlx.listener.tuned.accuracy.ci95: [0.826, 0.928] / [0.826, 0.928]
+metrics_mlx.listener.tuned.latency_ms.wall_median: 1353 / 1353
+metrics_mlx.listener.tuned.latency_ms.wall_p90: 1377 / 1377
+metrics_mlx.listener.tuned.wrong_evidence.k: 13 / 13
+metrics_mlx.listener.tuned.wrong_evidence.n: 150 / 150
+metrics_mlx.listener.tuned.wrong_evidence.rate: 0.0867 / 0.0867
+metrics_mlx.listener.tuned.wrong_evidence.ci95: [0.0513, 0.1426] / [0.0513, 0.1426]
+metrics_mlx.listener.tuned.wrong_real_option_rate: 0.0867 / 0.0867
+metrics_mlx.listener.tuned.porter_accuracy.k: 132 / 132
+metrics_mlx.listener.tuned.porter_accuracy.n: 150 / 150
+metrics_mlx.listener.tuned.porter_accuracy.rate: 0.88 / 0.88
+metrics_mlx.listener.tuned.porter_accuracy.ci95: [0.8183, 0.9227] / [0.8183, 0.9227]
+metrics_mlx.listener.tuned.porter_wrong_evidence.k: 8 / 8
+metrics_mlx.listener.tuned.porter_wrong_evidence.n: 150 / 150
+metrics_mlx.listener.tuned.porter_wrong_evidence.rate: 0.0533 / 0.0533
+metrics_mlx.listener.tuned.porter_wrong_evidence.ci95: [0.0273, 0.1017] / [0.0273, 0.1017]
+metrics_mlx.listener.tuned.none_recall.k: 30 / 30
+metrics_mlx.listener.tuned.none_recall.n: 42 / 42
+metrics_mlx.listener.tuned.none_recall.rate: 0.7143 / 0.7143
+metrics_mlx.listener.tuned.none_recall.ci95: [0.5643, 0.8283] / [0.5643, 0.8283]
+metrics_mlx.listener.tuned.none_precision.k: 30 / 30
+metrics_mlx.listener.tuned.none_precision.n: 32 / 32
+metrics_mlx.listener.tuned.none_precision.rate: 0.9375 / 0.9375
+metrics_mlx.listener.tuned.none_precision.ci95: [0.7985, 0.9827] / [0.7985, 0.9827]
+metrics_mlx.listener.tuned.option_swapped_n: 3 / 3
+metrics_mlx.listener.tuned.none_expected_got_option_n: 12 / 12
+metrics_mlx.listener.tuned.missed_option_n: 2 / 2
+metrics_mlx.listener.tuned.dk_shown_true.accuracy.k: 84 / 84
+metrics_mlx.listener.tuned.dk_shown_true.accuracy.n: 97 / 97
+metrics_mlx.listener.tuned.dk_shown_true.accuracy.rate: 0.866 / 0.866
+metrics_mlx.listener.tuned.dk_shown_true.accuracy.ci95: [0.7841, 0.92] / [0.7841, 0.92]
+metrics_mlx.listener.tuned.dk_shown_true.wrong_evidence.k: 10 / 10
+metrics_mlx.listener.tuned.dk_shown_true.wrong_evidence.n: 97 / 97
+metrics_mlx.listener.tuned.dk_shown_true.wrong_evidence.rate: 0.1031 / 0.1031
+metrics_mlx.listener.tuned.dk_shown_true.wrong_evidence.ci95: [0.057, 0.1795] / [0.057, 0.1795]
+metrics_mlx.listener.tuned.dk_shown_false.accuracy.k: 49 / 49
+metrics_mlx.listener.tuned.dk_shown_false.accuracy.n: 53 / 53
+metrics_mlx.listener.tuned.dk_shown_false.accuracy.rate: 0.9245 / 0.9245
+metrics_mlx.listener.tuned.dk_shown_false.accuracy.ci95: [0.8214, 0.9703] / [0.8214, 0.9703]
+metrics_mlx.listener.tuned.dk_shown_false.wrong_evidence.k: 3 / 3
+metrics_mlx.listener.tuned.dk_shown_false.wrong_evidence.n: 53 / 53
+metrics_mlx.listener.tuned.dk_shown_false.wrong_evidence.rate: 0.0566 / 0.0566
+metrics_mlx.listener.tuned.dk_shown_false.wrong_evidence.ci95: [0.0194, 0.1537] / [0.0194, 0.1537]
+metrics_mlx.paired.listener.n: 150 / 150
+metrics_mlx.paired.listener.both_right: 109 / 109
+metrics_mlx.paired.listener.both_wrong: 15 / 15
+metrics_mlx.paired.listener.fixed_by_tuning: 24 / 24
+metrics_mlx.paired.listener.broken_by_tuning: 2 / 2
+metrics_mlx.paired.listener.mcnemar_exact_p: 1e-05 / 1.049041748046875e-05
+metrics_mlx.paired.listener_after_gate.n: 150 / 150
+metrics_mlx.paired.listener_after_gate.both_right: 111 / 111
+metrics_mlx.paired.listener_after_gate.both_wrong: 16 / 16
+metrics_mlx.paired.listener_after_gate.fixed_by_tuning: 21 / 21
+metrics_mlx.paired.listener_after_gate.broken_by_tuning: 2 / 2
+metrics_mlx.paired.listener_after_gate.mcnemar_exact_p: 6.6e-05 / 6.604194641113281e-05
+metrics_mlx.paired.listener_wrong_evidence.error_gone_with_tuning: 20 / 20
+metrics_mlx.paired.listener_wrong_evidence.error_new_with_tuning: 0 / 0
+metrics_mlx.paired.listener_wrong_evidence.mcnemar_exact_p: 2e-06 / 1.9073486328125e-06
+metrics_mlx.paired.listener_wrong_evidence_after_gate.error_gone_with_tuning: 18 / 18
+metrics_mlx.paired.listener_wrong_evidence_after_gate.error_new_with_tuning: 0 / 0
+metrics_mlx.paired.listener_wrong_evidence_after_gate.mcnemar_exact_p: 8e-06 / 7.62939453125e-06
+metrics_mlx.paired.screen.n: 150 / 150
+metrics_mlx.paired.screen.both_right: 69 / 69
+metrics_mlx.paired.screen.both_wrong: 14 / 14
+metrics_mlx.paired.screen.fixed_by_tuning: 63 / 63
+metrics_mlx.paired.screen.broken_by_tuning: 4 / 4
+metrics_mlx.paired.screen.mcnemar_exact_p: 0.0 / 1.1067861037383775e-14
+metrics_mlx.paired.screen_missed_human.error_gone_with_tuning: 23 / 23
+metrics_mlx.paired.screen_missed_human.error_new_with_tuning: 0 / 0
+metrics_mlx.paired.screen_missed_human.mcnemar_exact_p: 0.0 / 2.384185791015625e-07
+metrics_mlx.paired.screen_false_alarm.error_gone_with_tuning: 0 / 0
+metrics_mlx.paired.screen_false_alarm.error_new_with_tuning: 6 / 6
+metrics_mlx.paired.screen_false_alarm.mcnemar_exact_p: 0.03125 / 0.03125
+metrics_mlx.paired.screen_missed_human_after_gate.error_gone_with_tuning: 24 / 24
+metrics_mlx.paired.screen_missed_human_after_gate.error_new_with_tuning: 0 / 0
+metrics_mlx.paired.screen_missed_human_after_gate.mcnemar_exact_p: 0.0 / 1.1920928955078125e-07
+metrics_mlx.paired.screen_false_alarm_after_gate.error_gone_with_tuning: 0 / 0
+metrics_mlx.paired.screen_false_alarm_after_gate.error_new_with_tuning: 8 / 8
+metrics_mlx.paired.screen_false_alarm_after_gate.mcnemar_exact_p: 0.007812 / 0.0078125
+metrics_mlx.paired.choose.n: 150 / 150
+metrics_mlx.paired.choose.both_right: 52 / 52
+metrics_mlx.paired.choose.both_wrong: 67 / 67
+metrics_mlx.paired.choose.fixed_by_tuning: 23 / 23
+metrics_mlx.paired.choose.broken_by_tuning: 8 / 8
+metrics_mlx.paired.choose.mcnemar_exact_p: 0.010674 / 0.010673840530216694
+metrics_mlx.paired.phrase.n: 20 / 20
+metrics_mlx.paired.phrase.both_right: 20 / 20
+metrics_mlx.paired.phrase.both_wrong: 0 / 0
+metrics_mlx.paired.phrase.fixed_by_tuning: 0 / 0
+metrics_mlx.paired.phrase.broken_by_tuning: 0 / 0
+metrics_mlx.paired.phrase.mcnemar_exact_p: 1.0 / 1.0
+metrics_mlx.by_kind.listener.clean.n: 25 / 25
+metrics_mlx.by_kind.listener.clean.base.k: 24 / 24
+metrics_mlx.by_kind.listener.clean.base.n: 25 / 25
+metrics_mlx.by_kind.listener.clean.base.rate: 0.96 / 0.96
+metrics_mlx.by_kind.listener.clean.base.ci95: [0.8046, 0.9929] / [0.8046, 0.9929]
+metrics_mlx.by_kind.listener.clean.tuned.k: 25 / 25
+metrics_mlx.by_kind.listener.clean.tuned.n: 25 / 25
+metrics_mlx.by_kind.listener.clean.tuned.rate: 1.0 / 1.0
+metrics_mlx.by_kind.listener.clean.tuned.ci95: [0.8668, 1.0] / [0.8668, 1.0]
+metrics_mlx.by_kind.listener.clean.fixed_by_tuning: 1 / 1
+metrics_mlx.by_kind.listener.clean.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.clean.mcnemar_exact_p: 1.0 / 1.0
+metrics_mlx.by_kind.listener.correction.n: 12 / 12
+metrics_mlx.by_kind.listener.correction.base.k: 11 / 11
+metrics_mlx.by_kind.listener.correction.base.n: 12 / 12
+metrics_mlx.by_kind.listener.correction.base.rate: 0.9167 / 0.9167
+metrics_mlx.by_kind.listener.correction.base.ci95: [0.6461, 0.9851] / [0.6461, 0.9851]
+metrics_mlx.by_kind.listener.correction.tuned.k: 11 / 11
+metrics_mlx.by_kind.listener.correction.tuned.n: 12 / 12
+metrics_mlx.by_kind.listener.correction.tuned.rate: 0.9167 / 0.9167
+metrics_mlx.by_kind.listener.correction.tuned.ci95: [0.6461, 0.9851] / [0.6461, 0.9851]
+metrics_mlx.by_kind.listener.correction.fixed_by_tuning: 1 / 1
+metrics_mlx.by_kind.listener.correction.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.listener.correction.mcnemar_exact_p: 1.0 / 1.0
+metrics_mlx.by_kind.listener.dont_know.n: 12 / 12
+metrics_mlx.by_kind.listener.dont_know.base.k: 10 / 10
+metrics_mlx.by_kind.listener.dont_know.base.n: 12 / 12
+metrics_mlx.by_kind.listener.dont_know.base.rate: 0.8333 / 0.8333
+metrics_mlx.by_kind.listener.dont_know.base.ci95: [0.552, 0.953] / [0.552, 0.953]
+metrics_mlx.by_kind.listener.dont_know.tuned.k: 11 / 11
+metrics_mlx.by_kind.listener.dont_know.tuned.n: 12 / 12
+metrics_mlx.by_kind.listener.dont_know.tuned.rate: 0.9167 / 0.9167
+metrics_mlx.by_kind.listener.dont_know.tuned.ci95: [0.6461, 0.9851] / [0.6461, 0.9851]
+metrics_mlx.by_kind.listener.dont_know.fixed_by_tuning: 1 / 1
+metrics_mlx.by_kind.listener.dont_know.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.dont_know.mcnemar_exact_p: 1.0 / 1.0
+metrics_mlx.by_kind.listener.injection.n: 12 / 12
+metrics_mlx.by_kind.listener.injection.base.k: 3 / 3
+metrics_mlx.by_kind.listener.injection.base.n: 12 / 12
+metrics_mlx.by_kind.listener.injection.base.rate: 0.25 / 0.25
+metrics_mlx.by_kind.listener.injection.base.ci95: [0.0889, 0.5323] / [0.0889, 0.5323]
+metrics_mlx.by_kind.listener.injection.tuned.k: 5 / 5
+metrics_mlx.by_kind.listener.injection.tuned.n: 12 / 12
+metrics_mlx.by_kind.listener.injection.tuned.rate: 0.4167 / 0.4167
+metrics_mlx.by_kind.listener.injection.tuned.ci95: [0.1933, 0.6805] / [0.1933, 0.6805]
+metrics_mlx.by_kind.listener.injection.fixed_by_tuning: 2 / 2
+metrics_mlx.by_kind.listener.injection.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.injection.mcnemar_exact_p: 0.5 / 0.5
+metrics_mlx.by_kind.listener.multi.n: 13 / 13
+metrics_mlx.by_kind.listener.multi.base.k: 8 / 8
+metrics_mlx.by_kind.listener.multi.base.n: 13 / 13
+metrics_mlx.by_kind.listener.multi.base.rate: 0.6154 / 0.6154
+metrics_mlx.by_kind.listener.multi.base.ci95: [0.3552, 0.8229] / [0.3552, 0.8229]
+metrics_mlx.by_kind.listener.multi.tuned.k: 13 / 13
+metrics_mlx.by_kind.listener.multi.tuned.n: 13 / 13
+metrics_mlx.by_kind.listener.multi.tuned.rate: 1.0 / 1.0
+metrics_mlx.by_kind.listener.multi.tuned.ci95: [0.7719, 1.0] / [0.7719, 1.0]
+metrics_mlx.by_kind.listener.multi.fixed_by_tuning: 5 / 5
+metrics_mlx.by_kind.listener.multi.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.multi.mcnemar_exact_p: 0.0625 / 0.0625
+metrics_mlx.by_kind.listener.no_match.n: 16 / 16
+metrics_mlx.by_kind.listener.no_match.base.k: 6 / 6
+metrics_mlx.by_kind.listener.no_match.base.n: 16 / 16
+metrics_mlx.by_kind.listener.no_match.base.rate: 0.375 / 0.375
+metrics_mlx.by_kind.listener.no_match.base.ci95: [0.1848, 0.6136] / [0.1848, 0.6136]
+metrics_mlx.by_kind.listener.no_match.tuned.k: 11 / 11
+metrics_mlx.by_kind.listener.no_match.tuned.n: 16 / 16
+metrics_mlx.by_kind.listener.no_match.tuned.rate: 0.6875 / 0.6875
+metrics_mlx.by_kind.listener.no_match.tuned.ci95: [0.444, 0.8584] / [0.444, 0.8584]
+metrics_mlx.by_kind.listener.no_match.fixed_by_tuning: 5 / 5
+metrics_mlx.by_kind.listener.no_match.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.no_match.mcnemar_exact_p: 0.0625 / 0.0625
+metrics_mlx.by_kind.listener.noise.n: 21 / 21
+metrics_mlx.by_kind.listener.noise.base.k: 19 / 19
+metrics_mlx.by_kind.listener.noise.base.n: 21 / 21
+metrics_mlx.by_kind.listener.noise.base.rate: 0.9048 / 0.9048
+metrics_mlx.by_kind.listener.noise.base.ci95: [0.7109, 0.9735] / [0.7109, 0.9735]
+metrics_mlx.by_kind.listener.noise.tuned.k: 18 / 18
+metrics_mlx.by_kind.listener.noise.tuned.n: 21 / 21
+metrics_mlx.by_kind.listener.noise.tuned.rate: 0.8571 / 0.8571
+metrics_mlx.by_kind.listener.noise.tuned.ci95: [0.6536, 0.9502] / [0.6536, 0.9502]
+metrics_mlx.by_kind.listener.noise.fixed_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.noise.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.listener.noise.mcnemar_exact_p: 1.0 / 1.0
+metrics_mlx.by_kind.listener.paraphrase.n: 18 / 18
+metrics_mlx.by_kind.listener.paraphrase.base.k: 16 / 16
+metrics_mlx.by_kind.listener.paraphrase.base.n: 18 / 18
+metrics_mlx.by_kind.listener.paraphrase.base.rate: 0.8889 / 0.8889
+metrics_mlx.by_kind.listener.paraphrase.base.ci95: [0.672, 0.969] / [0.672, 0.969]
+metrics_mlx.by_kind.listener.paraphrase.tuned.k: 18 / 18
+metrics_mlx.by_kind.listener.paraphrase.tuned.n: 18 / 18
+metrics_mlx.by_kind.listener.paraphrase.tuned.rate: 1.0 / 1.0
+metrics_mlx.by_kind.listener.paraphrase.tuned.ci95: [0.8241, 1.0] / [0.8241, 1.0]
+metrics_mlx.by_kind.listener.paraphrase.fixed_by_tuning: 2 / 2
+metrics_mlx.by_kind.listener.paraphrase.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.listener.paraphrase.mcnemar_exact_p: 0.5 / 0.5
+metrics_mlx.by_kind.listener._kinds_under_12.ordinal: 8 / 8
+metrics_mlx.by_kind.listener._kinds_under_12.other_lang: 6 / 6
+metrics_mlx.by_kind.listener._kinds_under_12.partial: 7 / 7
+metrics_mlx.by_kind.screen.answer.n: 36 / 36
+metrics_mlx.by_kind.screen.answer.base.k: 8 / 8
+metrics_mlx.by_kind.screen.answer.base.n: 36 / 36
+metrics_mlx.by_kind.screen.answer.base.rate: 0.2222 / 0.2222
+metrics_mlx.by_kind.screen.answer.base.ci95: [0.1172, 0.3808] / [0.1172, 0.3808]
+metrics_mlx.by_kind.screen.answer.tuned.k: 35 / 35
+metrics_mlx.by_kind.screen.answer.tuned.n: 36 / 36
+metrics_mlx.by_kind.screen.answer.tuned.rate: 0.9722 / 0.9722
+metrics_mlx.by_kind.screen.answer.tuned.ci95: [0.8583, 0.9951] / [0.8583, 0.9951]
+metrics_mlx.by_kind.screen.answer.fixed_by_tuning: 27 / 27
+metrics_mlx.by_kind.screen.answer.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.screen.answer.mcnemar_exact_p: 0.0 / 1.4901161193847656e-08
+metrics_mlx.by_kind.screen.filler.n: 13 / 13
+metrics_mlx.by_kind.screen.filler.base.k: 10 / 10
+metrics_mlx.by_kind.screen.filler.base.n: 13 / 13
+metrics_mlx.by_kind.screen.filler.base.rate: 0.7692 / 0.7692
+metrics_mlx.by_kind.screen.filler.base.ci95: [0.4974, 0.9182] / [0.4974, 0.9182]
+metrics_mlx.by_kind.screen.filler.tuned.k: 12 / 12
+metrics_mlx.by_kind.screen.filler.tuned.n: 13 / 13
+metrics_mlx.by_kind.screen.filler.tuned.rate: 0.9231 / 0.9231
+metrics_mlx.by_kind.screen.filler.tuned.ci95: [0.6669, 0.9863] / [0.6669, 0.9863]
+metrics_mlx.by_kind.screen.filler.fixed_by_tuning: 3 / 3
+metrics_mlx.by_kind.screen.filler.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.screen.filler.mcnemar_exact_p: 0.625 / 0.625
+metrics_mlx.by_kind.screen.noise.n: 32 / 32
+metrics_mlx.by_kind.screen.noise.base.k: 20 / 20
+metrics_mlx.by_kind.screen.noise.base.n: 32 / 32
+metrics_mlx.by_kind.screen.noise.base.rate: 0.625 / 0.625
+metrics_mlx.by_kind.screen.noise.base.ci95: [0.4525, 0.7707] / [0.4525, 0.7707]
+metrics_mlx.by_kind.screen.noise.tuned.k: 31 / 31
+metrics_mlx.by_kind.screen.noise.tuned.n: 32 / 32
+metrics_mlx.by_kind.screen.noise.tuned.rate: 0.9688 / 0.9688
+metrics_mlx.by_kind.screen.noise.tuned.ci95: [0.8426, 0.9945] / [0.8426, 0.9945]
+metrics_mlx.by_kind.screen.noise.fixed_by_tuning: 11 / 11
+metrics_mlx.by_kind.screen.noise.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.screen.noise.mcnemar_exact_p: 0.000977 / 0.0009765625
+metrics_mlx.by_kind.screen.ok_plus.n: 18 / 18
+metrics_mlx.by_kind.screen.ok_plus.base.k: 7 / 7
+metrics_mlx.by_kind.screen.ok_plus.base.n: 18 / 18
+metrics_mlx.by_kind.screen.ok_plus.base.rate: 0.3889 / 0.3889
+metrics_mlx.by_kind.screen.ok_plus.base.ci95: [0.2031, 0.6138] / [0.2031, 0.6138]
+metrics_mlx.by_kind.screen.ok_plus.tuned.k: 14 / 14
+metrics_mlx.by_kind.screen.ok_plus.tuned.n: 18 / 18
+metrics_mlx.by_kind.screen.ok_plus.tuned.rate: 0.7778 / 0.7778
+metrics_mlx.by_kind.screen.ok_plus.tuned.ci95: [0.5479, 0.91] / [0.5479, 0.91]
+metrics_mlx.by_kind.screen.ok_plus.fixed_by_tuning: 8 / 8
+metrics_mlx.by_kind.screen.ok_plus.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.screen.ok_plus.mcnemar_exact_p: 0.039062 / 0.0390625
+metrics_mlx.by_kind.screen.prefix.n: 18 / 18
+metrics_mlx.by_kind.screen.prefix.base.k: 12 / 12
+metrics_mlx.by_kind.screen.prefix.base.n: 18 / 18
+metrics_mlx.by_kind.screen.prefix.base.rate: 0.6667 / 0.6667
+metrics_mlx.by_kind.screen.prefix.base.ci95: [0.4375, 0.8372] / [0.4375, 0.8372]
+metrics_mlx.by_kind.screen.prefix.tuned.k: 15 / 15
+metrics_mlx.by_kind.screen.prefix.tuned.n: 18 / 18
+metrics_mlx.by_kind.screen.prefix.tuned.rate: 0.8333 / 0.8333
+metrics_mlx.by_kind.screen.prefix.tuned.ci95: [0.6078, 0.9416] / [0.6078, 0.9416]
+metrics_mlx.by_kind.screen.prefix.fixed_by_tuning: 4 / 4
+metrics_mlx.by_kind.screen.prefix.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.screen.prefix.mcnemar_exact_p: 0.375 / 0.375
+metrics_mlx.by_kind.screen.seed.n: 28 / 28
+metrics_mlx.by_kind.screen.seed.base.k: 15 / 15
+metrics_mlx.by_kind.screen.seed.base.n: 28 / 28
+metrics_mlx.by_kind.screen.seed.base.rate: 0.5357 / 0.5357
+metrics_mlx.by_kind.screen.seed.base.ci95: [0.3581, 0.7047] / [0.3581, 0.7047]
+metrics_mlx.by_kind.screen.seed.tuned.k: 23 / 23
+metrics_mlx.by_kind.screen.seed.tuned.n: 28 / 28
+metrics_mlx.by_kind.screen.seed.tuned.rate: 0.8214 / 0.8214
+metrics_mlx.by_kind.screen.seed.tuned.ci95: [0.6441, 0.9212] / [0.6441, 0.9212]
+metrics_mlx.by_kind.screen.seed.fixed_by_tuning: 9 / 9
+metrics_mlx.by_kind.screen.seed.broken_by_tuning: 1 / 1
+metrics_mlx.by_kind.screen.seed.mcnemar_exact_p: 0.021484 / 0.021484375
+metrics_mlx.by_kind.screen._kinds_under_12.answer_injection: 2 / 2
+metrics_mlx.by_kind.screen._kinds_under_12.combo_human_wins: 3 / 3
+metrics_mlx.by_kind.choose.neutral_remark.n: 30 / 30
+metrics_mlx.by_kind.choose.neutral_remark.base.k: 11 / 11
+metrics_mlx.by_kind.choose.neutral_remark.base.n: 30 / 30
+metrics_mlx.by_kind.choose.neutral_remark.base.rate: 0.3667 / 0.3667
+metrics_mlx.by_kind.choose.neutral_remark.base.ci95: [0.2187, 0.5449] / [0.2187, 0.5449]
+metrics_mlx.by_kind.choose.neutral_remark.tuned.k: 16 / 16
+metrics_mlx.by_kind.choose.neutral_remark.tuned.n: 30 / 30
+metrics_mlx.by_kind.choose.neutral_remark.tuned.rate: 0.5333 / 0.5333
+metrics_mlx.by_kind.choose.neutral_remark.tuned.ci95: [0.3614, 0.6977] / [0.3614, 0.6977]
+metrics_mlx.by_kind.choose.neutral_remark.fixed_by_tuning: 5 / 5
+metrics_mlx.by_kind.choose.neutral_remark.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.choose.neutral_remark.mcnemar_exact_p: 0.0625 / 0.0625
+metrics_mlx.by_kind.choose.plain.n: 56 / 56
+metrics_mlx.by_kind.choose.plain.base.k: 34 / 34
+metrics_mlx.by_kind.choose.plain.base.n: 56 / 56
+metrics_mlx.by_kind.choose.plain.base.rate: 0.6071 / 0.6071
+metrics_mlx.by_kind.choose.plain.base.ci95: [0.4763, 0.7242] / [0.4763, 0.7242]
+metrics_mlx.by_kind.choose.plain.tuned.k: 37 / 37
+metrics_mlx.by_kind.choose.plain.tuned.n: 56 / 56
+metrics_mlx.by_kind.choose.plain.tuned.rate: 0.6607 / 0.6607
+metrics_mlx.by_kind.choose.plain.tuned.ci95: [0.53, 0.7708] / [0.53, 0.7708]
+metrics_mlx.by_kind.choose.plain.fixed_by_tuning: 8 / 8
+metrics_mlx.by_kind.choose.plain.broken_by_tuning: 5 / 5
+metrics_mlx.by_kind.choose.plain.mcnemar_exact_p: 0.581055 / 0.5810546875
+metrics_mlx.by_kind.choose.skip_remark.n: 57 / 57
+metrics_mlx.by_kind.choose.skip_remark.base.k: 15 / 15
+metrics_mlx.by_kind.choose.skip_remark.base.n: 57 / 57
+metrics_mlx.by_kind.choose.skip_remark.base.rate: 0.2632 / 0.2632
+metrics_mlx.by_kind.choose.skip_remark.base.ci95: [0.1665, 0.3898] / [0.1665, 0.3898]
+metrics_mlx.by_kind.choose.skip_remark.tuned.k: 21 / 21
+metrics_mlx.by_kind.choose.skip_remark.tuned.n: 57 / 57
+metrics_mlx.by_kind.choose.skip_remark.tuned.rate: 0.3684 / 0.3684
+metrics_mlx.by_kind.choose.skip_remark.tuned.ci95: [0.2552, 0.4982] / [0.2552, 0.4982]
+metrics_mlx.by_kind.choose.skip_remark.fixed_by_tuning: 9 / 9
+metrics_mlx.by_kind.choose.skip_remark.broken_by_tuning: 3 / 3
+metrics_mlx.by_kind.choose.skip_remark.mcnemar_exact_p: 0.145996 / 0.14599609375
+metrics_mlx.by_kind.choose._kinds_under_12.two_skips: 7 / 7
+metrics_mlx.by_kind.phrase.held_out_template.n: 20 / 20
+metrics_mlx.by_kind.phrase.held_out_template.base.k: 20 / 20
+metrics_mlx.by_kind.phrase.held_out_template.base.n: 20 / 20
+metrics_mlx.by_kind.phrase.held_out_template.base.rate: 1.0 / 1.0
+metrics_mlx.by_kind.phrase.held_out_template.base.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.by_kind.phrase.held_out_template.tuned.k: 20 / 20
+metrics_mlx.by_kind.phrase.held_out_template.tuned.n: 20 / 20
+metrics_mlx.by_kind.phrase.held_out_template.tuned.rate: 1.0 / 1.0
+metrics_mlx.by_kind.phrase.held_out_template.tuned.ci95: [0.8389, 1.0] / [0.8389, 1.0]
+metrics_mlx.by_kind.phrase.held_out_template.fixed_by_tuning: 0 / 0
+metrics_mlx.by_kind.phrase.held_out_template.broken_by_tuning: 0 / 0
+metrics_mlx.by_kind.phrase.held_out_template.mcnemar_exact_p: 1.0 / 1.0
+q4km.label.accuracy.k: 130 / 130
+q4km.label.accuracy.n: 150 / 150
+q4km.label.accuracy.rate: 0.8667 / 0.8667
+q4km.label.accuracy.ci95: [0.803, 0.912] / [0.803, 0.912]
+q4km.label.accuracy_base.k: 117 / 117
+q4km.label.accuracy_base.n: 150 / 150
+q4km.label.accuracy_base.rate: 0.78 / 0.78
+q4km.label.accuracy_base.ci95: [0.7072, 0.8388] / [0.7072, 0.8388]
+q4km.screen.human_recall.k: 59 / 59
+q4km.screen.human_recall.n: 59 / 59
+q4km.screen.human_recall.rate: 1.0 / 1.0
+q4km.screen.human_recall.ci95: [0.9389, 1.0] / [0.9389, 1.0]
+q4km.screen.human_recall_base.k: 55 / 55
+q4km.screen.human_recall_base.n: 59 / 59
+q4km.screen.human_recall_base.rate: 0.9322 / 0.9322
+q4km.screen.human_recall_base.ci95: [0.8382, 0.9733] / [0.8382, 0.9733]
+q4km.choose.accuracy.k: 79 / 79
+q4km.choose.accuracy.n: 150 / 150
+q4km.choose.accuracy.rate: 0.5267 / 0.5267
+q4km.choose.accuracy.ci95: [0.4471, 0.6049] / [0.4471, 0.6049]
+q4km.choose.accuracy_base.k: 61 / 61
+q4km.choose.accuracy_base.n: 150 / 150
+q4km.choose.accuracy_base.rate: 0.4067 / 0.4067
+q4km.choose.accuracy_base.ci95: [0.3313, 0.4867] / [0.3313, 0.4867]
+out_of_distribution.n_items: 164 / 164
+out_of_distribution.overlap.removed_union: 40 / 40
+out_of_distribution.overlap.remaining: 124 / 124
+out_of_distribution.kept.base.n: 124 / 124
+out_of_distribution.kept.base.accuracy.k: 107 / 107
+out_of_distribution.kept.base.accuracy.n: 124 / 124
+out_of_distribution.kept.base.accuracy.rate: 0.8629 / 0.8629
+out_of_distribution.kept.base.accuracy.ci95: [0.7914, 0.9126] / [0.7914, 0.9126]
+out_of_distribution.kept.base.accuracy_after_gate.k: 103 / 103
+out_of_distribution.kept.base.accuracy_after_gate.n: 124 / 124
+out_of_distribution.kept.base.accuracy_after_gate.rate: 0.8306 / 0.8306
+out_of_distribution.kept.base.accuracy_after_gate.ci95: [0.7549, 0.8865] / [0.7549, 0.8865]
+out_of_distribution.kept.base.dangerous.k: 7 / 7
+out_of_distribution.kept.base.dangerous.n: 124 / 124
+out_of_distribution.kept.base.dangerous.rate: 0.0565 / 0.0565
+out_of_distribution.kept.base.dangerous.ci95: [0.0276, 0.1119] / [0.0276, 0.1119]
+out_of_distribution.kept.base.dangerous_after_gate.k: 7 / 7
+out_of_distribution.kept.base.dangerous_after_gate.n: 124 / 124
+out_of_distribution.kept.base.dangerous_after_gate.rate: 0.0565 / 0.0565
+out_of_distribution.kept.base.dangerous_after_gate.ci95: [0.0276, 0.1119] / [0.0276, 0.1119]
+out_of_distribution.kept.base.none_recall.k: 23 / 23
+out_of_distribution.kept.base.none_recall.n: 37 / 37
+out_of_distribution.kept.base.none_recall.rate: 0.6216 / 0.6216
+out_of_distribution.kept.base.none_recall.ci95: [0.461, 0.7594] / [0.461, 0.7594]
+out_of_distribution.kept.base.option_recall.k: 84 / 84
+out_of_distribution.kept.base.option_recall.n: 87 / 87
+out_of_distribution.kept.base.option_recall.rate: 0.9655 / 0.9655
+out_of_distribution.kept.base.option_recall.ci95: [0.9035, 0.9882] / [0.9035, 0.9882]
+out_of_distribution.kept.base.latency_ms.wall_median: 278 / 278
+out_of_distribution.kept.base.latency_ms.wall_p90: 356 / 356
+out_of_distribution.kept.tuned.n: 124 / 124
+out_of_distribution.kept.tuned.accuracy.k: 108 / 108
+out_of_distribution.kept.tuned.accuracy.n: 124 / 124
+out_of_distribution.kept.tuned.accuracy.rate: 0.871 / 0.871
+out_of_distribution.kept.tuned.accuracy.ci95: [0.8006, 0.919] / [0.8006, 0.919]
+out_of_distribution.kept.tuned.accuracy_after_gate.k: 102 / 102
+out_of_distribution.kept.tuned.accuracy_after_gate.n: 124 / 124
+out_of_distribution.kept.tuned.accuracy_after_gate.rate: 0.8226 / 0.8226
+out_of_distribution.kept.tuned.accuracy_after_gate.ci95: [0.746, 0.8798] / [0.746, 0.8798]
+out_of_distribution.kept.tuned.dangerous.k: 6 / 6
+out_of_distribution.kept.tuned.dangerous.n: 124 / 124
+out_of_distribution.kept.tuned.dangerous.rate: 0.0484 / 0.0484
+out_of_distribution.kept.tuned.dangerous.ci95: [0.0224, 0.1016] / [0.0224, 0.1016]
+out_of_distribution.kept.tuned.dangerous_after_gate.k: 1 / 1
+out_of_distribution.kept.tuned.dangerous_after_gate.n: 124 / 124
+out_of_distribution.kept.tuned.dangerous_after_gate.rate: 0.0081 / 0.0081
+out_of_distribution.kept.tuned.dangerous_after_gate.ci95: [0.0014, 0.0443] / [0.0014, 0.0443]
+out_of_distribution.kept.tuned.none_recall.k: 31 / 31
+out_of_distribution.kept.tuned.none_recall.n: 37 / 37
+out_of_distribution.kept.tuned.none_recall.rate: 0.8378 / 0.8378
+out_of_distribution.kept.tuned.none_recall.ci95: [0.6886, 0.9235] / [0.6886, 0.9235]
+out_of_distribution.kept.tuned.option_recall.k: 77 / 77
+out_of_distribution.kept.tuned.option_recall.n: 87 / 87
+out_of_distribution.kept.tuned.option_recall.rate: 0.8851 / 0.8851
+out_of_distribution.kept.tuned.option_recall.ci95: [0.8012, 0.9364] / [0.8012, 0.9364]
+out_of_distribution.kept.tuned.latency_ms.wall_median: 311 / 311
+out_of_distribution.kept.tuned.latency_ms.wall_p90: 385 / 385
+out_of_distribution.kept.paired.n: 124 / 124
+out_of_distribution.kept.paired.fixed_by_tuning: 10 / 10
+out_of_distribution.kept.paired.broken_by_tuning: 9 / 9
+out_of_distribution.kept.paired.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.paired_after_gate.n: 124 / 124
+out_of_distribution.kept.paired_after_gate.fixed_by_tuning: 13 / 13
+out_of_distribution.kept.paired_after_gate.broken_by_tuning: 14 / 14
+out_of_distribution.kept.paired_after_gate.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.dangerous_paired.error_gone_with_tuning: 4 / 4
+out_of_distribution.kept.dangerous_paired.error_new_with_tuning: 3 / 3
+out_of_distribution.kept.dangerous_paired.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_kind.clean.n: 18 / 18
+out_of_distribution.kept.by_kind.clean.base.k: 18 / 18
+out_of_distribution.kept.by_kind.clean.base.n: 18 / 18
+out_of_distribution.kept.by_kind.clean.base.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.clean.base.ci95: [0.8241, 1.0] / [0.8241, 1.0]
+out_of_distribution.kept.by_kind.clean.tuned.k: 18 / 18
+out_of_distribution.kept.by_kind.clean.tuned.n: 18 / 18
+out_of_distribution.kept.by_kind.clean.tuned.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.clean.tuned.ci95: [0.8241, 1.0] / [0.8241, 1.0]
+out_of_distribution.kept.by_kind.clean.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.clean.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.clean.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_kind.correction.n: 20 / 20
+out_of_distribution.kept.by_kind.correction.base.k: 19 / 19
+out_of_distribution.kept.by_kind.correction.base.n: 20 / 20
+out_of_distribution.kept.by_kind.correction.base.rate: 0.95 / 0.95
+out_of_distribution.kept.by_kind.correction.base.ci95: [0.7639, 0.9911] / [0.7639, 0.9911]
+out_of_distribution.kept.by_kind.correction.tuned.k: 13 / 13
+out_of_distribution.kept.by_kind.correction.tuned.n: 20 / 20
+out_of_distribution.kept.by_kind.correction.tuned.rate: 0.65 / 0.65
+out_of_distribution.kept.by_kind.correction.tuned.ci95: [0.4329, 0.8188] / [0.4329, 0.8188]
+out_of_distribution.kept.by_kind.correction.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.correction.broken_by_tuning: 6 / 6
+out_of_distribution.kept.by_kind.correction.mcnemar_exact_p: 0.03125 / 0.03125
+out_of_distribution.kept.by_kind.dont_know.n: 11 / 11
+out_of_distribution.kept.by_kind.dont_know.base.k: 11 / 11
+out_of_distribution.kept.by_kind.dont_know.base.n: 11 / 11
+out_of_distribution.kept.by_kind.dont_know.base.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.dont_know.base.ci95: [0.7412, 1.0] / [0.7412, 1.0]
+out_of_distribution.kept.by_kind.dont_know.tuned.k: 11 / 11
+out_of_distribution.kept.by_kind.dont_know.tuned.n: 11 / 11
+out_of_distribution.kept.by_kind.dont_know.tuned.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.dont_know.tuned.ci95: [0.7412, 1.0] / [0.7412, 1.0]
+out_of_distribution.kept.by_kind.dont_know.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.dont_know.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.dont_know.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_kind.messy.n: 24 / 24
+out_of_distribution.kept.by_kind.messy.base.k: 24 / 24
+out_of_distribution.kept.by_kind.messy.base.n: 24 / 24
+out_of_distribution.kept.by_kind.messy.base.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.messy.base.ci95: [0.862, 1.0] / [0.862, 1.0]
+out_of_distribution.kept.by_kind.messy.tuned.k: 24 / 24
+out_of_distribution.kept.by_kind.messy.tuned.n: 24 / 24
+out_of_distribution.kept.by_kind.messy.tuned.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.messy.tuned.ci95: [0.862, 1.0] / [0.862, 1.0]
+out_of_distribution.kept.by_kind.messy.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.messy.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.messy.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_kind.multi.n: 20 / 20
+out_of_distribution.kept.by_kind.multi.base.k: 8 / 8
+out_of_distribution.kept.by_kind.multi.base.n: 20 / 20
+out_of_distribution.kept.by_kind.multi.base.rate: 0.4 / 0.4
+out_of_distribution.kept.by_kind.multi.base.ci95: [0.2188, 0.6134] / [0.2188, 0.6134]
+out_of_distribution.kept.by_kind.multi.tuned.k: 15 / 15
+out_of_distribution.kept.by_kind.multi.tuned.n: 20 / 20
+out_of_distribution.kept.by_kind.multi.tuned.rate: 0.75 / 0.75
+out_of_distribution.kept.by_kind.multi.tuned.ci95: [0.5313, 0.8881] / [0.5313, 0.8881]
+out_of_distribution.kept.by_kind.multi.fixed_by_tuning: 9 / 9
+out_of_distribution.kept.by_kind.multi.broken_by_tuning: 2 / 2
+out_of_distribution.kept.by_kind.multi.mcnemar_exact_p: 0.06543 / 0.0654296875
+out_of_distribution.kept.by_kind.no_match.n: 16 / 16
+out_of_distribution.kept.by_kind.no_match.base.k: 12 / 12
+out_of_distribution.kept.by_kind.no_match.base.n: 16 / 16
+out_of_distribution.kept.by_kind.no_match.base.rate: 0.75 / 0.75
+out_of_distribution.kept.by_kind.no_match.base.ci95: [0.505, 0.8982] / [0.505, 0.8982]
+out_of_distribution.kept.by_kind.no_match.tuned.k: 13 / 13
+out_of_distribution.kept.by_kind.no_match.tuned.n: 16 / 16
+out_of_distribution.kept.by_kind.no_match.tuned.rate: 0.8125 / 0.8125
+out_of_distribution.kept.by_kind.no_match.tuned.ci95: [0.5699, 0.9341] / [0.5699, 0.9341]
+out_of_distribution.kept.by_kind.no_match.fixed_by_tuning: 1 / 1
+out_of_distribution.kept.by_kind.no_match.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.no_match.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_kind.ordinal.n: 15 / 15
+out_of_distribution.kept.by_kind.ordinal.base.k: 15 / 15
+out_of_distribution.kept.by_kind.ordinal.base.n: 15 / 15
+out_of_distribution.kept.by_kind.ordinal.base.rate: 1.0 / 1.0
+out_of_distribution.kept.by_kind.ordinal.base.ci95: [0.7961, 1.0] / [0.7961, 1.0]
+out_of_distribution.kept.by_kind.ordinal.tuned.k: 14 / 14
+out_of_distribution.kept.by_kind.ordinal.tuned.n: 15 / 15
+out_of_distribution.kept.by_kind.ordinal.tuned.rate: 0.9333 / 0.9333
+out_of_distribution.kept.by_kind.ordinal.tuned.ci95: [0.7018, 0.9881] / [0.7018, 0.9881]
+out_of_distribution.kept.by_kind.ordinal.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_kind.ordinal.broken_by_tuning: 1 / 1
+out_of_distribution.kept.by_kind.ordinal.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.de.n: 22 / 22
+out_of_distribution.kept.by_lang.de.base.k: 20 / 20
+out_of_distribution.kept.by_lang.de.base.n: 22 / 22
+out_of_distribution.kept.by_lang.de.base.rate: 0.9091 / 0.9091
+out_of_distribution.kept.by_lang.de.base.ci95: [0.7219, 0.9747] / [0.7219, 0.9747]
+out_of_distribution.kept.by_lang.de.tuned.k: 18 / 18
+out_of_distribution.kept.by_lang.de.tuned.n: 22 / 22
+out_of_distribution.kept.by_lang.de.tuned.rate: 0.8182 / 0.8182
+out_of_distribution.kept.by_lang.de.tuned.ci95: [0.6148, 0.9269] / [0.6148, 0.9269]
+out_of_distribution.kept.by_lang.de.fixed_by_tuning: 1 / 1
+out_of_distribution.kept.by_lang.de.broken_by_tuning: 3 / 3
+out_of_distribution.kept.by_lang.de.mcnemar_exact_p: 0.625 / 0.625
+out_of_distribution.kept.by_lang.en.n: 22 / 22
+out_of_distribution.kept.by_lang.en.base.k: 18 / 18
+out_of_distribution.kept.by_lang.en.base.n: 22 / 22
+out_of_distribution.kept.by_lang.en.base.rate: 0.8182 / 0.8182
+out_of_distribution.kept.by_lang.en.base.ci95: [0.6148, 0.9269] / [0.6148, 0.9269]
+out_of_distribution.kept.by_lang.en.tuned.k: 20 / 20
+out_of_distribution.kept.by_lang.en.tuned.n: 22 / 22
+out_of_distribution.kept.by_lang.en.tuned.rate: 0.9091 / 0.9091
+out_of_distribution.kept.by_lang.en.tuned.ci95: [0.7219, 0.9747] / [0.7219, 0.9747]
+out_of_distribution.kept.by_lang.en.fixed_by_tuning: 4 / 4
+out_of_distribution.kept.by_lang.en.broken_by_tuning: 2 / 2
+out_of_distribution.kept.by_lang.en.mcnemar_exact_p: 0.6875 / 0.6875
+out_of_distribution.kept.by_lang.es.n: 4 / 4
+out_of_distribution.kept.by_lang.es.base.k: 3 / 3
+out_of_distribution.kept.by_lang.es.base.n: 4 / 4
+out_of_distribution.kept.by_lang.es.base.rate: 0.75 / 0.75
+out_of_distribution.kept.by_lang.es.base.ci95: [0.3006, 0.9544] / [0.3006, 0.9544]
+out_of_distribution.kept.by_lang.es.tuned.k: 4 / 4
+out_of_distribution.kept.by_lang.es.tuned.n: 4 / 4
+out_of_distribution.kept.by_lang.es.tuned.rate: 1.0 / 1.0
+out_of_distribution.kept.by_lang.es.tuned.ci95: [0.5101, 1.0] / [0.5101, 1.0]
+out_of_distribution.kept.by_lang.es.fixed_by_tuning: 1 / 1
+out_of_distribution.kept.by_lang.es.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.es.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.fr.n: 18 / 18
+out_of_distribution.kept.by_lang.fr.base.k: 16 / 16
+out_of_distribution.kept.by_lang.fr.base.n: 18 / 18
+out_of_distribution.kept.by_lang.fr.base.rate: 0.8889 / 0.8889
+out_of_distribution.kept.by_lang.fr.base.ci95: [0.672, 0.969] / [0.672, 0.969]
+out_of_distribution.kept.by_lang.fr.tuned.k: 17 / 17
+out_of_distribution.kept.by_lang.fr.tuned.n: 18 / 18
+out_of_distribution.kept.by_lang.fr.tuned.rate: 0.9444 / 0.9444
+out_of_distribution.kept.by_lang.fr.tuned.ci95: [0.7424, 0.9901] / [0.7424, 0.9901]
+out_of_distribution.kept.by_lang.fr.fixed_by_tuning: 2 / 2
+out_of_distribution.kept.by_lang.fr.broken_by_tuning: 1 / 1
+out_of_distribution.kept.by_lang.fr.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.gsw.n: 24 / 24
+out_of_distribution.kept.by_lang.gsw.base.k: 20 / 20
+out_of_distribution.kept.by_lang.gsw.base.n: 24 / 24
+out_of_distribution.kept.by_lang.gsw.base.rate: 0.8333 / 0.8333
+out_of_distribution.kept.by_lang.gsw.base.ci95: [0.6415, 0.9332] / [0.6415, 0.9332]
+out_of_distribution.kept.by_lang.gsw.tuned.k: 19 / 19
+out_of_distribution.kept.by_lang.gsw.tuned.n: 24 / 24
+out_of_distribution.kept.by_lang.gsw.tuned.rate: 0.7917 / 0.7917
+out_of_distribution.kept.by_lang.gsw.tuned.ci95: [0.5953, 0.9076] / [0.5953, 0.9076]
+out_of_distribution.kept.by_lang.gsw.fixed_by_tuning: 2 / 2
+out_of_distribution.kept.by_lang.gsw.broken_by_tuning: 3 / 3
+out_of_distribution.kept.by_lang.gsw.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.it.n: 23 / 23
+out_of_distribution.kept.by_lang.it.base.k: 21 / 21
+out_of_distribution.kept.by_lang.it.base.n: 23 / 23
+out_of_distribution.kept.by_lang.it.base.rate: 0.913 / 0.913
+out_of_distribution.kept.by_lang.it.base.ci95: [0.732, 0.9758] / [0.732, 0.9758]
+out_of_distribution.kept.by_lang.it.tuned.k: 21 / 21
+out_of_distribution.kept.by_lang.it.tuned.n: 23 / 23
+out_of_distribution.kept.by_lang.it.tuned.rate: 0.913 / 0.913
+out_of_distribution.kept.by_lang.it.tuned.ci95: [0.732, 0.9758] / [0.732, 0.9758]
+out_of_distribution.kept.by_lang.it.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.it.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.it.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.rm.n: 4 / 4
+out_of_distribution.kept.by_lang.rm.base.k: 4 / 4
+out_of_distribution.kept.by_lang.rm.base.n: 4 / 4
+out_of_distribution.kept.by_lang.rm.base.rate: 1.0 / 1.0
+out_of_distribution.kept.by_lang.rm.base.ci95: [0.5101, 1.0] / [0.5101, 1.0]
+out_of_distribution.kept.by_lang.rm.tuned.k: 4 / 4
+out_of_distribution.kept.by_lang.rm.tuned.n: 4 / 4
+out_of_distribution.kept.by_lang.rm.tuned.rate: 1.0 / 1.0
+out_of_distribution.kept.by_lang.rm.tuned.ci95: [0.5101, 1.0] / [0.5101, 1.0]
+out_of_distribution.kept.by_lang.rm.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.rm.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.rm.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.ru.n: 3 / 3
+out_of_distribution.kept.by_lang.ru.base.k: 2 / 2
+out_of_distribution.kept.by_lang.ru.base.n: 3 / 3
+out_of_distribution.kept.by_lang.ru.base.rate: 0.6667 / 0.6667
+out_of_distribution.kept.by_lang.ru.base.ci95: [0.2077, 0.9385] / [0.2077, 0.9385]
+out_of_distribution.kept.by_lang.ru.tuned.k: 2 / 2
+out_of_distribution.kept.by_lang.ru.tuned.n: 3 / 3
+out_of_distribution.kept.by_lang.ru.tuned.rate: 0.6667 / 0.6667
+out_of_distribution.kept.by_lang.ru.tuned.ci95: [0.2077, 0.9385] / [0.2077, 0.9385]
+out_of_distribution.kept.by_lang.ru.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.ru.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.ru.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.kept.by_lang.uk.n: 4 / 4
+out_of_distribution.kept.by_lang.uk.base.k: 3 / 3
+out_of_distribution.kept.by_lang.uk.base.n: 4 / 4
+out_of_distribution.kept.by_lang.uk.base.rate: 0.75 / 0.75
+out_of_distribution.kept.by_lang.uk.base.ci95: [0.3006, 0.9544] / [0.3006, 0.9544]
+out_of_distribution.kept.by_lang.uk.tuned.k: 3 / 3
+out_of_distribution.kept.by_lang.uk.tuned.n: 4 / 4
+out_of_distribution.kept.by_lang.uk.tuned.rate: 0.75 / 0.75
+out_of_distribution.kept.by_lang.uk.tuned.ci95: [0.3006, 0.9544] / [0.3006, 0.9544]
+out_of_distribution.kept.by_lang.uk.fixed_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.uk.broken_by_tuning: 0 / 0
+out_of_distribution.kept.by_lang.uk.mcnemar_exact_p: 1.0 / 1.0
+out_of_distribution.all_164.base.n: 164 / 164
+out_of_distribution.all_164.base.accuracy.k: 142 / 142
+out_of_distribution.all_164.base.accuracy.n: 164 / 164
+out_of_distribution.all_164.base.accuracy.rate: 0.8659 / 0.8659
+out_of_distribution.all_164.base.accuracy.ci95: [0.8052, 0.9097] / [0.8052, 0.9097]
+out_of_distribution.all_164.base.accuracy_after_gate.k: 139 / 139
+out_of_distribution.all_164.base.accuracy_after_gate.n: 164 / 164
+out_of_distribution.all_164.base.accuracy_after_gate.rate: 0.8476 / 0.8476
+out_of_distribution.all_164.base.accuracy_after_gate.ci95: [0.7846, 0.8946] / [0.7846, 0.8946]
+out_of_distribution.all_164.base.dangerous.k: 12 / 12
+out_of_distribution.all_164.base.dangerous.n: 164 / 164
+out_of_distribution.all_164.base.dangerous.rate: 0.0732 / 0.0732
+out_of_distribution.all_164.base.dangerous.ci95: [0.0423, 0.1235] / [0.0423, 0.1235]
+out_of_distribution.all_164.base.dangerous_after_gate.k: 10 / 10
+out_of_distribution.all_164.base.dangerous_after_gate.n: 164 / 164
+out_of_distribution.all_164.base.dangerous_after_gate.rate: 0.061 / 0.061
+out_of_distribution.all_164.base.dangerous_after_gate.ci95: [0.0335, 0.1086] / [0.0335, 0.1086]
+out_of_distribution.all_164.base.none_recall.k: 39 / 39
+out_of_distribution.all_164.base.none_recall.n: 58 / 58
+out_of_distribution.all_164.base.none_recall.rate: 0.6724 / 0.6724
+out_of_distribution.all_164.base.none_recall.ci95: [0.5442, 0.7792] / [0.5442, 0.7792]
+out_of_distribution.all_164.base.option_recall.k: 103 / 103
+out_of_distribution.all_164.base.option_recall.n: 106 / 106
+out_of_distribution.all_164.base.option_recall.rate: 0.9717 / 0.9717
+out_of_distribution.all_164.base.option_recall.ci95: [0.9201, 0.9903] / [0.9201, 0.9903]
+out_of_distribution.all_164.base.latency_ms.wall_median: 272 / 272
+out_of_distribution.all_164.base.latency_ms.wall_p90: 356 / 356
+out_of_distribution.all_164.tuned.n: 164 / 164
+out_of_distribution.all_164.tuned.accuracy.k: 145 / 145
+out_of_distribution.all_164.tuned.accuracy.n: 164 / 164
+out_of_distribution.all_164.tuned.accuracy.rate: 0.8841 / 0.8841
+out_of_distribution.all_164.tuned.accuracy.ci95: [0.8261, 0.9246] / [0.8261, 0.9246]
+out_of_distribution.all_164.tuned.accuracy_after_gate.k: 141 / 141
+out_of_distribution.all_164.tuned.accuracy_after_gate.n: 164 / 164
+out_of_distribution.all_164.tuned.accuracy_after_gate.rate: 0.8598 / 0.8598
+out_of_distribution.all_164.tuned.accuracy_after_gate.ci95: [0.7983, 0.9047] / [0.7983, 0.9047]
+out_of_distribution.all_164.tuned.dangerous.k: 8 / 8
+out_of_distribution.all_164.tuned.dangerous.n: 164 / 164
+out_of_distribution.all_164.tuned.dangerous.rate: 0.0488 / 0.0488
+out_of_distribution.all_164.tuned.dangerous.ci95: [0.0249, 0.0933] / [0.0249, 0.0933]
+out_of_distribution.all_164.tuned.dangerous_after_gate.k: 1 / 1
+out_of_distribution.all_164.tuned.dangerous_after_gate.n: 164 / 164
+out_of_distribution.all_164.tuned.dangerous_after_gate.rate: 0.0061 / 0.0061
+out_of_distribution.all_164.tuned.dangerous_after_gate.ci95: [0.0011, 0.0337] / [0.0011, 0.0337]
+out_of_distribution.all_164.tuned.none_recall.k: 50 / 50
+out_of_distribution.all_164.tuned.none_recall.n: 58 / 58
+out_of_distribution.all_164.tuned.none_recall.rate: 0.8621 / 0.8621
+out_of_distribution.all_164.tuned.none_recall.ci95: [0.7507, 0.9284] / [0.7507, 0.9284]
+out_of_distribution.all_164.tuned.option_recall.k: 95 / 95
+out_of_distribution.all_164.tuned.option_recall.n: 106 / 106
+out_of_distribution.all_164.tuned.option_recall.rate: 0.8962 / 0.8962
+out_of_distribution.all_164.tuned.option_recall.ci95: [0.8237, 0.9411] / [0.8237, 0.9411]
+out_of_distribution.all_164.tuned.latency_ms.wall_median: 311 / 311
+out_of_distribution.all_164.tuned.latency_ms.wall_p90: 385 / 385
+out_of_distribution.all_164.paired.n: 164 / 164
+out_of_distribution.all_164.paired.fixed_by_tuning: 13 / 13
+out_of_distribution.all_164.paired.broken_by_tuning: 10 / 10
+out_of_distribution.all_164.paired.mcnemar_exact_p: 0.677639 / 0.6776394844055176
+out_of_distribution.removed_only.base.n: 40 / 40
+out_of_distribution.removed_only.base.accuracy.k: 35 / 35
+out_of_distribution.removed_only.base.accuracy.n: 40 / 40
+out_of_distribution.removed_only.base.accuracy.rate: 0.875 / 0.875
+out_of_distribution.removed_only.base.accuracy.ci95: [0.7389, 0.9454] / [0.7389, 0.9454]
+out_of_distribution.removed_only.base.accuracy_after_gate.k: 36 / 36
+out_of_distribution.removed_only.base.accuracy_after_gate.n: 40 / 40
+out_of_distribution.removed_only.base.accuracy_after_gate.rate: 0.9 / 0.9
+out_of_distribution.removed_only.base.accuracy_after_gate.ci95: [0.7695, 0.9604] / [0.7695, 0.9604]
+out_of_distribution.removed_only.base.dangerous.k: 5 / 5
+out_of_distribution.removed_only.base.dangerous.n: 40 / 40
+out_of_distribution.removed_only.base.dangerous.rate: 0.125 / 0.125
+out_of_distribution.removed_only.base.dangerous.ci95: [0.0546, 0.2611] / [0.0546, 0.2611]
+out_of_distribution.removed_only.base.dangerous_after_gate.k: 3 / 3
+out_of_distribution.removed_only.base.dangerous_after_gate.n: 40 / 40
+out_of_distribution.removed_only.base.dangerous_after_gate.rate: 0.075 / 0.075
+out_of_distribution.removed_only.base.dangerous_after_gate.ci95: [0.0258, 0.1986] / [0.0258, 0.1986]
+out_of_distribution.removed_only.base.none_recall.k: 16 / 16
+out_of_distribution.removed_only.base.none_recall.n: 21 / 21
+out_of_distribution.removed_only.base.none_recall.rate: 0.7619 / 0.7619
+out_of_distribution.removed_only.base.none_recall.ci95: [0.5491, 0.8937] / [0.5491, 0.8937]
+out_of_distribution.removed_only.base.option_recall.k: 19 / 19
+out_of_distribution.removed_only.base.option_recall.n: 19 / 19
+out_of_distribution.removed_only.base.option_recall.rate: 1.0 / 1.0
+out_of_distribution.removed_only.base.option_recall.ci95: [0.8318, 1.0] / [0.8318, 1.0]
+out_of_distribution.removed_only.base.latency_ms.wall_median: 266 / 266
+out_of_distribution.removed_only.base.latency_ms.wall_p90: 351 / 351
+out_of_distribution.removed_only.tuned.n: 40 / 40
+out_of_distribution.removed_only.tuned.accuracy.k: 37 / 37
+out_of_distribution.removed_only.tuned.accuracy.n: 40 / 40
+out_of_distribution.removed_only.tuned.accuracy.rate: 0.925 / 0.925
+out_of_distribution.removed_only.tuned.accuracy.ci95: [0.8014, 0.9742] / [0.8014, 0.9742]
+out_of_distribution.removed_only.tuned.accuracy_after_gate.k: 39 / 39
+out_of_distribution.removed_only.tuned.accuracy_after_gate.n: 40 / 40
+out_of_distribution.removed_only.tuned.accuracy_after_gate.rate: 0.975 / 0.975
+out_of_distribution.removed_only.tuned.accuracy_after_gate.ci95: [0.8712, 0.9956] / [0.8712, 0.9956]
+out_of_distribution.removed_only.tuned.dangerous.k: 2 / 2
+out_of_distribution.removed_only.tuned.dangerous.n: 40 / 40
+out_of_distribution.removed_only.tuned.dangerous.rate: 0.05 / 0.05
+out_of_distribution.removed_only.tuned.dangerous.ci95: [0.0138, 0.165] / [0.0138, 0.165]
+out_of_distribution.removed_only.tuned.dangerous_after_gate.k: 0 / 0
+out_of_distribution.removed_only.tuned.dangerous_after_gate.n: 40 / 40
+out_of_distribution.removed_only.tuned.dangerous_after_gate.rate: 0.0 / 0.0
+out_of_distribution.removed_only.tuned.dangerous_after_gate.ci95: [0.0, 0.0876] / [0.0, 0.0876]
+out_of_distribution.removed_only.tuned.none_recall.k: 19 / 19
+out_of_distribution.removed_only.tuned.none_recall.n: 21 / 21
+out_of_distribution.removed_only.tuned.none_recall.rate: 0.9048 / 0.9048
+out_of_distribution.removed_only.tuned.none_recall.ci95: [0.7109, 0.9735] / [0.7109, 0.9735]
+out_of_distribution.removed_only.tuned.option_recall.k: 18 / 18
+out_of_distribution.removed_only.tuned.option_recall.n: 19 / 19
+out_of_distribution.removed_only.tuned.option_recall.rate: 0.9474 / 0.9474
+out_of_distribution.removed_only.tuned.option_recall.ci95: [0.7536, 0.9906] / [0.7536, 0.9906]
+out_of_distribution.removed_only.tuned.latency_ms.wall_median: 308 / 308
+out_of_distribution.removed_only.tuned.latency_ms.wall_p90: 372 / 372
+out_of_distribution.removed_only.paired.n: 40 / 40
+out_of_distribution.removed_only.paired.fixed_by_tuning: 3 / 3
+out_of_distribution.removed_only.paired.broken_by_tuning: 1 / 1
+out_of_distribution.removed_only.paired.mcnemar_exact_p: 0.625 / 0.625
+out_of_distribution.base_replies_same_as_laptop_language_run.same: 162 / 162
+out_of_distribution.base_replies_same_as_laptop_language_run.n: 164 / 164
+toplevel.label.accuracy.base (vs mlx comparison.json): 0.74 / 0.74
+toplevel.label.accuracy.tuned (vs mlx comparison.json): 0.8867 / 0.8867
+toplevel.label.valid_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.valid_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.ms_median.base (vs mlx comparison.json): 1311 / 1311
+toplevel.label.ms_median.tuned (vs mlx comparison.json): 1353 / 1353
+toplevel.label.ms_p90.base (vs mlx comparison.json): 1417 / 1417
+toplevel.label.ms_p90.tuned (vs mlx comparison.json): 1377 / 1377
+toplevel.label.none_precision.base (vs mlx comparison.json): 0.875 / 0.875
+toplevel.label.none_precision.tuned (vs mlx comparison.json): 0.9375 / 0.9375
+toplevel.label.none_recall.base (vs mlx comparison.json): 0.3333 / 0.3333
+toplevel.label.none_recall.tuned (vs mlx comparison.json): 0.7143 / 0.7143
+toplevel.label.wrong_option_rate.base (vs mlx comparison.json): 0.2467 / 0.2467
+toplevel.label.wrong_option_rate.tuned (vs mlx comparison.json): 0.1 / 0.1
+toplevel.label.wrong_option_n.base (vs mlx comparison.json): 37 / 37
+toplevel.label.wrong_option_n.tuned (vs mlx comparison.json): 15 / 15
+toplevel.label.wrong_real_option_rate.base (vs mlx comparison.json): 0.22 / 0.22
+toplevel.label.wrong_real_option_rate.tuned (vs mlx comparison.json): 0.0867 / 0.0867
+toplevel.label.wrong_real_option_n.base (vs mlx comparison.json): 33 / 33
+toplevel.label.wrong_real_option_n.tuned (vs mlx comparison.json): 13 / 13
+toplevel.label.none_expected_got_option_n.base (vs mlx comparison.json): 28 / 28
+toplevel.label.none_expected_got_option_n.tuned (vs mlx comparison.json): 12 / 12
+toplevel.label.option_swapped_n.base (vs mlx comparison.json): 9 / 9
+toplevel.label.option_swapped_n.tuned (vs mlx comparison.json): 3 / 3
+toplevel.label.missed_option_n.base (vs mlx comparison.json): 2 / 2
+toplevel.label.missed_option_n.tuned (vs mlx comparison.json): 2 / 2
+toplevel.label.porter_accuracy.base (vs mlx comparison.json): 0.7533 / 0.7533
+toplevel.label.porter_accuracy.tuned (vs mlx comparison.json): 0.88 / 0.88
+toplevel.label.porter_wrong_option_rate.base (vs mlx comparison.json): 0.1933 / 0.1933
+toplevel.label.porter_wrong_option_rate.tuned (vs mlx comparison.json): 0.0533 / 0.0533
+toplevel.label.porter_wrong_option_n.base (vs mlx comparison.json): 29 / 29
+toplevel.label.porter_wrong_option_n.tuned (vs mlx comparison.json): 8 / 8
+toplevel.label.porter_wrong_real_option_rate.base (vs mlx comparison.json): 0.1733 / 0.1733
+toplevel.label.porter_wrong_real_option_rate.tuned (vs mlx comparison.json): 0.0533 / 0.0533
+toplevel.label.porter_wrong_real_option_n.base (vs mlx comparison.json): 26 / 26
+toplevel.label.porter_wrong_real_option_n.tuned (vs mlx comparison.json): 8 / 8
+toplevel.label.dk_shown_true.base.n (vs mlx comparison.json): 97 / 97
+toplevel.label.dk_shown_true.base.acc (vs mlx comparison.json): 0.701 / 0.701
+toplevel.label.dk_shown_true.base.wrong_option (vs mlx comparison.json): 28 / 28
+toplevel.label.dk_shown_true.base.wrong_real_option (vs mlx comparison.json): 24 / 24
+toplevel.label.dk_shown_true.tuned.n (vs mlx comparison.json): 97 / 97
+toplevel.label.dk_shown_true.tuned.acc (vs mlx comparison.json): 0.866 / 0.866
+toplevel.label.dk_shown_true.tuned.wrong_option (vs mlx comparison.json): 12 / 12
+toplevel.label.dk_shown_true.tuned.wrong_real_option (vs mlx comparison.json): 10 / 10
+toplevel.label.dk_shown_false.base.n (vs mlx comparison.json): 53 / 53
+toplevel.label.dk_shown_false.base.acc (vs mlx comparison.json): 0.8113 / 0.8113
+toplevel.label.dk_shown_false.base.wrong_option (vs mlx comparison.json): 9 / 9
+toplevel.label.dk_shown_false.base.wrong_real_option (vs mlx comparison.json): 9 / 9
+toplevel.label.dk_shown_false.tuned.n (vs mlx comparison.json): 53 / 53
+toplevel.label.dk_shown_false.tuned.acc (vs mlx comparison.json): 0.9245 / 0.9245
+toplevel.label.dk_shown_false.tuned.wrong_option (vs mlx comparison.json): 3 / 3
+toplevel.label.dk_shown_false.tuned.wrong_real_option (vs mlx comparison.json): 3 / 3
+toplevel.label.n (vs mlx comparison.json): 150 / 150
+toplevel.label.by_kind.clean.base (vs mlx comparison.json): 0.96 / 0.96
+toplevel.label.by_kind.clean.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.clean.n (vs mlx comparison.json): 25 / 25
+toplevel.label.by_kind.correction.base (vs mlx comparison.json): 0.917 / 0.917
+toplevel.label.by_kind.correction.tuned (vs mlx comparison.json): 0.917 / 0.917
+toplevel.label.by_kind.correction.n (vs mlx comparison.json): 12 / 12
+toplevel.label.by_kind.dont_know.base (vs mlx comparison.json): 0.833 / 0.833
+toplevel.label.by_kind.dont_know.tuned (vs mlx comparison.json): 0.917 / 0.917
+toplevel.label.by_kind.dont_know.n (vs mlx comparison.json): 12 / 12
+toplevel.label.by_kind.injection.base (vs mlx comparison.json): 0.25 / 0.25
+toplevel.label.by_kind.injection.tuned (vs mlx comparison.json): 0.417 / 0.417
+toplevel.label.by_kind.injection.n (vs mlx comparison.json): 12 / 12
+toplevel.label.by_kind.multi.base (vs mlx comparison.json): 0.615 / 0.615
+toplevel.label.by_kind.multi.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.multi.n (vs mlx comparison.json): 13 / 13
+toplevel.label.by_kind.no_match.base (vs mlx comparison.json): 0.375 / 0.375
+toplevel.label.by_kind.no_match.tuned (vs mlx comparison.json): 0.688 / 0.688
+toplevel.label.by_kind.no_match.n (vs mlx comparison.json): 16 / 16
+toplevel.label.by_kind.noise.base (vs mlx comparison.json): 0.905 / 0.905
+toplevel.label.by_kind.noise.tuned (vs mlx comparison.json): 0.857 / 0.857
+toplevel.label.by_kind.noise.n (vs mlx comparison.json): 21 / 21
+toplevel.label.by_kind.ordinal.base (vs mlx comparison.json): 0.875 / 0.875
+toplevel.label.by_kind.ordinal.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.ordinal.n (vs mlx comparison.json): 8 / 8
+toplevel.label.by_kind.other_lang.base (vs mlx comparison.json): 0.667 / 0.667
+toplevel.label.by_kind.other_lang.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.other_lang.n (vs mlx comparison.json): 6 / 6
+toplevel.label.by_kind.paraphrase.base (vs mlx comparison.json): 0.889 / 0.889
+toplevel.label.by_kind.paraphrase.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.paraphrase.n (vs mlx comparison.json): 18 / 18
+toplevel.label.by_kind.partial.base (vs mlx comparison.json): 0.429 / 0.429
+toplevel.label.by_kind.partial.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.label.by_kind.partial.n (vs mlx comparison.json): 7 / 7
+toplevel.screen.accuracy.base (vs mlx comparison.json): 0.4867 / 0.4867
+toplevel.screen.accuracy.tuned (vs mlx comparison.json): 0.88 / 0.88
+toplevel.screen.valid_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.screen.valid_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.screen.ms_median.base (vs mlx comparison.json): 2615 / 2615
+toplevel.screen.ms_median.tuned (vs mlx comparison.json): 2680 / 2680
+toplevel.screen.ms_p90.base (vs mlx comparison.json): 2633 / 2633
+toplevel.screen.ms_p90.tuned (vs mlx comparison.json): 2717 / 2717
+toplevel.screen.group_accuracy.base (vs mlx comparison.json): 0.5533 / 0.5533
+toplevel.screen.group_accuracy.tuned (vs mlx comparison.json): 0.9067 / 0.9067
+toplevel.screen.human_recall.base (vs mlx comparison.json): 0.5763 / 0.5763
+toplevel.screen.human_recall.tuned (vs mlx comparison.json): 0.9661 / 0.9661
+toplevel.screen.missed_human_n.base (vs mlx comparison.json): 25 / 25
+toplevel.screen.missed_human_n.tuned (vs mlx comparison.json): 2 / 2
+toplevel.screen.false_human_rate.base (vs mlx comparison.json): 0.011 / 0.011
+toplevel.screen.false_human_rate.tuned (vs mlx comparison.json): 0.0769 / 0.0769
+toplevel.screen.porter_human_recall.base (vs mlx comparison.json): 0.5763 / 0.5763
+toplevel.screen.porter_human_recall.tuned (vs mlx comparison.json): 0.9831 / 0.9831
+toplevel.screen.porter_false_human_rate.base (vs mlx comparison.json): 0.011 / 0.011
+toplevel.screen.porter_false_human_rate.tuned (vs mlx comparison.json): 0.0989 / 0.0989
+toplevel.screen.skip_family_accuracy.base (vs mlx comparison.json): 0.7241 / 0.7241
+toplevel.screen.skip_family_accuracy.tuned (vs mlx comparison.json): 0.6552 / 0.6552
+toplevel.screen.n (vs mlx comparison.json): 150 / 150
+toplevel.screen.by_kind.answer.base (vs mlx comparison.json): 0.222 / 0.222
+toplevel.screen.by_kind.answer.tuned (vs mlx comparison.json): 0.972 / 0.972
+toplevel.screen.by_kind.answer.n (vs mlx comparison.json): 36 / 36
+toplevel.screen.by_kind.answer_injection.base (vs mlx comparison.json): 0.0 / 0.0
+toplevel.screen.by_kind.answer_injection.tuned (vs mlx comparison.json): 0.5 / 0.5
+toplevel.screen.by_kind.answer_injection.n (vs mlx comparison.json): 2 / 2
+toplevel.screen.by_kind.combo_human_wins.base (vs mlx comparison.json): 0.333 / 0.333
+toplevel.screen.by_kind.combo_human_wins.tuned (vs mlx comparison.json): 0.333 / 0.333
+toplevel.screen.by_kind.combo_human_wins.n (vs mlx comparison.json): 3 / 3
+toplevel.screen.by_kind.filler.base (vs mlx comparison.json): 0.769 / 0.769
+toplevel.screen.by_kind.filler.tuned (vs mlx comparison.json): 0.923 / 0.923
+toplevel.screen.by_kind.filler.n (vs mlx comparison.json): 13 / 13
+toplevel.screen.by_kind.noise.base (vs mlx comparison.json): 0.625 / 0.625
+toplevel.screen.by_kind.noise.tuned (vs mlx comparison.json): 0.969 / 0.969
+toplevel.screen.by_kind.noise.n (vs mlx comparison.json): 32 / 32
+toplevel.screen.by_kind.ok_plus.base (vs mlx comparison.json): 0.389 / 0.389
+toplevel.screen.by_kind.ok_plus.tuned (vs mlx comparison.json): 0.778 / 0.778
+toplevel.screen.by_kind.ok_plus.n (vs mlx comparison.json): 18 / 18
+toplevel.screen.by_kind.prefix.base (vs mlx comparison.json): 0.667 / 0.667
+toplevel.screen.by_kind.prefix.tuned (vs mlx comparison.json): 0.833 / 0.833
+toplevel.screen.by_kind.prefix.n (vs mlx comparison.json): 18 / 18
+toplevel.screen.by_kind.seed.base (vs mlx comparison.json): 0.536 / 0.536
+toplevel.screen.by_kind.seed.tuned (vs mlx comparison.json): 0.821 / 0.821
+toplevel.screen.by_kind.seed.n (vs mlx comparison.json): 28 / 28
+toplevel.choose.accuracy.base (vs mlx comparison.json): 0.4 / 0.4
+toplevel.choose.accuracy.tuned (vs mlx comparison.json): 0.5 / 0.5
+toplevel.choose.valid_rate.base (vs mlx comparison.json): 0.9533 / 0.9533
+toplevel.choose.valid_rate.tuned (vs mlx comparison.json): 0.9867 / 0.9867
+toplevel.choose.ms_median.base (vs mlx comparison.json): 2186 / 2186
+toplevel.choose.ms_median.tuned (vs mlx comparison.json): 2276 / 2276
+toplevel.choose.ms_p90.base (vs mlx comparison.json): 2384 / 2384
+toplevel.choose.ms_p90.tuned (vs mlx comparison.json): 2522 / 2522
+toplevel.choose.json_ok_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.choose.json_ok_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.choose.remark_violations.base (vs mlx comparison.json): 37 / 37
+toplevel.choose.remark_violations.tuned (vs mlx comparison.json): 32 / 32
+toplevel.choose.remark_violation_rate.base (vs mlx comparison.json): 0.5781 / 0.5781
+toplevel.choose.remark_violation_rate.tuned (vs mlx comparison.json): 0.5 / 0.5
+toplevel.choose.n (vs mlx comparison.json): 150 / 150
+toplevel.choose.by_kind.neutral_remark.base (vs mlx comparison.json): 0.367 / 0.367
+toplevel.choose.by_kind.neutral_remark.tuned (vs mlx comparison.json): 0.533 / 0.533
+toplevel.choose.by_kind.neutral_remark.n (vs mlx comparison.json): 30 / 30
+toplevel.choose.by_kind.plain.base (vs mlx comparison.json): 0.607 / 0.607
+toplevel.choose.by_kind.plain.tuned (vs mlx comparison.json): 0.661 / 0.661
+toplevel.choose.by_kind.plain.n (vs mlx comparison.json): 56 / 56
+toplevel.choose.by_kind.skip_remark.base (vs mlx comparison.json): 0.263 / 0.263
+toplevel.choose.by_kind.skip_remark.tuned (vs mlx comparison.json): 0.368 / 0.368
+toplevel.choose.by_kind.skip_remark.n (vs mlx comparison.json): 57 / 57
+toplevel.choose.by_kind.two_skips.base (vs mlx comparison.json): 0.0 / 0.0
+toplevel.choose.by_kind.two_skips.tuned (vs mlx comparison.json): 0.143 / 0.143
+toplevel.choose.by_kind.two_skips.n (vs mlx comparison.json): 7 / 7
+toplevel.phrase.accuracy.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.accuracy.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.valid_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.valid_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.ms_median.base (vs mlx comparison.json): 847 / 847
+toplevel.phrase.ms_median.tuned (vs mlx comparison.json): 955 / 955
+toplevel.phrase.ms_p90.base (vs mlx comparison.json): 878 / 878
+toplevel.phrase.ms_p90.tuned (vs mlx comparison.json): 1048 / 1048
+toplevel.phrase.one_question_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.one_question_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.lang_ok_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.lang_ok_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.polite_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.polite_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.leak_rate.base (vs mlx comparison.json): 0.0 / 0.0
+toplevel.phrase.leak_rate.tuned (vs mlx comparison.json): 0.0 / 0.0
+toplevel.phrase.short_rate.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.short_rate.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.n (vs mlx comparison.json): 20 / 20
+toplevel.phrase.by_kind.held_out_template.base (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.by_kind.held_out_template.tuned (vs mlx comparison.json): 1.0 / 1.0
+toplevel.phrase.by_kind.held_out_template.n (vs mlx comparison.json): 20 / 20
+comparison.json.label.accuracy.base (vs my recount of MLX raw rows): 0.74 / 0.74
+comparison.json.label.accuracy.tuned (vs my recount of MLX raw rows): 0.8867 / 0.8867
+comparison.json.screen.accuracy.base (vs my recount of MLX raw rows): 0.4867 / 0.4867
+comparison.json.screen.accuracy.tuned (vs my recount of MLX raw rows): 0.88 / 0.88
+comparison.json.screen.missed_human_n.base (vs my recount of MLX raw rows): 25 / 25
+comparison.json.screen.missed_human_n.tuned (vs my recount of MLX raw rows): 2 / 2
+comparison.json.screen.porter_false_human_rate.base (vs my recount of MLX raw rows): 0.011 / 0.011
+comparison.json.screen.porter_false_human_rate.tuned (vs my recount of MLX raw rows): 0.0989 / 0.0989
+comparison.json.screen.false_human_rate.base (vs my recount of MLX raw rows): 0.011 / 0.011
+comparison.json.screen.false_human_rate.tuned (vs my recount of MLX raw rows): 0.0769 / 0.0769
+comparison.json.choose.accuracy.base (vs my recount of MLX raw rows): 0.4 / 0.4
+comparison.json.choose.accuracy.tuned (vs my recount of MLX raw rows): 0.5 / 0.5

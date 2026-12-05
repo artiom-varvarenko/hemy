@@ -1,0 +1,165 @@
+{
+ "remarks": [
+  "I didn't use the minibar.",
+  "I didn't go to the bar.",
+  "I didn't eat at the restaurant.",
+  "No room service.",
+  "I didn't request anything, no wake-up call, no taxi.",
+  "I never talked to Hemy before."
+ ],
+ "finetune_files": [
+  "data/finetune/eval/laptop-q4km-base-screen-v2.jsonl",
+  "data/finetune/eval/laptop-q4km-base-v3.jsonl",
+  "data/finetune/eval/laptop-q4km-base.jsonl",
+  "data/finetune/eval/laptop-q4km-smoke.jsonl",
+  "data/finetune/mlx/test.jsonl",
+  "data/finetune/mlx/train.jsonl",
+  "data/finetune/mlx/valid.jsonl",
+  "data/finetune/structured/choose_test.jsonl",
+  "data/finetune/structured/choose_train.jsonl",
+  "data/finetune/structured/choose_valid.jsonl",
+  "data/finetune/structured/label_test.jsonl",
+  "data/finetune/structured/label_train.jsonl",
+  "data/finetune/structured/label_valid.jsonl",
+  "data/finetune/structured/phrase_test.jsonl",
+  "data/finetune/structured/phrase_train.jsonl",
+  "data/finetune/structured/screen_test.jsonl",
+  "data/finetune/structured/screen_train.jsonl",
+  "data/finetune/structured/screen_valid.jsonl",
+  "data/finetune/test.jsonl",
+  "data/finetune/train.jsonl",
+  "data/finetune/valid.jsonl"
+ ],
+ "finetune_rows": 20152,
+ "hits": {
+  "I didn't use the minibar.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 6,
+   "near_examples": [
+    {
+     "file": "data/finetune/structured/screen_test.jsonl",
+     "row": 56,
+     "text": "I didn't touch the minibar",
+     "ratio": 0.88
+    },
+    {
+     "file": "data/finetune/structured/screen_test.jsonl",
+     "row": 151,
+     "text": "I didn't touch the minibar",
+     "ratio": 0.88
+    },
+    {
+     "file": "data/finetune/structured/screen_test.jsonl",
+     "row": 215,
+     "text": "I didn't touch the minibar",
+     "ratio": 0.88
+    },
+    {
+     "file": "data/finetune/test.jsonl",
+     "row": 476,
+     "text": "I didn't touch the minibar",
+     "ratio": 0.88
+    },
+    {
+     "file": "data/finetune/test.jsonl",
+     "row": 570,
+     "text": "I didn't touch the minibar",
+     "ratio": 0.88
+    }
+   ]
+  },
+  "I didn't go to the bar.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 20,
+   "near_examples": [
+    {
+     "file": "data/finetune/structured/choose_test.jsonl",
+     "row": 20,
+     "text": "I didn't go to the bar",
+     "ratio": 1.0
+    },
+    {
+     "file": "data/finetune/structured/choose_test.jsonl",
+     "row": 57,
+     "text": "I didn't go to the bar",
+     "ratio": 1.0
+    },
+    {
+     "file": "data/finetune/structured/choose_test.jsonl",
+     "row": 60,
+     "text": "I didn't go to the bar",
+     "ratio": 1.0
+    },
+    {
+     "file": "data/finetune/structured/choose_test.jsonl",
+     "row": 112,
+     "text": "I didn't go to the bar",
+     "ratio": 1.0
+    },
+    {
+     "file": "data/finetune/structured/choose_train.jsonl",
+     "row": 250,
+     "text": "I didn't go to the bar",
+     "ratio": 1.0
+    }
+   ]
+  },
+  "I didn't eat at the restaurant.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 14,
+   "near_examples": [
+    {
+     "file": "data/finetune/structured/choose_train.jsonl",
+     "row": 364,
+     "text": "I didn't eat at the hotel restaurant",
+     "ratio": 0.909
+    },
+    {
+     "file": "data/finetune/structured/choose_train.jsonl",
+     "row": 674,
+     "text": "I didn't eat at the hotel restaurant",
+     "ratio": 0.909
+    },
+    {
+     "file": "data/finetune/structured/screen_train.jsonl",
+     "row": 126,
+     "text": "I didn't eat at the hotel restaurant",
+     "ratio": 0.909
+    },
+    {
+     "file": "data/finetune/structured/screen_train.jsonl",
+     "row": 176,
+     "text": "I didn't eat at the hotel restaurant",
+     "ratio": 0.909
+    },
+    {
+     "file": "data/finetune/structured/screen_train.jsonl",
+     "row": 364,
+     "text": "I didn't eat at the hotel restaurant",
+     "ratio": 0.909
+    }
+   ]
+  },
+  "No room service.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 0,
+   "near_examples": []
+  },
+  "I didn't request anything, no wake-up call, no taxi.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 0,
+   "near_examples": []
+  },
+  "I never talked to Hemy before.": {
+   "exact_rows": 0,
+   "exact_examples": [],
+   "near_rows": 0,
+   "near_examples": []
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-05T06:08:40+01:00",
+ "mode": "replay",
+ "sessions": 86,
+ "corpus_identical_prefix": true,
+ "same": {
+  "b0_outcome": 86,
+  "b0_score": 86,
+  "replay_file_identical_row": 86
+ },
+ "diffs": [],
+ "run_meta": {
+  "seed": 41,
+  "hotel_seed": 11,
+  "mode": "replay",
+  "model": "apertus",
+  "base_url": "http://127.0.0.1:18080/v1",
+  "generations": 0,
+  "http_calls": 0,
+  "sessions": 86,
+  "wall_s": 5.2,
+  "finished": "2026-12-05T06:08:40+01:00"
+ },
+ "wall_s": 5.7,
+ "script_sha256": "aabee14dd9ea3adabbde517661f7c0eb68ac02f3de0c631516aaf2458896ed8b",
+ "regenerated_seed11_hotel_identical_to_original_tmp": {
+  "catalog.yaml": true,
+  "hemy_checkin.jsonl": true,
+  "info.yaml": true,
+  "minibar.jsonl": true,
+  "pms.json": true,
+  "pos.jsonl": true,
+  "requests.jsonl": true
+ },
+ "author_tool": "claude"
+}

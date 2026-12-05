@@ -1,0 +1,11 @@
+sim A start 2026-12-05T05:23:34+01:00
+sim A end rc=0 2026-12-05T05:43:25+01:00
+sim B start 2026-12-05T05:43:26+01:00
+sims.sh queues stopped 2026-12-05T05:51:30+01:00 (bash only; sim B python 2441229 kept running); C and D continue in sims2.sh
+sim B end rc=0 2026-12-05T06:03:50+01:00 (recorded by sims2.sh; rc from the log's 'done in' line and simulation.json)
+sim C start 2026-12-05T06:03:50+01:00
+attack queue (C, D) done 2026-12-05T06:16:53+01:00
+sim C end rc=0 2026-12-05T06:25:40+01:00
+sim D start 2026-12-05T06:25:40+01:00
+sim D end rc=0 2026-12-05T06:46:55+01:00
+all done (sims2.sh) 2026-12-05T06:46:55+01:00

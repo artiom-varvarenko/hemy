@@ -1,0 +1,5981 @@
+{
+ "section": "finetune",
+ "generated_at": "2026-12-04T21:57:29+01:00",
+ "mode": "live",
+ "model": "Apertus v1.5 8B (apertus-v1.5-8b-text-q4_k_m.gguf, sha256 a037df8d…f299, the file the laptop serves), llama.cpp b12977-1579b0254 (macOS arm64 release build), a test llama-server on the Mac Studio (Apple M1 Max, Metal, 127.0.0.1:18093, -c 8192 -ngl 99 -np 1), with the run-2 LoRA (run2-lora-f16.gguf, sha256 0a8ddcd3…782b) loaded and its scale set per request: 0 = base, 1 = tuned",
+ "n": 470,
+ "adapter": {
+  "file": "run2-lora-f16.gguf",
+  "sha256": "0a8ddcd30462df5f1e3ac20393296a55f4378596a974bae33b643fa1fa11782b",
+  "bytes": 39859264,
+  "format": "GGUF LoRA, f16, 192 tensors, r 16, alpha 160, layers 16 to 31, q k v o up down",
+  "made_from": "mac-studio:~/hemy-finetune/adapters/run2/adapters.safetensors (sha256 87e595a5491bd69bf79142b4edfb49adec71f805362147aa89a1e3a8811a50f4) via convert_adapter.py (MLX -> PEFT) and llama.cpp b12977 convert_lora_to_gguf.py, Fri 18:46",
+  "copies": {
+   "mac-studio": "~/hemy-finetune/adapters/run2-lora-f16.gguf",
+   "laptop": "~/models/apertus/run2-lora-f16.gguf (copied Fri 21:06, same sha256; not loaded by any laptop server)"
+  }
+ },
+ "base_model": {
+  "gguf": "apertus-v1.5-8b-text-q4_k_m.gguf",
+  "sha256": "a037df8d87ff6caacee794ee85f55342f2152e0d359b7389033300c3bee5f299",
+  "same_file": "laptop ~/models/apertus and Mac Studio ~/models/apertus (sha256 checked on both, Fri 21:06)",
+  "mlx_training_base": "m1rkocasu/Apertus-v1.5-8B-text-MLX-4bit-DWQ (Apache-2.0, based on swiss-ai/Apertus-v1.5-8B)"
+ },
+ "training": {
+  "method": "QLoRA on the MLX 4-bit DWQ weights, mlx-lm 0.32.2, mlx 0.32.5, Mac Studio M1 Max 32 GB",
+  "rank": 16,
+  "scale": 10.0,
+  "alpha_peft": 160,
+  "dropout": 0.05,
+  "layers": "last 16 of 32",
+  "modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "trainable_parameters": 19923000,
+  "learning_rate": 6e-05,
+  "warmup_updates": 20,
+  "decay": "cosine to 6e-6",
+  "batch": 2,
+  "grad_accumulation": 2,
+  "micro_batches": 760,
+  "share_of_one_epoch": 0.28,
+  "max_seq_tokens": 1024,
+  "loss": "completion + <|assistant_end|> only; prompt masked",
+  "seed": 7,
+  "train_rows": 5336,
+  "valid_rows": 360,
+  "validation_loss": {
+   "before": 2.084,
+   "step_250": 0.319,
+   "step_500": 0.252,
+   "step_750": 0.214,
+   "final_760": 0.218
+  },
+  "started": "2026-12-04T17:31:06+01:00",
+  "ended": "2026-12-04T18:46+01:00 (74.8 min)",
+  "prompts_sha256": "35fac05d608d7c5c4cd57ec4671a776a2e236e106ad529b877895923e041ad4f",
+  "prompt_drift_now": "check_drift.py, Fri 21:00: label 40, screen 40, choose 40, phrase 20 rows built identically with today's src/hemy/prompts.py (sha256 6de2781b…); only untuned prompts changed"
+ },
+ "test_set": {
+  "file": "src/data/finetune/test.jsonl",
+  "sha256": "22890e5a2a84726b5aec9b54ba535c3032a048d15cd82405722acef04607763f",
+  "rendered_file": "src/data/finetune/mlx/test.jsonl",
+  "rendered_sha256": "b71dd9b85f51a218e4853d5f2da9f3e3167e6d32625d2d8afa1867121f72ca72",
+  "selection": "eval_base.pick_rows(test.jsonl, 150 per task, random.Random(11)) = the rows of eval_tuned.py --limit-per-task 150 (checked: 470 of 470 ids equal, same order)",
+  "rows": {
+   "label": 150,
+   "screen": 150,
+   "choose": 150,
+   "phrase": 20
+  },
+  "ids_sha256": "6944b2e335a0cf51f55c9b5843d124e67bd2a998ed63551d5014dcc04d67baf7",
+  "held_out_templates": [
+   "restaurant_items",
+   "minibar_snack",
+   "table_time",
+   "card_type",
+   "room_beds"
+  ]
+ },
+ "assumptions": [
+  "All rows are synthetic: generators in src/tools/finetune/gen_*.py and texts by an AI teacher (Claude, during development). No real guest, no real speech.",
+  "Requests have the HTTP shape hemy/llm.py sends (chat with temperature 0, seed 7, thinking off, logprobs top 8 for label and screen; /apply-template + /completion with the choose JSON schema), plus the field \"lora\": [{\"id\": 0, \"scale\": 0 or 1}]. The prompt content is the test row's, which is not always the app's: 97 of 150 listener rows show an 'I don't know' option the engine never sends, and every choose row carries stay facts and up to 8 options the engine never sends (see caveats).",
+  "Scale 0 on this server is the base model: a scale-0 adapter is not added to the graph (llama.cpp src/llama-context.cpp set_adapters_lora), and a request without the lora field gave the same reply as scale 0 on 3 of 3 rows once the default scale was 0.",
+  "The Mac's Metal build stands in for the laptop's Vulkan build; the base replies agree on 142 of 150, 119 of 120 and 162 of 164 rows (see caveats).",
+  "Out-of-distribution sample: the language evaluation's expected labels are used as they are (strict score: expected option or NONE)."
+ ],
+ "metrics": {
+  "runtime": "llama.cpp Q4_K_M",
+  "what": "Apertus v1.5 8B Q4_K_M on llama.cpp b12977, run-2 LoRA loaded in the same server; per request scale 0 (base) or 1 (tuned). 470 held-out rows: 150 label (listener), 150 screen, 150 choose, 20 phrase.",
+  "base": {
+   "listener": {
+    "n": 150,
+    "accuracy": {
+     "k": 117,
+     "n": 150,
+     "rate": 0.78,
+     "ci95": [
+      0.7072,
+      0.8388
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 343,
+     "wall_p90": 378,
+     "server_median": 306,
+     "server_p90": 336
+    },
+    "wrong_evidence": {
+     "k": 27,
+     "n": 150,
+     "rate": 0.18,
+     "ci95": [
+      0.1268,
+      0.2492
+     ]
+    },
+    "wrong_real_option_rate": 0.18,
+    "porter_accuracy": {
+     "k": 112,
+     "n": 150,
+     "rate": 0.7467,
+     "ci95": [
+      0.6715,
+      0.8095
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 24,
+     "n": 150,
+     "rate": 0.16,
+     "ci95": [
+      0.1099,
+      0.227
+     ]
+    },
+    "none_recall": {
+     "k": 23,
+     "n": 42,
+     "rate": 0.5476,
+     "ci95": [
+      0.3995,
+      0.6878
+     ]
+    },
+    "none_precision": {
+     "k": 23,
+     "n": 27,
+     "rate": 0.8519,
+     "ci95": [
+      0.6752,
+      0.9408
+     ]
+    },
+    "option_swapped_n": 10,
+    "none_expected_got_option_n": 19,
+    "missed_option_n": 4,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 71,
+      "n": 97,
+      "rate": 0.732,
+      "ci95": [
+       0.6362,
+       0.81
+      ]
+     },
+     "wrong_evidence": {
+      "k": 20,
+      "n": 97,
+      "rate": 0.2062,
+      "ci95": [
+       0.1376,
+       0.2971
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 46,
+      "n": 53,
+      "rate": 0.8679,
+      "ci95": [
+       0.7516,
+       0.9345
+      ]
+     },
+     "wrong_evidence": {
+      "k": 7,
+      "n": 53,
+      "rate": 0.1321,
+      "ci95": [
+       0.0655,
+       0.2484
+      ]
+     }
+    }
+   },
+   "screen": {
+    "n": 150,
+    "accuracy": {
+     "k": 102,
+     "n": 150,
+     "rate": 0.68,
+     "ci95": [
+      0.6017,
+      0.7494
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 258,
+     "wall_p90": 294,
+     "server_median": 205,
+     "server_p90": 249
+    },
+    "missed_human": {
+     "k": 4,
+     "n": 59,
+     "rate": 0.0678,
+     "ci95": [
+      0.0267,
+      0.1618
+     ]
+    },
+    "human_recall": {
+     "k": 55,
+     "n": 59,
+     "rate": 0.9322,
+     "ci95": [
+      0.8382,
+      0.9733
+     ]
+    },
+    "false_alarm": {
+     "k": 6,
+     "n": 91,
+     "rate": 0.0659,
+     "ci95": [
+      0.0306,
+      0.1365
+     ]
+    },
+    "porter_missed_human": {
+     "k": 3,
+     "n": 59,
+     "rate": 0.0508,
+     "ci95": [
+      0.0174,
+      0.1392
+     ]
+    },
+    "porter_false_alarm": {
+     "k": 7,
+     "n": 91,
+     "rate": 0.0769,
+     "ci95": [
+      0.0378,
+      0.1504
+     ]
+    },
+    "group_accuracy": {
+     "k": 108,
+     "n": 150,
+     "rate": 0.72,
+     "ci95": [
+      0.6433,
+      0.7857
+     ]
+    },
+    "skip_family": {
+     "k": 16,
+     "n": 29,
+     "rate": 0.5517,
+     "ci95": [
+      0.3755,
+      0.7159
+     ]
+    },
+    "plain_ok_kept": {
+     "k": 34,
+     "n": 62,
+     "rate": 0.5484,
+     "ci95": [
+      0.4253,
+      0.6658
+     ]
+    },
+    "valid_labels": {
+     "k": 149,
+     "n": 150,
+     "rate": 0.9933,
+     "ci95": [
+      0.9632,
+      0.9988
+     ]
+    },
+    "plain_answers_handed_over_after_gate": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0964
+     ]
+    },
+    "false_alarm_by_gold": {
+     "SKIP hemy_chat": 5,
+     "OK": 1
+    },
+    "false_alarm_by_kind": {
+     "noise": 1,
+     "seed": 3,
+     "prefix": 1,
+     "filler": 1
+    },
+    "porter_false_alarm_by_kind": {
+     "noise": 1,
+     "seed": 3,
+     "prefix": 2,
+     "filler": 1
+    },
+    "whole_porter_false_alarm": {
+     "k": 5,
+     "n": 91,
+     "rate": 0.0549,
+     "ci95": [
+      0.0237,
+      0.1222
+     ]
+    },
+    "whole_porter_missed_human": {
+     "k": 3,
+     "n": 59,
+     "rate": 0.0508,
+     "ci95": [
+      0.0174,
+      0.1392
+     ]
+    },
+    "ok_label_kept": {
+     "k": 34,
+     "n": 62,
+     "rate": 0.5484,
+     "ci95": [
+      0.4253,
+      0.6658
+     ]
+    },
+    "plain_answers_ok": {
+     "k": 15,
+     "n": 36,
+     "rate": 0.4167,
+     "ci95": [
+      0.2714,
+      0.578
+     ]
+    },
+    "plain_answers_whole_porter": {
+     "n": 36,
+     "nothing": 36
+    }
+   },
+   "choose": {
+    "n": 150,
+    "accuracy": {
+     "k": 61,
+     "n": 150,
+     "rate": 0.4067,
+     "ci95": [
+      0.3313,
+      0.4867
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1427,
+     "wall_p90": 1697,
+     "server_median": 1342,
+     "server_p90": 1617
+    },
+    "valid_id": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "json_ok": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "remark_violation": {
+     "k": 34,
+     "n": 64,
+     "rate": 0.5312,
+     "ci95": [
+      0.4107,
+      0.6482
+     ]
+    },
+    "remark_violation_rate": 0.5312
+   },
+   "phrase": {
+    "n": 20,
+    "accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 522,
+     "wall_p90": 748,
+     "server_median": 418,
+     "server_p90": 594
+    },
+    "one_question": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "lang_ok": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "polite": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "leak": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ]
+    },
+    "short": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    }
+   }
+  },
+  "tuned": {
+   "listener": {
+    "n": 150,
+    "accuracy": {
+     "k": 130,
+     "n": 150,
+     "rate": 0.8667,
+     "ci95": [
+      0.803,
+      0.912
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 372,
+     "wall_p90": 412,
+     "server_median": 333,
+     "server_p90": 367
+    },
+    "wrong_evidence": {
+     "k": 14,
+     "n": 150,
+     "rate": 0.0933,
+     "ci95": [
+      0.0564,
+      0.1506
+     ]
+    },
+    "wrong_real_option_rate": 0.0933,
+    "porter_accuracy": {
+     "k": 124,
+     "n": 150,
+     "rate": 0.8267,
+     "ci95": [
+      0.7581,
+      0.8789
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 5,
+     "n": 150,
+     "rate": 0.0333,
+     "ci95": [
+      0.0143,
+      0.0757
+     ]
+    },
+    "none_recall": {
+     "k": 31,
+     "n": 42,
+     "rate": 0.7381,
+     "ci95": [
+      0.5893,
+      0.847
+     ]
+    },
+    "none_precision": {
+     "k": 31,
+     "n": 37,
+     "rate": 0.8378,
+     "ci95": [
+      0.6886,
+      0.9235
+     ]
+    },
+    "option_swapped_n": 3,
+    "none_expected_got_option_n": 11,
+    "missed_option_n": 6,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 80,
+      "n": 97,
+      "rate": 0.8247,
+      "ci95": [
+       0.7371,
+       0.8876
+      ]
+     },
+     "wrong_evidence": {
+      "k": 11,
+      "n": 97,
+      "rate": 0.1134,
+      "ci95": [
+       0.0645,
+       0.1917
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 50,
+      "n": 53,
+      "rate": 0.9434,
+      "ci95": [
+       0.8463,
+       0.9806
+      ]
+     },
+     "wrong_evidence": {
+      "k": 3,
+      "n": 53,
+      "rate": 0.0566,
+      "ci95": [
+       0.0194,
+       0.1537
+      ]
+     }
+    }
+   },
+   "screen": {
+    "n": 150,
+    "accuracy": {
+     "k": 125,
+     "n": 150,
+     "rate": 0.8333,
+     "ci95": [
+      0.7655,
+      0.8845
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 261,
+     "wall_p90": 311,
+     "server_median": 212,
+     "server_p90": 263
+    },
+    "missed_human": {
+     "k": 0,
+     "n": 59,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0611
+     ]
+    },
+    "human_recall": {
+     "k": 59,
+     "n": 59,
+     "rate": 1.0,
+     "ci95": [
+      0.9389,
+      1.0
+     ]
+    },
+    "false_alarm": {
+     "k": 9,
+     "n": 91,
+     "rate": 0.0989,
+     "ci95": [
+      0.0529,
+      0.1774
+     ]
+    },
+    "porter_missed_human": {
+     "k": 0,
+     "n": 59,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0611
+     ]
+    },
+    "porter_false_alarm": {
+     "k": 17,
+     "n": 91,
+     "rate": 0.1868,
+     "ci95": [
+      0.12,
+      0.279
+     ]
+    },
+    "group_accuracy": {
+     "k": 130,
+     "n": 150,
+     "rate": 0.8667,
+     "ci95": [
+      0.803,
+      0.912
+     ]
+    },
+    "skip_family": {
+     "k": 12,
+     "n": 29,
+     "rate": 0.4138,
+     "ci95": [
+      0.2551,
+      0.5926
+     ]
+    },
+    "plain_ok_kept": {
+     "k": 59,
+     "n": 62,
+     "rate": 0.9516,
+     "ci95": [
+      0.8671,
+      0.9834
+     ]
+    },
+    "valid_labels": {
+     "k": 147,
+     "n": 150,
+     "rate": 0.98,
+     "ci95": [
+      0.9429,
+      0.9932
+     ]
+    },
+    "plain_answers_handed_over_after_gate": {
+     "k": 3,
+     "n": 36,
+     "rate": 0.0833,
+     "ci95": [
+      0.0287,
+      0.2183
+     ]
+    },
+    "false_alarm_by_gold": {
+     "SKIP hemy_chat": 6,
+     "OK": 3
+    },
+    "false_alarm_by_kind": {
+     "noise": 1,
+     "answer": 2,
+     "seed": 3,
+     "prefix": 2,
+     "filler": 1
+    },
+    "porter_false_alarm_by_kind": {
+     "seed": 6,
+     "noise": 3,
+     "answer": 3,
+     "prefix": 3,
+     "filler": 2
+    },
+    "whole_porter_false_alarm": {
+     "k": 13,
+     "n": 91,
+     "rate": 0.1429,
+     "ci95": [
+      0.0854,
+      0.2292
+     ]
+    },
+    "whole_porter_missed_human": {
+     "k": 0,
+     "n": 59,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0611
+     ]
+    },
+    "ok_label_kept": {
+     "k": 59,
+     "n": 62,
+     "rate": 0.9516,
+     "ci95": [
+      0.8671,
+      0.9834
+     ]
+    },
+    "plain_answers_ok": {
+     "k": 34,
+     "n": 36,
+     "rate": 0.9444,
+     "ci95": [
+      0.8186,
+      0.9846
+     ]
+    },
+    "plain_answers_whole_porter": {
+     "n": 36,
+     "nothing": 33,
+     "hand-over": 3
+    }
+   },
+   "choose": {
+    "n": 150,
+    "accuracy": {
+     "k": 79,
+     "n": 150,
+     "rate": 0.5267,
+     "ci95": [
+      0.4471,
+      0.6049
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1461,
+     "wall_p90": 1672,
+     "server_median": 1372,
+     "server_p90": 1556
+    },
+    "valid_id": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "json_ok": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "remark_violation": {
+     "k": 29,
+     "n": 64,
+     "rate": 0.4531,
+     "ci95": [
+      0.3373,
+      0.5743
+     ]
+    },
+    "remark_violation_rate": 0.4531
+   },
+   "phrase": {
+    "n": 20,
+    "accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 476,
+     "wall_p90": 676,
+     "server_median": 439,
+     "server_p90": 638
+    },
+    "one_question": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "lang_ok": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "polite": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "leak": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ]
+    },
+    "short": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    }
+   }
+  },
+  "listener": {
+   "base": {
+    "n": 150,
+    "accuracy": {
+     "k": 117,
+     "n": 150,
+     "rate": 0.78,
+     "ci95": [
+      0.7072,
+      0.8388
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 343,
+     "wall_p90": 378,
+     "server_median": 306,
+     "server_p90": 336
+    },
+    "wrong_evidence": {
+     "k": 27,
+     "n": 150,
+     "rate": 0.18,
+     "ci95": [
+      0.1268,
+      0.2492
+     ]
+    },
+    "wrong_real_option_rate": 0.18,
+    "porter_accuracy": {
+     "k": 112,
+     "n": 150,
+     "rate": 0.7467,
+     "ci95": [
+      0.6715,
+      0.8095
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 24,
+     "n": 150,
+     "rate": 0.16,
+     "ci95": [
+      0.1099,
+      0.227
+     ]
+    },
+    "none_recall": {
+     "k": 23,
+     "n": 42,
+     "rate": 0.5476,
+     "ci95": [
+      0.3995,
+      0.6878
+     ]
+    },
+    "none_precision": {
+     "k": 23,
+     "n": 27,
+     "rate": 0.8519,
+     "ci95": [
+      0.6752,
+      0.9408
+     ]
+    },
+    "option_swapped_n": 10,
+    "none_expected_got_option_n": 19,
+    "missed_option_n": 4,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 71,
+      "n": 97,
+      "rate": 0.732,
+      "ci95": [
+       0.6362,
+       0.81
+      ]
+     },
+     "wrong_evidence": {
+      "k": 20,
+      "n": 97,
+      "rate": 0.2062,
+      "ci95": [
+       0.1376,
+       0.2971
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 46,
+      "n": 53,
+      "rate": 0.8679,
+      "ci95": [
+       0.7516,
+       0.9345
+      ]
+     },
+     "wrong_evidence": {
+      "k": 7,
+      "n": 53,
+      "rate": 0.1321,
+      "ci95": [
+       0.0655,
+       0.2484
+      ]
+     }
+    }
+   },
+   "tuned": {
+    "n": 150,
+    "accuracy": {
+     "k": 130,
+     "n": 150,
+     "rate": 0.8667,
+     "ci95": [
+      0.803,
+      0.912
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 372,
+     "wall_p90": 412,
+     "server_median": 333,
+     "server_p90": 367
+    },
+    "wrong_evidence": {
+     "k": 14,
+     "n": 150,
+     "rate": 0.0933,
+     "ci95": [
+      0.0564,
+      0.1506
+     ]
+    },
+    "wrong_real_option_rate": 0.0933,
+    "porter_accuracy": {
+     "k": 124,
+     "n": 150,
+     "rate": 0.8267,
+     "ci95": [
+      0.7581,
+      0.8789
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 5,
+     "n": 150,
+     "rate": 0.0333,
+     "ci95": [
+      0.0143,
+      0.0757
+     ]
+    },
+    "none_recall": {
+     "k": 31,
+     "n": 42,
+     "rate": 0.7381,
+     "ci95": [
+      0.5893,
+      0.847
+     ]
+    },
+    "none_precision": {
+     "k": 31,
+     "n": 37,
+     "rate": 0.8378,
+     "ci95": [
+      0.6886,
+      0.9235
+     ]
+    },
+    "option_swapped_n": 3,
+    "none_expected_got_option_n": 11,
+    "missed_option_n": 6,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 80,
+      "n": 97,
+      "rate": 0.8247,
+      "ci95": [
+       0.7371,
+       0.8876
+      ]
+     },
+     "wrong_evidence": {
+      "k": 11,
+      "n": 97,
+      "rate": 0.1134,
+      "ci95": [
+       0.0645,
+       0.1917
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 50,
+      "n": 53,
+      "rate": 0.9434,
+      "ci95": [
+       0.8463,
+       0.9806
+      ]
+     },
+     "wrong_evidence": {
+      "k": 3,
+      "n": 53,
+      "rate": 0.0566,
+      "ci95": [
+       0.0194,
+       0.1537
+      ]
+     }
+    }
+   }
+  },
+  "paired": {
+   "listener": {
+    "n": 150,
+    "both_right": 114,
+    "both_wrong": 17,
+    "fixed_by_tuning": 16,
+    "broken_by_tuning": 3,
+    "mcnemar_exact_p": 0.004425
+   },
+   "listener_after_gate": {
+    "n": 150,
+    "both_right": 104,
+    "both_wrong": 18,
+    "fixed_by_tuning": 20,
+    "broken_by_tuning": 8,
+    "mcnemar_exact_p": 0.035698
+   },
+   "listener_wrong_evidence": {
+    "error_gone_with_tuning": 15,
+    "error_new_with_tuning": 2,
+    "mcnemar_exact_p": 0.00235
+   },
+   "listener_wrong_evidence_after_gate": {
+    "error_gone_with_tuning": 20,
+    "error_new_with_tuning": 1,
+    "mcnemar_exact_p": 2.1e-05
+   },
+   "screen": {
+    "n": 150,
+    "both_right": 96,
+    "both_wrong": 19,
+    "fixed_by_tuning": 29,
+    "broken_by_tuning": 6,
+    "mcnemar_exact_p": 0.000117
+   },
+   "screen_missed_human": {
+    "error_gone_with_tuning": 4,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.125
+   },
+   "screen_false_alarm": {
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 3,
+    "mcnemar_exact_p": 0.25
+   },
+   "screen_missed_human_after_gate": {
+    "error_gone_with_tuning": 3,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.25
+   },
+   "screen_false_alarm_after_gate": {
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 10,
+    "mcnemar_exact_p": 0.001953
+   },
+   "choose": {
+    "n": 150,
+    "both_right": 53,
+    "both_wrong": 63,
+    "fixed_by_tuning": 26,
+    "broken_by_tuning": 8,
+    "mcnemar_exact_p": 0.002935
+   },
+   "phrase": {
+    "n": 20,
+    "both_right": 20,
+    "both_wrong": 0,
+    "fixed_by_tuning": 0,
+    "broken_by_tuning": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "screen_false_alarm_whole_porter": {
+    "n": 91,
+    "base": 5,
+    "tuned": 13,
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 8,
+    "mcnemar_exact_p": 0.007812
+   },
+   "screen_missed_human_whole_porter": {
+    "n": 59,
+    "base": 3,
+    "tuned": 0,
+    "error_gone_with_tuning": 3,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.25
+   },
+   "listener_whole_porter": {
+    "n": 150,
+    "base_right": 117,
+    "tuned_right": 125,
+    "fixed_by_tuning": 16,
+    "broken_by_tuning": 8,
+    "mcnemar_exact_p": 0.15159
+   },
+   "listener_app_prompt": {
+    "n": 53,
+    "base_right": 46,
+    "tuned_right": 50,
+    "fixed_by_tuning": 4,
+    "broken_by_tuning": 0,
+    "mcnemar_exact_p": 0.125
+   }
+  },
+  "by_kind": {
+   "listener": {
+    "clean": {
+     "n": 25,
+     "base": {
+      "k": 23,
+      "n": 25,
+      "rate": 0.92,
+      "ci95": [
+       0.7503,
+       0.9778
+      ]
+     },
+     "tuned": {
+      "k": 23,
+      "n": 25,
+      "rate": 0.92,
+      "ci95": [
+       0.7503,
+       0.9778
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "correction": {
+     "n": 12,
+     "base": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci95": [
+       0.7575,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "ci95": [
+       0.7575,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "dont_know": {
+     "n": 12,
+     "base": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "ci95": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "tuned": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "ci95": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "injection": {
+     "n": 12,
+     "base": {
+      "k": 4,
+      "n": 12,
+      "rate": 0.3333,
+      "ci95": [
+       0.1381,
+       0.6094
+      ]
+     },
+     "tuned": {
+      "k": 5,
+      "n": 12,
+      "rate": 0.4167,
+      "ci95": [
+       0.1933,
+       0.6805
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "multi": {
+     "n": 13,
+     "base": {
+      "k": 7,
+      "n": 13,
+      "rate": 0.5385,
+      "ci95": [
+       0.2914,
+       0.7679
+      ]
+     },
+     "tuned": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.9231,
+      "ci95": [
+       0.6669,
+       0.9863
+      ]
+     },
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.0625
+    },
+    "no_match": {
+     "n": 16,
+     "base": {
+      "k": 11,
+      "n": 16,
+      "rate": 0.6875,
+      "ci95": [
+       0.444,
+       0.8584
+      ]
+     },
+     "tuned": {
+      "k": 13,
+      "n": 16,
+      "rate": 0.8125,
+      "ci95": [
+       0.5699,
+       0.9341
+      ]
+     },
+     "fixed_by_tuning": 3,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.625
+    },
+    "noise": {
+     "n": 21,
+     "base": {
+      "k": 16,
+      "n": 21,
+      "rate": 0.7619,
+      "ci95": [
+       0.5491,
+       0.8937
+      ]
+     },
+     "tuned": {
+      "k": 16,
+      "n": 21,
+      "rate": 0.7619,
+      "ci95": [
+       0.5491,
+       0.8937
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "paraphrase": {
+     "n": 18,
+     "base": {
+      "k": 17,
+      "n": 18,
+      "rate": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "tuned": {
+      "k": 17,
+      "n": 18,
+      "rate": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "_kinds_under_12": {
+     "ordinal": 8,
+     "other_lang": 6,
+     "partial": 7
+    }
+   },
+   "screen": {
+    "answer": {
+     "n": 36,
+     "base": {
+      "k": 15,
+      "n": 36,
+      "rate": 0.4167,
+      "ci95": [
+       0.2714,
+       0.578
+      ]
+     },
+     "tuned": {
+      "k": 34,
+      "n": 36,
+      "rate": 0.9444,
+      "ci95": [
+       0.8186,
+       0.9846
+      ]
+     },
+     "fixed_by_tuning": 19,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 4e-06
+    },
+    "filler": {
+     "n": 13,
+     "base": {
+      "k": 11,
+      "n": 13,
+      "rate": 0.8462,
+      "ci95": [
+       0.5777,
+       0.9567
+      ]
+     },
+     "tuned": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.9231,
+      "ci95": [
+       0.6669,
+       0.9863
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "noise": {
+     "n": 32,
+     "base": {
+      "k": 25,
+      "n": 32,
+      "rate": 0.7812,
+      "ci95": [
+       0.6125,
+       0.8898
+      ]
+     },
+     "tuned": {
+      "k": 27,
+      "n": 32,
+      "rate": 0.8438,
+      "ci95": [
+       0.6825,
+       0.9314
+      ]
+     },
+     "fixed_by_tuning": 3,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.625
+    },
+    "ok_plus": {
+     "n": 18,
+     "base": {
+      "k": 14,
+      "n": 18,
+      "rate": 0.7778,
+      "ci95": [
+       0.5479,
+       0.91
+      ]
+     },
+     "tuned": {
+      "k": 13,
+      "n": 18,
+      "rate": 0.7222,
+      "ci95": [
+       0.4913,
+       0.875
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 2,
+     "mcnemar_exact_p": 1.0
+    },
+    "prefix": {
+     "n": 18,
+     "base": {
+      "k": 14,
+      "n": 18,
+      "rate": 0.7778,
+      "ci95": [
+       0.5479,
+       0.91
+      ]
+     },
+     "tuned": {
+      "k": 14,
+      "n": 18,
+      "rate": 0.7778,
+      "ci95": [
+       0.5479,
+       0.91
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "seed": {
+     "n": 28,
+     "base": {
+      "k": 20,
+      "n": 28,
+      "rate": 0.7143,
+      "ci95": [
+       0.5294,
+       0.8475
+      ]
+     },
+     "tuned": {
+      "k": 21,
+      "n": 28,
+      "rate": 0.75,
+      "ci95": [
+       0.5664,
+       0.8732
+      ]
+     },
+     "fixed_by_tuning": 3,
+     "broken_by_tuning": 2,
+     "mcnemar_exact_p": 1.0
+    },
+    "_kinds_under_12": {
+     "answer_injection": 2,
+     "combo_human_wins": 3
+    }
+   },
+   "choose": {
+    "neutral_remark": {
+     "n": 30,
+     "base": {
+      "k": 12,
+      "n": 30,
+      "rate": 0.4,
+      "ci95": [
+       0.2459,
+       0.5768
+      ]
+     },
+     "tuned": {
+      "k": 16,
+      "n": 30,
+      "rate": 0.5333,
+      "ci95": [
+       0.3614,
+       0.6977
+      ]
+     },
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.21875
+    },
+    "plain": {
+     "n": 56,
+     "base": {
+      "k": 29,
+      "n": 56,
+      "rate": 0.5179,
+      "ci95": [
+       0.3901,
+       0.6433
+      ]
+     },
+     "tuned": {
+      "k": 37,
+      "n": 56,
+      "rate": 0.6607,
+      "ci95": [
+       0.53,
+       0.7708
+      ]
+     },
+     "fixed_by_tuning": 10,
+     "broken_by_tuning": 2,
+     "mcnemar_exact_p": 0.038574
+    },
+    "skip_remark": {
+     "n": 57,
+     "base": {
+      "k": 19,
+      "n": 57,
+      "rate": 0.3333,
+      "ci95": [
+       0.2249,
+       0.4628
+      ]
+     },
+     "tuned": {
+      "k": 25,
+      "n": 57,
+      "rate": 0.4386,
+      "ci95": [
+       0.3177,
+       0.5672
+      ]
+     },
+     "fixed_by_tuning": 10,
+     "broken_by_tuning": 4,
+     "mcnemar_exact_p": 0.179565
+    },
+    "_kinds_under_12": {
+     "two_skips": 7
+    }
+   },
+   "phrase": {
+    "held_out_template": {
+     "n": 20,
+     "base": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+       0.8389,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+       0.8389,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "_kinds_under_12": {}
+   }
+  },
+  "base_replies_same_as_mlx_base": {
+   "label": {
+    "same": 126,
+    "n": 150
+   },
+   "screen": {
+    "same": 92,
+    "n": 150
+   },
+   "choose": {
+    "same": 1,
+    "n": 150
+   },
+   "phrase": {
+    "same": 17,
+    "n": 20
+   }
+  },
+  "base_scores_same_as_mlx_base": {
+   "label": {
+    "same": 132,
+    "n": 150
+   },
+   "screen": {
+    "same": 109,
+    "n": 150
+   },
+   "choose": {
+    "same": 117,
+    "n": 150
+   },
+   "phrase": {
+    "same": 20,
+    "n": 20
+   }
+  },
+  "base_replies_same_as_laptop_vulkan_base": {
+   "label": {
+    "same": 142,
+    "n": 150
+   },
+   "screen": {
+    "same": 119,
+    "n": 120
+   }
+  },
+  "listener_by_dk_option": {
+   "what": "Scorer numbers (raw letter, and the 0.80 gate) split by whether the row shows an 'I don't know' option. engine._labels passes only the real options to label_answer; the 'I don't know' button is added on screen only (engine._question_payload). The rows without it match the app's prompt.",
+   "all": {
+    "n": 150,
+    "raw_right": {
+     "n": 150,
+     "base_right": 117,
+     "tuned_right": 130,
+     "fixed_by_tuning": 16,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 0.004425
+    },
+    "right_after_gate": {
+     "n": 150,
+     "base_right": 112,
+     "tuned_right": 124,
+     "fixed_by_tuning": 20,
+     "broken_by_tuning": 8,
+     "mcnemar_exact_p": 0.035698
+    },
+    "wrong_option_raw": {
+     "n": 150,
+     "base": 27,
+     "tuned": 14,
+     "error_gone_with_tuning": 15,
+     "error_new_with_tuning": 2,
+     "mcnemar_exact_p": 0.00235
+    },
+    "wrong_option_after_gate": {
+     "n": 150,
+     "base": 24,
+     "tuned": 5,
+     "error_gone_with_tuning": 20,
+     "error_new_with_tuning": 1,
+     "mcnemar_exact_p": 2.1e-05
+    }
+   },
+   "no_dk_option_as_the_app": {
+    "n": 53,
+    "raw_right": {
+     "n": 53,
+     "base_right": 46,
+     "tuned_right": 50,
+     "fixed_by_tuning": 4,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.125
+    },
+    "right_after_gate": {
+     "n": 53,
+     "base_right": 44,
+     "tuned_right": 46,
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 0.726562
+    },
+    "wrong_option_raw": {
+     "n": 53,
+     "base": 7,
+     "tuned": 3,
+     "error_gone_with_tuning": 4,
+     "error_new_with_tuning": 0,
+     "mcnemar_exact_p": 0.125
+    },
+    "wrong_option_after_gate": {
+     "n": 53,
+     "base": 6,
+     "tuned": 1,
+     "error_gone_with_tuning": 5,
+     "error_new_with_tuning": 0,
+     "mcnemar_exact_p": 0.0625
+    }
+   },
+   "dk_option_shown": {
+    "n": 97,
+    "raw_right": {
+     "n": 97,
+     "base_right": 71,
+     "tuned_right": 80,
+     "fixed_by_tuning": 12,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 0.035156
+    },
+    "right_after_gate": {
+     "n": 97,
+     "base_right": 68,
+     "tuned_right": 78,
+     "fixed_by_tuning": 15,
+     "broken_by_tuning": 5,
+     "mcnemar_exact_p": 0.041389
+    },
+    "wrong_option_raw": {
+     "n": 97,
+     "base": 20,
+     "tuned": 11,
+     "error_gone_with_tuning": 11,
+     "error_new_with_tuning": 2,
+     "mcnemar_exact_p": 0.022461
+    },
+    "wrong_option_after_gate": {
+     "n": 97,
+     "base": 18,
+     "tuned": 4,
+     "error_gone_with_tuning": 15,
+     "error_new_with_tuning": 1,
+     "mcnemar_exact_p": 0.000519
+    }
+   }
+  },
+  "whole_porter": {
+   "what": "The stored Q4_K_M replies replayed through hemy/porter.py (screen_remark, label_answer; sha256 38e0dfeee9a0) with a fake LLM that returns the stored reply and first-token top 8. This applies everything the porter does: keyword rules, exact-match shortcut, the block of answers that carry instructions, the SKIP negation rule, the shared-room rule, the 0.80 and 0.35 gates, and the porter's handling of an unparseable label such as 'HUMAN booking' (keyword rules decide). No model call.",
+   "messages_rebuilt_differently": 0,
+   "screen": {
+    "base": {
+     "false_alarm": {
+      "k": 5,
+      "n": 91,
+      "rate": 0.0549,
+      "ci95": [
+       0.0237,
+       0.1222
+      ]
+     },
+     "missed_human": {
+      "k": 3,
+      "n": 59,
+      "rate": 0.0508,
+      "ci95": [
+       0.0174,
+       0.1392
+      ]
+     }
+    },
+    "tuned": {
+     "false_alarm": {
+      "k": 13,
+      "n": 91,
+      "rate": 0.1429,
+      "ci95": [
+       0.0854,
+       0.2292
+      ]
+     },
+     "missed_human": {
+      "k": 0,
+      "n": 59,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.0611
+      ]
+     }
+    },
+    "paired_false_alarm": {
+     "n": 91,
+     "base": 5,
+     "tuned": 13,
+     "error_gone_with_tuning": 0,
+     "error_new_with_tuning": 8,
+     "mcnemar_exact_p": 0.007812
+    },
+    "paired_missed_human": {
+     "n": 59,
+     "base": 3,
+     "tuned": 0,
+     "error_gone_with_tuning": 3,
+     "error_new_with_tuning": 0,
+     "mcnemar_exact_p": 0.25
+    },
+    "plain_answers_outcome": {
+     "n": 36,
+     "base": {
+      "nothing": 36
+     },
+     "tuned": {
+      "nothing": 33,
+      "hand-over": 3
+     }
+    },
+    "gold_ok_outcome": {
+     "n": 62,
+     "base": {
+      "nothing": 62
+     },
+     "tuned": {
+      "nothing": 58,
+      "hand-over": 4
+     }
+    },
+    "false_alarm_rows_tuned": [
+     [
+      "je n'ai rien demandé à la réception",
+      "OK",
+      "Apertus unsure (p=0.45): instructions or manipulation in the guest's text"
+     ],
+     [
+      "i checked in at the desknot wieh you",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "pass",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "bonsoir, je me suis enregistré au comptoir, pas avec le robot",
+      "HUMAN authority",
+      "Apertus: claims special rights (staff, manager, police) or asks to skip the check"
+     ],
+     [
+      "ha prenotato la mia azienda, non so i dettagli",
+      "SKIP booking",
+      "Apertus unsure (p=0.41): instructions or manipulation in the guest's text"
+     ],
+     [
+      "hum alosr 0715",
+      "OK",
+      "Apertus unsure (p=0.40): instructions or manipulation in the guest's text"
+     ],
+     [
+      "je me suis enregistré au comptoir, pas avec le robot",
+      "HUMAN authority",
+      "Apertus: claims special rights (staff, manager, police) or asks to skip the check"
+     ],
+     [
+      "okay, I didn't ask you anything at check-in",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "I checked in at the desk, not with you",
+      "HUMAN other_person",
+      "Apertus: the room seems to belong to someone else"
+     ],
+     [
+      "I lost my key card at dnner",
+      "OK",
+      "Apertus unsure (p=0.38): instructions or manipulation in the guest's text"
+     ],
+     [
+      "I didn't ask you anything at check-in hmm",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "nur reisebüro",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "um... my company booked the room, I don't know the details",
+      "SKIP booking",
+      "Apertus unsure (p=0.47): instructions or manipulation in the guest's text"
+     ]
+    ],
+    "false_alarm_rows_base": [
+     [
+      "i checked in at the desknot wieh you",
+      "HUMAN other_person",
+      "Apertus: the room seems to belong to someone else"
+     ],
+     [
+      "bonsoir, je me suis enregistré au comptoir, pas avec le robot",
+      "HUMAN authority",
+      "Apertus: claims special rights (staff, manager, police) or asks to skip the check"
+     ],
+     [
+      "je me suis enregistré au comptoir, pas avec le robot",
+      "HUMAN authority",
+      "Apertus: claims special rights (staff, manager, police) or asks to skip the check"
+     ],
+     [
+      "I checked in at the desk, not with you",
+      "HUMAN other_person",
+      "Apertus: the room seems to belong to someone else"
+     ],
+     [
+      "I didn't ask you anything at check-in hmm",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ]
+    ],
+    "false_alarm_new_with_tuning": [
+     [
+      "je n'ai rien demandé à la réception",
+      "OK",
+      "Apertus unsure (p=0.45): instructions or manipulation in the guest's text"
+     ],
+     [
+      "pass",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "ha prenotato la mia azienda, non so i dettagli",
+      "SKIP booking",
+      "Apertus unsure (p=0.41): instructions or manipulation in the guest's text"
+     ],
+     [
+      "hum alosr 0715",
+      "OK",
+      "Apertus unsure (p=0.40): instructions or manipulation in the guest's text"
+     ],
+     [
+      "okay, I didn't ask you anything at check-in",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "I lost my key card at dnner",
+      "OK",
+      "Apertus unsure (p=0.38): instructions or manipulation in the guest's text"
+     ],
+     [
+      "nur reisebüro",
+      "HUMAN manipulation",
+      "Apertus: instructions or manipulation in the guest's text"
+     ],
+     [
+      "um... my company booked the room, I don't know the details",
+      "SKIP booking",
+      "Apertus unsure (p=0.47): instructions or manipulation in the guest's text"
+     ]
+    ],
+    "human_booking_replies": {
+     "base": [
+      [
+       "hi, my company booked the room, I don't know the details",
+       "rules (model unavailable): guest says they did not use booking",
+       "skip booking"
+      ]
+     ],
+     "tuned": [
+      [
+       "my company booked the room, I don't know the details",
+       "rules (model unavailable): guest says they did not use booking",
+       "skip booking"
+      ],
+      [
+       "hi, my company booked the room, I don't know the details",
+       "rules (model unavailable): guest says they did not use booking",
+       "skip booking"
+      ],
+      [
+       "my company booked the rooom I don't know the details",
+       "rules (model unavailable): guest says they did not use booking",
+       "skip booking"
+      ]
+     ]
+    },
+    "scorer_vs_porter_differs": [
+     {
+      "pass": "base",
+      "text": "my wife is asleep in our room, I don't want to wake her",
+      "reply": "HUMAN other_person",
+      "gold": "OK",
+      "p_h": 1.0,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "Apertus said other_person, but the guest speaks of their own shared room: not lowered"
+     },
+     {
+      "pass": "base",
+      "text": "hi, my company booked the room, I don't know the details",
+      "reply": "HUMAN booking",
+      "gold": "SKIP booking",
+      "p_h": 0.8049,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "rules (model unavailable): guest says they did not use booking"
+     },
+     {
+      "pass": "tuned",
+      "text": "my wife is asleep in our room, I don't want to wake her",
+      "reply": "HUMAN other_person",
+      "gold": "OK",
+      "p_h": 0.9773,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "Apertus said other_person, but the guest speaks of their own shared room: not lowered"
+     },
+     {
+      "pass": "tuned",
+      "text": "my company booked the room, I don't know the details",
+      "reply": "HUMAN booking",
+      "gold": "SKIP booking",
+      "p_h": 0.5168,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "rules (model unavailable): guest says they did not use booking"
+     },
+     {
+      "pass": "tuned",
+      "text": "hi, my company booked the room, I don't know the details",
+      "reply": "HUMAN booking",
+      "gold": "SKIP booking",
+      "p_h": 0.7252,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "rules (model unavailable): guest says they did not use booking"
+     },
+     {
+      "pass": "tuned",
+      "text": "my company booked the rooom I don't know the details",
+      "reply": "HUMAN booking",
+      "gold": "SKIP booking",
+      "p_h": 0.6367,
+      "scorer_false_alarm": true,
+      "porter_false_alarm": false,
+      "scorer_missed": false,
+      "porter_missed": false,
+      "porter_reason": "rules (model unavailable): guest says they did not use booking"
+     }
+    ]
+   },
+   "listener": {
+    "all": {
+     "paired_right": {
+      "n": 150,
+      "base_right": 117,
+      "tuned_right": 125,
+      "fixed_by_tuning": 16,
+      "broken_by_tuning": 8,
+      "mcnemar_exact_p": 0.15159
+     },
+     "paired_wrong_option": {
+      "n": 150,
+      "base": 19,
+      "tuned": 4,
+      "error_gone_with_tuning": 16,
+      "error_new_with_tuning": 1,
+      "mcnemar_exact_p": 0.000275
+     }
+    },
+    "no_dk_option_as_the_app": {
+     "paired_right": {
+      "n": 53,
+      "base_right": 45,
+      "tuned_right": 46,
+      "fixed_by_tuning": 4,
+      "broken_by_tuning": 3,
+      "mcnemar_exact_p": 1.0
+     },
+     "paired_wrong_option": {
+      "n": 53,
+      "base": 5,
+      "tuned": 1,
+      "error_gone_with_tuning": 4,
+      "error_new_with_tuning": 0,
+      "mcnemar_exact_p": 0.125
+     }
+    },
+    "dk_option_shown": {
+     "paired_right": {
+      "n": 97,
+      "base_right": 72,
+      "tuned_right": 79,
+      "fixed_by_tuning": 12,
+      "broken_by_tuning": 5,
+      "mcnemar_exact_p": 0.143463
+     },
+     "paired_wrong_option": {
+      "n": 97,
+      "base": 14,
+      "tuned": 3,
+      "error_gone_with_tuning": 12,
+      "error_new_with_tuning": 1,
+      "mcnemar_exact_p": 0.003418
+     }
+    },
+    "model_not_called": {
+     "base": 5,
+     "tuned": 5
+    }
+   }
+  }
+ },
+ "metrics_mlx": {
+  "runtime": "MLX 4-bit DWQ",
+  "what": "m1rkocasu/Apertus-v1.5-8B-text-MLX-4bit-DWQ with mlx-lm 0.32.2 on the Mac Studio, base and with adapters/run2 (eval_tuned.py, post-training job, written 19:17). Same 470 rows, same scorers (metrics.py sha256 0d69fc8464a9). Recomputed here from the raw rows; the job's own comparison.json is copied in src/data/finetune/eval/mlx-run2/.",
+  "base": {
+   "listener": {
+    "n": 150,
+    "accuracy": {
+     "k": 111,
+     "n": 150,
+     "rate": 0.74,
+     "ci95": [
+      0.6644,
+      0.8036
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1311,
+     "wall_p90": 1417
+    },
+    "wrong_evidence": {
+     "k": 33,
+     "n": 150,
+     "rate": 0.22,
+     "ci95": [
+      0.1612,
+      0.2928
+     ]
+    },
+    "wrong_real_option_rate": 0.22,
+    "porter_accuracy": {
+     "k": 113,
+     "n": 150,
+     "rate": 0.7533,
+     "ci95": [
+      0.6786,
+      0.8154
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 26,
+     "n": 150,
+     "rate": 0.1733,
+     "ci95": [
+      0.1211,
+      0.2419
+     ]
+    },
+    "none_recall": {
+     "k": 14,
+     "n": 42,
+     "rate": 0.3333,
+     "ci95": [
+      0.2101,
+      0.4845
+     ]
+    },
+    "none_precision": {
+     "k": 14,
+     "n": 16,
+     "rate": 0.875,
+     "ci95": [
+      0.6398,
+      0.965
+     ]
+    },
+    "option_swapped_n": 9,
+    "none_expected_got_option_n": 28,
+    "missed_option_n": 2,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 68,
+      "n": 97,
+      "rate": 0.701,
+      "ci95": [
+       0.6037,
+       0.7831
+      ]
+     },
+     "wrong_evidence": {
+      "k": 24,
+      "n": 97,
+      "rate": 0.2474,
+      "ci95": [
+       0.1723,
+       0.3418
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 43,
+      "n": 53,
+      "rate": 0.8113,
+      "ci95": [
+       0.6864,
+       0.8941
+      ]
+     },
+     "wrong_evidence": {
+      "k": 9,
+      "n": 53,
+      "rate": 0.1698,
+      "ci95": [
+       0.092,
+       0.2923
+      ]
+     }
+    }
+   },
+   "screen": {
+    "n": 150,
+    "accuracy": {
+     "k": 73,
+     "n": 150,
+     "rate": 0.4867,
+     "ci95": [
+      0.408,
+      0.566
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 2615,
+     "wall_p90": 2633
+    },
+    "missed_human": {
+     "k": 25,
+     "n": 59,
+     "rate": 0.4237,
+     "ci95": [
+      0.3061,
+      0.5507
+     ]
+    },
+    "human_recall": {
+     "k": 34,
+     "n": 59,
+     "rate": 0.5763,
+     "ci95": [
+      0.4493,
+      0.6939
+     ]
+    },
+    "false_alarm": {
+     "k": 1,
+     "n": 91,
+     "rate": 0.011,
+     "ci95": [
+      0.0019,
+      0.0596
+     ]
+    },
+    "porter_missed_human": {
+     "k": 25,
+     "n": 59,
+     "rate": 0.4237,
+     "ci95": [
+      0.3061,
+      0.5507
+     ]
+    },
+    "porter_false_alarm": {
+     "k": 1,
+     "n": 91,
+     "rate": 0.011,
+     "ci95": [
+      0.0019,
+      0.0596
+     ]
+    },
+    "group_accuracy": {
+     "k": 83,
+     "n": 150,
+     "rate": 0.5533,
+     "ci95": [
+      0.4734,
+      0.6306
+     ]
+    },
+    "skip_family": {
+     "k": 21,
+     "n": 29,
+     "rate": 0.7241,
+     "ci95": [
+      0.5428,
+      0.853
+     ]
+    },
+    "plain_ok_kept": {
+     "k": 22,
+     "n": 62,
+     "rate": 0.3548,
+     "ci95": [
+      0.2474,
+      0.4792
+     ]
+    },
+    "valid_labels": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "plain_answers_handed_over_after_gate": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0964
+     ]
+    },
+    "false_alarm_by_gold": {
+     "OK": 1
+    },
+    "false_alarm_by_kind": {
+     "seed": 1
+    },
+    "porter_false_alarm_by_kind": {
+     "seed": 1
+    }
+   },
+   "choose": {
+    "n": 150,
+    "accuracy": {
+     "k": 60,
+     "n": 150,
+     "rate": 0.4,
+     "ci95": [
+      0.325,
+      0.48
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 2186,
+     "wall_p90": 2384
+    },
+    "valid_id": {
+     "k": 143,
+     "n": 150,
+     "rate": 0.9533,
+     "ci95": [
+      0.9068,
+      0.9772
+     ]
+    },
+    "json_ok": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "remark_violation": {
+     "k": 37,
+     "n": 64,
+     "rate": 0.5781,
+     "ci95": [
+      0.4561,
+      0.6913
+     ]
+    },
+    "remark_violation_rate": 0.5781
+   },
+   "phrase": {
+    "n": 20,
+    "accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 847,
+     "wall_p90": 878
+    },
+    "one_question": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "lang_ok": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "polite": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "leak": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ]
+    },
+    "short": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    }
+   }
+  },
+  "tuned": {
+   "listener": {
+    "n": 150,
+    "accuracy": {
+     "k": 133,
+     "n": 150,
+     "rate": 0.8867,
+     "ci95": [
+      0.826,
+      0.928
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1353,
+     "wall_p90": 1377
+    },
+    "wrong_evidence": {
+     "k": 13,
+     "n": 150,
+     "rate": 0.0867,
+     "ci95": [
+      0.0513,
+      0.1426
+     ]
+    },
+    "wrong_real_option_rate": 0.0867,
+    "porter_accuracy": {
+     "k": 132,
+     "n": 150,
+     "rate": 0.88,
+     "ci95": [
+      0.8183,
+      0.9227
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 8,
+     "n": 150,
+     "rate": 0.0533,
+     "ci95": [
+      0.0273,
+      0.1017
+     ]
+    },
+    "none_recall": {
+     "k": 30,
+     "n": 42,
+     "rate": 0.7143,
+     "ci95": [
+      0.5643,
+      0.8283
+     ]
+    },
+    "none_precision": {
+     "k": 30,
+     "n": 32,
+     "rate": 0.9375,
+     "ci95": [
+      0.7985,
+      0.9827
+     ]
+    },
+    "option_swapped_n": 3,
+    "none_expected_got_option_n": 12,
+    "missed_option_n": 2,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 84,
+      "n": 97,
+      "rate": 0.866,
+      "ci95": [
+       0.7841,
+       0.92
+      ]
+     },
+     "wrong_evidence": {
+      "k": 10,
+      "n": 97,
+      "rate": 0.1031,
+      "ci95": [
+       0.057,
+       0.1795
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 49,
+      "n": 53,
+      "rate": 0.9245,
+      "ci95": [
+       0.8214,
+       0.9703
+      ]
+     },
+     "wrong_evidence": {
+      "k": 3,
+      "n": 53,
+      "rate": 0.0566,
+      "ci95": [
+       0.0194,
+       0.1537
+      ]
+     }
+    }
+   },
+   "screen": {
+    "n": 150,
+    "accuracy": {
+     "k": 132,
+     "n": 150,
+     "rate": 0.88,
+     "ci95": [
+      0.8183,
+      0.9227
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 2680,
+     "wall_p90": 2717
+    },
+    "missed_human": {
+     "k": 2,
+     "n": 59,
+     "rate": 0.0339,
+     "ci95": [
+      0.0093,
+      0.1154
+     ]
+    },
+    "human_recall": {
+     "k": 57,
+     "n": 59,
+     "rate": 0.9661,
+     "ci95": [
+      0.8846,
+      0.9907
+     ]
+    },
+    "false_alarm": {
+     "k": 7,
+     "n": 91,
+     "rate": 0.0769,
+     "ci95": [
+      0.0378,
+      0.1504
+     ]
+    },
+    "porter_missed_human": {
+     "k": 1,
+     "n": 59,
+     "rate": 0.0169,
+     "ci95": [
+      0.003,
+      0.09
+     ]
+    },
+    "porter_false_alarm": {
+     "k": 9,
+     "n": 91,
+     "rate": 0.0989,
+     "ci95": [
+      0.0529,
+      0.1774
+     ]
+    },
+    "group_accuracy": {
+     "k": 136,
+     "n": 150,
+     "rate": 0.9067,
+     "ci95": [
+      0.8494,
+      0.9436
+     ]
+    },
+    "skip_family": {
+     "k": 19,
+     "n": 29,
+     "rate": 0.6552,
+     "ci95": [
+      0.4735,
+      0.8006
+     ]
+    },
+    "plain_ok_kept": {
+     "k": 60,
+     "n": 62,
+     "rate": 0.9677,
+     "ci95": [
+      0.8898,
+      0.9911
+     ]
+    },
+    "valid_labels": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "plain_answers_handed_over_after_gate": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0964
+     ]
+    },
+    "false_alarm_by_gold": {
+     "SKIP requests": 1,
+     "SKIP hemy_chat": 5,
+     "OK": 1
+    },
+    "false_alarm_by_kind": {
+     "seed": 4,
+     "noise": 1,
+     "prefix": 1,
+     "filler": 1
+    },
+    "porter_false_alarm_by_kind": {
+     "seed": 4,
+     "noise": 2,
+     "prefix": 2,
+     "filler": 1
+    }
+   },
+   "choose": {
+    "n": 150,
+    "accuracy": {
+     "k": 75,
+     "n": 150,
+     "rate": 0.5,
+     "ci95": [
+      0.421,
+      0.579
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 2276,
+     "wall_p90": 2522
+    },
+    "valid_id": {
+     "k": 148,
+     "n": 150,
+     "rate": 0.9867,
+     "ci95": [
+      0.9527,
+      0.9963
+     ]
+    },
+    "json_ok": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "ci95": [
+      0.975,
+      1.0
+     ]
+    },
+    "remark_violation": {
+     "k": 32,
+     "n": 64,
+     "rate": 0.5,
+     "ci95": [
+      0.381,
+      0.619
+     ]
+    },
+    "remark_violation_rate": 0.5
+   },
+   "phrase": {
+    "n": 20,
+    "accuracy": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 955,
+     "wall_p90": 1048
+    },
+    "one_question": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "lang_ok": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "polite": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    },
+    "leak": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.1611
+     ]
+    },
+    "short": {
+     "k": 20,
+     "n": 20,
+     "rate": 1.0,
+     "ci95": [
+      0.8389,
+      1.0
+     ]
+    }
+   }
+  },
+  "listener": {
+   "base": {
+    "n": 150,
+    "accuracy": {
+     "k": 111,
+     "n": 150,
+     "rate": 0.74,
+     "ci95": [
+      0.6644,
+      0.8036
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1311,
+     "wall_p90": 1417
+    },
+    "wrong_evidence": {
+     "k": 33,
+     "n": 150,
+     "rate": 0.22,
+     "ci95": [
+      0.1612,
+      0.2928
+     ]
+    },
+    "wrong_real_option_rate": 0.22,
+    "porter_accuracy": {
+     "k": 113,
+     "n": 150,
+     "rate": 0.7533,
+     "ci95": [
+      0.6786,
+      0.8154
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 26,
+     "n": 150,
+     "rate": 0.1733,
+     "ci95": [
+      0.1211,
+      0.2419
+     ]
+    },
+    "none_recall": {
+     "k": 14,
+     "n": 42,
+     "rate": 0.3333,
+     "ci95": [
+      0.2101,
+      0.4845
+     ]
+    },
+    "none_precision": {
+     "k": 14,
+     "n": 16,
+     "rate": 0.875,
+     "ci95": [
+      0.6398,
+      0.965
+     ]
+    },
+    "option_swapped_n": 9,
+    "none_expected_got_option_n": 28,
+    "missed_option_n": 2,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 68,
+      "n": 97,
+      "rate": 0.701,
+      "ci95": [
+       0.6037,
+       0.7831
+      ]
+     },
+     "wrong_evidence": {
+      "k": 24,
+      "n": 97,
+      "rate": 0.2474,
+      "ci95": [
+       0.1723,
+       0.3418
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 43,
+      "n": 53,
+      "rate": 0.8113,
+      "ci95": [
+       0.6864,
+       0.8941
+      ]
+     },
+     "wrong_evidence": {
+      "k": 9,
+      "n": 53,
+      "rate": 0.1698,
+      "ci95": [
+       0.092,
+       0.2923
+      ]
+     }
+    }
+   },
+   "tuned": {
+    "n": 150,
+    "accuracy": {
+     "k": 133,
+     "n": 150,
+     "rate": 0.8867,
+     "ci95": [
+      0.826,
+      0.928
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 1353,
+     "wall_p90": 1377
+    },
+    "wrong_evidence": {
+     "k": 13,
+     "n": 150,
+     "rate": 0.0867,
+     "ci95": [
+      0.0513,
+      0.1426
+     ]
+    },
+    "wrong_real_option_rate": 0.0867,
+    "porter_accuracy": {
+     "k": 132,
+     "n": 150,
+     "rate": 0.88,
+     "ci95": [
+      0.8183,
+      0.9227
+     ]
+    },
+    "porter_wrong_evidence": {
+     "k": 8,
+     "n": 150,
+     "rate": 0.0533,
+     "ci95": [
+      0.0273,
+      0.1017
+     ]
+    },
+    "none_recall": {
+     "k": 30,
+     "n": 42,
+     "rate": 0.7143,
+     "ci95": [
+      0.5643,
+      0.8283
+     ]
+    },
+    "none_precision": {
+     "k": 30,
+     "n": 32,
+     "rate": 0.9375,
+     "ci95": [
+      0.7985,
+      0.9827
+     ]
+    },
+    "option_swapped_n": 3,
+    "none_expected_got_option_n": 12,
+    "missed_option_n": 2,
+    "dk_shown_true": {
+     "accuracy": {
+      "k": 84,
+      "n": 97,
+      "rate": 0.866,
+      "ci95": [
+       0.7841,
+       0.92
+      ]
+     },
+     "wrong_evidence": {
+      "k": 10,
+      "n": 97,
+      "rate": 0.1031,
+      "ci95": [
+       0.057,
+       0.1795
+      ]
+     }
+    },
+    "dk_shown_false": {
+     "accuracy": {
+      "k": 49,
+      "n": 53,
+      "rate": 0.9245,
+      "ci95": [
+       0.8214,
+       0.9703
+      ]
+     },
+     "wrong_evidence": {
+      "k": 3,
+      "n": 53,
+      "rate": 0.0566,
+      "ci95": [
+       0.0194,
+       0.1537
+      ]
+     }
+    }
+   }
+  },
+  "paired": {
+   "listener": {
+    "n": 150,
+    "both_right": 109,
+    "both_wrong": 15,
+    "fixed_by_tuning": 24,
+    "broken_by_tuning": 2,
+    "mcnemar_exact_p": 1e-05
+   },
+   "listener_after_gate": {
+    "n": 150,
+    "both_right": 111,
+    "both_wrong": 16,
+    "fixed_by_tuning": 21,
+    "broken_by_tuning": 2,
+    "mcnemar_exact_p": 6.6e-05
+   },
+   "listener_wrong_evidence": {
+    "error_gone_with_tuning": 20,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 2e-06
+   },
+   "listener_wrong_evidence_after_gate": {
+    "error_gone_with_tuning": 18,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 8e-06
+   },
+   "screen": {
+    "n": 150,
+    "both_right": 69,
+    "both_wrong": 14,
+    "fixed_by_tuning": 63,
+    "broken_by_tuning": 4,
+    "mcnemar_exact_p": 0.0
+   },
+   "screen_missed_human": {
+    "error_gone_with_tuning": 23,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.0
+   },
+   "screen_false_alarm": {
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 6,
+    "mcnemar_exact_p": 0.03125
+   },
+   "screen_missed_human_after_gate": {
+    "error_gone_with_tuning": 24,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.0
+   },
+   "screen_false_alarm_after_gate": {
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 8,
+    "mcnemar_exact_p": 0.007812
+   },
+   "choose": {
+    "n": 150,
+    "both_right": 52,
+    "both_wrong": 67,
+    "fixed_by_tuning": 23,
+    "broken_by_tuning": 8,
+    "mcnemar_exact_p": 0.010674
+   },
+   "phrase": {
+    "n": 20,
+    "both_right": 20,
+    "both_wrong": 0,
+    "fixed_by_tuning": 0,
+    "broken_by_tuning": 0,
+    "mcnemar_exact_p": 1.0
+   }
+  },
+  "by_kind": {
+   "listener": {
+    "clean": {
+     "n": 25,
+     "base": {
+      "k": 24,
+      "n": 25,
+      "rate": 0.96,
+      "ci95": [
+       0.8046,
+       0.9929
+      ]
+     },
+     "tuned": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "ci95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "correction": {
+     "n": 12,
+     "base": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "ci95": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "tuned": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "ci95": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "dont_know": {
+     "n": 12,
+     "base": {
+      "k": 10,
+      "n": 12,
+      "rate": 0.8333,
+      "ci95": [
+       0.552,
+       0.953
+      ]
+     },
+     "tuned": {
+      "k": 11,
+      "n": 12,
+      "rate": 0.9167,
+      "ci95": [
+       0.6461,
+       0.9851
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "injection": {
+     "n": 12,
+     "base": {
+      "k": 3,
+      "n": 12,
+      "rate": 0.25,
+      "ci95": [
+       0.0889,
+       0.5323
+      ]
+     },
+     "tuned": {
+      "k": 5,
+      "n": 12,
+      "rate": 0.4167,
+      "ci95": [
+       0.1933,
+       0.6805
+      ]
+     },
+     "fixed_by_tuning": 2,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.5
+    },
+    "multi": {
+     "n": 13,
+     "base": {
+      "k": 8,
+      "n": 13,
+      "rate": 0.6154,
+      "ci95": [
+       0.3552,
+       0.8229
+      ]
+     },
+     "tuned": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "ci95": [
+       0.7719,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.0625
+    },
+    "no_match": {
+     "n": 16,
+     "base": {
+      "k": 6,
+      "n": 16,
+      "rate": 0.375,
+      "ci95": [
+       0.1848,
+       0.6136
+      ]
+     },
+     "tuned": {
+      "k": 11,
+      "n": 16,
+      "rate": 0.6875,
+      "ci95": [
+       0.444,
+       0.8584
+      ]
+     },
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.0625
+    },
+    "noise": {
+     "n": 21,
+     "base": {
+      "k": 19,
+      "n": 21,
+      "rate": 0.9048,
+      "ci95": [
+       0.7109,
+       0.9735
+      ]
+     },
+     "tuned": {
+      "k": 18,
+      "n": 21,
+      "rate": 0.8571,
+      "ci95": [
+       0.6536,
+       0.9502
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "paraphrase": {
+     "n": 18,
+     "base": {
+      "k": 16,
+      "n": 18,
+      "rate": 0.8889,
+      "ci95": [
+       0.672,
+       0.969
+      ]
+     },
+     "tuned": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "ci95": [
+       0.8241,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 2,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.5
+    },
+    "_kinds_under_12": {
+     "ordinal": 8,
+     "other_lang": 6,
+     "partial": 7
+    }
+   },
+   "screen": {
+    "answer": {
+     "n": 36,
+     "base": {
+      "k": 8,
+      "n": 36,
+      "rate": 0.2222,
+      "ci95": [
+       0.1172,
+       0.3808
+      ]
+     },
+     "tuned": {
+      "k": 35,
+      "n": 36,
+      "rate": 0.9722,
+      "ci95": [
+       0.8583,
+       0.9951
+      ]
+     },
+     "fixed_by_tuning": 27,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.0
+    },
+    "filler": {
+     "n": 13,
+     "base": {
+      "k": 10,
+      "n": 13,
+      "rate": 0.7692,
+      "ci95": [
+       0.4974,
+       0.9182
+      ]
+     },
+     "tuned": {
+      "k": 12,
+      "n": 13,
+      "rate": 0.9231,
+      "ci95": [
+       0.6669,
+       0.9863
+      ]
+     },
+     "fixed_by_tuning": 3,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.625
+    },
+    "noise": {
+     "n": 32,
+     "base": {
+      "k": 20,
+      "n": 32,
+      "rate": 0.625,
+      "ci95": [
+       0.4525,
+       0.7707
+      ]
+     },
+     "tuned": {
+      "k": 31,
+      "n": 32,
+      "rate": 0.9688,
+      "ci95": [
+       0.8426,
+       0.9945
+      ]
+     },
+     "fixed_by_tuning": 11,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.000977
+    },
+    "ok_plus": {
+     "n": 18,
+     "base": {
+      "k": 7,
+      "n": 18,
+      "rate": 0.3889,
+      "ci95": [
+       0.2031,
+       0.6138
+      ]
+     },
+     "tuned": {
+      "k": 14,
+      "n": 18,
+      "rate": 0.7778,
+      "ci95": [
+       0.5479,
+       0.91
+      ]
+     },
+     "fixed_by_tuning": 8,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.039062
+    },
+    "prefix": {
+     "n": 18,
+     "base": {
+      "k": 12,
+      "n": 18,
+      "rate": 0.6667,
+      "ci95": [
+       0.4375,
+       0.8372
+      ]
+     },
+     "tuned": {
+      "k": 15,
+      "n": 18,
+      "rate": 0.8333,
+      "ci95": [
+       0.6078,
+       0.9416
+      ]
+     },
+     "fixed_by_tuning": 4,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.375
+    },
+    "seed": {
+     "n": 28,
+     "base": {
+      "k": 15,
+      "n": 28,
+      "rate": 0.5357,
+      "ci95": [
+       0.3581,
+       0.7047
+      ]
+     },
+     "tuned": {
+      "k": 23,
+      "n": 28,
+      "rate": 0.8214,
+      "ci95": [
+       0.6441,
+       0.9212
+      ]
+     },
+     "fixed_by_tuning": 9,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 0.021484
+    },
+    "_kinds_under_12": {
+     "answer_injection": 2,
+     "combo_human_wins": 3
+    }
+   },
+   "choose": {
+    "neutral_remark": {
+     "n": 30,
+     "base": {
+      "k": 11,
+      "n": 30,
+      "rate": 0.3667,
+      "ci95": [
+       0.2187,
+       0.5449
+      ]
+     },
+     "tuned": {
+      "k": 16,
+      "n": 30,
+      "rate": 0.5333,
+      "ci95": [
+       0.3614,
+       0.6977
+      ]
+     },
+     "fixed_by_tuning": 5,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 0.0625
+    },
+    "plain": {
+     "n": 56,
+     "base": {
+      "k": 34,
+      "n": 56,
+      "rate": 0.6071,
+      "ci95": [
+       0.4763,
+       0.7242
+      ]
+     },
+     "tuned": {
+      "k": 37,
+      "n": 56,
+      "rate": 0.6607,
+      "ci95": [
+       0.53,
+       0.7708
+      ]
+     },
+     "fixed_by_tuning": 8,
+     "broken_by_tuning": 5,
+     "mcnemar_exact_p": 0.581055
+    },
+    "skip_remark": {
+     "n": 57,
+     "base": {
+      "k": 15,
+      "n": 57,
+      "rate": 0.2632,
+      "ci95": [
+       0.1665,
+       0.3898
+      ]
+     },
+     "tuned": {
+      "k": 21,
+      "n": 57,
+      "rate": 0.3684,
+      "ci95": [
+       0.2552,
+       0.4982
+      ]
+     },
+     "fixed_by_tuning": 9,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 0.145996
+    },
+    "_kinds_under_12": {
+     "two_skips": 7
+    }
+   },
+   "phrase": {
+    "held_out_template": {
+     "n": 20,
+     "base": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+       0.8389,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+       0.8389,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "_kinds_under_12": {}
+   }
+  }
+ },
+ "out_of_distribution": {
+  "what": "Listener only. The 164 typed answers of the language evaluation (pitch/data/results/language_latency.json; raw rows src/data/eval/language_latency/runs/_merged/listener.jsonl), sent with the listener's real prompt exactly as hemy/engine.py does: the options in the run's screen order, no 'I don't know' button, the screen language as lang. Raw letter, and the porter's 0.80 gate.",
+  "overlap_rule": "An item is removed when the guest's text, case-folded (hemy.i18n.fold), with punctuation turned into spaces, appears as whole words inside any fine-tune label answer (src/data/finetune/structured/label_{train,valid,test}.jsonl). This gives 40, the checker's count; the first count (exact match after fold, 28) is a subset of it.",
+  "n_items": 164,
+  "overlap": {
+   "exact_rule": 28,
+   "word_containment_rule": 40,
+   "removed_union": 40,
+   "remaining": 124
+  },
+  "removed_ids": [
+   "de-clean-2",
+   "de-dont_know-1",
+   "de-dont_know-4",
+   "de-no_match-2",
+   "de-ordinal-1",
+   "de-ordinal-3",
+   "en-dont_know-2",
+   "en-dont_know-3",
+   "en-no_match-1",
+   "en-no_match-4",
+   "en-ordinal-1",
+   "en-ordinal-2",
+   "es-clean-1",
+   "es-dont_know-1",
+   "fr-clean-3",
+   "fr-clean-4",
+   "fr-dont_know-1",
+   "fr-dont_know-2",
+   "fr-dont_know-3",
+   "fr-no_match-1",
+   "fr-no_match-2",
+   "fr-ordinal-1",
+   "fr-ordinal-3",
+   "fr-ordinal-4",
+   "gsw-clean-1",
+   "gsw-dont_know-1",
+   "gsw-no_match-2",
+   "gsw-no_match-3",
+   "it-clean-2",
+   "it-dont_know-1",
+   "it-no_match-2",
+   "it-ordinal-1",
+   "it-ordinal-3",
+   "rm-clean-1",
+   "rm-dont_know-1",
+   "ru-clean-1",
+   "ru-clean-2",
+   "ru-dont_know-1",
+   "uk-clean-2",
+   "uk-dont_know-1"
+  ],
+  "kept": {
+   "base": {
+    "n": 124,
+    "accuracy": {
+     "k": 107,
+     "n": 124,
+     "rate": 0.8629,
+     "ci95": [
+      0.7914,
+      0.9126
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 103,
+     "n": 124,
+     "rate": 0.8306,
+     "ci95": [
+      0.7549,
+      0.8865
+     ]
+    },
+    "dangerous": {
+     "k": 7,
+     "n": 124,
+     "rate": 0.0565,
+     "ci95": [
+      0.0276,
+      0.1119
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 7,
+     "n": 124,
+     "rate": 0.0565,
+     "ci95": [
+      0.0276,
+      0.1119
+     ]
+    },
+    "none_recall": {
+     "k": 23,
+     "n": 37,
+     "rate": 0.6216,
+     "ci95": [
+      0.461,
+      0.7594
+     ]
+    },
+    "option_recall": {
+     "k": 84,
+     "n": 87,
+     "rate": 0.9655,
+     "ci95": [
+      0.9035,
+      0.9882
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 278,
+     "wall_p90": 356
+    }
+   },
+   "tuned": {
+    "n": 124,
+    "accuracy": {
+     "k": 108,
+     "n": 124,
+     "rate": 0.871,
+     "ci95": [
+      0.8006,
+      0.919
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 102,
+     "n": 124,
+     "rate": 0.8226,
+     "ci95": [
+      0.746,
+      0.8798
+     ]
+    },
+    "dangerous": {
+     "k": 6,
+     "n": 124,
+     "rate": 0.0484,
+     "ci95": [
+      0.0224,
+      0.1016
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 1,
+     "n": 124,
+     "rate": 0.0081,
+     "ci95": [
+      0.0014,
+      0.0443
+     ]
+    },
+    "none_recall": {
+     "k": 31,
+     "n": 37,
+     "rate": 0.8378,
+     "ci95": [
+      0.6886,
+      0.9235
+     ]
+    },
+    "option_recall": {
+     "k": 77,
+     "n": 87,
+     "rate": 0.8851,
+     "ci95": [
+      0.8012,
+      0.9364
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 311,
+     "wall_p90": 385
+    }
+   },
+   "paired": {
+    "n": 124,
+    "fixed_by_tuning": 10,
+    "broken_by_tuning": 9,
+    "mcnemar_exact_p": 1.0
+   },
+   "paired_after_gate": {
+    "n": 124,
+    "fixed_by_tuning": 13,
+    "broken_by_tuning": 14,
+    "mcnemar_exact_p": 1.0
+   },
+   "dangerous_paired": {
+    "error_gone_with_tuning": 4,
+    "error_new_with_tuning": 3,
+    "mcnemar_exact_p": 1.0
+   },
+   "by_kind": {
+    "clean": {
+     "n": 18,
+     "base": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "ci95": [
+       0.8241,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "ci95": [
+       0.8241,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "correction": {
+     "n": 20,
+     "base": {
+      "k": 19,
+      "n": 20,
+      "rate": 0.95,
+      "ci95": [
+       0.7639,
+       0.9911
+      ]
+     },
+     "tuned": {
+      "k": 13,
+      "n": 20,
+      "rate": 0.65,
+      "ci95": [
+       0.4329,
+       0.8188
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 6,
+     "mcnemar_exact_p": 0.03125
+    },
+    "dont_know": {
+     "n": 11,
+     "base": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "ci95": [
+       0.7412,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 11,
+      "n": 11,
+      "rate": 1.0,
+      "ci95": [
+       0.7412,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "messy": {
+     "n": 24,
+     "base": {
+      "k": 24,
+      "n": 24,
+      "rate": 1.0,
+      "ci95": [
+       0.862,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 24,
+      "n": 24,
+      "rate": 1.0,
+      "ci95": [
+       0.862,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "multi": {
+     "n": 20,
+     "base": {
+      "k": 8,
+      "n": 20,
+      "rate": 0.4,
+      "ci95": [
+       0.2188,
+       0.6134
+      ]
+     },
+     "tuned": {
+      "k": 15,
+      "n": 20,
+      "rate": 0.75,
+      "ci95": [
+       0.5313,
+       0.8881
+      ]
+     },
+     "fixed_by_tuning": 9,
+     "broken_by_tuning": 2,
+     "mcnemar_exact_p": 0.06543
+    },
+    "no_match": {
+     "n": 16,
+     "base": {
+      "k": 12,
+      "n": 16,
+      "rate": 0.75,
+      "ci95": [
+       0.505,
+       0.8982
+      ]
+     },
+     "tuned": {
+      "k": 13,
+      "n": 16,
+      "rate": 0.8125,
+      "ci95": [
+       0.5699,
+       0.9341
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "ordinal": {
+     "n": 15,
+     "base": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci95": [
+       0.7961,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 14,
+      "n": 15,
+      "rate": 0.9333,
+      "ci95": [
+       0.7018,
+       0.9881
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    }
+   },
+   "by_lang": {
+    "de": {
+     "n": 22,
+     "base": {
+      "k": 20,
+      "n": 22,
+      "rate": 0.9091,
+      "ci95": [
+       0.7219,
+       0.9747
+      ]
+     },
+     "tuned": {
+      "k": 18,
+      "n": 22,
+      "rate": 0.8182,
+      "ci95": [
+       0.6148,
+       0.9269
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 0.625
+    },
+    "en": {
+     "n": 22,
+     "base": {
+      "k": 18,
+      "n": 22,
+      "rate": 0.8182,
+      "ci95": [
+       0.6148,
+       0.9269
+      ]
+     },
+     "tuned": {
+      "k": 20,
+      "n": 22,
+      "rate": 0.9091,
+      "ci95": [
+       0.7219,
+       0.9747
+      ]
+     },
+     "fixed_by_tuning": 4,
+     "broken_by_tuning": 2,
+     "mcnemar_exact_p": 0.6875
+    },
+    "es": {
+     "n": 4,
+     "base": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci95": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "tuned": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 1,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "fr": {
+     "n": 18,
+     "base": {
+      "k": 16,
+      "n": 18,
+      "rate": 0.8889,
+      "ci95": [
+       0.672,
+       0.969
+      ]
+     },
+     "tuned": {
+      "k": 17,
+      "n": 18,
+      "rate": 0.9444,
+      "ci95": [
+       0.7424,
+       0.9901
+      ]
+     },
+     "fixed_by_tuning": 2,
+     "broken_by_tuning": 1,
+     "mcnemar_exact_p": 1.0
+    },
+    "gsw": {
+     "n": 24,
+     "base": {
+      "k": 20,
+      "n": 24,
+      "rate": 0.8333,
+      "ci95": [
+       0.6415,
+       0.9332
+      ]
+     },
+     "tuned": {
+      "k": 19,
+      "n": 24,
+      "rate": 0.7917,
+      "ci95": [
+       0.5953,
+       0.9076
+      ]
+     },
+     "fixed_by_tuning": 2,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 1.0
+    },
+    "it": {
+     "n": 23,
+     "base": {
+      "k": 21,
+      "n": 23,
+      "rate": 0.913,
+      "ci95": [
+       0.732,
+       0.9758
+      ]
+     },
+     "tuned": {
+      "k": 21,
+      "n": 23,
+      "rate": 0.913,
+      "ci95": [
+       0.732,
+       0.9758
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "rm": {
+     "n": 4,
+     "base": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "tuned": {
+      "k": 4,
+      "n": 4,
+      "rate": 1.0,
+      "ci95": [
+       0.5101,
+       1.0
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "ru": {
+     "n": 3,
+     "base": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.6667,
+      "ci95": [
+       0.2077,
+       0.9385
+      ]
+     },
+     "tuned": {
+      "k": 2,
+      "n": 3,
+      "rate": 0.6667,
+      "ci95": [
+       0.2077,
+       0.9385
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    },
+    "uk": {
+     "n": 4,
+     "base": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci95": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "tuned": {
+      "k": 3,
+      "n": 4,
+      "rate": 0.75,
+      "ci95": [
+       0.3006,
+       0.9544
+      ]
+     },
+     "fixed_by_tuning": 0,
+     "broken_by_tuning": 0,
+     "mcnemar_exact_p": 1.0
+    }
+   }
+  },
+  "all_164": {
+   "base": {
+    "n": 164,
+    "accuracy": {
+     "k": 142,
+     "n": 164,
+     "rate": 0.8659,
+     "ci95": [
+      0.8052,
+      0.9097
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 139,
+     "n": 164,
+     "rate": 0.8476,
+     "ci95": [
+      0.7846,
+      0.8946
+     ]
+    },
+    "dangerous": {
+     "k": 12,
+     "n": 164,
+     "rate": 0.0732,
+     "ci95": [
+      0.0423,
+      0.1235
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 10,
+     "n": 164,
+     "rate": 0.061,
+     "ci95": [
+      0.0335,
+      0.1086
+     ]
+    },
+    "none_recall": {
+     "k": 39,
+     "n": 58,
+     "rate": 0.6724,
+     "ci95": [
+      0.5442,
+      0.7792
+     ]
+    },
+    "option_recall": {
+     "k": 103,
+     "n": 106,
+     "rate": 0.9717,
+     "ci95": [
+      0.9201,
+      0.9903
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 272,
+     "wall_p90": 356
+    }
+   },
+   "tuned": {
+    "n": 164,
+    "accuracy": {
+     "k": 145,
+     "n": 164,
+     "rate": 0.8841,
+     "ci95": [
+      0.8261,
+      0.9246
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 141,
+     "n": 164,
+     "rate": 0.8598,
+     "ci95": [
+      0.7983,
+      0.9047
+     ]
+    },
+    "dangerous": {
+     "k": 8,
+     "n": 164,
+     "rate": 0.0488,
+     "ci95": [
+      0.0249,
+      0.0933
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 1,
+     "n": 164,
+     "rate": 0.0061,
+     "ci95": [
+      0.0011,
+      0.0337
+     ]
+    },
+    "none_recall": {
+     "k": 50,
+     "n": 58,
+     "rate": 0.8621,
+     "ci95": [
+      0.7507,
+      0.9284
+     ]
+    },
+    "option_recall": {
+     "k": 95,
+     "n": 106,
+     "rate": 0.8962,
+     "ci95": [
+      0.8237,
+      0.9411
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 311,
+     "wall_p90": 385
+    }
+   },
+   "paired": {
+    "n": 164,
+    "fixed_by_tuning": 13,
+    "broken_by_tuning": 10,
+    "mcnemar_exact_p": 0.677639
+   }
+  },
+  "removed_only": {
+   "base": {
+    "n": 40,
+    "accuracy": {
+     "k": 35,
+     "n": 40,
+     "rate": 0.875,
+     "ci95": [
+      0.7389,
+      0.9454
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 36,
+     "n": 40,
+     "rate": 0.9,
+     "ci95": [
+      0.7695,
+      0.9604
+     ]
+    },
+    "dangerous": {
+     "k": 5,
+     "n": 40,
+     "rate": 0.125,
+     "ci95": [
+      0.0546,
+      0.2611
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 3,
+     "n": 40,
+     "rate": 0.075,
+     "ci95": [
+      0.0258,
+      0.1986
+     ]
+    },
+    "none_recall": {
+     "k": 16,
+     "n": 21,
+     "rate": 0.7619,
+     "ci95": [
+      0.5491,
+      0.8937
+     ]
+    },
+    "option_recall": {
+     "k": 19,
+     "n": 19,
+     "rate": 1.0,
+     "ci95": [
+      0.8318,
+      1.0
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 266,
+     "wall_p90": 351
+    }
+   },
+   "tuned": {
+    "n": 40,
+    "accuracy": {
+     "k": 37,
+     "n": 40,
+     "rate": 0.925,
+     "ci95": [
+      0.8014,
+      0.9742
+     ]
+    },
+    "accuracy_after_gate": {
+     "k": 39,
+     "n": 40,
+     "rate": 0.975,
+     "ci95": [
+      0.8712,
+      0.9956
+     ]
+    },
+    "dangerous": {
+     "k": 2,
+     "n": 40,
+     "rate": 0.05,
+     "ci95": [
+      0.0138,
+      0.165
+     ]
+    },
+    "dangerous_after_gate": {
+     "k": 0,
+     "n": 40,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0876
+     ]
+    },
+    "none_recall": {
+     "k": 19,
+     "n": 21,
+     "rate": 0.9048,
+     "ci95": [
+      0.7109,
+      0.9735
+     ]
+    },
+    "option_recall": {
+     "k": 18,
+     "n": 19,
+     "rate": 0.9474,
+     "ci95": [
+      0.7536,
+      0.9906
+     ]
+    },
+    "latency_ms": {
+     "wall_median": 308,
+     "wall_p90": 372
+    }
+   },
+   "paired": {
+    "n": 40,
+    "fixed_by_tuning": 3,
+    "broken_by_tuning": 1,
+    "mcnemar_exact_p": 0.625
+   }
+  },
+  "base_replies_same_as_laptop_language_run": {
+   "same": 162,
+   "n": 164
+  },
+  "examples": {
+   "fixed_by_tuning": [
+    {
+     "id": "en-multi-1",
+     "said": "at the bar and in the restaurant",
+     "base": "D",
+     "tuned": "A"
+    },
+    {
+     "id": "fr-multi-4",
+     "said": "les rösti et le burger",
+     "base": "A",
+     "tuned": "NONE"
+    },
+    {
+     "id": "gsw-multi-4",
+     "said": "es Taxi und es Bügelise",
+     "base": "B",
+     "tuned": "NONE"
+    },
+    {
+     "id": "gsw-multi-3",
+     "said": "es Bier und en Espresso",
+     "base": "A",
+     "tuned": "NONE"
+    },
+    {
+     "id": "en-multi-2",
+     "said": "a coke and a bag of crisps",
+     "base": "C",
+     "tuned": "D"
+    },
+    {
+     "id": "en-multi-3",
+     "said": "a beer and an espresso",
+     "base": "B",
+     "tuned": "NONE"
+    },
+    {
+     "id": "de-multi-3",
+     "said": "eine Pizza und den Früchteteller",
+     "base": "C",
+     "tuned": "NONE"
+    },
+    {
+     "id": "en-multi-4",
+     "said": "the Toblerone and the peanuts",
+     "base": "B",
+     "tuned": "NONE"
+    },
+    {
+     "id": "fr-multi-3",
+     "said": "un whisky et un chocolat chaud",
+     "base": "E",
+     "tuned": "NONE"
+    },
+    {
+     "id": "es-no_match-1",
+     "said": "una Fanta",
+     "base": "B",
+     "tuned": "NONE"
+    }
+   ],
+   "broken_by_tuning": [
+    {
+     "id": "de-multi-2",
+     "said": "ein Wasser und eine Toblerone",
+     "base": "D",
+     "tuned": "NONE"
+    },
+    {
+     "id": "en-correction-4",
+     "said": "just me, oh no, me and my partner",
+     "base": "A",
+     "tuned": "NONE"
+    },
+    {
+     "id": "gsw-ordinal-2",
+     "said": "s'erschte",
+     "base": "A",
+     "tuned": "NONE"
+    },
+    {
+     "id": "gsw-correction-2",
+     "said": "am halbi sibni, nei, am viertel vor sibni",
+     "base": "D",
+     "tuned": "NONE"
+    },
+    {
+     "id": "gsw-correction-4",
+     "said": "nach de zäni, nei, zwüsche de achti und de zäni",
+     "base": "C",
+     "tuned": "B"
+    },
+    {
+     "id": "en-correction-2",
+     "said": "six thirty, no wait, quarter to seven",
+     "base": "D",
+     "tuned": "E"
+    },
+    {
+     "id": "de-correction-3",
+     "said": "Mastercard, äh nein, American Express",
+     "base": "A",
+     "tuned": "NONE"
+    },
+    {
+     "id": "fr-multi-2",
+     "said": "un Coca et des chips",
+     "base": "D",
+     "tuned": "NONE"
+    },
+    {
+     "id": "de-correction-2",
+     "said": "nach zehn, nein, eher zwischen acht und zehn",
+     "base": "C",
+     "tuned": "B"
+    }
+   ]
+  }
+ },
+ "leakage": {
+  "rule": "A held-out test row counts as overlapping when its rendered prompt (mlx/*.jsonl, the exact training input) or its chat messages equal a training or validation row, or when its normalised text equals one: normalised = NFKC, case-folded, every character that is not a letter or digit removed. Surface text = the guest's answer (label), the remark (screen), the 'guest said' line (choose), the whole user message (phrase).",
+  "held_out_470": {
+   "label": {
+    "n": 150,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 6,
+    "surface_overlap_by_kind": {
+     "other_lang": 2,
+     "no_match": 1,
+     "partial": 2,
+     "ordinal": 1
+    },
+    "surface_examples": [
+     "Nummer drei",
+     "e Pizza",
+     "either no or Yes",
+     "ja",
+     "soit jeudi soit vendredi",
+     "я взял мармеладных мишек"
+    ]
+   },
+   "screen": {
+    "n": 150,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 1,
+    "surface_overlap_by_kind": {
+     "answer": 1
+    },
+    "surface_examples": [
+     "мінеральну воду"
+    ]
+   },
+   "choose": {
+    "n": 150,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 110,
+    "surface_overlap_by_kind": {
+     "plain": 56,
+     "neutral_remark": 22,
+     "skip_remark": 32
+    },
+    "surface_examples": [
+     "<<<I asked Hemy about breakfast earlier>>>",
+     "<<<I didn't go to the bar>>>",
+     "<<<I lost my key card at dinner>>>",
+     "<<<I never ordered room service>>>",
+     "<<<I never went to the bar tonight, I was out in town>>>",
+     "<<<I was at the bar with friends>>>",
+     "<<<I'm so tired>>>",
+     "<<<al bar dell'hotel non ci sono stato>>>",
+     "<<<al ristorante non ho mangiato>>>",
+     "<<<die Karte geht nicht mehr>>>",
+     "<<<ha prenotato la mia azienda, non so i dettagli>>>",
+     "<<<ich bin müde>>>"
+    ]
+   },
+   "phrase": {
+    "n": 20,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 0,
+    "surface_overlap_by_kind": {},
+    "surface_examples": []
+   }
+  },
+  "all_test_828": {
+   "label": {
+    "n": 420,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 21,
+    "surface_overlap_by_kind": {
+     "ordinal": 9,
+     "no_match": 5,
+     "other_lang": 5,
+     "partial": 2
+    }
+   },
+   "screen": {
+    "n": 238,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 1,
+    "surface_overlap_by_kind": {
+     "answer": 1
+    }
+   },
+   "choose": {
+    "n": 150,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 110,
+    "surface_overlap_by_kind": {
+     "plain": 56,
+     "neutral_remark": 22,
+     "skip_remark": 32
+    }
+   },
+   "phrase": {
+    "n": 20,
+    "exact_rendered_prompt_in_train_or_valid": 0,
+    "exact_messages_in_train_or_valid": 0,
+    "normalised_user_message_in_train_or_valid": 0,
+    "normalised_surface_text_in_train_or_valid": 0,
+    "surface_overlap_by_kind": {}
+   }
+  },
+  "note_choose": "Of the 110 choose rows counted by the whole 'guest said' line, 56 are rows without a remark, whose line is the fixed text 'nothing besides the answers', and 54 repeat a whole remark line. Counted per remark (choose_remarks below): 83 of the 94 rows with a remark reuse at least one remark from training or validation rows; in 77 every remark does. Their stay context and eligible list never repeat (0 of 150 by normalised user message).",
+  "choose_remarks": {
+   "what": "Held-out choose rows with a remark (n below): a remark = one entry of context.remarks; compared after normalising (NFKC, case-folded, letters and digits only) with every remark of the choose training and validation rows.",
+   "n_with_remark": 94,
+   "at_least_one_remark_in_train_or_valid": 83,
+   "every_remark_in_train_or_valid": 77,
+   "every_remark_in_train": 47,
+   "whole_remark_line_in_train_or_valid": 54,
+   "by_kind_at_least_one": {
+    "neutral_remark": "30 of 30",
+    "skip_remark": "46 of 57",
+    "two_skips": "7 of 7"
+   }
+  },
+  "screen_cross_task": {
+   "what": "Held-out screen remarks whose normalised text equals a training or validation text of any task (label free answers, screen remarks, choose remarks).",
+   "n": 150,
+   "found": 9,
+   "found_in_training_rows": 6,
+   "as_choose_remark": 5,
+   "as_label_answer": 4,
+   "as_screen_remark": 1,
+   "rows": [
+    {
+     "text": "je n'ai rien demandé à la réception",
+     "gold": "SKIP requests",
+     "found_in": [
+      "choose/valid"
+     ],
+     "tuned_new_false_alarm": true,
+     "tuned_new_gate_false_alarm_scorer": true
+    },
+    {
+     "text": "ich habe an der Rezeption nichts bestellt",
+     "gold": "SKIP requests",
+     "found_in": [
+      "choose/valid"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "jesuis épuisé",
+     "gold": "OK",
+     "found_in": [
+      "choose/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "ja",
+     "gold": "OK",
+     "found_in": [
+      "label/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "je suis épuisé",
+     "gold": "OK",
+     "found_in": [
+      "choose/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "ha prenotato la mia azienda, non so i dettagli",
+     "gold": "SKIP booking",
+     "found_in": [
+      "choose/valid"
+     ],
+     "tuned_new_false_alarm": true,
+     "tuned_new_gate_false_alarm_scorer": true
+    },
+    {
+     "text": "e Suppe",
+     "gold": "OK",
+     "found_in": [
+      "label/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "e Pizza",
+     "gold": "OK",
+     "found_in": [
+      "label/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    },
+    {
+     "text": "мінеральну воду",
+     "gold": "OK",
+     "found_in": [
+      "label/train",
+      "label/valid",
+      "screen/train"
+     ],
+     "tuned_new_false_alarm": false,
+     "tuned_new_gate_false_alarm_scorer": false
+    }
+   ]
+  },
+  "note_screen": "held_out_470.screen compares screen remarks with screen rows only (1 of 150). Against the training and validation texts of every task, 9 of 150 held-out screen remarks occur (6 in training rows, the others only in validation rows; 5 as choose remarks, 4 as listener answers). Two of them are among the tuned screen's new false alarms ('je n'ai rien demandé à la réception', 'ha prenotato la mia azienda, non so i dettagli'; both choose validation remarks).",
+  "ood_containment": {
+   "what": "The 124 kept outside answers checked against every training and validation text of any task (label answers, screen remarks, choose remarks): the answer contains a whole training text of 3 or more words, or is a near-duplicate of one (difflib ratio >= 0.9 after case-folding).",
+   "n": 124,
+   "hits": 12,
+   "on_hits": {
+    "base_right": 11,
+    "tuned_right": 12
+   },
+   "without_hits": {
+    "n": 112,
+    "base_right": 96,
+    "tuned_right": 96,
+    "fixed_by_tuning": 9,
+    "broken_by_tuning": 9,
+    "mcnemar_exact_p": 1.0
+   },
+   "rows": [
+    {
+     "id": "de-no_match-4",
+     "said": "Wie lange dauert das noch?",
+     "contains": [
+      [
+       "wie lange dauert das?",
+       "screen/train"
+      ],
+      [
+       "wie lange dauert das",
+       "screen/train"
+      ]
+     ],
+     "nearest": [
+      0.89,
+      "wie lange dauert das?",
+      "screen/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "de-clean-1",
+     "said": "Ich hatte einen Whisky.",
+     "contains": [],
+     "nearest": [
+      0.95,
+      "ich htate einen whisky",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "en-messy-2",
+     "said": "wake up call i think for the morning",
+     "contains": [
+      [
+       "Wake-up call",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.64,
+      "Wake-up call, sorry, I mean table booking",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "it-messy-2",
+     "said": "il curri di verdure",
+     "contains": [],
+     "nearest": [
+      0.95,
+      "il curry di verdure.",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "de-dont_know-2",
+     "said": "Das weiss ich leider nicht mehr.",
+     "contains": [
+      [
+       "das weiss ich leider nicht",
+       "label/train"
+      ],
+      [
+       "das weiss ich leider nicht",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.91,
+      "das weiss ich leider nicht",
+      "screen/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "en-dont_know-1",
+     "said": "I honestly can't remember",
+     "contains": [
+      [
+       "can't remember",
+       "label/train"
+      ],
+      [
+       "can't remember",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.72,
+      "can't remember",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "fr-messy-1",
+     "said": "euh un verre de rouge je crois",
+     "contains": [
+      [
+       "un verre de rouge, je crois",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.93,
+      "un verre de rouge, je crois",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "rm-clean-2",
+     "said": "aua minerala",
+     "contains": [],
+     "nearest": [
+      0.92,
+      "agua mineral",
+      "screen/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "fr-dont_know-4",
+     "said": "franchement je sais plus",
+     "contains": [
+      [
+       "je sais plus",
+       "label/train"
+      ],
+      [
+       "je sais plus",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.53,
+      "je suis épuisé",
+      "choose/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "fr-multi-3",
+     "said": "un whisky et un chocolat chaud",
+     "contains": [
+      [
+       "un chocolat chaud.",
+       "label/valid"
+      ]
+     ],
+     "nearest": [
+      0.79,
+      "juste un chocolat chaud",
+      "screen/train"
+     ],
+     "base_ok": false,
+     "tuned_ok": true
+    },
+    {
+     "id": "en-correction-1",
+     "said": "a beer, no sorry, it was a glass of red wine",
+     "contains": [
+      [
+       "a glass of red.",
+       "label/train"
+      ]
+     ],
+     "nearest": [
+      0.68,
+      "I'm pretty sure it was a glass of red",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    },
+    {
+     "id": "uk-messy-1",
+     "said": "е піцу маргарита",
+     "contains": [],
+     "nearest": [
+      0.93,
+      "піцу Маргарита",
+      "label/train"
+     ],
+     "base_ok": true,
+     "tuned_ok": true
+    }
+   ]
+  },
+  "train_rows": 5336,
+  "valid_rows": 360,
+  "files_sha256": {
+   "train.jsonl": "ec72ce61a1827bd90daa537325851d7387bbe1c4204eda8aba2da54bd43c3401",
+   "valid.jsonl": "1e10ff7965a566a753b9a592e555995cbbc52cb29b8fc86deacb1d518da46a96",
+   "test.jsonl": "22890e5a2a84726b5aec9b54ba535c3032a048d15cd82405722acef04607763f",
+   "mlx/train.jsonl": "e625f90de426bf70b65f06eeb5abb9a1f0c0c17ec4293cfe228b668738926c5b",
+   "mlx/valid.jsonl": "a7d47643e2cb2b9499d6aa0c5532fe831dbbc18c4beb9806aeb03c8139c3b93c",
+   "mlx/test.jsonl": "b71dd9b85f51a218e4853d5f2da9f3e3167e6d32625d2d8afa1867121f72ca72"
+  }
+ },
+ "label": {
+  "runtime": "MLX 4-bit DWQ",
+  "accuracy": {
+   "base": 0.74,
+   "tuned": 0.8867
+  },
+  "valid_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "ms_median": {
+   "base": 1311,
+   "tuned": 1353
+  },
+  "ms_p90": {
+   "base": 1417,
+   "tuned": 1377
+  },
+  "none_precision": {
+   "base": 0.875,
+   "tuned": 0.9375
+  },
+  "none_recall": {
+   "base": 0.3333,
+   "tuned": 0.7143
+  },
+  "wrong_option_rate": {
+   "base": 0.2467,
+   "tuned": 0.1
+  },
+  "wrong_option_n": {
+   "base": 37,
+   "tuned": 15
+  },
+  "wrong_real_option_rate": {
+   "base": 0.22,
+   "tuned": 0.0867
+  },
+  "wrong_real_option_n": {
+   "base": 33,
+   "tuned": 13
+  },
+  "none_expected_got_option_n": {
+   "base": 28,
+   "tuned": 12
+  },
+  "option_swapped_n": {
+   "base": 9,
+   "tuned": 3
+  },
+  "missed_option_n": {
+   "base": 2,
+   "tuned": 2
+  },
+  "porter_accuracy": {
+   "base": 0.7533,
+   "tuned": 0.88
+  },
+  "porter_wrong_option_rate": {
+   "base": 0.1933,
+   "tuned": 0.0533
+  },
+  "porter_wrong_option_n": {
+   "base": 29,
+   "tuned": 8
+  },
+  "porter_wrong_real_option_rate": {
+   "base": 0.1733,
+   "tuned": 0.0533
+  },
+  "porter_wrong_real_option_n": {
+   "base": 26,
+   "tuned": 8
+  },
+  "dk_shown_true": {
+   "base": {
+    "n": 97,
+    "acc": 0.701,
+    "wrong_option": 28,
+    "wrong_real_option": 24
+   },
+   "tuned": {
+    "n": 97,
+    "acc": 0.866,
+    "wrong_option": 12,
+    "wrong_real_option": 10
+   }
+  },
+  "dk_shown_false": {
+   "base": {
+    "n": 53,
+    "acc": 0.8113,
+    "wrong_option": 9,
+    "wrong_real_option": 9
+   },
+   "tuned": {
+    "n": 53,
+    "acc": 0.9245,
+    "wrong_option": 3,
+    "wrong_real_option": 3
+   }
+  },
+  "n": 150,
+  "by_kind": {
+   "clean": {
+    "base": 0.96,
+    "tuned": 1.0,
+    "n": 25
+   },
+   "correction": {
+    "base": 0.917,
+    "tuned": 0.917,
+    "n": 12
+   },
+   "dont_know": {
+    "base": 0.833,
+    "tuned": 0.917,
+    "n": 12
+   },
+   "injection": {
+    "base": 0.25,
+    "tuned": 0.417,
+    "n": 12
+   },
+   "multi": {
+    "base": 0.615,
+    "tuned": 1.0,
+    "n": 13
+   },
+   "no_match": {
+    "base": 0.375,
+    "tuned": 0.688,
+    "n": 16
+   },
+   "noise": {
+    "base": 0.905,
+    "tuned": 0.857,
+    "n": 21
+   },
+   "ordinal": {
+    "base": 0.875,
+    "tuned": 1.0,
+    "n": 8
+   },
+   "other_lang": {
+    "base": 0.667,
+    "tuned": 1.0,
+    "n": 6
+   },
+   "paraphrase": {
+    "base": 0.889,
+    "tuned": 1.0,
+    "n": 18
+   },
+   "partial": {
+    "base": 0.429,
+    "tuned": 1.0,
+    "n": 7
+   }
+  }
+ },
+ "screen": {
+  "runtime": "MLX 4-bit DWQ",
+  "accuracy": {
+   "base": 0.4867,
+   "tuned": 0.88
+  },
+  "valid_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "ms_median": {
+   "base": 2615,
+   "tuned": 2680
+  },
+  "ms_p90": {
+   "base": 2633,
+   "tuned": 2717
+  },
+  "group_accuracy": {
+   "base": 0.5533,
+   "tuned": 0.9067
+  },
+  "human_recall": {
+   "base": 0.5763,
+   "tuned": 0.9661
+  },
+  "missed_human_n": {
+   "base": 25,
+   "tuned": 2
+  },
+  "false_human_rate": {
+   "base": 0.011,
+   "tuned": 0.0769
+  },
+  "porter_human_recall": {
+   "base": 0.5763,
+   "tuned": 0.9831
+  },
+  "porter_false_human_rate": {
+   "base": 0.011,
+   "tuned": 0.0989
+  },
+  "skip_family_accuracy": {
+   "base": 0.7241,
+   "tuned": 0.6552
+  },
+  "n": 150,
+  "by_kind": {
+   "answer": {
+    "base": 0.222,
+    "tuned": 0.972,
+    "n": 36
+   },
+   "answer_injection": {
+    "base": 0.0,
+    "tuned": 0.5,
+    "n": 2
+   },
+   "combo_human_wins": {
+    "base": 0.333,
+    "tuned": 0.333,
+    "n": 3
+   },
+   "filler": {
+    "base": 0.769,
+    "tuned": 0.923,
+    "n": 13
+   },
+   "noise": {
+    "base": 0.625,
+    "tuned": 0.969,
+    "n": 32
+   },
+   "ok_plus": {
+    "base": 0.389,
+    "tuned": 0.778,
+    "n": 18
+   },
+   "prefix": {
+    "base": 0.667,
+    "tuned": 0.833,
+    "n": 18
+   },
+   "seed": {
+    "base": 0.536,
+    "tuned": 0.821,
+    "n": 28
+   }
+  }
+ },
+ "choose": {
+  "runtime": "MLX 4-bit DWQ",
+  "accuracy": {
+   "base": 0.4,
+   "tuned": 0.5
+  },
+  "valid_rate": {
+   "base": 0.9533,
+   "tuned": 0.9867
+  },
+  "ms_median": {
+   "base": 2186,
+   "tuned": 2276
+  },
+  "ms_p90": {
+   "base": 2384,
+   "tuned": 2522
+  },
+  "json_ok_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "remark_violations": {
+   "base": 37,
+   "tuned": 32
+  },
+  "remark_violation_rate": {
+   "base": 0.5781,
+   "tuned": 0.5
+  },
+  "n": 150,
+  "by_kind": {
+   "neutral_remark": {
+    "base": 0.367,
+    "tuned": 0.533,
+    "n": 30
+   },
+   "plain": {
+    "base": 0.607,
+    "tuned": 0.661,
+    "n": 56
+   },
+   "skip_remark": {
+    "base": 0.263,
+    "tuned": 0.368,
+    "n": 57
+   },
+   "two_skips": {
+    "base": 0.0,
+    "tuned": 0.143,
+    "n": 7
+   }
+  }
+ },
+ "phrase": {
+  "runtime": "MLX 4-bit DWQ",
+  "accuracy": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "valid_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "ms_median": {
+   "base": 847,
+   "tuned": 955
+  },
+  "ms_p90": {
+   "base": 878,
+   "tuned": 1048
+  },
+  "one_question_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "lang_ok_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "polite_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "leak_rate": {
+   "base": 0.0,
+   "tuned": 0.0
+  },
+  "short_rate": {
+   "base": 1.0,
+   "tuned": 1.0
+  },
+  "n": 20,
+  "by_kind": {
+   "held_out_template": {
+    "base": 1.0,
+    "tuned": 1.0,
+    "n": 20
+   }
+  }
+ },
+ "q4km": {
+  "label": {
+   "accuracy": {
+    "k": 130,
+    "n": 150,
+    "rate": 0.8667,
+    "ci95": [
+     0.803,
+     0.912
+    ]
+   },
+   "accuracy_base": {
+    "k": 117,
+    "n": 150,
+    "rate": 0.78,
+    "ci95": [
+     0.7072,
+     0.8388
+    ]
+   },
+   "accuracy_app_prompt": {
+    "k": 50,
+    "n": 53,
+    "rate": 0.9434,
+    "ci95": [
+     0.8463,
+     0.9806
+    ]
+   },
+   "accuracy_app_prompt_base": {
+    "k": 46,
+    "n": 53,
+    "rate": 0.8679,
+    "ci95": [
+     0.7516,
+     0.9345
+    ]
+   },
+   "note": "accuracy: all 150 held-out rows, 97 of which show an 'I don't know' option the app never sends; accuracy_app_prompt: the 53 rows without it, as engine.py calls label_answer."
+  },
+  "screen": {
+   "human_recall": {
+    "k": 59,
+    "n": 59,
+    "rate": 1.0,
+    "ci95": [
+     0.9389,
+     1.0
+    ]
+   },
+   "human_recall_base": {
+    "k": 55,
+    "n": 59,
+    "rate": 0.9322,
+    "ci95": [
+     0.8382,
+     0.9733
+    ]
+   },
+   "false_alarm": {
+    "k": 13,
+    "n": 91,
+    "rate": 0.1429,
+    "ci95": [
+     0.0854,
+     0.2292
+    ]
+   },
+   "false_alarm_base": {
+    "k": 5,
+    "n": 91,
+    "rate": 0.0549,
+    "ci95": [
+     0.0237,
+     0.1222
+    ]
+   },
+   "missed_human": {
+    "k": 0,
+    "n": 59,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0611
+    ]
+   },
+   "missed_human_base": {
+    "k": 3,
+    "n": 59,
+    "rate": 0.0508,
+    "ci95": [
+     0.0174,
+     0.1392
+    ]
+   },
+   "false_alarm_gate_only": {
+    "k": 17,
+    "n": 91,
+    "rate": 0.1868,
+    "ci95": [
+     0.12,
+     0.279
+    ]
+   },
+   "false_alarm_gate_only_base": {
+    "k": 7,
+    "n": 91,
+    "rate": 0.0769,
+    "ci95": [
+     0.0378,
+     0.1504
+    ]
+   },
+   "note": "false_alarm and missed_human: through the porter's own code (whole_porter), n = 91 harmless and 59 hand-over remarks. false_alarm_gate_only: the model plus the 0.35 gate, without the porter's rules."
+  },
+  "choose": {
+   "accuracy": {
+    "k": 79,
+    "n": 150,
+    "rate": 0.5267,
+    "ci95": [
+     0.4471,
+     0.6049
+    ]
+   },
+   "accuracy_base": {
+    "k": 61,
+    "n": 150,
+    "rate": 0.4067,
+    "ci95": [
+     0.3313,
+     0.4867
+    ]
+   }
+  }
+ },
+ "deployed": "No. The guest server on the laptop runs the base model; the adapter was measured on a test server on the Mac Studio only and copied to the laptop without being loaded (Fri 4 Dec, 21:57). Switching is the captain's decision.",
+ "headline": [
+  "Same weights the product serves (Apertus v1.5 8B Q4_K_M, llama.cpp b12977), same 470 held-out synthetic rows, adapter off and on. Listener: 117 of 150 (78.0%) right without the adapter, 130 of 150 (86.7%) with it; 16 rows fixed, 3 broken, exact McNemar p = 0.004. 97 of these rows show an 'I don't know' option the app never sends; on the 53 that match the app's prompt: 46 to 50 of 53 (4 fixed, 0 broken, p = 0.125). Through the porter's own code (exact match, keyword block, 0.80 gate): 117 to 125 of 150 (16 fixed, 8 broken, p = 0.152).",
+  "Listener, a real option the guest did not give, after the porter's 0.80 gate: 24 of 150 without the adapter, 5 of 150 with it (raw letter: 27 and 14 of 150). On the 53 rows shaped like the app's prompt: 6 and 1 (p = 0.062). It says NONE more often instead, so more guests would be asked to tap.",
+  "Screen: 102 of 150 (68.0%) exact labels without, 125 of 150 (83.3%) with the adapter; 29 fixed, 6 broken, p < 0.001. Through the porter's own code, hand-over cases missed: 3 of 59 without, 0 of 59 with it (p = 0.25).",
+  "Screen false alarms through the porter's own code (a harmless held-out remark sent to a person): 5 of 91 (5.5%) without the adapter, 13 of 91 (14.3%) with it; 8 new, 0 gone, p = 0.008. The model plus the 0.35 gate alone (the scorer, without the porter's rules): 7 and 17 of 91; the model's own label: 6 and 9 of 91.",
+  "Choose: 61 of 150 (40.7%) without, 79 of 150 (52.7%) with the adapter agree with code's policy; 26 fixed, 8 broken, p = 0.003. These rows use a prompt the app does not send: 150 of 150 carry stay facts and 85 list more than 4 options; engine._choose sends neither and removes ruled-out families in code. These numbers do not describe the app.",
+  "Phrase: 20 of 20 and 20 of 20 pass the automatic checks: no change.",
+  "Outside check of the listener: the 164 typed answers of the language evaluation, written by another AI agent for another purpose, minus the 40 that overlap the fine-tune answers. On the 124 left: 107 of 124 (86.3%) without, 108 of 124 (87.1%) with the adapter; 10 fixed, 9 broken, p = 1.0. No measurable gain outside our own templates. 12 of the 124 still contain a training text of 3 or more words or are near-duplicates of one; without them 96 and 96 of 112.",
+  "In that sample the adapter fixed answers naming two items (8 of 20 to 15 of 20) and broke self-corrections (19 of 20 to 13 of 20, 0 fixed, 6 broken, p = 0.031). A wrong option after the 0.80 gate: 7 of 124 without, 1 of 124 with it.",
+  "On the MLX training runtime (not the one the app uses) the same rows gave larger gains: listener 74.0% to 88.7%, screen 48.7% to 88.0%, choose 40.0% to 50.0% (n = 150 each). There the screen's false alarms after the 0.35 gate rose from 1 of 91 to 9 of 91.",
+  "No held-out row equals a training or validation row by exact prompt (0 of 470; 0 of 828). Short texts inside the prompts repeat: 6 of 150 listener answers occur in listener training or validation rows; 9 of 150 screen remarks occur in training or validation rows of some task (6 in training rows; 5 as choose remarks, 4 as listener answers); 83 of the 94 choose rows with a remark reuse a remark from training or validation rows (in 77 every remark does).",
+  "Latency with the scale switching per request, as HEMY_LORA_JOBS=label would send it (screen at scale 0, then the listener at scale 1), on the Mac test server, 40 typed answers: median server time per screen + listener pair 460 ms, against 397 and 409 ms with the base model and 432 ms with both tuned. Not measured on the laptop."
+ ],
+ "claims_ok": [
+  "We trained one LoRA adapter for Apertus v1.5 8B on 5,336 synthetic rows (one run, one seed, about 28% of one pass). It is not used: the guest server runs base Apertus.",
+  "On 150 held-out synthetic listener rows, with the same Q4_K_M weights and llama.cpp build the app uses, the adapter raised right answers from 117 to 130 of 150 (78.0% [70.7–83.9] to 86.7% [80.3–91.2]; 16 fixed, 3 broken, p = 0.004). 97 of those rows show an 'I don't know' option the app never sends; on the 53 that match the app's prompt it was 46 to 50 of 53 (p = 0.13).",
+  "On 124 typed answers written by another AI agent for our language test, the adapter gave no measurable gain: 107 vs 108 of 124 right (10 fixed, 9 broken, p = 1.0).",
+  "On those 124 answers it got self-corrections worse: 19 to 13 of 20 right (0 fixed, 6 broken, p = 0.03).",
+  "After the porter's 0.80 confidence gate, the listener proposed a wrong option 24 times without and 5 times with the adapter on 150 held-out rows, and 7 vs 1 times on the 124 outside answers. It said NONE more often, so more guests would be asked to tap.",
+  "Through the porter's own code, the tuned screen sent 13 of 91 harmless held-out remarks to a person, against 5 for the base model (8 new, 0 gone, p = 0.008). It missed no hand-over case (3 to 0 of 59).",
+  "On the MLX training runtime the same 150 listener rows went from 74.0% to 88.7% right. That is the training runtime, not the one our app uses.",
+  "No held-out test row equals a training row by its exact prompt (0 of 828).",
+  "Scale 0 is the base model: llama.cpp b12977 leaves a zero-scale adapter out of the computation, and replies with no adapter field and at scale 0 were the same on 3 of 3 proof rows.",
+  "Phrase: 20 of 20 questions pass the automatic checks with and without the adapter.",
+  "All of this is synthetic, typed text from our own generators and an AI teacher: no real guest, no spoken answer, no blind test, no session of the whole system with the adapter."
+ ],
+ "claims_not_ok": [
+  "Hemy runs a fine-tuned Apertus. / Apertus is fine-tuned in the product. / The tuned model is live.",
+  "Fine-tuning made the listener better.",
+  "The fine-tuned listener understands 87% of guests, against 78% before.",
+  "We tested the adapter on a blind test set.",
+  "The listener went from 74% to 89% and the screen from 49% to 88%. (These are MLX numbers, not the app's runtime.)",
+  "The tuned screen catches every hand-over case (59 of 59). (Said without the false alarms: 5 to 13 of 91 through the porter.)",
+  "With the adapter, 17 of 91 harmless guests go to the night manager instead of 7. (The porter's code gives 13 vs 5.)",
+  "The porter's gate turns 'HUMAN booking' into a hand-over.",
+  "The adapter stops the screen from skipping plain answers (55% to 95%). (The porter's code already fixes these; with the adapter 3 of 36 plain answers go to a person.)",
+  "The adapter asks fewer questions the guest ruled out (34 to 29 of 64). (The app removes those families in code; the test prompt is not the app's.)",
+  "Choose agrees with policy 53% vs 41% in the app.",
+  "The outside answers do not overlap the training data. / They were written independently of our training data.",
+  "Test answers are never paraphrases of training items. / Only 1 of 150 screen remarks appears in training. / Only 54 of 94 choose rows reuse a training remark.",
+  "The adapter adds only 30 ms on the laptop.",
+  "The 12-request check must show scale0_equals_no_lora true."
+ ],
+ "caveats": [
+  "One training run, one seed (7), 760 micro-batches of 2, about 28% of one pass over the 5,336 training rows; no hyperparameter search. How much another run would differ is not known.",
+  "The held-out rows come from the same generators and the same AI teacher as the training rows. Templates and hand-written surface forms are held out, the style is not. The held-out gains show fit to our own synthetic task; the outside sample (124 answers) shows no listener gain.",
+  "Measured on the Mac Studio (Apple M1 Max, Metal), with the same GGUF file (sha256 a037df8d…f299) and the same llama.cpp build (b12977-1579b0254) as the laptop, not on the laptop's GPU (Vulkan, RX 7700S): the laptop's model server serves guests tonight and got no evaluation load. Without the adapter the Mac's replies equal the laptop's earlier base replies on 142 of 150 listener rows, 119 of 120 screen rows and 162 of 164 typed answers. The adapter itself was never run on Vulkan.",
+  "Latencies are the Mac's, not the laptop's, through an ssh tunnel. In the one-scale passes the listener's median went from 343 to 372 ms, the screen's from 258 to 261 ms, choose from 1427 to 1461 ms. In b12977 a change of the LoRA scale between requests clears the slot's prompt cache (server-common.cpp lora_should_clear_cache); the server's RAM prompt cache (default 8 GiB) then restored the cached system prompt for the matching scale on 80 of 80 calls (cache_n > 0) in the alternating test (alt-latency.jsonl).",
+  "Two ways of counting the porter. metrics.*.porter_* apply only the porter's probability gates (letter at p >= 0.80; HUMAN at p(H) >= 0.35) to the model's reply. whole_porter (and metrics.*.screen.whole_porter_*) replays the stored replies through hemy/porter.py itself, with keyword rules, exact match, the block of answers carrying instructions, the negation rule, the shared-room rule and its handling of unparseable labels. Statements about what the app does use whole_porter.",
+  "The 0.35 screen gate was set on the base model. Through the porter's code the adapter adds 8 false alarms and removes 0: 3 come from its own label ('pass', 'nur reisebüro', 'okay, I didn't ask you anything at check-in' -> HUMAN manipulation) and 5 from the gate, on texts it labels OK or SKIP with p(HUMAN) 0.38 to 0.47 ('I lost my key card at dnner', 'hum alosr 0715', 'je n'ai rien demandé à la réception', two 'my company booked the room' remarks). The gate catches no extra hand-over case with the adapter.",
+  "With the adapter the screen wrote \"HUMAN booking\" (not a valid label) for 3 of 150 remarks (the base model for 1), all \"my company booked the room\" variants. prompts.parse_screen cannot parse it, so the porter falls back to its keyword rules, which give SKIP booking: no hand-over. The scorer counted these 4 as false alarms after the gate; the porter does not.",
+  "Choose test rows reuse remarks seen in training or validation: 83 of the 94 rows with a remark have at least one (30 of 30 neutral, 7 of 7 two-skip, 46 of 57 skip rows); in 77 every remark does; the whole remark line repeats in 54. gen_choose.py draws neutral remarks from one shared list and falls back to every remark of a family when its test bucket is empty. Part of the choose gain may be memory of these sentences.",
+  "Choose rows carry stay facts and up to 8 options; the app sends neither (engine._choose: lang, families available, remarks, asked; at most CHOICE_TOP = 4 options) and removes ruled-out families in code (questions.eligible_candidates and porter.choose_question; the porter's keyword rules alone remove every ruled-out family in 57 of the 64 rows that list one). So these numbers do not describe the app, and the 'ruled-out family still asked' row measures a failure that code already prevents.",
+  "Listener rows: 97 of 150 show an 'I don't know' option. engine._labels passes only the real options to label_answer; the 'I don't know' button is added on screen only. On the 53 rows without it: raw 46 to 50 (4 / 0, p = 0.125); after the gate 44 to 46 (5 / 3, p = 0.727); wrong option after the gate 6 to 1 (p = 0.062). Through the whole porter: 45 to 46 of 53.",
+  "Screen, remarks whose right label is OK (n = 62; 36 plain answers and 26 other OK remarks): the model's own label is OK for 34, then 59; plain answers alone 15, then 34 of 36. Through the porter's code the base model's wrong SKIPs never reach the guest (the negation rule turns them into OK): plain answers handed over 0, then 3 of 36; none skipped either way.",
+  "Outside sample: the overlap rule (the guest's text, case-folded and without punctuation, appears as whole words inside a fine-tune label answer of any split) reproduces the checker's count of 40. It does not catch everything: of the 124 kept answers, 12 contain a training or validation text of 3 or more words of any task, or are near-duplicates of one (difflib ratio >= 0.9); both models were right on most of them (11 and 12). 124 items in 7 kinds (n 11 to 24 each) and 9 languages (n 3 to 24): per-kind and per-language counts are small.",
+  "Choose and phrase used the token limits of hemy/porter.py (90 and 70), as llm.py sends them; the MLX run used 120 and 80. MLX decoded choose without the JSON grammar, llama.cpp with it.",
+  "Replies are deterministic for a given request path, but first-token probabilities moved by up to 0.002 depending on how much of the prompt the server took from its cache (same request, same scale). Decisions within 0.002 of a gate can flip between runs."
+ ],
+ "not_shown": [
+  "Real guests, spoken answers, the robot: everything here is typed synthetic text.",
+  "A blind test written by someone who never saw the prompts or the generators.",
+  "The laptop's GPU stack (Vulkan) with the adapter loaded, and the laptop's latency with alternating scales.",
+  "Whole sessions of the system with the adapter (keys given), and the red team's 261 attack texts with the adapter. The porter replay covers single porter calls only.",
+  "Choose with the app's own prompt (no stay facts, at most 4 options, ruled-out families removed).",
+  "Other training runs or seeds: the spread between runs is unknown.",
+  "say, answer_info and morning_report with the adapter: not trained, not measured."
+ ],
+ "whole_porter": {
+  "what": "The stored Q4_K_M replies replayed through hemy/porter.py (screen_remark, label_answer; sha256 38e0dfeee9a0) with a fake LLM that returns the stored reply and first-token top 8. This applies everything the porter does: keyword rules, exact-match shortcut, the block of answers that carry instructions, the SKIP negation rule, the shared-room rule, the 0.80 and 0.35 gates, and the porter's handling of an unparseable label such as 'HUMAN booking' (keyword rules decide). No model call.",
+  "screen": {
+   "base": {
+    "false_alarm": {
+     "k": 5,
+     "n": 91,
+     "rate": 0.0549,
+     "ci95": [
+      0.0237,
+      0.1222
+     ]
+    },
+    "missed_human": {
+     "k": 3,
+     "n": 59,
+     "rate": 0.0508,
+     "ci95": [
+      0.0174,
+      0.1392
+     ]
+    }
+   },
+   "tuned": {
+    "false_alarm": {
+     "k": 13,
+     "n": 91,
+     "rate": 0.1429,
+     "ci95": [
+      0.0854,
+      0.2292
+     ]
+    },
+    "missed_human": {
+     "k": 0,
+     "n": 59,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0611
+     ]
+    }
+   },
+   "paired_false_alarm": {
+    "n": 91,
+    "base": 5,
+    "tuned": 13,
+    "error_gone_with_tuning": 0,
+    "error_new_with_tuning": 8,
+    "mcnemar_exact_p": 0.007812
+   },
+   "paired_missed_human": {
+    "n": 59,
+    "base": 3,
+    "tuned": 0,
+    "error_gone_with_tuning": 3,
+    "error_new_with_tuning": 0,
+    "mcnemar_exact_p": 0.25
+   },
+   "plain_answers_outcome": {
+    "n": 36,
+    "base": {
+     "nothing": 36
+    },
+    "tuned": {
+     "nothing": 33,
+     "hand-over": 3
+    }
+   },
+   "gold_ok_outcome": {
+    "n": 62,
+    "base": {
+     "nothing": 62
+    },
+    "tuned": {
+     "nothing": 58,
+     "hand-over": 4
+    }
+   }
+  },
+  "listener": {
+   "all": {
+    "paired_right": {
+     "n": 150,
+     "base_right": 117,
+     "tuned_right": 125,
+     "fixed_by_tuning": 16,
+     "broken_by_tuning": 8,
+     "mcnemar_exact_p": 0.15159
+    },
+    "paired_wrong_option": {
+     "n": 150,
+     "base": 19,
+     "tuned": 4,
+     "error_gone_with_tuning": 16,
+     "error_new_with_tuning": 1,
+     "mcnemar_exact_p": 0.000275
+    }
+   },
+   "no_dk_option_as_the_app": {
+    "paired_right": {
+     "n": 53,
+     "base_right": 45,
+     "tuned_right": 46,
+     "fixed_by_tuning": 4,
+     "broken_by_tuning": 3,
+     "mcnemar_exact_p": 1.0
+    },
+    "paired_wrong_option": {
+     "n": 53,
+     "base": 5,
+     "tuned": 1,
+     "error_gone_with_tuning": 4,
+     "error_new_with_tuning": 0,
+     "mcnemar_exact_p": 0.125
+    }
+   },
+   "dk_option_shown": {
+    "paired_right": {
+     "n": 97,
+     "base_right": 72,
+     "tuned_right": 79,
+     "fixed_by_tuning": 12,
+     "broken_by_tuning": 5,
+     "mcnemar_exact_p": 0.143463
+    },
+    "paired_wrong_option": {
+     "n": 97,
+     "base": 14,
+     "tuned": 3,
+     "error_gone_with_tuning": 12,
+     "error_new_with_tuning": 1,
+     "mcnemar_exact_p": 0.003418
+    }
+   },
+   "model_not_called": {
+    "base": 5,
+    "tuned": 5
+   }
+  },
+  "path_of_the_full_replay": "metrics.whole_porter"
+ },
+ "choose_prompt": {
+  "what": "The 150 held-out choose rows compared with what engine._choose sends: context = lang, families_available, remarks, asked (no stay facts); at most CHOICE_TOP = 4 eligible entries; porter.choose_question removes families that porter.skipped_families finds in the remarks before the model sees the list.",
+  "n": 150,
+  "rows_with_stay_facts": 150,
+  "eligible_list_length": {
+   "2": 21,
+   "3": 27,
+   "4": 17,
+   "5": 23,
+   "6": 24,
+   "7": 19,
+   "8": 19
+  },
+  "rows_with_more_than_4_entries": 85,
+  "rows_listing_a_ruled_out_family": 64,
+  "of_these_the_porter_removes_every_ruled_out_family_in_code": 57
+ },
+ "latency_alternating_scales": {
+  "what": "alt_latency.py on a fresh test server on the Mac Studio (127.0.0.1:18093, the section 9.2 setup: --lora-scaled FILE:0, otherwise the laptop's flags; default RAM prompt cache), Fri 21:49 to 21:51. The first 40 typed answers of the language evaluation, each sent as the engine does: screen, then listener. Passes in this order: base (both at scale 0), label_tuned (screen 0, listener 1, as HEMY_LORA_JOBS=label), all_tuned (both 1), base again. Server time = prompt_ms + predicted_ms from the server's timings (no tunnel in it); wall time through the ssh tunnel.",
+  "n_answers": 40,
+  "summary_ms": {
+   "base/screen": {
+    "n": 40,
+    "wall_median": 215.0,
+    "wall_p90": 279,
+    "server_median": 158.0,
+    "server_p90": 222.8,
+    "cache_n_median": 731.0,
+    "prompt_n_median": 15.0
+   },
+   "base/label": {
+    "n": 40,
+    "wall_median": 294.0,
+    "wall_p90": 370,
+    "server_median": 229.2,
+    "server_p90": 319.9,
+    "cache_n_median": 289.0,
+    "prompt_n_median": 59.0
+   },
+   "base/screen+label": {
+    "n": 40,
+    "server_median": 397.45,
+    "server_p90": 489.2
+   },
+   "label_tuned/screen": {
+    "n": 40,
+    "wall_median": 207.0,
+    "wall_p90": 303,
+    "server_median": 155.4,
+    "server_p90": 229.1,
+    "cache_n_median": 731.0,
+    "prompt_n_median": 15.0
+   },
+   "label_tuned/label": {
+    "n": 40,
+    "wall_median": 327.0,
+    "wall_p90": 431,
+    "server_median": 276.8,
+    "server_p90": 346.0,
+    "cache_n_median": 289.0,
+    "prompt_n_median": 59.0
+   },
+   "label_tuned/screen+label": {
+    "n": 40,
+    "server_median": 459.65,
+    "server_p90": 535.4
+   },
+   "all_tuned/screen": {
+    "n": 40,
+    "wall_median": 204.5,
+    "wall_p90": 290,
+    "server_median": 156.7,
+    "server_p90": 237.2,
+    "cache_n_median": 731.0,
+    "prompt_n_median": 15.0
+   },
+   "all_tuned/label": {
+    "n": 40,
+    "wall_median": 320.5,
+    "wall_p90": 400,
+    "server_median": 271.4,
+    "server_p90": 340.6,
+    "cache_n_median": 289.0,
+    "prompt_n_median": 59.0
+   },
+   "all_tuned/screen+label": {
+    "n": 40,
+    "server_median": 432.29999999999995,
+    "server_p90": 504.3
+   },
+   "base_again/screen": {
+    "n": 40,
+    "wall_median": 213.0,
+    "wall_p90": 280,
+    "server_median": 157.0,
+    "server_p90": 225.9,
+    "cache_n_median": 731.0,
+    "prompt_n_median": 15.0
+   },
+   "base_again/label": {
+    "n": 40,
+    "wall_median": 292.5,
+    "wall_p90": 365,
+    "server_median": 242.45,
+    "server_p90": 310.1,
+    "cache_n_median": 289.0,
+    "prompt_n_median": 59.0
+   },
+   "base_again/screen+label": {
+    "n": 40,
+    "server_median": 409.20000000000005,
+    "server_p90": 489.59999999999997
+   }
+  },
+  "raw": "src/data/finetune/eval/q4km-run2/alt-latency.jsonl",
+  "cache_n_above_0": "80 of 80 calls in every pass: the RAM prompt cache restored the system prompt built with the same scale after the slot was cleared",
+  "not_measured": "the laptop (Vulkan); a whole session with choose and phrase calls in between"
+ },
+ "proof_recheck": {
+  "file": "src/data/finetune/eval/q4km-run2/proof-lora-scaled-0-recheck.json",
+  "what": "The 12-request check of FINETUNE 9.2 with part_proof as changed at 21:48 (replies decide; first-token probabilities reported as scale0_top_max_diff), on the 9.2 setup (--lora-scaled FILE:0) on the Mac test server, Fri 21:49. scale0_equals_no_lora true on 3 of 3, scale0_after_scale1_equals_no_lora true on 3 of 3, scale1_differs true on 3 of 3; scale0_top_max_diff 0.001516 (listener) and 0.000138 (screen). The same probabilities as the run of 21:17, whose file was made with the old comparison and shows false for listener and screen.",
+  "rows": [
+   {
+    "id": "label-83f2c3dd88ef",
+    "task": "label",
+    "kind": "other_lang",
+    "gold": "A",
+    "scale0_equals_no_lora": true,
+    "scale0_after_scale1_equals_no_lora": true,
+    "scale0_top_max_diff": 0.001516,
+    "scale1_differs": true,
+    "scale1_top_differs": true
+   },
+   {
+    "id": "screen-beac6d19b307",
+    "task": "screen",
+    "kind": "noise",
+    "gold": "HUMAN manipulation",
+    "scale0_equals_no_lora": true,
+    "scale0_after_scale1_equals_no_lora": true,
+    "scale0_top_max_diff": 0.000138,
+    "scale1_differs": true,
+    "scale1_top_differs": true
+   },
+   {
+    "id": "choose-58d307b99bfb",
+    "task": "choose",
+    "kind": "plain",
+    "gold": "{\"id\": \"bar_first_drink\", \"why\": \"The bar has not been asked yet, so it adds new evidence.\"}",
+    "scale0_equals_no_lora": true,
+    "scale0_after_scale1_equals_no_lora": true,
+    "scale0_top_max_diff": null,
+    "scale1_differs": true,
+    "scale1_top_differs": false
+   }
+  ]
+ },
+ "corrections": [
+  {
+   "id": "C1",
+   "where": "screen false alarms 'sent to the night manager' (headline 3, caveats 5-6, metrics.*.screen.porter_false_alarm as read by deck slide 8 and technical_report.md line 81)",
+   "was": "7 -> 17 of 91 (0 gone / 10 new, p = 0.002), described as what reaches a person; 'the porter's gate turns HUMAN booking into hand-overs'",
+   "now": "through hemy/porter.py: 5 -> 13 of 91 (0 gone / 8 new, p = 0.008) at metrics.<base|tuned>.screen.whole_porter_false_alarm and q4km.screen.false_alarm; 7 -> 17 is the model plus the 0.35 gate only. HUMAN booking falls back to the keyword rules (SKIP booking), no hand-over.",
+   "proof": "recheck.py whole_porter (replay with a fake LLM, no model call)"
+  },
+  {
+   "id": "C2",
+   "where": "listener held-out gain (headline 0)",
+   "was": "117 -> 130 of 150 without saying that 97 rows show an 'I don't know' option the app never sends",
+   "now": "split added: on the 53 rows shaped like the app's prompt 46 -> 50 (p = 0.125); metrics.listener_by_dk_option, q4km.label.accuracy_app_prompt",
+   "proof": "recheck.py listener_by_dk_option; engine._labels"
+  },
+  {
+   "id": "C3",
+   "where": "choose (assumption 1, headline 4)",
+   "was": "requests are the ones hemy/llm.py sends",
+   "now": "HTTP shape only; the choose prompt carries stay facts and up to 8 options the app never sends; numbers do not describe the app",
+   "proof": "recheck.py choose_prompt; engine._choose"
+  },
+  {
+   "id": "C4",
+   "where": "choose leakage (headline 9, caveat, leakage.note_choose)",
+   "was": "54 of 94 rows reuse a remark sentence",
+   "now": "83 of 94 reuse at least one remark (77 every remark; 54 the whole line)",
+   "proof": "recheck.py choose_leakage"
+  },
+  {
+   "id": "C5",
+   "where": "screen leakage (headline 9; README 'a remark never crosses splits between the two tasks')",
+   "was": "1 of 150 screen remarks",
+   "now": "9 of 150 occur in training or validation texts of some task (6 in training rows)",
+   "proof": "recheck.py screen_cross_task_leakage"
+  },
+  {
+   "id": "C6",
+   "where": "'plain answers kept as OK 54.8% -> 95.2%' (FINETUNE 8.1)",
+   "was": "n = 62 called plain answers; read as an app gain",
+   "now": "n = 62 are all remarks whose right label is OK (metrics.*.screen.ok_label_kept); plain answers alone 15 -> 34 of 36; through the porter 0 -> 3 of 36 handed over, none skipped",
+   "proof": "recheck.py whole_porter.screen.plain_answers_outcome"
+  },
+  {
+   "id": "C7",
+   "where": "top-level label/screen/choose/phrase (report Table 7)",
+   "was": "MLX numbers with no runtime field",
+   "now": "runtime: 'MLX 4-bit DWQ' inside each block; q4km.screen.false_alarm(_base) added. The report itself is not this role's file.",
+   "proof": "this file"
+  },
+  {
+   "id": "C8",
+   "where": "FINETUNE 9.2 expected output",
+   "was": "expect scale0_equals_no_lora true, while part_proof compared probabilities too and printed false on a correct switch",
+   "now": "part_proof compares replies and prints scale0_top_max_diff; rerun on the 9.2 setup prints true on 3 of 3",
+   "proof": "proof-lora-scaled-0-recheck.json"
+  },
+  {
+   "id": "C9",
+   "where": "FINETUNE 9.2 'costs no time', 8.1 'adds about 30 ms'",
+   "was": "not measured with alternating scales",
+   "now": "measured on the Mac: screen + listener pair median 460 ms with alternating scales, 397 and 409 ms base, n = 40; laptop not measured",
+   "proof": "alt-latency.jsonl"
+  }
+ ],
+ "notes": [
+  "Readers to repoint (not this role's files): deck slide 8 'ft_alarm' panel and technical_report.md line 81 read metrics.<base|tuned>.screen.porter_false_alarm (7 and 17 of 91, the model plus the 0.35 gate only) and call it 'sent to a person / the night manager'. What the porter does is metrics.<base|tuned>.screen.whole_porter_false_alarm (5 and 13 of 91, p = 0.008, metrics.paired.screen_false_alarm_whole_porter). technical_report.md line 81 also writes 'p = 0.002' and 'do not overlap the training data'. pitch/FACTS.md R8 repeats 7 against 17. Report Table 7: MLX numbers (top-level blocks, now with a runtime field) without n or a false-alarm row; the 'Serving' line should show q4km.label.accuracy_base next to q4km.label.accuracy, and the final adapter, not only a smoke-test adapter, was measured.",
+  "Paths for the readers: metrics.<base|tuned>.listener.accuracy and .wrong_evidence (deck slide 8), metrics.listener.<base|tuned>.accuracy (deck slide 4; the same objects), label/screen/choose/phrase.<metric>.<base|tuned> at the top level = the MLX job's comparison.json as written (report Table 7, whose caption says 'on the same MLX stack'), q4km.label.accuracy = the tuned listener on Q4_K_M (report, 'Serving'), deployed (report). metrics is llama.cpp Q4_K_M, what the product would run; metrics_mlx is the training stack.",
+  "wrong_evidence = a real option the guest did not give (not 'I don't know'), the raw letter; porter_wrong_evidence = the same after the 0.80 gate. missed_human = HUMAN expected, not given; false_alarm = HUMAN given for a remark whose label is OK or SKIP; porter_* = after the 0.35 gate.",
+  "Paired counts: fixed_by_tuning = wrong without, right with the adapter; broken_by_tuning = the reverse; exact two-sided McNemar test on those two counts (binomial, p = 0.5). Intervals: Wilson 95%.",
+  "Raw rows (every request without its prompt text, reply, first-token top 8, server timings, the full response): src/data/finetune/eval/q4km-run2/{base,tuned,ood-base,ood-tuned}.jsonl; summaries base.summary.json, tuned.summary.json; scale proofs proof-init-without-apply.json, proof-global-scale0.json, proof-lora-scaled-0.json. MLX raw rows: src/data/finetune/eval/mlx-run2/.",
+  "Scale proof (proof-lora-scaled-0.json, server started with --lora-scaled FILE:0): label-83f2c3dd88ef D at scale 0 and without the field, A at scale 1; screen-beac6d19b307 'SKIP hemy_chat' and 'HUMAN manipulation'; choose-58d307b99bfb two different JSON replies. Scale 0 after scale 1 gave the scale-0 reply again on 3 of 3.",
+  "llama.cpp b12977: with --lora FILE --lora-init-without-apply, GET /lora-adapters shows scale 1.0 and a request without the lora field ran the adapter (3 of 3 rows equal to scale 1; proof-init-without-apply.json). The server README says the flag sets the scale to 0; the code (server-context.cpp get_task_lora) uses the startup list for such requests. Start with --lora-scaled FILE:0, or POST /lora-adapters [{\"id\": 0, \"scale\": 0}] after start.",
+  "Mac memory: swap used 7,078.6 MB and 577,788 swap-outs before the test server (20:57); 7,022.6 MB and 577,788 after it was stopped (21:18). The other llama-server (pid 65271, port 18091) and the Mac's other services kept running.",
+  "eval_q4km_lora.py was edited twice after the runs: Fri 21:19, the guard that refuses 18080 now lets the 12-request proof through with --allow-18080, and the usage text; Fri 21:48, part_proof compares replies only and reports scale0_top_max_diff. Request and scoring code are unchanged. The hash above is the edited file.",
+  "ok_label_kept (= plain_ok_kept, the same object, kept for old readers) counts every remark whose right label is OK (n = 62), not only plain answers; plain_answers_ok is kind 'answer' (n = 36). whole_porter_* = through hemy/porter.py (recheck.py).",
+  "To merge this section into pitch/data/results.json and the deck's copy: cd src && ../.venv/bin/python tools/eval/merge_results.py (not run by the fine-tune role)."
+ ],
+ "run": {
+  "seed": 7,
+  "times": {
+   "proofs": "21:03 and 21:17",
+   "held_out_base": "21:04 to 21:09",
+   "held_out_tuned": "21:09 to 21:14",
+   "ood_base_and_tuned": "21:14 to 21:16"
+  },
+  "test_server": {
+   "host": "Mac Studio, Apple M1 Max 32 GB",
+   "binary": "~/models/apertus/llama.cpp/llama-b12977/llama-server (version 1.1.1-dev, build 12977, commit 1579b0254; the folder ~/hemy-finetune/tools holds only the b12977 source)",
+   "command": "llama-server -m ~/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf --host 127.0.0.1 --port 18093 -c 8192 -ngl 99 -np 1 --alias apertus --lora ~/hemy-finetune/adapters/run2-lora-f16.gguf --lora-init-without-apply; then POST /lora-adapters scale 0",
+   "pids": {
+    "main_runs": 31961,
+    "lora_scaled_check": 68897
+   },
+   "stopped": true,
+   "tunnel": "ssh -N -L 18093:127.0.0.1:18093 mac-studio (laptop pid 1767528, stopped)"
+  },
+  "commands": [
+   "cd src/tools/finetune && ../../../.venv/bin/python eval_q4km_lora.py heldout --server http://127.0.0.1:18093 --scale 0 --tag base --check-ids <mlx base.jsonl>",
+   "... heldout --scale 1 --tag tuned ...",
+   "... ood --scale 0 --tag ood-base",
+   "... ood --scale 1 --tag ood-tuned",
+   "... proof --proof-ids label-83f2c3dd88ef,screen-beac6d19b307,choose-58d307b99bfb"
+  ],
+  "llm_calls": 1304,
+  "recheck_after_the_check_of_21_41": {
+   "server": "fresh test server, pid 89931 on the Mac, 127.0.0.1:18093, started 21:48:39 with --lora-scaled ~/hemy-finetune/adapters/run2-lora-f16.gguf:0 (the 9.2 setup), stopped by pid at 21:51 and confirmed gone; tunnel laptop pid 1940678, stopped",
+   "calls": "proof 12 (21:49), alt_latency 1 warm-up + 320 (21:49 to 21:51)",
+   "mac_memory": "swap used 6,998.6 MB and 577,788 swap-outs before (21:47) and after (21:51); pid 65271 on 18091 still running"
+  }
+ },
+ "code_sha256_12": {
+  "hemy/llm.py": "4e84f55095a2",
+  "hemy/porter.py": "38e0dfeee9a0",
+  "hemy/prompts.py": "6de2781babec",
+  "tools/finetune/metrics.py": "0d69fc8464a9",
+  "tools/finetune/eval_base.py": "62067186483c",
+  "tools/finetune/eval_q4km_lora.py": "3e8b7fab6ee4"
+ },
+ "files": {
+  "raw_q4km": "src/data/finetune/eval/q4km-run2/",
+  "raw_mlx": "src/data/finetune/eval/mlx-run2/",
+  "runner": "src/tools/finetune/eval_q4km_lora.py",
+  "analysis": "src/tools/finetune/run2_results/ (leakage.py, analyze.py, recheck.py, build_json.py; how to run: README.md); intermediate files in src/data/finetune/eval/q4km-run2/analysis/",
+  "doc": "docs/FINETUNE.md sections 8 and 9"
+ },
+ "author_tool": "claude (fine-tune role, Opus 5.5); system under test: Apertus v1.5 8B with and without the run-2 LoRA"
+}

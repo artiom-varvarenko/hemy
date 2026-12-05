@@ -1,0 +1,89 @@
+{
+ "generated_at": "2026-12-05T06:02:25+01:00",
+ "seed": 41,
+ "hotel_seed": 11,
+ "reps": 10,
+ "what": "real engine (replay porter, all answers tapped) on the 30 genuine stays of the corpus; each answer right with probability p (perfect = 1; p_guest = the template's own recall prior from questions.yaml); a miss is tapped as a random decoy or as 'I don't know'. No model calls.",
+ "conditions": {
+  "perfect|miss=decoy": {
+   "any_key": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "lo": 0.9874,
+    "hi": 1.0
+   },
+   "full": {
+    "k": 146,
+    "n": 300,
+    "rate": 0.4867,
+    "lo": 0.4306,
+    "hi": 0.543
+   }
+  },
+  "p_guest|miss=decoy": {
+   "any_key": {
+    "k": 191,
+    "n": 300,
+    "rate": 0.6367,
+    "lo": 0.5808,
+    "hi": 0.689
+   },
+   "full": {
+    "k": 73,
+    "n": 300,
+    "rate": 0.2433,
+    "lo": 0.1982,
+    "hi": 0.2949
+   }
+  },
+  "p_guest|miss=dk": {
+   "any_key": {
+    "k": 256,
+    "n": 300,
+    "rate": 0.8533,
+    "lo": 0.8088,
+    "hi": 0.8889
+   },
+   "full": {
+    "k": 80,
+    "n": 300,
+    "rate": 0.2667,
+    "lo": 0.2198,
+    "hi": 0.3194
+   }
+  },
+  "p_guest_x0.9|miss=decoy": {
+   "any_key": {
+    "k": 103,
+    "n": 300,
+    "rate": 0.3433,
+    "lo": 0.2919,
+    "hi": 0.3987
+   },
+   "full": {
+    "k": 43,
+    "n": 300,
+    "rate": 0.1433,
+    "lo": 0.1082,
+    "hi": 0.1875
+   }
+  },
+  "p_guest_x0.9|miss=dk": {
+   "any_key": {
+    "k": 208,
+    "n": 300,
+    "rate": 0.6933,
+    "lo": 0.639,
+    "hi": 0.7428
+   },
+   "full": {
+    "k": 41,
+    "n": 300,
+    "rate": 0.1367,
+    "lo": 0.1024,
+    "hi": 0.1802
+   }
+  }
+ }
+}

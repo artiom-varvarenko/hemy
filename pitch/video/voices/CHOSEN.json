@@ -1,0 +1,147 @@
+{
+  "_about": "Voices of the film and the deck (ElevenLabs, made for the film only; the product uses no cloud service). tools/eleven.py reads this file; the deck's builder reads it to give the deck the same voice. roles: who speaks with which voice, model and settings. say_as: what is SENT instead of a word (pronunciation); captions keep the real spelling. candidates: the voices sampled in voices/samples/. Switch a voice with make.sh --hemy-voice NAME|ID (likewise --lena-voice, --narrator-voice).",
+  "model": "eleven_v4",
+  "default_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.0,
+    "use_speaker_boost": true,
+    "speed": 1.0
+  },
+  "say_as": {
+    "Apertus": "/əˈpɛrtəs/",
+    "Where does Apertus stop?": "Where does Ah-PER-tus stop?"
+  },
+  "sample_lines": {
+    "hemy": [
+      "Good evening. I'm Hemy. Apertus helps me understand you, right here in the hotel.",
+      "I can say yes. Only a human can say no."
+    ],
+    "narrator": [
+      "Good evening. I'm Hemy. Apertus helps me understand you, right here in the hotel.",
+      "I can say yes. Only a human can say no."
+    ],
+    "lena": [
+      "Hemy? I lost my key.",
+      "The gummy bears, I think."
+    ]
+  },
+  "candidates": [
+    {
+      "for": "hemy",
+      "name": "River",
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "why": "neutral, relaxed, informative"
+    },
+    {
+      "for": "hemy",
+      "name": "Alice",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "why": "clear, engaging, British"
+    },
+    {
+      "for": "hemy",
+      "name": "Eric",
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "why": "smooth, trustworthy"
+    },
+    {
+      "for": "hemy",
+      "name": "Matilda",
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "why": "knowledgeable, professional, warm alto"
+    },
+    {
+      "for": "hemy",
+      "name": "Lily",
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "why": "velvety, warm, British"
+    },
+    {
+      "for": "narrator",
+      "name": "George",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "why": "warm British storyteller"
+    },
+    {
+      "for": "narrator",
+      "name": "Daniel",
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "why": "steady broadcaster"
+    },
+    {
+      "for": "lena",
+      "name": "Sarah",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "why": "young, warm, natural"
+    },
+    {
+      "for": "lena",
+      "name": "Jessica",
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "why": "young, bright"
+    },
+    {
+      "for": "lena",
+      "name": "Laura",
+      "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+      "why": "young, lively"
+    }
+  ],
+  "roles": {
+    "hemy": {
+      "name": "Alice",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      },
+      "why": "clear, warm, British: the same family as the product's own English voice (Piper en_GB-cori); said Apertus right even without help"
+    },
+    "narrator": {
+      "name": "George",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      },
+      "why": "warm British storyteller, clearly a different person from Hemy"
+    },
+    "lena": {
+      "name": "Sarah",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      },
+      "why": "young, warm, natural; different from Hemy and the narrator"
+    },
+    "manager": {
+      "name": "Daniel",
+      "voice_id": "onwK4e9ZLuTAKqWW03F9",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.0,
+        "use_speaker_boost": true,
+        "speed": 1.0
+      },
+      "why": "steady; says only: I'm coming"
+    }
+  },
+  "say_as_why": "Whisper heard 'Apertis' from the American voices with the plain spelling, 'Aperitus' with a respelling, and 'Apertus' with this IPA (eleven_v4 reads IPA in slashes). 'Hemy' is heard as 'Hemi' by Whisper with every voice: the same sound (HEM-ee); no change needed. 06:30: in the question \"Where does Apertus stop?\" the IPA spelling was heard as \"a patter\" (Whisper, twice) and the plain spelling as \"a purchase\"; the respelling \"Ah-PER-tus\" was heard as \"Apertus\", so that one phrase is sent respelled (the longer key is replaced first).",
+  "chosen_at": "Sat 5 Dec 2026, 05:57 (film role)"
+}

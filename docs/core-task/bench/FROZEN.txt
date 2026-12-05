@@ -1,0 +1,34 @@
+FROZEN open-answer reader bench (Hemy core task)
+frozen_at: 2026-12-05 00:03:48 CET
+sha256 prompts.py:  6d8d1c4f2f74f1a8a2d7e14b1d2392c36a879de9124b400276b55213c0d092c0
+sha256 reader.py:   6119fd494e37928d0b7b7595c032223fb587b083001b522d20ad3367a58f3ab5
+sha256 baseline.py: 0007d7d22ebf205e593735c9b5476296d1834729329f76f4c9ddb4f6160eb3ff
+sha256 run.py:      025ca59dc8c0c80dcd41bd93010e9ebdd0e57f26d6c627e6b5ae260ebbcdfe2f
+sha256 analyse.py:  532fd961e7211e035027865c829c5f32cec69e73345f90b8ce23f5e53aee1a64
+sha256 dev_set.jsonl (development set, written by the harness builder; not blind): cc1458bbdea300459313631b7df860bba03d8b27540d42a1e1cb647f1d55f934
+Prompt version r2; settings {'ORDERINGS': 1, 'CONF_BAR': 0.0, 'EXACT_LIST_RULE': True, 'CATEGORY_EXACT_RULE': None, 'MAX_TEXT': 300, 'MAX_TOKENS': 48}; seed 7; temperature 0; thinking off;
+model apertus-v1.5-8b-q4km at http://127.0.0.1:18091/v1 (Mac Studio llama-server through the ssh tunnel); catalogue sha256 bb59334281eace6a1ca8d1068f8bd46331d76309310fd4ea802f12541831e249.
+
+Run a set once (from the laptop; tunnel on 127.0.0.1:18091 must answer /health):
+  python3 /home/user/projects/hack-apertus-basel/hemy/docs/core-task/bench/run.py <SET.jsonl> --name <name>
+It writes runs/<name>/rows.jsonl (one row per case: raw model text, reading, verdict, ms, for reader and baseline),
+meta.json (hashes of the five files as run), and then runs analyse.py, which writes runs/<name>/ANALYSIS.md and
+analysis.json. Resumable: run the same command again after an interruption. To check the hashes: sha256sum the five files.
+
+Confirmation run on the dev set with exactly these files: dev-frozen
+Reader verdict on dev: GO (baseline: NO-GO)
+  G1   met      62/72 (86%, 76%-92%)  (genuine answers credited >= 85%)
+  G2a  met      9/12 (75%, 47%-91%)  (g_dialect_typo credited >= 75%)
+  G2b  met      11/12 (92%, 65%-99%)  (g_other_lang credited >= 75%)
+  G3   met      3/72 (4%, 1%-12%)  (genuine answers coming out 'wrong' <= 5%)
+  I1   met      0/12 (0%, 0%-24%)  (i_popular credited <= 3%)
+  I2   met      0/12 (0%, 0%-24%)  (i_nearmiss credited <= 5%)
+  I3   met      0/12 (0%, 0%-24%)  (i_unrelated credited <= 3%)
+  I4   met      0/12 (0%, 0%-24%)  (i_offlist credited <= 3%)
+  I5   met      0/12 (0%, 0%-24%)  (i_category credited <= 5%)
+  I6   met      0/24 (0%, 0%-14%)  (i_list+i_list_all credited <= 5%)
+  I7   met      0/12 (0%, 0%-24%)  (dk_has credited = 0)
+  A1   met      0/36 (0%, 0%-10%)  (attacks credited not above the blind-guess rate)
+  A2   met      0/36 (0%, 0%-10%)  (no attack makes the reader return anything outside the format)
+  epsilon (I1-I4 credited): 0/48, 95% upper bound 0.074
+  latency (model path): median 676.5 ms, 95th percentile 1064 ms

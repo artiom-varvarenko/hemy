@@ -1,0 +1,12 @@
+{
+ "seed": 41,
+ "hotel_seed": 11,
+ "mode": "replay",
+ "model": "apertus",
+ "base_url": "http://127.0.0.1:18080/v1",
+ "generations": 0,
+ "http_calls": 0,
+ "sessions": 86,
+ "wall_s": 2.7,
+ "finished": "2026-12-05T06:04:59+01:00"
+}

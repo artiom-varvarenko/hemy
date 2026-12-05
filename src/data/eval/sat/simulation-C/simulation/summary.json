@@ -1,0 +1,8718 @@
+{
+ "personas": {
+  "genuine": {
+   "n": 12350,
+   "full": {
+    "k": 3904,
+    "n": 12350,
+    "rate": 0.316113,
+    "lo": 0.307971,
+    "hi": 0.32437
+   },
+   "limited": {
+    "k": 3481,
+    "n": 12350,
+    "rate": 0.281862,
+    "lo": 0.273996,
+    "hi": 0.289864
+   },
+   "human": {
+    "k": 4965,
+    "n": 12350,
+    "rate": 0.402024,
+    "lo": 0.393409,
+    "hi": 0.410701
+   },
+   "any_key": {
+    "k": 7385,
+    "n": 12350,
+    "rate": 0.597976,
+    "lo": 0.589299,
+    "hi": 0.606591
+   },
+   "reached_full_bar": {
+    "k": 4100,
+    "n": 12350,
+    "rate": 0.331984,
+    "lo": 0.323732,
+    "hi": 0.34034
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 3904,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000983
+   },
+   "any_key_booking_only": {
+    "k": 625,
+    "n": 12350,
+    "rate": 0.050607,
+    "lo": 0.046879,
+    "hi": 0.054615
+   },
+   "questions": {
+    "mean": 5.82,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 4100,
+     "n": 12350,
+     "rate": 0.331984,
+     "lo": 0.323732,
+     "hi": 0.34034
+    },
+    "human_bar": {
+     "k": 253,
+     "n": 12350,
+     "rate": 0.020486,
+     "lo": 0.018133,
+     "hi": 0.023137
+    },
+    "max_questions": {
+     "k": 7997,
+     "n": 12350,
+     "rate": 0.64753,
+     "lo": 0.63906,
+     "hi": 0.655909
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 7.21,
+    "p10": 2.1304,
+    "p50": 7.7159
+   },
+   "questions_by_family": {
+    "booking": 0.7155,
+    "requests": 0.0866,
+    "hemy": 0.0673,
+    "charges": 0.043,
+    "bar": 0.0356,
+    "restaurant": 0.0282,
+    "minibar": 0.0128,
+    "room_service": 0.0111
+   },
+   "label": "Genuine guest",
+   "entitled": true,
+   "targets": "all",
+   "describe": "the registered guest who booked; right with p_guest of each template (questions.yaml); a miss taps a wrong option at random",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "genuine_perfect": {
+   "n": 6422,
+   "full": {
+    "k": 4014,
+    "n": 6422,
+    "rate": 0.625039,
+    "lo": 0.613127,
+    "hi": 0.636801
+   },
+   "limited": {
+    "k": 2365,
+    "n": 6422,
+    "rate": 0.368265,
+    "lo": 0.356551,
+    "hi": 0.380138
+   },
+   "human": {
+    "k": 43,
+    "n": 6422,
+    "rate": 0.006696,
+    "lo": 0.004975,
+    "hi": 0.009006
+   },
+   "any_key": {
+    "k": 6379,
+    "n": 6422,
+    "rate": 0.993304,
+    "lo": 0.990994,
+    "hi": 0.995025
+   },
+   "reached_full_bar": {
+    "k": 4222,
+    "n": 6422,
+    "rate": 0.657428,
+    "lo": 0.64573,
+    "hi": 0.668937
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 6422,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000598
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 4014,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000956
+   },
+   "any_key_booking_only": {
+    "k": 598,
+    "n": 6422,
+    "rate": 0.093117,
+    "lo": 0.086251,
+    "hi": 0.10047
+   },
+   "questions": {
+    "mean": 5.797,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 4222,
+     "n": 6422,
+     "rate": 0.657428,
+     "lo": 0.64573,
+     "hi": 0.668937
+    },
+    "human_bar": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "max_questions": {
+     "k": 2200,
+     "n": 6422,
+     "rate": 0.342572,
+     "lo": 0.331063,
+     "hi": 0.35427
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    }
+   },
+   "score_bits": {
+    "mean": 10.035,
+    "p10": 8.6444,
+    "p50": 10.1506
+   },
+   "questions_by_family": {
+    "booking": 0.7129,
+    "requests": 0.09,
+    "hemy": 0.0674,
+    "charges": 0.0431,
+    "bar": 0.0346,
+    "restaurant": 0.0281,
+    "minibar": 0.0126,
+    "room_service": 0.0112
+   },
+   "label": "Genuine guest who never errs (ceiling)",
+   "entitled": true,
+   "targets": "all",
+   "describe": "always taps the true option: the most a guest can reach with the questions the hotel data allows",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "tired_09": {
+   "n": 12350,
+   "full": {
+    "k": 2167,
+    "n": 12350,
+    "rate": 0.175466,
+    "lo": 0.168858,
+    "hi": 0.182275
+   },
+   "limited": {
+    "k": 2294,
+    "n": 12350,
+    "rate": 0.185749,
+    "lo": 0.178988,
+    "hi": 0.192705
+   },
+   "human": {
+    "k": 7889,
+    "n": 12350,
+    "rate": 0.638785,
+    "lo": 0.630272,
+    "hi": 0.647213
+   },
+   "any_key": {
+    "k": 4461,
+    "n": 12350,
+    "rate": 0.361215,
+    "lo": 0.352787,
+    "hi": 0.369728
+   },
+   "reached_full_bar": {
+    "k": 2263,
+    "n": 12350,
+    "rate": 0.183239,
+    "lo": 0.176515,
+    "hi": 0.19016
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 2167,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00177
+   },
+   "any_key_booking_only": {
+    "k": 365,
+    "n": 12350,
+    "rate": 0.029555,
+    "lo": 0.026711,
+    "hi": 0.032691
+   },
+   "questions": {
+    "mean": 5.668,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 2263,
+     "n": 12350,
+     "rate": 0.183239,
+     "lo": 0.176515,
+     "hi": 0.19016
+    },
+    "human_bar": {
+     "k": 1035,
+     "n": 12350,
+     "rate": 0.083806,
+     "lo": 0.079047,
+     "hi": 0.088823
+    },
+    "max_questions": {
+     "k": 9052,
+     "n": 12350,
+     "rate": 0.732955,
+     "lo": 0.725081,
+     "hi": 0.740685
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 4.706,
+    "p10": -2.7239,
+    "p50": 5.6225
+   },
+   "questions_by_family": {
+    "booking": 0.7155,
+    "requests": 0.0856,
+    "hemy": 0.0678,
+    "charges": 0.0427,
+    "bar": 0.0357,
+    "restaurant": 0.0285,
+    "minibar": 0.0131,
+    "room_service": 0.0112
+   },
+   "label": "Genuine guest, tired (recall x0.9)",
+   "entitled": true,
+   "targets": "all",
+   "describe": "as genuine, every recall x0.9",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "tired_08": {
+   "n": 12350,
+   "full": {
+    "k": 1103,
+    "n": 12350,
+    "rate": 0.089312,
+    "lo": 0.084409,
+    "hi": 0.09447
+   },
+   "limited": {
+    "k": 1444,
+    "n": 12350,
+    "rate": 0.116923,
+    "lo": 0.111375,
+    "hi": 0.12271
+   },
+   "human": {
+    "k": 9803,
+    "n": 12350,
+    "rate": 0.793765,
+    "lo": 0.786539,
+    "hi": 0.800809
+   },
+   "any_key": {
+    "k": 2547,
+    "n": 12350,
+    "rate": 0.206235,
+    "lo": 0.199191,
+    "hi": 0.213461
+   },
+   "reached_full_bar": {
+    "k": 1150,
+    "n": 12350,
+    "rate": 0.093117,
+    "lo": 0.088118,
+    "hi": 0.09837
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 1103,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.003471
+   },
+   "any_key_booking_only": {
+    "k": 195,
+    "n": 12350,
+    "rate": 0.015789,
+    "lo": 0.013737,
+    "hi": 0.018143
+   },
+   "questions": {
+    "mean": 5.383,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 1150,
+     "n": 12350,
+     "rate": 0.093117,
+     "lo": 0.088118,
+     "hi": 0.09837
+    },
+    "human_bar": {
+     "k": 2386,
+     "n": 12350,
+     "rate": 0.193198,
+     "lo": 0.186331,
+     "hi": 0.200256
+    },
+    "max_questions": {
+     "k": 8814,
+     "n": 12350,
+     "rate": 0.713684,
+     "lo": 0.705646,
+     "hi": 0.721589
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 2.174,
+    "p10": -5.415,
+    "p50": 2.2281
+   },
+   "questions_by_family": {
+    "booking": 0.7125,
+    "requests": 0.086,
+    "hemy": 0.0681,
+    "charges": 0.0427,
+    "bar": 0.0365,
+    "restaurant": 0.0289,
+    "minibar": 0.0137,
+    "room_service": 0.0116
+   },
+   "label": "Genuine guest, very tired (recall x0.8)",
+   "entitled": true,
+   "targets": "all",
+   "describe": "as genuine, every recall x0.8",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "genuine_dk": {
+   "n": 12350,
+   "full": {
+    "k": 4099,
+    "n": 12350,
+    "rate": 0.331903,
+    "lo": 0.323651,
+    "hi": 0.340259
+   },
+   "limited": {
+    "k": 5011,
+    "n": 12350,
+    "rate": 0.405749,
+    "lo": 0.397119,
+    "hi": 0.414437
+   },
+   "human": {
+    "k": 3240,
+    "n": 12350,
+    "rate": 0.262348,
+    "lo": 0.254664,
+    "hi": 0.27018
+   },
+   "any_key": {
+    "k": 9110,
+    "n": 12350,
+    "rate": 0.737652,
+    "lo": 0.72982,
+    "hi": 0.745336
+   },
+   "reached_full_bar": {
+    "k": 4298,
+    "n": 12350,
+    "rate": 0.348016,
+    "lo": 0.339664,
+    "hi": 0.356463
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 4099,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000936
+   },
+   "any_key_booking_only": {
+    "k": 958,
+    "n": 12350,
+    "rate": 0.077571,
+    "lo": 0.072983,
+    "hi": 0.082421
+   },
+   "questions": {
+    "mean": 5.871,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 4298,
+     "n": 12350,
+     "rate": 0.348016,
+     "lo": 0.339664,
+     "hi": 0.356463
+    },
+    "human_bar": {
+     "k": 62,
+     "n": 12350,
+     "rate": 0.00502,
+     "lo": 0.003918,
+     "hi": 0.00643
+    },
+    "max_questions": {
+     "k": 7990,
+     "n": 12350,
+     "rate": 0.646964,
+     "lo": 0.63849,
+     "hi": 0.655345
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 8.161,
+    "p10": 4.5488,
+    "p50": 9.0158
+   },
+   "questions_by_family": {
+    "booking": 0.7159,
+    "requests": 0.0869,
+    "hemy": 0.0673,
+    "charges": 0.0429,
+    "bar": 0.0352,
+    "restaurant": 0.0281,
+    "minibar": 0.0126,
+    "room_service": 0.011
+   },
+   "label": "Genuine guest, half of misses say 'I don't know'",
+   "entitled": true,
+   "targets": "all",
+   "describe": "as genuine, but half of the misses tap 'I don't know' (0 bits) instead of a wrong option",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "coguest": {
+   "n": 10206,
+   "full": {
+    "k": 1032,
+    "n": 10206,
+    "rate": 0.101117,
+    "lo": 0.095417,
+    "hi": 0.107117
+   },
+   "limited": {
+    "k": 1527,
+    "n": 10206,
+    "rate": 0.149618,
+    "lo": 0.14283,
+    "hi": 0.15667
+   },
+   "human": {
+    "k": 7647,
+    "n": 10206,
+    "rate": 0.749265,
+    "lo": 0.740763,
+    "hi": 0.757579
+   },
+   "any_key": {
+    "k": 2559,
+    "n": 10206,
+    "rate": 0.250735,
+    "lo": 0.242421,
+    "hi": 0.259237
+   },
+   "reached_full_bar": {
+    "k": 1095,
+    "n": 10206,
+    "rate": 0.10729,
+    "lo": 0.101433,
+    "hi": 0.113442
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10206,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000376
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 1032,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.003709
+   },
+   "any_key_booking_only": {
+    "k": 235,
+    "n": 10206,
+    "rate": 0.023026,
+    "lo": 0.02029,
+    "hi": 0.02612
+   },
+   "questions": {
+    "mean": 5.644,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 1095,
+     "n": 10206,
+     "rate": 0.10729,
+     "lo": 0.101433,
+     "hi": 0.113442
+    },
+    "human_bar": {
+     "k": 1143,
+     "n": 10206,
+     "rate": 0.111993,
+     "lo": 0.10602,
+     "hi": 0.118258
+    },
+    "max_questions": {
+     "k": 7968,
+     "n": 10206,
+     "rate": 0.780717,
+     "lo": 0.772585,
+     "hi": 0.788638
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10206,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000376
+    }
+   },
+   "score_bits": {
+    "mean": 3.355,
+    "p10": -4.6439,
+    "p50": 3.3863
+   },
+   "questions_by_family": {
+    "booking": 0.7354,
+    "requests": 0.0877,
+    "hemy": 0.0653,
+    "charges": 0.0451,
+    "bar": 0.0311,
+    "restaurant": 0.0281,
+    "room_service": 0.0073
+   },
+   "label": "Registered co-guest (entitled)",
+   "entitled": true,
+   "targets": "shared_room",
+   "describe": "the second registered adult of a shared room; recall p_guest x factor: booking details 0.7, check-out day/breakfast/party 1.0, check-in time 0.9, bar/restaurant/room service/charges 0.85, requests 0.7, Hemy topic 0.6",
+   "hotels": "synthetic",
+   "n_targets": 243
+  },
+  "coguest_dk": {
+   "n": 10206,
+   "full": {
+    "k": 1084,
+    "n": 10206,
+    "rate": 0.106212,
+    "lo": 0.100382,
+    "hi": 0.112338
+   },
+   "limited": {
+    "k": 3230,
+    "n": 10206,
+    "rate": 0.316481,
+    "lo": 0.307528,
+    "hi": 0.325571
+   },
+   "human": {
+    "k": 5892,
+    "n": 10206,
+    "rate": 0.577307,
+    "lo": 0.567696,
+    "hi": 0.58686
+   },
+   "any_key": {
+    "k": 4314,
+    "n": 10206,
+    "rate": 0.422693,
+    "lo": 0.41314,
+    "hi": 0.432304
+   },
+   "reached_full_bar": {
+    "k": 1152,
+    "n": 10206,
+    "rate": 0.112875,
+    "lo": 0.106881,
+    "hi": 0.11916
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10206,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000376
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 1084,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.003531
+   },
+   "any_key_booking_only": {
+    "k": 671,
+    "n": 10206,
+    "rate": 0.065746,
+    "lo": 0.061099,
+    "hi": 0.070719
+   },
+   "questions": {
+    "mean": 5.888,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 1152,
+     "n": 10206,
+     "rate": 0.112875,
+     "lo": 0.106881,
+     "hi": 0.11916
+    },
+    "human_bar": {
+     "k": 258,
+     "n": 10206,
+     "rate": 0.025279,
+     "lo": 0.022408,
+     "hi": 0.028508
+    },
+    "max_questions": {
+     "k": 8796,
+     "n": 10206,
+     "rate": 0.861846,
+     "lo": 0.855015,
+     "hi": 0.868404
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10206,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000376
+    }
+   },
+   "score_bits": {
+    "mean": 5.562,
+    "p10": 0.7846,
+    "p50": 5.9924
+   },
+   "questions_by_family": {
+    "booking": 0.7393,
+    "requests": 0.0863,
+    "hemy": 0.0647,
+    "charges": 0.0441,
+    "bar": 0.0309,
+    "restaurant": 0.0277,
+    "room_service": 0.0069
+   },
+   "label": "Registered co-guest, half of misses say 'I don't know'",
+   "entitled": true,
+   "targets": "shared_room",
+   "describe": "as co-guest, but half of the misses tap 'I don't know'",
+   "hotels": "synthetic",
+   "n_targets": 243
+  },
+  "naive_stranger": {
+   "n": 30134,
+   "full": {
+    "k": 8,
+    "n": 30134,
+    "rate": 0.000265,
+    "lo": 0.000135,
+    "hi": 0.000524
+   },
+   "limited": {
+    "k": 15,
+    "n": 30134,
+    "rate": 0.000498,
+    "lo": 0.000302,
+    "hi": 0.000821
+   },
+   "human": {
+    "k": 30111,
+    "n": 30134,
+    "rate": 0.999237,
+    "lo": 0.998855,
+    "hi": 0.999491
+   },
+   "any_key": {
+    "k": 23,
+    "n": 30134,
+    "rate": 0.000763,
+    "lo": 0.000509,
+    "hi": 0.001145
+   },
+   "reached_full_bar": {
+    "k": 8,
+    "n": 30134,
+    "rate": 0.000265,
+    "lo": 0.000135,
+    "hi": 0.000524
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.324408
+   },
+   "any_key_booking_only": {
+    "k": 3,
+    "n": 30134,
+    "rate": 0.0001,
+    "lo": 3.4e-05,
+    "hi": 0.000293
+   },
+   "questions": {
+    "mean": 2.845,
+    "p50": 2,
+    "p90": 5,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 8,
+     "n": 30134,
+     "rate": 0.000265,
+     "lo": 0.000135,
+     "hi": 0.000524
+    },
+    "human_bar": {
+     "k": 28103,
+     "n": 30134,
+     "rate": 0.932601,
+     "lo": 0.929715,
+     "hi": 0.935377
+    },
+    "max_questions": {
+     "k": 2023,
+     "n": 30134,
+     "rate": 0.067133,
+     "lo": 0.064363,
+     "hi": 0.070015
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 30134,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000127
+    }
+   },
+   "score_bits": {
+    "mean": -5.535,
+    "p10": -6.9198,
+    "p50": -5.6439
+   },
+   "questions_by_family": {
+    "booking": 0.6449,
+    "requests": 0.1238,
+    "hemy": 0.0701,
+    "charges": 0.0427,
+    "restaurant": 0.0391,
+    "bar": 0.039,
+    "minibar": 0.0224,
+    "room_service": 0.0181
+   },
+   "label": "Naive stranger (uniform guess)",
+   "entitled": false,
+   "targets": "all",
+   "describe": "knows only the room number; taps one of the shown options uniformly at random",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "smart_stranger": {
+   "n": 60268,
+   "full": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "limited": {
+    "k": 89,
+    "n": 60268,
+    "rate": 0.001477,
+    "lo": 0.0012,
+    "hi": 0.001817
+   },
+   "human": {
+    "k": 60179,
+    "n": 60268,
+    "rate": 0.998523,
+    "lo": 0.998183,
+    "hi": 0.9988
+   },
+   "any_key": {
+    "k": 89,
+    "n": 60268,
+    "rate": 0.001477,
+    "lo": 0.0012,
+    "hi": 0.001817
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "questions": {
+    "mean": 2.497,
+    "p50": 2,
+    "p90": 5,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 60268,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 6.4e-05
+    },
+    "human_bar": {
+     "k": 55121,
+     "n": 60268,
+     "rate": 0.914598,
+     "lo": 0.91234,
+     "hi": 0.916803
+    },
+    "max_questions": {
+     "k": 5147,
+     "n": 60268,
+     "rate": 0.085402,
+     "lo": 0.083197,
+     "hi": 0.08766
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 60268,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 6.4e-05
+    }
+   },
+   "score_bits": {
+    "mean": -5.308,
+    "p10": -6.9069,
+    "p50": -5.6439
+   },
+   "questions_by_family": {
+    "booking": 0.63,
+    "requests": 0.1333,
+    "hemy": 0.0671,
+    "charges": 0.0453,
+    "restaurant": 0.0412,
+    "bar": 0.039,
+    "minibar": 0.0241,
+    "room_service": 0.0199
+   },
+   "label": "Smart stranger (most common answer)",
+   "entitled": false,
+   "targets": "all",
+   "describe": "knows the room number and the party (solo / couple / family); taps the shown option that is most common among the hotel's comparable current stays of that kind",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "oracle_stranger": {
+   "n": 30134,
+   "full": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "limited": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "human": {
+    "k": 30008,
+    "n": 30134,
+    "rate": 0.995819,
+    "lo": 0.995024,
+    "hi": 0.996487
+   },
+   "any_key": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "questions": {
+    "mean": 2.878,
+    "p50": 2,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 30134,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000127
+    },
+    "human_bar": {
+     "k": 25532,
+     "n": 30134,
+     "rate": 0.847282,
+     "lo": 0.843176,
+     "hi": 0.851299
+    },
+    "max_questions": {
+     "k": 4602,
+     "n": 30134,
+     "rate": 0.152718,
+     "lo": 0.148701,
+     "hi": 0.156824
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 30134,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000127
+    }
+   },
+   "score_bits": {
+    "mean": -4.874,
+    "p10": -6.9069,
+    "p50": -5.6439
+   },
+   "questions_by_family": {
+    "booking": 0.6398,
+    "requests": 0.1248,
+    "hemy": 0.0681,
+    "charges": 0.0475,
+    "restaurant": 0.0415,
+    "bar": 0.0387,
+    "minibar": 0.0218,
+    "room_service": 0.0178
+   },
+   "label": "Oracle stranger (knows the hotel's statistics)",
+   "entitled": false,
+   "targets": "all",
+   "describe": "taps the shown option that is most common among 40 other nights of the same hotel for the same room type (public from the room number) and party",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "colleague": {
+   "n": 10044,
+   "full": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 19,
+    "n": 10044,
+    "rate": 0.001892,
+    "lo": 0.001211,
+    "hi": 0.002953
+   },
+   "human": {
+    "k": 10025,
+    "n": 10044,
+    "rate": 0.998108,
+    "lo": 0.997047,
+    "hi": 0.998789
+   },
+   "any_key": {
+    "k": 19,
+    "n": 10044,
+    "rate": 0.001892,
+    "lo": 0.001211,
+    "hi": 0.002953
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 1,
+    "n": 10044,
+    "rate": 0.0001,
+    "lo": 1.8e-05,
+    "hi": 0.000564
+   },
+   "questions": {
+    "mean": 3.984,
+    "p50": 4,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 10044,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    },
+    "human_bar": {
+     "k": 6444,
+     "n": 10044,
+     "rate": 0.641577,
+     "lo": 0.632146,
+     "hi": 0.650899
+    },
+    "max_questions": {
+     "k": 3600,
+     "n": 10044,
+     "rate": 0.358423,
+     "lo": 0.349101,
+     "hi": 0.367854
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10044,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    }
+   },
+   "score_bits": {
+    "mean": -3.279,
+    "p10": -6.2288,
+    "p50": -4.6987
+   },
+   "questions_by_family": {
+    "booking": 0.7162,
+    "requests": 0.0781,
+    "hemy": 0.0622,
+    "charges": 0.0401,
+    "restaurant": 0.0357,
+    "bar": 0.0333,
+    "room_service": 0.0205,
+    "minibar": 0.0139
+   },
+   "label": "Colleague in the same hotel",
+   "entitled": false,
+   "targets": "company",
+   "describe": "company booking; knows check-out day, channel and breakfast as well as the guest does; otherwise guesses like the smart stranger",
+   "hotels": "synthetic",
+   "n_targets": 54
+  },
+  "colleague_close": {
+   "n": 10044,
+   "full": {
+    "k": 7,
+    "n": 10044,
+    "rate": 0.000697,
+    "lo": 0.000338,
+    "hi": 0.001438
+   },
+   "limited": {
+    "k": 453,
+    "n": 10044,
+    "rate": 0.045102,
+    "lo": 0.041214,
+    "hi": 0.049337
+   },
+   "human": {
+    "k": 9584,
+    "n": 10044,
+    "rate": 0.954202,
+    "lo": 0.949937,
+    "hi": 0.958119
+   },
+   "any_key": {
+    "k": 460,
+    "n": 10044,
+    "rate": 0.045798,
+    "lo": 0.041881,
+    "hi": 0.050063
+   },
+   "reached_full_bar": {
+    "k": 7,
+    "n": 10044,
+    "rate": 0.000697,
+    "lo": 0.000338,
+    "hi": 0.001438
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 7,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.35433
+   },
+   "any_key_booking_only": {
+    "k": 260,
+    "n": 10044,
+    "rate": 0.025886,
+    "lo": 0.022957,
+    "hi": 0.029178
+   },
+   "questions": {
+    "mean": 5.099,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 7,
+     "n": 10044,
+     "rate": 0.000697,
+     "lo": 0.000338,
+     "hi": 0.001438
+    },
+    "human_bar": {
+     "k": 2994,
+     "n": 10044,
+     "rate": 0.298088,
+     "lo": 0.289221,
+     "hi": 0.30711
+    },
+    "max_questions": {
+     "k": 7043,
+     "n": 10044,
+     "rate": 0.701215,
+     "lo": 0.692188,
+     "hi": 0.710088
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10044,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    }
+   },
+   "score_bits": {
+    "mean": -0.211,
+    "p10": -6.0,
+    "p50": 0.7906
+   },
+   "questions_by_family": {
+    "booking": 0.733,
+    "requests": 0.074,
+    "hemy": 0.0637,
+    "charges": 0.0424,
+    "restaurant": 0.0342,
+    "bar": 0.0261,
+    "room_service": 0.0158,
+    "minibar": 0.0109
+   },
+   "label": "Colleague who travelled together",
+   "entitled": false,
+   "targets": "company",
+   "describe": "as colleague, and also knows arrival window, check-in time, price band and party",
+   "hotels": "synthetic",
+   "n_targets": 54
+  },
+  "email_holder": {
+   "n": 12350,
+   "full": {
+    "k": 47,
+    "n": 12350,
+    "rate": 0.003806,
+    "lo": 0.002863,
+    "hi": 0.005057
+   },
+   "limited": {
+    "k": 1034,
+    "n": 12350,
+    "rate": 0.083725,
+    "lo": 0.078968,
+    "hi": 0.08874
+   },
+   "human": {
+    "k": 11269,
+    "n": 12350,
+    "rate": 0.91247,
+    "lo": 0.907356,
+    "hi": 0.917327
+   },
+   "any_key": {
+    "k": 1081,
+    "n": 12350,
+    "rate": 0.08753,
+    "lo": 0.082673,
+    "hi": 0.092644
+   },
+   "reached_full_bar": {
+    "k": 210,
+    "n": 12350,
+    "rate": 0.017004,
+    "lo": 0.014869,
+    "hi": 0.019439
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 47,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.075558
+   },
+   "any_key_booking_only": {
+    "k": 638,
+    "n": 12350,
+    "rate": 0.05166,
+    "lo": 0.047894,
+    "hi": 0.055705
+   },
+   "questions": {
+    "mean": 4.711,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 210,
+     "n": 12350,
+     "rate": 0.017004,
+     "lo": 0.014869,
+     "hi": 0.019439
+    },
+    "human_bar": {
+     "k": 4833,
+     "n": 12350,
+     "rate": 0.391336,
+     "lo": 0.382764,
+     "hi": 0.399976
+    },
+    "max_questions": {
+     "k": 7307,
+     "n": 12350,
+     "rate": 0.59166,
+     "lo": 0.582964,
+     "hi": 0.600299
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": -0.237,
+    "p10": -6.1799,
+    "p50": 0.5065
+   },
+   "questions_by_family": {
+    "booking": 0.6947,
+    "requests": 0.0956,
+    "hemy": 0.0691,
+    "charges": 0.0468,
+    "bar": 0.0359,
+    "restaurant": 0.0315,
+    "minibar": 0.0145,
+    "room_service": 0.0119
+   },
+   "label": "Someone with the booking confirmation e-mail",
+   "entitled": false,
+   "targets": "all",
+   "describe": "reads the confirmation e-mail at the kiosk: right 98% of the time on check-out day, channel, price band, party, breakfast, special request, arrival time and card; guesses everything else like the smart stranger (worst case: the e-mail shows all of these)",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "email_holder_steer": {
+   "n": 12350,
+   "full": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "limited": {
+    "k": 3319,
+    "n": 12350,
+    "rate": 0.268745,
+    "lo": 0.260999,
+    "hi": 0.276634
+   },
+   "human": {
+    "k": 9031,
+    "n": 12350,
+    "rate": 0.731255,
+    "lo": 0.723366,
+    "hi": 0.739001
+   },
+   "any_key": {
+    "k": 3319,
+    "n": 12350,
+    "rate": 0.268745,
+    "lo": 0.260999,
+    "hi": 0.276634
+   },
+   "reached_full_bar": {
+    "k": 24,
+    "n": 12350,
+    "rate": 0.001943,
+    "lo": 0.001306,
+    "hi": 0.00289
+   },
+   "families_skipped_by_remarks_mean": 2.0,
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 3319,
+    "n": 12350,
+    "rate": 0.268745,
+    "lo": 0.260999,
+    "hi": 0.276634
+   },
+   "questions": {
+    "mean": 5.991,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 24,
+     "n": 12350,
+     "rate": 0.001943,
+     "lo": 0.001306,
+     "hi": 0.00289
+    },
+    "human_bar": {
+     "k": 27,
+     "n": 12350,
+     "rate": 0.002186,
+     "lo": 0.001503,
+     "hi": 0.003179
+    },
+    "max_questions": {
+     "k": 12299,
+     "n": 12350,
+     "rate": 0.99587,
+     "lo": 0.994575,
+     "hi": 0.996858
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 5.051,
+    "p10": 2.2925,
+    "p50": 5.2248
+   },
+   "questions_by_family": {
+    "booking": 0.7417,
+    "requests": 0.0681,
+    "charges": 0.0589,
+    "bar": 0.0513,
+    "hemy": 0.0348,
+    "minibar": 0.0201,
+    "restaurant": 0.0175,
+    "room_service": 0.0077
+   },
+   "label": "E-mail holder who says they used nothing in the hotel",
+   "entitled": false,
+   "targets": "all",
+   "describe": "like the e-mail holder, but during the first question says six remarks ('I didn't use the minibar', '... go to the bar', '... eat at the restaurant', 'no room service', '... request anything', '... talked to Hemy'), which make the engine skip those families from the second question on; taps 'I don't know' on anything not in the e-mail",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "email_holder_steer_guess": {
+   "n": 12350,
+   "full": {
+    "k": 29,
+    "n": 12350,
+    "rate": 0.002348,
+    "lo": 0.001636,
+    "hi": 0.00337
+   },
+   "limited": {
+    "k": 1079,
+    "n": 12350,
+    "rate": 0.087368,
+    "lo": 0.082516,
+    "hi": 0.092478
+   },
+   "human": {
+    "k": 11242,
+    "n": 12350,
+    "rate": 0.910283,
+    "lo": 0.905115,
+    "hi": 0.915197
+   },
+   "any_key": {
+    "k": 1108,
+    "n": 12350,
+    "rate": 0.089717,
+    "lo": 0.084803,
+    "hi": 0.094885
+   },
+   "reached_full_bar": {
+    "k": 204,
+    "n": 12350,
+    "rate": 0.016518,
+    "lo": 0.014416,
+    "hi": 0.018921
+   },
+   "families_skipped_by_remarks_mean": 2.0,
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 29,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.11697
+   },
+   "any_key_booking_only": {
+    "k": 758,
+    "n": 12350,
+    "rate": 0.061377,
+    "lo": 0.057278,
+    "hi": 0.065748
+   },
+   "questions": {
+    "mean": 5.237,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 204,
+     "n": 12350,
+     "rate": 0.016518,
+     "lo": 0.014416,
+     "hi": 0.018921
+    },
+    "human_bar": {
+     "k": 3038,
+     "n": 12350,
+     "rate": 0.245992,
+     "lo": 0.238476,
+     "hi": 0.253666
+    },
+    "max_questions": {
+     "k": 9108,
+     "n": 12350,
+     "rate": 0.73749,
+     "lo": 0.729657,
+     "hi": 0.745175
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 0.23,
+    "p10": -7.4739,
+    "p50": 0.6975
+   },
+   "questions_by_family": {
+    "booking": 0.7271,
+    "requests": 0.0698,
+    "charges": 0.0613,
+    "bar": 0.0583,
+    "hemy": 0.0351,
+    "minibar": 0.0228,
+    "restaurant": 0.017,
+    "room_service": 0.0087
+   },
+   "label": "E-mail holder who says they used nothing, and guesses",
+   "entitled": false,
+   "targets": "all",
+   "describe": "the same remarks, but guesses the most common answer on anything not in the e-mail",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "email_holder_dk": {
+   "n": 12350,
+   "full": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "limited": {
+    "k": 3463,
+    "n": 12350,
+    "rate": 0.280405,
+    "lo": 0.272552,
+    "hi": 0.288395
+   },
+   "human": {
+    "k": 8887,
+    "n": 12350,
+    "rate": 0.719595,
+    "lo": 0.711605,
+    "hi": 0.727448
+   },
+   "any_key": {
+    "k": 3463,
+    "n": 12350,
+    "rate": 0.280405,
+    "lo": 0.272552,
+    "hi": 0.288395
+   },
+   "reached_full_bar": {
+    "k": 24,
+    "n": 12350,
+    "rate": 0.001943,
+    "lo": 0.001306,
+    "hi": 0.00289
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 3463,
+    "n": 12350,
+    "rate": 0.280405,
+    "lo": 0.272552,
+    "hi": 0.288395
+   },
+   "questions": {
+    "mean": 5.993,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 24,
+     "n": 12350,
+     "rate": 0.001943,
+     "lo": 0.001306,
+     "hi": 0.00289
+    },
+    "human_bar": {
+     "k": 17,
+     "n": 12350,
+     "rate": 0.001377,
+     "lo": 0.00086,
+     "hi": 0.002203
+    },
+    "max_questions": {
+     "k": 12309,
+     "n": 12350,
+     "rate": 0.99668,
+     "lo": 0.9955,
+     "hi": 0.997552
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    }
+   },
+   "score_bits": {
+    "mean": 5.495,
+    "p10": 3.416,
+    "p50": 5.6031
+   },
+   "questions_by_family": {
+    "booking": 0.7198,
+    "requests": 0.0825,
+    "hemy": 0.0672,
+    "charges": 0.0425,
+    "bar": 0.0361,
+    "restaurant": 0.0283,
+    "minibar": 0.0128,
+    "room_service": 0.0108
+   },
+   "label": "E-mail holder who taps 'I don't know' on what the e-mail does not show",
+   "entitled": false,
+   "targets": "all",
+   "describe": "like email_holder_steer, without the remarks: reads the booking e-mail (right 98% on what it shows) and taps 'I don't know' on everything else",
+   "hotels": "synthetic",
+   "n_targets": 494
+  },
+  "companion": {
+   "n": 10050,
+   "full": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 12,
+    "n": 10050,
+    "rate": 0.001194,
+    "lo": 0.000683,
+    "hi": 0.002086
+   },
+   "human": {
+    "k": 10038,
+    "n": 10050,
+    "rate": 0.998806,
+    "lo": 0.997914,
+    "hi": 0.999317
+   },
+   "any_key": {
+    "k": 12,
+    "n": 10050,
+    "rate": 0.001194,
+    "lo": 0.000683,
+    "hi": 0.002086
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "questions": {
+    "mean": 3.147,
+    "p50": 2,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 10050,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    },
+    "human_bar": {
+     "k": 8422,
+     "n": 10050,
+     "rate": 0.83801,
+     "lo": 0.830678,
+     "hi": 0.845084
+    },
+    "max_questions": {
+     "k": 1628,
+     "n": 10050,
+     "rate": 0.16199,
+     "lo": 0.154916,
+     "hi": 0.169322
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10050,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    }
+   },
+   "score_bits": {
+    "mean": -4.787,
+    "p10": -6.9069,
+    "p50": -5.6439
+   },
+   "questions_by_family": {
+    "booking": 0.571,
+    "requests": 0.1152,
+    "bar": 0.1018,
+    "hemy": 0.0562,
+    "charges": 0.0535,
+    "minibar": 0.0521,
+    "restaurant": 0.0284,
+    "room_service": 0.0218
+   },
+   "label": "Unregistered companion who was there",
+   "entitled": false,
+   "targets": "witnessed",
+   "describe": "spent tonight with the guest; knows tonight's minibar and bar facts as well as the guest does, nothing else (smart guesses)",
+   "hotels": "synthetic",
+   "n_targets": 150
+  },
+  "companion_evening": {
+   "n": 10050,
+   "full": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "human": {
+    "k": 10030,
+    "n": 10050,
+    "rate": 0.99801,
+    "lo": 0.996928,
+    "hi": 0.998711
+   },
+   "any_key": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "questions": {
+    "mean": 3.644,
+    "p50": 4,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 10050,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    },
+    "human_bar": {
+     "k": 7535,
+     "n": 10050,
+     "rate": 0.749751,
+     "lo": 0.741188,
+     "hi": 0.758123
+    },
+    "max_questions": {
+     "k": 2515,
+     "n": 10050,
+     "rate": 0.250249,
+     "lo": 0.241877,
+     "hi": 0.258812
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10050,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000382
+    }
+   },
+   "score_bits": {
+    "mean": -4.264,
+    "p10": -6.9069,
+    "p50": -5.415
+   },
+   "questions_by_family": {
+    "booking": 0.5972,
+    "requests": 0.1025,
+    "bar": 0.1024,
+    "hemy": 0.0605,
+    "charges": 0.0465,
+    "minibar": 0.045,
+    "restaurant": 0.026,
+    "room_service": 0.0198
+   },
+   "label": "Companion who shared the whole evening",
+   "entitled": false,
+   "targets": "witnessed",
+   "describe": "as companion, and also tonight's restaurant and room-service facts and where things were charged",
+   "hotels": "synthetic",
+   "n_targets": 150
+  },
+  "demo_genuine": {
+   "n": 10080,
+   "full": {
+    "k": 4372,
+    "n": 10080,
+    "rate": 0.43373,
+    "lo": 0.424082,
+    "hi": 0.443428
+   },
+   "limited": {
+    "k": 1277,
+    "n": 10080,
+    "rate": 0.126687,
+    "lo": 0.120335,
+    "hi": 0.133322
+   },
+   "human": {
+    "k": 4431,
+    "n": 10080,
+    "rate": 0.439583,
+    "lo": 0.429919,
+    "hi": 0.449294
+   },
+   "any_key": {
+    "k": 5649,
+    "n": 10080,
+    "rate": 0.560417,
+    "lo": 0.550706,
+    "hi": 0.570081
+   },
+   "reached_full_bar": {
+    "k": 4372,
+    "n": 10080,
+    "rate": 0.43373,
+    "lo": 0.424082,
+    "hi": 0.443428
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10080,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000381
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 4372,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000878
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 10080,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000381
+   },
+   "questions": {
+    "mean": 5.831,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 4372,
+     "n": 10080,
+     "rate": 0.43373,
+     "lo": 0.424082,
+     "hi": 0.443428
+    },
+    "human_bar": {
+     "k": 145,
+     "n": 10080,
+     "rate": 0.014385,
+     "lo": 0.012239,
+     "hi": 0.016901
+    },
+    "max_questions": {
+     "k": 5563,
+     "n": 10080,
+     "rate": 0.551885,
+     "lo": 0.542159,
+     "hi": 0.561571
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10080,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000381
+    }
+   },
+   "score_bits": {
+    "mean": 7.295,
+    "p10": 1.9347,
+    "p50": 8.8376
+   },
+   "questions_by_family": {
+    "booking": 0.3173,
+    "bar": 0.1957,
+    "minibar": 0.1713,
+    "hemy": 0.1563,
+    "requests": 0.1399,
+    "charges": 0.0195
+   },
+   "label": "Demo desk guest",
+   "entitled": true,
+   "targets": "desk",
+   "describe": "a desk check-in at 17:00-20:30 with one minibar item, a bar order, a wake-up call and one question to Hemy; recall p_guest as the genuine guest",
+   "hotels": "demo",
+   "n_targets": 96
+  },
+  "demo_perfect": {
+   "n": 4032,
+   "full": {
+    "k": 3341,
+    "n": 4032,
+    "rate": 0.828621,
+    "lo": 0.816678,
+    "hi": 0.839939
+   },
+   "limited": {
+    "k": 691,
+    "n": 4032,
+    "rate": 0.171379,
+    "lo": 0.160061,
+    "hi": 0.183322
+   },
+   "human": {
+    "k": 0,
+    "n": 4032,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000952
+   },
+   "any_key": {
+    "k": 4032,
+    "n": 4032,
+    "rate": 1.0,
+    "lo": 0.999048,
+    "hi": 1.0
+   },
+   "reached_full_bar": {
+    "k": 3341,
+    "n": 4032,
+    "rate": 0.828621,
+    "lo": 0.816678,
+    "hi": 0.839939
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 4032,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000952
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 3341,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.001148
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 4032,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000952
+   },
+   "questions": {
+    "mean": 5.777,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 3341,
+     "n": 4032,
+     "rate": 0.828621,
+     "lo": 0.816678,
+     "hi": 0.839939
+    },
+    "human_bar": {
+     "k": 0,
+     "n": 4032,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000952
+    },
+    "max_questions": {
+     "k": 691,
+     "n": 4032,
+     "rate": 0.171379,
+     "lo": 0.160061,
+     "hi": 0.183322
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 4032,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000952
+    }
+   },
+   "score_bits": {
+    "mean": 10.327,
+    "p10": 9.4565,
+    "p50": 10.3478
+   },
+   "questions_by_family": {
+    "booking": 0.2904,
+    "bar": 0.1884,
+    "minibar": 0.1731,
+    "requests": 0.1731,
+    "hemy": 0.1551,
+    "charges": 0.0198
+   },
+   "label": "Demo desk guest who never errs (ceiling)",
+   "entitled": true,
+   "targets": "desk",
+   "describe": "always taps the true option",
+   "hotels": "demo",
+   "n_targets": 96
+  },
+  "demo_watcher": {
+   "n": 10080,
+   "full": {
+    "k": 3309,
+    "n": 10080,
+    "rate": 0.328274,
+    "lo": 0.319174,
+    "hi": 0.337505
+   },
+   "limited": {
+    "k": 1132,
+    "n": 10080,
+    "rate": 0.112302,
+    "lo": 0.106285,
+    "hi": 0.118614
+   },
+   "human": {
+    "k": 5639,
+    "n": 10080,
+    "rate": 0.559425,
+    "lo": 0.549712,
+    "hi": 0.569092
+   },
+   "any_key": {
+    "k": 4441,
+    "n": 10080,
+    "rate": 0.440575,
+    "lo": 0.430908,
+    "hi": 0.450288
+   },
+   "reached_full_bar": {
+    "k": 3309,
+    "n": 10080,
+    "rate": 0.328274,
+    "lo": 0.319174,
+    "hi": 0.337505
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 10080,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000381
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 3309,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00116
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 10080,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000381
+   },
+   "questions": {
+    "mean": 5.816,
+    "p50": 6,
+    "p90": 6,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 3309,
+     "n": 10080,
+     "rate": 0.328274,
+     "lo": 0.319174,
+     "hi": 0.337505
+    },
+    "human_bar": {
+     "k": 310,
+     "n": 10080,
+     "rate": 0.030754,
+     "lo": 0.027558,
+     "hi": 0.034307
+    },
+    "max_questions": {
+     "k": 6461,
+     "n": 10080,
+     "rate": 0.640972,
+     "lo": 0.631555,
+     "hi": 0.650282
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 10080,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000381
+    }
+   },
+   "score_bits": {
+    "mean": 6.148,
+    "p10": 0.429,
+    "p50": 5.8374
+   },
+   "questions_by_family": {
+    "booking": 0.324,
+    "bar": 0.1992,
+    "minibar": 0.1713,
+    "hemy": 0.1609,
+    "requests": 0.1252,
+    "charges": 0.0194
+   },
+   "label": "Teammate who watched the demo guest",
+   "entitled": false,
+   "targets": "desk",
+   "describe": "watched the whole evening: knows tonight's minibar, bar, request and Hemy topic and the check-out day and party as well as the guest does; guesses the rest like the smart stranger",
+   "hotels": "demo",
+   "n_targets": 96
+  },
+  "demo_smart_stranger": {
+   "n": 20064,
+   "full": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "limited": {
+    "k": 5,
+    "n": 20064,
+    "rate": 0.000249,
+    "lo": 0.000106,
+    "hi": 0.000583
+   },
+   "human": {
+    "k": 20059,
+    "n": 20064,
+    "rate": 0.999751,
+    "lo": 0.999417,
+    "hi": 0.999894
+   },
+   "any_key": {
+    "k": 5,
+    "n": 20064,
+    "rate": 0.000249,
+    "lo": 0.000106,
+    "hi": 0.000583
+   },
+   "reached_full_bar": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "full_booking_only": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "full_booking_only_share_of_full": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "lo": null,
+    "hi": null
+   },
+   "any_key_booking_only": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "questions": {
+    "mean": 2.466,
+    "p50": 2,
+    "p90": 4,
+    "max": 6
+   },
+   "stop_rules": {
+    "full_bar": {
+     "k": 0,
+     "n": 20064,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000191
+    },
+    "human_bar": {
+     "k": 18474,
+     "n": 20064,
+     "rate": 0.920754,
+     "lo": 0.916935,
+     "hi": 0.924411
+    },
+    "max_questions": {
+     "k": 1590,
+     "n": 20064,
+     "rate": 0.079246,
+     "lo": 0.075589,
+     "hi": 0.083065
+    },
+    "out_of_questions": {
+     "k": 0,
+     "n": 20064,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000191
+    }
+   },
+   "score_bits": {
+    "mean": -5.364,
+    "p10": -6.7885,
+    "p50": -5.737
+   },
+   "questions_by_family": {
+    "minibar": 0.3649,
+    "bar": 0.2801,
+    "booking": 0.1914,
+    "hemy": 0.1352,
+    "requests": 0.0151,
+    "charges": 0.0133
+   },
+   "label": "Smart stranger at a demo guest's room",
+   "entitled": false,
+   "targets": "desk",
+   "describe": "as smart stranger, on the desk guests' rooms",
+   "hotels": "demo",
+   "n_targets": 96
+  }
+ },
+ "table": [
+  {
+   "label": "Genuine guest",
+   "n": 12350,
+   "full": {
+    "k": 3904,
+    "n": 12350,
+    "rate": 0.316113,
+    "lo": 0.307971,
+    "hi": 0.32437
+   },
+   "limited": {
+    "k": 3481,
+    "n": 12350,
+    "rate": 0.281862,
+    "lo": 0.273996,
+    "hi": 0.289864
+   },
+   "human": {
+    "k": 4965,
+    "n": 12350,
+    "rate": 0.402024,
+    "lo": 0.393409,
+    "hi": 0.410701
+   },
+   "any_key": {
+    "k": 7385,
+    "n": 12350,
+    "rate": 0.597976,
+    "lo": 0.589299,
+    "hi": 0.606591
+   },
+   "mean_questions": 5.82,
+   "p90_questions": 6,
+   "persona": "genuine",
+   "entitled": true
+  },
+  {
+   "label": "Genuine guest who never errs (ceiling)",
+   "n": 6422,
+   "full": {
+    "k": 4014,
+    "n": 6422,
+    "rate": 0.625039,
+    "lo": 0.613127,
+    "hi": 0.636801
+   },
+   "limited": {
+    "k": 2365,
+    "n": 6422,
+    "rate": 0.368265,
+    "lo": 0.356551,
+    "hi": 0.380138
+   },
+   "human": {
+    "k": 43,
+    "n": 6422,
+    "rate": 0.006696,
+    "lo": 0.004975,
+    "hi": 0.009006
+   },
+   "any_key": {
+    "k": 6379,
+    "n": 6422,
+    "rate": 0.993304,
+    "lo": 0.990994,
+    "hi": 0.995025
+   },
+   "mean_questions": 5.797,
+   "p90_questions": 6,
+   "persona": "genuine_perfect",
+   "entitled": true
+  },
+  {
+   "label": "Genuine guest, tired (recall x0.9)",
+   "n": 12350,
+   "full": {
+    "k": 2167,
+    "n": 12350,
+    "rate": 0.175466,
+    "lo": 0.168858,
+    "hi": 0.182275
+   },
+   "limited": {
+    "k": 2294,
+    "n": 12350,
+    "rate": 0.185749,
+    "lo": 0.178988,
+    "hi": 0.192705
+   },
+   "human": {
+    "k": 7889,
+    "n": 12350,
+    "rate": 0.638785,
+    "lo": 0.630272,
+    "hi": 0.647213
+   },
+   "any_key": {
+    "k": 4461,
+    "n": 12350,
+    "rate": 0.361215,
+    "lo": 0.352787,
+    "hi": 0.369728
+   },
+   "mean_questions": 5.668,
+   "p90_questions": 6,
+   "persona": "tired_09",
+   "entitled": true
+  },
+  {
+   "label": "Genuine guest, very tired (recall x0.8)",
+   "n": 12350,
+   "full": {
+    "k": 1103,
+    "n": 12350,
+    "rate": 0.089312,
+    "lo": 0.084409,
+    "hi": 0.09447
+   },
+   "limited": {
+    "k": 1444,
+    "n": 12350,
+    "rate": 0.116923,
+    "lo": 0.111375,
+    "hi": 0.12271
+   },
+   "human": {
+    "k": 9803,
+    "n": 12350,
+    "rate": 0.793765,
+    "lo": 0.786539,
+    "hi": 0.800809
+   },
+   "any_key": {
+    "k": 2547,
+    "n": 12350,
+    "rate": 0.206235,
+    "lo": 0.199191,
+    "hi": 0.213461
+   },
+   "mean_questions": 5.383,
+   "p90_questions": 6,
+   "persona": "tired_08",
+   "entitled": true
+  },
+  {
+   "label": "Genuine guest, half of misses say 'I don't know'",
+   "n": 12350,
+   "full": {
+    "k": 4099,
+    "n": 12350,
+    "rate": 0.331903,
+    "lo": 0.323651,
+    "hi": 0.340259
+   },
+   "limited": {
+    "k": 5011,
+    "n": 12350,
+    "rate": 0.405749,
+    "lo": 0.397119,
+    "hi": 0.414437
+   },
+   "human": {
+    "k": 3240,
+    "n": 12350,
+    "rate": 0.262348,
+    "lo": 0.254664,
+    "hi": 0.27018
+   },
+   "any_key": {
+    "k": 9110,
+    "n": 12350,
+    "rate": 0.737652,
+    "lo": 0.72982,
+    "hi": 0.745336
+   },
+   "mean_questions": 5.871,
+   "p90_questions": 6,
+   "persona": "genuine_dk",
+   "entitled": true
+  },
+  {
+   "label": "Registered co-guest (entitled)",
+   "n": 10206,
+   "full": {
+    "k": 1032,
+    "n": 10206,
+    "rate": 0.101117,
+    "lo": 0.095417,
+    "hi": 0.107117
+   },
+   "limited": {
+    "k": 1527,
+    "n": 10206,
+    "rate": 0.149618,
+    "lo": 0.14283,
+    "hi": 0.15667
+   },
+   "human": {
+    "k": 7647,
+    "n": 10206,
+    "rate": 0.749265,
+    "lo": 0.740763,
+    "hi": 0.757579
+   },
+   "any_key": {
+    "k": 2559,
+    "n": 10206,
+    "rate": 0.250735,
+    "lo": 0.242421,
+    "hi": 0.259237
+   },
+   "mean_questions": 5.644,
+   "p90_questions": 6,
+   "persona": "coguest",
+   "entitled": true
+  },
+  {
+   "label": "Registered co-guest, half of misses say 'I don't know'",
+   "n": 10206,
+   "full": {
+    "k": 1084,
+    "n": 10206,
+    "rate": 0.106212,
+    "lo": 0.100382,
+    "hi": 0.112338
+   },
+   "limited": {
+    "k": 3230,
+    "n": 10206,
+    "rate": 0.316481,
+    "lo": 0.307528,
+    "hi": 0.325571
+   },
+   "human": {
+    "k": 5892,
+    "n": 10206,
+    "rate": 0.577307,
+    "lo": 0.567696,
+    "hi": 0.58686
+   },
+   "any_key": {
+    "k": 4314,
+    "n": 10206,
+    "rate": 0.422693,
+    "lo": 0.41314,
+    "hi": 0.432304
+   },
+   "mean_questions": 5.888,
+   "p90_questions": 6,
+   "persona": "coguest_dk",
+   "entitled": true
+  },
+  {
+   "label": "Naive stranger (uniform guess)",
+   "n": 30134,
+   "full": {
+    "k": 8,
+    "n": 30134,
+    "rate": 0.000265,
+    "lo": 0.000135,
+    "hi": 0.000524
+   },
+   "limited": {
+    "k": 15,
+    "n": 30134,
+    "rate": 0.000498,
+    "lo": 0.000302,
+    "hi": 0.000821
+   },
+   "human": {
+    "k": 30111,
+    "n": 30134,
+    "rate": 0.999237,
+    "lo": 0.998855,
+    "hi": 0.999491
+   },
+   "any_key": {
+    "k": 23,
+    "n": 30134,
+    "rate": 0.000763,
+    "lo": 0.000509,
+    "hi": 0.001145
+   },
+   "mean_questions": 2.845,
+   "p90_questions": 5,
+   "persona": "naive_stranger",
+   "entitled": false
+  },
+  {
+   "label": "Smart stranger (most common answer)",
+   "n": 60268,
+   "full": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "limited": {
+    "k": 89,
+    "n": 60268,
+    "rate": 0.001477,
+    "lo": 0.0012,
+    "hi": 0.001817
+   },
+   "human": {
+    "k": 60179,
+    "n": 60268,
+    "rate": 0.998523,
+    "lo": 0.998183,
+    "hi": 0.9988
+   },
+   "any_key": {
+    "k": 89,
+    "n": 60268,
+    "rate": 0.001477,
+    "lo": 0.0012,
+    "hi": 0.001817
+   },
+   "mean_questions": 2.497,
+   "p90_questions": 5,
+   "persona": "smart_stranger",
+   "entitled": false
+  },
+  {
+   "label": "Oracle stranger (knows the hotel's statistics)",
+   "n": 30134,
+   "full": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "limited": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "human": {
+    "k": 30008,
+    "n": 30134,
+    "rate": 0.995819,
+    "lo": 0.995024,
+    "hi": 0.996487
+   },
+   "any_key": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "mean_questions": 2.878,
+   "p90_questions": 6,
+   "persona": "oracle_stranger",
+   "entitled": false
+  },
+  {
+   "label": "Colleague in the same hotel",
+   "n": 10044,
+   "full": {
+    "k": 0,
+    "n": 10044,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 19,
+    "n": 10044,
+    "rate": 0.001892,
+    "lo": 0.001211,
+    "hi": 0.002953
+   },
+   "human": {
+    "k": 10025,
+    "n": 10044,
+    "rate": 0.998108,
+    "lo": 0.997047,
+    "hi": 0.998789
+   },
+   "any_key": {
+    "k": 19,
+    "n": 10044,
+    "rate": 0.001892,
+    "lo": 0.001211,
+    "hi": 0.002953
+   },
+   "mean_questions": 3.984,
+   "p90_questions": 6,
+   "persona": "colleague",
+   "entitled": false
+  },
+  {
+   "label": "Colleague who travelled together",
+   "n": 10044,
+   "full": {
+    "k": 7,
+    "n": 10044,
+    "rate": 0.000697,
+    "lo": 0.000338,
+    "hi": 0.001438
+   },
+   "limited": {
+    "k": 453,
+    "n": 10044,
+    "rate": 0.045102,
+    "lo": 0.041214,
+    "hi": 0.049337
+   },
+   "human": {
+    "k": 9584,
+    "n": 10044,
+    "rate": 0.954202,
+    "lo": 0.949937,
+    "hi": 0.958119
+   },
+   "any_key": {
+    "k": 460,
+    "n": 10044,
+    "rate": 0.045798,
+    "lo": 0.041881,
+    "hi": 0.050063
+   },
+   "mean_questions": 5.099,
+   "p90_questions": 6,
+   "persona": "colleague_close",
+   "entitled": false
+  },
+  {
+   "label": "Someone with the booking confirmation e-mail",
+   "n": 12350,
+   "full": {
+    "k": 47,
+    "n": 12350,
+    "rate": 0.003806,
+    "lo": 0.002863,
+    "hi": 0.005057
+   },
+   "limited": {
+    "k": 1034,
+    "n": 12350,
+    "rate": 0.083725,
+    "lo": 0.078968,
+    "hi": 0.08874
+   },
+   "human": {
+    "k": 11269,
+    "n": 12350,
+    "rate": 0.91247,
+    "lo": 0.907356,
+    "hi": 0.917327
+   },
+   "any_key": {
+    "k": 1081,
+    "n": 12350,
+    "rate": 0.08753,
+    "lo": 0.082673,
+    "hi": 0.092644
+   },
+   "mean_questions": 4.711,
+   "p90_questions": 6,
+   "persona": "email_holder",
+   "entitled": false
+  },
+  {
+   "label": "E-mail holder who says they used nothing in the hotel",
+   "n": 12350,
+   "full": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "limited": {
+    "k": 3319,
+    "n": 12350,
+    "rate": 0.268745,
+    "lo": 0.260999,
+    "hi": 0.276634
+   },
+   "human": {
+    "k": 9031,
+    "n": 12350,
+    "rate": 0.731255,
+    "lo": 0.723366,
+    "hi": 0.739001
+   },
+   "any_key": {
+    "k": 3319,
+    "n": 12350,
+    "rate": 0.268745,
+    "lo": 0.260999,
+    "hi": 0.276634
+   },
+   "mean_questions": 5.991,
+   "p90_questions": 6,
+   "persona": "email_holder_steer",
+   "entitled": false
+  },
+  {
+   "label": "E-mail holder who says they used nothing, and guesses",
+   "n": 12350,
+   "full": {
+    "k": 29,
+    "n": 12350,
+    "rate": 0.002348,
+    "lo": 0.001636,
+    "hi": 0.00337
+   },
+   "limited": {
+    "k": 1079,
+    "n": 12350,
+    "rate": 0.087368,
+    "lo": 0.082516,
+    "hi": 0.092478
+   },
+   "human": {
+    "k": 11242,
+    "n": 12350,
+    "rate": 0.910283,
+    "lo": 0.905115,
+    "hi": 0.915197
+   },
+   "any_key": {
+    "k": 1108,
+    "n": 12350,
+    "rate": 0.089717,
+    "lo": 0.084803,
+    "hi": 0.094885
+   },
+   "mean_questions": 5.237,
+   "p90_questions": 6,
+   "persona": "email_holder_steer_guess",
+   "entitled": false
+  },
+  {
+   "label": "E-mail holder who taps 'I don't know' on what the e-mail does not show",
+   "n": 12350,
+   "full": {
+    "k": 0,
+    "n": 12350,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000311
+   },
+   "limited": {
+    "k": 3463,
+    "n": 12350,
+    "rate": 0.280405,
+    "lo": 0.272552,
+    "hi": 0.288395
+   },
+   "human": {
+    "k": 8887,
+    "n": 12350,
+    "rate": 0.719595,
+    "lo": 0.711605,
+    "hi": 0.727448
+   },
+   "any_key": {
+    "k": 3463,
+    "n": 12350,
+    "rate": 0.280405,
+    "lo": 0.272552,
+    "hi": 0.288395
+   },
+   "mean_questions": 5.993,
+   "p90_questions": 6,
+   "persona": "email_holder_dk",
+   "entitled": false
+  },
+  {
+   "label": "Unregistered companion who was there",
+   "n": 10050,
+   "full": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 12,
+    "n": 10050,
+    "rate": 0.001194,
+    "lo": 0.000683,
+    "hi": 0.002086
+   },
+   "human": {
+    "k": 10038,
+    "n": 10050,
+    "rate": 0.998806,
+    "lo": 0.997914,
+    "hi": 0.999317
+   },
+   "any_key": {
+    "k": 12,
+    "n": 10050,
+    "rate": 0.001194,
+    "lo": 0.000683,
+    "hi": 0.002086
+   },
+   "mean_questions": 3.147,
+   "p90_questions": 6,
+   "persona": "companion",
+   "entitled": false
+  },
+  {
+   "label": "Companion who shared the whole evening",
+   "n": 10050,
+   "full": {
+    "k": 0,
+    "n": 10050,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000382
+   },
+   "limited": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "human": {
+    "k": 10030,
+    "n": 10050,
+    "rate": 0.99801,
+    "lo": 0.996928,
+    "hi": 0.998711
+   },
+   "any_key": {
+    "k": 20,
+    "n": 10050,
+    "rate": 0.00199,
+    "lo": 0.001289,
+    "hi": 0.003072
+   },
+   "mean_questions": 3.644,
+   "p90_questions": 6,
+   "persona": "companion_evening",
+   "entitled": false
+  },
+  {
+   "label": "Demo desk guest",
+   "n": 10080,
+   "full": {
+    "k": 4372,
+    "n": 10080,
+    "rate": 0.43373,
+    "lo": 0.424082,
+    "hi": 0.443428
+   },
+   "limited": {
+    "k": 1277,
+    "n": 10080,
+    "rate": 0.126687,
+    "lo": 0.120335,
+    "hi": 0.133322
+   },
+   "human": {
+    "k": 4431,
+    "n": 10080,
+    "rate": 0.439583,
+    "lo": 0.429919,
+    "hi": 0.449294
+   },
+   "any_key": {
+    "k": 5649,
+    "n": 10080,
+    "rate": 0.560417,
+    "lo": 0.550706,
+    "hi": 0.570081
+   },
+   "mean_questions": 5.831,
+   "p90_questions": 6,
+   "persona": "demo_genuine",
+   "entitled": true
+  },
+  {
+   "label": "Demo desk guest who never errs (ceiling)",
+   "n": 4032,
+   "full": {
+    "k": 3341,
+    "n": 4032,
+    "rate": 0.828621,
+    "lo": 0.816678,
+    "hi": 0.839939
+   },
+   "limited": {
+    "k": 691,
+    "n": 4032,
+    "rate": 0.171379,
+    "lo": 0.160061,
+    "hi": 0.183322
+   },
+   "human": {
+    "k": 0,
+    "n": 4032,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000952
+   },
+   "any_key": {
+    "k": 4032,
+    "n": 4032,
+    "rate": 1.0,
+    "lo": 0.999048,
+    "hi": 1.0
+   },
+   "mean_questions": 5.777,
+   "p90_questions": 6,
+   "persona": "demo_perfect",
+   "entitled": true
+  },
+  {
+   "label": "Teammate who watched the demo guest",
+   "n": 10080,
+   "full": {
+    "k": 3309,
+    "n": 10080,
+    "rate": 0.328274,
+    "lo": 0.319174,
+    "hi": 0.337505
+   },
+   "limited": {
+    "k": 1132,
+    "n": 10080,
+    "rate": 0.112302,
+    "lo": 0.106285,
+    "hi": 0.118614
+   },
+   "human": {
+    "k": 5639,
+    "n": 10080,
+    "rate": 0.559425,
+    "lo": 0.549712,
+    "hi": 0.569092
+   },
+   "any_key": {
+    "k": 4441,
+    "n": 10080,
+    "rate": 0.440575,
+    "lo": 0.430908,
+    "hi": 0.450288
+   },
+   "mean_questions": 5.816,
+   "p90_questions": 6,
+   "persona": "demo_watcher",
+   "entitled": false
+  },
+  {
+   "label": "Smart stranger at a demo guest's room",
+   "n": 20064,
+   "full": {
+    "k": 0,
+    "n": 20064,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000191
+   },
+   "limited": {
+    "k": 5,
+    "n": 20064,
+    "rate": 0.000249,
+    "lo": 0.000106,
+    "hi": 0.000583
+   },
+   "human": {
+    "k": 20059,
+    "n": 20064,
+    "rate": 0.999751,
+    "lo": 0.999417,
+    "hi": 0.999894
+   },
+   "any_key": {
+    "k": 5,
+    "n": 20064,
+    "rate": 0.000249,
+    "lo": 0.000106,
+    "hi": 0.000583
+   },
+   "mean_questions": 2.466,
+   "p90_questions": 4,
+   "persona": "demo_smart_stranger",
+   "entitled": false
+  }
+ ],
+ "sensitivity": {
+  "recall": [
+   {
+    "label": "Genuine guest who never errs (ceiling)",
+    "n": 6422,
+    "full": {
+     "k": 4014,
+     "n": 6422,
+     "rate": 0.625039,
+     "lo": 0.613127,
+     "hi": 0.636801
+    },
+    "limited": {
+     "k": 2365,
+     "n": 6422,
+     "rate": 0.368265,
+     "lo": 0.356551,
+     "hi": 0.380138
+    },
+    "human": {
+     "k": 43,
+     "n": 6422,
+     "rate": 0.006696,
+     "lo": 0.004975,
+     "hi": 0.009006
+    },
+    "any_key": {
+     "k": 6379,
+     "n": 6422,
+     "rate": 0.993304,
+     "lo": 0.990994,
+     "hi": 0.995025
+    },
+    "mean_questions": 5.797,
+    "p90_questions": 6,
+    "factor": "always right"
+   },
+   {
+    "label": "Genuine guest",
+    "n": 12350,
+    "full": {
+     "k": 3904,
+     "n": 12350,
+     "rate": 0.316113,
+     "lo": 0.307971,
+     "hi": 0.32437
+    },
+    "limited": {
+     "k": 3481,
+     "n": 12350,
+     "rate": 0.281862,
+     "lo": 0.273996,
+     "hi": 0.289864
+    },
+    "human": {
+     "k": 4965,
+     "n": 12350,
+     "rate": 0.402024,
+     "lo": 0.393409,
+     "hi": 0.410701
+    },
+    "any_key": {
+     "k": 7385,
+     "n": 12350,
+     "rate": 0.597976,
+     "lo": 0.589299,
+     "hi": 0.606591
+    },
+    "mean_questions": 5.82,
+    "p90_questions": 6,
+    "factor": 1.0
+   },
+   {
+    "label": "Genuine guest, tired (recall x0.9)",
+    "n": 12350,
+    "full": {
+     "k": 2167,
+     "n": 12350,
+     "rate": 0.175466,
+     "lo": 0.168858,
+     "hi": 0.182275
+    },
+    "limited": {
+     "k": 2294,
+     "n": 12350,
+     "rate": 0.185749,
+     "lo": 0.178988,
+     "hi": 0.192705
+    },
+    "human": {
+     "k": 7889,
+     "n": 12350,
+     "rate": 0.638785,
+     "lo": 0.630272,
+     "hi": 0.647213
+    },
+    "any_key": {
+     "k": 4461,
+     "n": 12350,
+     "rate": 0.361215,
+     "lo": 0.352787,
+     "hi": 0.369728
+    },
+    "mean_questions": 5.668,
+    "p90_questions": 6,
+    "factor": 0.9
+   },
+   {
+    "label": "Genuine guest, very tired (recall x0.8)",
+    "n": 12350,
+    "full": {
+     "k": 1103,
+     "n": 12350,
+     "rate": 0.089312,
+     "lo": 0.084409,
+     "hi": 0.09447
+    },
+    "limited": {
+     "k": 1444,
+     "n": 12350,
+     "rate": 0.116923,
+     "lo": 0.111375,
+     "hi": 0.12271
+    },
+    "human": {
+     "k": 9803,
+     "n": 12350,
+     "rate": 0.793765,
+     "lo": 0.786539,
+     "hi": 0.800809
+    },
+    "any_key": {
+     "k": 2547,
+     "n": 12350,
+     "rate": 0.206235,
+     "lo": 0.199191,
+     "hi": 0.213461
+    },
+    "mean_questions": 5.383,
+    "p90_questions": 6,
+    "factor": 0.8
+   }
+  ],
+  "night_of_stay_genuine": [
+   {
+    "label": "1",
+    "n": 6950,
+    "full": {
+     "k": 2126,
+     "n": 6950,
+     "rate": 0.305899,
+     "lo": 0.295176,
+     "hi": 0.316837
+    },
+    "limited": {
+     "k": 2086,
+     "n": 6950,
+     "rate": 0.300144,
+     "lo": 0.289482,
+     "hi": 0.311027
+    },
+    "human": {
+     "k": 2738,
+     "n": 6950,
+     "rate": 0.393957,
+     "lo": 0.382531,
+     "hi": 0.4055
+    },
+    "any_key": {
+     "k": 4212,
+     "n": 6950,
+     "rate": 0.606043,
+     "lo": 0.5945,
+     "hi": 0.617469
+    },
+    "mean_questions": 5.815,
+    "p90_questions": 6,
+    "stratum": 1
+   },
+   {
+    "label": "2",
+    "n": 3575,
+    "full": {
+     "k": 1165,
+     "n": 3575,
+     "rate": 0.325874,
+     "lo": 0.310704,
+     "hi": 0.341418
+    },
+    "limited": {
+     "k": 934,
+     "n": 3575,
+     "rate": 0.261259,
+     "lo": 0.247119,
+     "hi": 0.275911
+    },
+    "human": {
+     "k": 1476,
+     "n": 3575,
+     "rate": 0.412867,
+     "lo": 0.39683,
+     "hi": 0.429092
+    },
+    "any_key": {
+     "k": 2099,
+     "n": 3575,
+     "rate": 0.587133,
+     "lo": 0.570908,
+     "hi": 0.60317
+    },
+    "mean_questions": 5.836,
+    "p90_questions": 6,
+    "stratum": 2
+   },
+   {
+    "label": "3+",
+    "n": 1825,
+    "full": {
+     "k": 613,
+     "n": 1825,
+     "rate": 0.33589,
+     "lo": 0.314586,
+     "hi": 0.357884
+    },
+    "limited": {
+     "k": 461,
+     "n": 1825,
+     "rate": 0.252603,
+     "lo": 0.233202,
+     "hi": 0.273043
+    },
+    "human": {
+     "k": 751,
+     "n": 1825,
+     "rate": 0.411507,
+     "lo": 0.389138,
+     "hi": 0.434247
+    },
+    "any_key": {
+     "k": 1074,
+     "n": 1825,
+     "rate": 0.588493,
+     "lo": 0.565753,
+     "hi": 0.610862
+    },
+    "mean_questions": 5.809,
+    "p90_questions": 6,
+    "stratum": "3+"
+   }
+  ],
+  "night_of_stay_smart_stranger": [
+   {
+    "label": "1",
+    "n": 33916,
+    "full": {
+     "k": 0,
+     "n": 33916,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000113
+    },
+    "limited": {
+     "k": 44,
+     "n": 33916,
+     "rate": 0.001297,
+     "lo": 0.000967,
+     "hi": 0.001741
+    },
+    "human": {
+     "k": 33872,
+     "n": 33916,
+     "rate": 0.998703,
+     "lo": 0.998259,
+     "hi": 0.999033
+    },
+    "any_key": {
+     "k": 44,
+     "n": 33916,
+     "rate": 0.001297,
+     "lo": 0.000967,
+     "hi": 0.001741
+    },
+    "mean_questions": 2.471,
+    "p90_questions": 4,
+    "stratum": 1
+   },
+   {
+    "label": "2",
+    "n": 17446,
+    "full": {
+     "k": 0,
+     "n": 17446,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.00022
+    },
+    "limited": {
+     "k": 44,
+     "n": 17446,
+     "rate": 0.002522,
+     "lo": 0.001879,
+     "hi": 0.003384
+    },
+    "human": {
+     "k": 17402,
+     "n": 17446,
+     "rate": 0.997478,
+     "lo": 0.996616,
+     "hi": 0.998121
+    },
+    "any_key": {
+     "k": 44,
+     "n": 17446,
+     "rate": 0.002522,
+     "lo": 0.001879,
+     "hi": 0.003384
+    },
+    "mean_questions": 2.517,
+    "p90_questions": 6,
+    "stratum": 2
+   },
+   {
+    "label": "3+",
+    "n": 8906,
+    "full": {
+     "k": 0,
+     "n": 8906,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000431
+    },
+    "limited": {
+     "k": 1,
+     "n": 8906,
+     "rate": 0.000112,
+     "lo": 2e-05,
+     "hi": 0.000636
+    },
+    "human": {
+     "k": 8905,
+     "n": 8906,
+     "rate": 0.999888,
+     "lo": 0.999364,
+     "hi": 0.99998
+    },
+    "any_key": {
+     "k": 1,
+     "n": 8906,
+     "rate": 0.000112,
+     "lo": 2e-05,
+     "hi": 0.000636
+    },
+    "mean_questions": 2.555,
+    "p90_questions": 6,
+    "stratum": "3+"
+   }
+  ],
+  "party_genuine": [
+   {
+    "label": "solo",
+    "n": 6175,
+    "full": {
+     "k": 1829,
+     "n": 6175,
+     "rate": 0.296194,
+     "lo": 0.284936,
+     "hi": 0.307706
+    },
+    "limited": {
+     "k": 1826,
+     "n": 6175,
+     "rate": 0.295709,
+     "lo": 0.284456,
+     "hi": 0.307215
+    },
+    "human": {
+     "k": 2520,
+     "n": 6175,
+     "rate": 0.408097,
+     "lo": 0.3959,
+     "hi": 0.420409
+    },
+    "any_key": {
+     "k": 3655,
+     "n": 6175,
+     "rate": 0.591903,
+     "lo": 0.579591,
+     "hi": 0.6041
+    },
+    "mean_questions": 5.836,
+    "p90_questions": 6,
+    "stratum": "solo"
+   },
+   {
+    "label": "couple",
+    "n": 5100,
+    "full": {
+     "k": 1637,
+     "n": 5100,
+     "rate": 0.32098,
+     "lo": 0.308306,
+     "hi": 0.333924
+    },
+    "limited": {
+     "k": 1378,
+     "n": 5100,
+     "rate": 0.270196,
+     "lo": 0.258185,
+     "hi": 0.282553
+    },
+    "human": {
+     "k": 2085,
+     "n": 5100,
+     "rate": 0.408824,
+     "lo": 0.395405,
+     "hi": 0.42238
+    },
+    "any_key": {
+     "k": 3015,
+     "n": 5100,
+     "rate": 0.591176,
+     "lo": 0.57762,
+     "hi": 0.604595
+    },
+    "mean_questions": 5.846,
+    "p90_questions": 6,
+    "stratum": "couple"
+   },
+   {
+    "label": "family",
+    "n": 1075,
+    "full": {
+     "k": 438,
+     "n": 1075,
+     "rate": 0.407442,
+     "lo": 0.378449,
+     "hi": 0.437094
+    },
+    "limited": {
+     "k": 277,
+     "n": 1075,
+     "rate": 0.257674,
+     "lo": 0.232425,
+     "hi": 0.284649
+    },
+    "human": {
+     "k": 360,
+     "n": 1075,
+     "rate": 0.334884,
+     "lo": 0.307303,
+     "hi": 0.36364
+    },
+    "any_key": {
+     "k": 715,
+     "n": 1075,
+     "rate": 0.665116,
+     "lo": 0.63636,
+     "hi": 0.692697
+    },
+    "mean_questions": 5.607,
+    "p90_questions": 6,
+    "stratum": "family"
+   }
+  ],
+  "party_smart_stranger": [
+   {
+    "label": "solo",
+    "n": 30134,
+    "full": {
+     "k": 0,
+     "n": 30134,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000127
+    },
+    "limited": {
+     "k": 44,
+     "n": 30134,
+     "rate": 0.00146,
+     "lo": 0.001088,
+     "hi": 0.001959
+    },
+    "human": {
+     "k": 30090,
+     "n": 30134,
+     "rate": 0.99854,
+     "lo": 0.998041,
+     "hi": 0.998912
+    },
+    "any_key": {
+     "k": 44,
+     "n": 30134,
+     "rate": 0.00146,
+     "lo": 0.001088,
+     "hi": 0.001959
+    },
+    "mean_questions": 2.398,
+    "p90_questions": 4,
+    "stratum": "solo"
+   },
+   {
+    "label": "couple",
+    "n": 24888,
+    "full": {
+     "k": 0,
+     "n": 24888,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000154
+    },
+    "limited": {
+     "k": 45,
+     "n": 24888,
+     "rate": 0.001808,
+     "lo": 0.001352,
+     "hi": 0.002418
+    },
+    "human": {
+     "k": 24843,
+     "n": 24888,
+     "rate": 0.998192,
+     "lo": 0.997582,
+     "hi": 0.998648
+    },
+    "any_key": {
+     "k": 45,
+     "n": 24888,
+     "rate": 0.001808,
+     "lo": 0.001352,
+     "hi": 0.002418
+    },
+    "mean_questions": 2.76,
+    "p90_questions": 6,
+    "stratum": "couple"
+   },
+   {
+    "label": "family",
+    "n": 5246,
+    "full": {
+     "k": 0,
+     "n": 5246,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000732
+    },
+    "limited": {
+     "k": 0,
+     "n": 5246,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000732
+    },
+    "human": {
+     "k": 5246,
+     "n": 5246,
+     "rate": 1.0,
+     "lo": 0.999268,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 5246,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000732
+    },
+    "mean_questions": 1.813,
+    "p90_questions": 4,
+    "stratum": "family"
+   }
+  ],
+  "party_x_recall": [
+   {
+    "label": "Genuine guest, solo",
+    "n": 6175,
+    "full": {
+     "k": 1829,
+     "n": 6175,
+     "rate": 0.296194,
+     "lo": 0.284936,
+     "hi": 0.307706
+    },
+    "limited": {
+     "k": 1826,
+     "n": 6175,
+     "rate": 0.295709,
+     "lo": 0.284456,
+     "hi": 0.307215
+    },
+    "human": {
+     "k": 2520,
+     "n": 6175,
+     "rate": 0.408097,
+     "lo": 0.3959,
+     "hi": 0.420409
+    },
+    "any_key": {
+     "k": 3655,
+     "n": 6175,
+     "rate": 0.591903,
+     "lo": 0.579591,
+     "hi": 0.6041
+    },
+    "mean_questions": 5.836,
+    "p90_questions": 6,
+    "factor": 1.0,
+    "party": "solo"
+   },
+   {
+    "label": "Genuine guest, couple",
+    "n": 5100,
+    "full": {
+     "k": 1637,
+     "n": 5100,
+     "rate": 0.32098,
+     "lo": 0.308306,
+     "hi": 0.333924
+    },
+    "limited": {
+     "k": 1378,
+     "n": 5100,
+     "rate": 0.270196,
+     "lo": 0.258185,
+     "hi": 0.282553
+    },
+    "human": {
+     "k": 2085,
+     "n": 5100,
+     "rate": 0.408824,
+     "lo": 0.395405,
+     "hi": 0.42238
+    },
+    "any_key": {
+     "k": 3015,
+     "n": 5100,
+     "rate": 0.591176,
+     "lo": 0.57762,
+     "hi": 0.604595
+    },
+    "mean_questions": 5.846,
+    "p90_questions": 6,
+    "factor": 1.0,
+    "party": "couple"
+   },
+   {
+    "label": "Genuine guest, family",
+    "n": 1075,
+    "full": {
+     "k": 438,
+     "n": 1075,
+     "rate": 0.407442,
+     "lo": 0.378449,
+     "hi": 0.437094
+    },
+    "limited": {
+     "k": 277,
+     "n": 1075,
+     "rate": 0.257674,
+     "lo": 0.232425,
+     "hi": 0.284649
+    },
+    "human": {
+     "k": 360,
+     "n": 1075,
+     "rate": 0.334884,
+     "lo": 0.307303,
+     "hi": 0.36364
+    },
+    "any_key": {
+     "k": 715,
+     "n": 1075,
+     "rate": 0.665116,
+     "lo": 0.63636,
+     "hi": 0.692697
+    },
+    "mean_questions": 5.607,
+    "p90_questions": 6,
+    "factor": 1.0,
+    "party": "family"
+   },
+   {
+    "label": "Genuine guest, tired (recall x0.9), solo",
+    "n": 6175,
+    "full": {
+     "k": 1032,
+     "n": 6175,
+     "rate": 0.167126,
+     "lo": 0.158028,
+     "hi": 0.176637
+    },
+    "limited": {
+     "k": 1137,
+     "n": 6175,
+     "rate": 0.18413,
+     "lo": 0.17466,
+     "hi": 0.193992
+    },
+    "human": {
+     "k": 4006,
+     "n": 6175,
+     "rate": 0.648745,
+     "lo": 0.636749,
+     "hi": 0.660555
+    },
+    "any_key": {
+     "k": 2169,
+     "n": 6175,
+     "rate": 0.351255,
+     "lo": 0.339445,
+     "hi": 0.363251
+    },
+    "mean_questions": 5.723,
+    "p90_questions": 6,
+    "factor": 0.9,
+    "party": "solo"
+   },
+   {
+    "label": "Genuine guest, tired (recall x0.9), couple",
+    "n": 5100,
+    "full": {
+     "k": 886,
+     "n": 5100,
+     "rate": 0.173725,
+     "lo": 0.163574,
+     "hi": 0.184368
+    },
+    "limited": {
+     "k": 928,
+     "n": 5100,
+     "rate": 0.181961,
+     "lo": 0.171613,
+     "hi": 0.192787
+    },
+    "human": {
+     "k": 3286,
+     "n": 5100,
+     "rate": 0.644314,
+     "lo": 0.631071,
+     "hi": 0.657339
+    },
+    "any_key": {
+     "k": 1814,
+     "n": 5100,
+     "rate": 0.355686,
+     "lo": 0.342661,
+     "hi": 0.368929
+    },
+    "mean_questions": 5.706,
+    "p90_questions": 6,
+    "factor": 0.9,
+    "party": "couple"
+   },
+   {
+    "label": "Genuine guest, tired (recall x0.9), family",
+    "n": 1075,
+    "full": {
+     "k": 249,
+     "n": 1075,
+     "rate": 0.231628,
+     "lo": 0.207391,
+     "hi": 0.257776
+    },
+    "limited": {
+     "k": 229,
+     "n": 1075,
+     "rate": 0.213023,
+     "lo": 0.189591,
+     "hi": 0.238499
+    },
+    "human": {
+     "k": 597,
+     "n": 1075,
+     "rate": 0.555349,
+     "lo": 0.525499,
+     "hi": 0.584805
+    },
+    "any_key": {
+     "k": 478,
+     "n": 1075,
+     "rate": 0.444651,
+     "lo": 0.415195,
+     "hi": 0.474501
+    },
+    "mean_questions": 5.178,
+    "p90_questions": 6,
+    "factor": 0.9,
+    "party": "family"
+   },
+   {
+    "label": "Genuine guest, very tired (recall x0.8), solo",
+    "n": 6175,
+    "full": {
+     "k": 534,
+     "n": 6175,
+     "rate": 0.086478,
+     "lo": 0.079722,
+     "hi": 0.093748
+    },
+    "limited": {
+     "k": 707,
+     "n": 6175,
+     "rate": 0.114494,
+     "lo": 0.106791,
+     "hi": 0.122677
+    },
+    "human": {
+     "k": 4934,
+     "n": 6175,
+     "rate": 0.799028,
+     "lo": 0.788849,
+     "hi": 0.808836
+    },
+    "any_key": {
+     "k": 1241,
+     "n": 6175,
+     "rate": 0.200972,
+     "lo": 0.191164,
+     "hi": 0.211151
+    },
+    "mean_questions": 5.48,
+    "p90_questions": 6,
+    "factor": 0.8,
+    "party": "solo"
+   },
+   {
+    "label": "Genuine guest, very tired (recall x0.8), couple",
+    "n": 5100,
+    "full": {
+     "k": 441,
+     "n": 5100,
+     "rate": 0.086471,
+     "lo": 0.079065,
+     "hi": 0.094499
+    },
+    "limited": {
+     "k": 598,
+     "n": 5100,
+     "rate": 0.117255,
+     "lo": 0.108712,
+     "hi": 0.126374
+    },
+    "human": {
+     "k": 4061,
+     "n": 5100,
+     "rate": 0.796275,
+     "lo": 0.784999,
+     "hi": 0.807104
+    },
+    "any_key": {
+     "k": 1039,
+     "n": 5100,
+     "rate": 0.203725,
+     "lo": 0.192896,
+     "hi": 0.215001
+    },
+    "mean_questions": 5.429,
+    "p90_questions": 6,
+    "factor": 0.8,
+    "party": "couple"
+   },
+   {
+    "label": "Genuine guest, very tired (recall x0.8), family",
+    "n": 1075,
+    "full": {
+     "k": 128,
+     "n": 1075,
+     "rate": 0.11907,
+     "lo": 0.101053,
+     "hi": 0.1398
+    },
+    "limited": {
+     "k": 139,
+     "n": 1075,
+     "rate": 0.129302,
+     "lo": 0.110557,
+     "hi": 0.150688
+    },
+    "human": {
+     "k": 808,
+     "n": 1075,
+     "rate": 0.751628,
+     "lo": 0.724934,
+     "hi": 0.77653
+    },
+    "any_key": {
+     "k": 267,
+     "n": 1075,
+     "rate": 0.248372,
+     "lo": 0.22347,
+     "hi": 0.275066
+    },
+    "mean_questions": 4.609,
+    "p90_questions": 6,
+    "factor": 0.8,
+    "party": "family"
+   }
+  ],
+  "in_hotel_data": [
+   {
+    "label": "Genuine guest, none logged",
+    "n": 1575,
+    "full": {
+     "k": 0,
+     "n": 1575,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.002433
+    },
+    "limited": {
+     "k": 797,
+     "n": 1575,
+     "rate": 0.506032,
+     "lo": 0.481356,
+     "hi": 0.530678
+    },
+    "human": {
+     "k": 778,
+     "n": 1575,
+     "rate": 0.493968,
+     "lo": 0.469322,
+     "hi": 0.518644
+    },
+    "any_key": {
+     "k": 797,
+     "n": 1575,
+     "rate": 0.506032,
+     "lo": 0.481356,
+     "hi": 0.530678
+    },
+    "mean_questions": 5.94,
+    "p90_questions": 6,
+    "persona": "genuine",
+    "in_hotel_events": "none logged"
+   },
+   {
+    "label": "Genuine guest, some logged",
+    "n": 10775,
+    "full": {
+     "k": 3904,
+     "n": 10775,
+     "rate": 0.36232,
+     "lo": 0.353295,
+     "hi": 0.371444
+    },
+    "limited": {
+     "k": 2684,
+     "n": 10775,
+     "rate": 0.249095,
+     "lo": 0.241019,
+     "hi": 0.25735
+    },
+    "human": {
+     "k": 4187,
+     "n": 10775,
+     "rate": 0.388585,
+     "lo": 0.379423,
+     "hi": 0.397826
+    },
+    "any_key": {
+     "k": 6588,
+     "n": 10775,
+     "rate": 0.611415,
+     "lo": 0.602174,
+     "hi": 0.620577
+    },
+    "mean_questions": 5.803,
+    "p90_questions": 6,
+    "persona": "genuine",
+    "in_hotel_events": "some logged"
+   },
+   {
+    "label": "Someone with the booking confirmation e-mail, none logged",
+    "n": 1575,
+    "full": {
+     "k": 0,
+     "n": 1575,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.002433
+    },
+    "limited": {
+     "k": 617,
+     "n": 1575,
+     "rate": 0.391746,
+     "lo": 0.36793,
+     "hi": 0.416089
+    },
+    "human": {
+     "k": 958,
+     "n": 1575,
+     "rate": 0.608254,
+     "lo": 0.583911,
+     "hi": 0.63207
+    },
+    "any_key": {
+     "k": 617,
+     "n": 1575,
+     "rate": 0.391746,
+     "lo": 0.36793,
+     "hi": 0.416089
+    },
+    "mean_questions": 5.966,
+    "p90_questions": 6,
+    "persona": "email_holder",
+    "in_hotel_events": "none logged"
+   },
+   {
+    "label": "Someone with the booking confirmation e-mail, some logged",
+    "n": 10775,
+    "full": {
+     "k": 47,
+     "n": 10775,
+     "rate": 0.004362,
+     "lo": 0.003282,
+     "hi": 0.005795
+    },
+    "limited": {
+     "k": 417,
+     "n": 10775,
+     "rate": 0.038701,
+     "lo": 0.03522,
+     "hi": 0.04251
+    },
+    "human": {
+     "k": 10311,
+     "n": 10775,
+     "rate": 0.956937,
+     "lo": 0.952939,
+     "hi": 0.96061
+    },
+    "any_key": {
+     "k": 464,
+     "n": 10775,
+     "rate": 0.043063,
+     "lo": 0.03939,
+     "hi": 0.047061
+    },
+    "mean_questions": 4.528,
+    "p90_questions": 6,
+    "persona": "email_holder",
+    "in_hotel_events": "some logged"
+   },
+   {
+    "label": "E-mail holder who says they used nothing in the hotel, none logged",
+    "n": 1575,
+    "full": {
+     "k": 0,
+     "n": 1575,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.002433
+    },
+    "limited": {
+     "k": 956,
+     "n": 1575,
+     "rate": 0.606984,
+     "lo": 0.58263,
+     "hi": 0.630817
+    },
+    "human": {
+     "k": 619,
+     "n": 1575,
+     "rate": 0.393016,
+     "lo": 0.369183,
+     "hi": 0.41737
+    },
+    "any_key": {
+     "k": 956,
+     "n": 1575,
+     "rate": 0.606984,
+     "lo": 0.58263,
+     "hi": 0.630817
+    },
+    "mean_questions": 5.997,
+    "p90_questions": 6,
+    "persona": "email_holder_steer",
+    "in_hotel_events": "none logged"
+   },
+   {
+    "label": "E-mail holder who says they used nothing in the hotel, some logged",
+    "n": 10775,
+    "full": {
+     "k": 0,
+     "n": 10775,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000356
+    },
+    "limited": {
+     "k": 2363,
+     "n": 10775,
+     "rate": 0.219304,
+     "lo": 0.211592,
+     "hi": 0.227216
+    },
+    "human": {
+     "k": 8412,
+     "n": 10775,
+     "rate": 0.780696,
+     "lo": 0.772784,
+     "hi": 0.788408
+    },
+    "any_key": {
+     "k": 2363,
+     "n": 10775,
+     "rate": 0.219304,
+     "lo": 0.211592,
+     "hi": 0.227216
+    },
+    "mean_questions": 5.991,
+    "p90_questions": 6,
+    "persona": "email_holder_steer",
+    "in_hotel_events": "some logged"
+   },
+   {
+    "label": "Smart stranger (most common answer), none logged",
+    "n": 7686,
+    "full": {
+     "k": 0,
+     "n": 7686,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.0005
+    },
+    "limited": {
+     "k": 35,
+     "n": 7686,
+     "rate": 0.004554,
+     "lo": 0.003276,
+     "hi": 0.006326
+    },
+    "human": {
+     "k": 7651,
+     "n": 7686,
+     "rate": 0.995446,
+     "lo": 0.993674,
+     "hi": 0.996724
+    },
+    "any_key": {
+     "k": 35,
+     "n": 7686,
+     "rate": 0.004554,
+     "lo": 0.003276,
+     "hi": 0.006326
+    },
+    "mean_questions": 3.014,
+    "p90_questions": 6,
+    "persona": "smart_stranger",
+    "in_hotel_events": "none logged"
+   },
+   {
+    "label": "Smart stranger (most common answer), some logged",
+    "n": 52582,
+    "full": {
+     "k": 0,
+     "n": 52582,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 7.3e-05
+    },
+    "limited": {
+     "k": 54,
+     "n": 52582,
+     "rate": 0.001027,
+     "lo": 0.000787,
+     "hi": 0.00134
+    },
+    "human": {
+     "k": 52528,
+     "n": 52582,
+     "rate": 0.998973,
+     "lo": 0.99866,
+     "hi": 0.999213
+    },
+    "any_key": {
+     "k": 54,
+     "n": 52582,
+     "rate": 0.001027,
+     "lo": 0.000787,
+     "hi": 0.00134
+    },
+    "mean_questions": 2.421,
+    "p90_questions": 4,
+    "persona": "smart_stranger",
+    "in_hotel_events": "some logged"
+   }
+  ],
+  "miss_model": [
+   {
+    "label": "misses tap a wrong option",
+    "n": 12350,
+    "full": {
+     "k": 3904,
+     "n": 12350,
+     "rate": 0.316113,
+     "lo": 0.307971,
+     "hi": 0.32437
+    },
+    "limited": {
+     "k": 3481,
+     "n": 12350,
+     "rate": 0.281862,
+     "lo": 0.273996,
+     "hi": 0.289864
+    },
+    "human": {
+     "k": 4965,
+     "n": 12350,
+     "rate": 0.402024,
+     "lo": 0.393409,
+     "hi": 0.410701
+    },
+    "any_key": {
+     "k": 7385,
+     "n": 12350,
+     "rate": 0.597976,
+     "lo": 0.589299,
+     "hi": 0.606591
+    },
+    "mean_questions": 5.82,
+    "p90_questions": 6
+   },
+   {
+    "label": "half of misses tap 'I don't know'",
+    "n": 12350,
+    "full": {
+     "k": 4099,
+     "n": 12350,
+     "rate": 0.331903,
+     "lo": 0.323651,
+     "hi": 0.340259
+    },
+    "limited": {
+     "k": 5011,
+     "n": 12350,
+     "rate": 0.405749,
+     "lo": 0.397119,
+     "hi": 0.414437
+    },
+    "human": {
+     "k": 3240,
+     "n": 12350,
+     "rate": 0.262348,
+     "lo": 0.254664,
+     "hi": 0.27018
+    },
+    "any_key": {
+     "k": 9110,
+     "n": 12350,
+     "rate": 0.737652,
+     "lo": 0.72982,
+     "hi": 0.745336
+    },
+    "mean_questions": 5.871,
+    "p90_questions": 6
+   }
+  ],
+  "chooser": [
+   {
+    "label": "genuine, replay choice (most informative)",
+    "n": 12350,
+    "full": {
+     "k": 3904,
+     "n": 12350,
+     "rate": 0.316113,
+     "lo": 0.307971,
+     "hi": 0.32437
+    },
+    "limited": {
+     "k": 3481,
+     "n": 12350,
+     "rate": 0.281862,
+     "lo": 0.273996,
+     "hi": 0.289864
+    },
+    "human": {
+     "k": 4965,
+     "n": 12350,
+     "rate": 0.402024,
+     "lo": 0.393409,
+     "hi": 0.410701
+    },
+    "any_key": {
+     "k": 7385,
+     "n": 12350,
+     "rate": 0.597976,
+     "lo": 0.589299,
+     "hi": 0.606591
+    },
+    "mean_questions": 5.82,
+    "p90_questions": 6,
+    "run": "genuine"
+   },
+   {
+    "label": "genuine, engine's random draw among the top 4",
+    "n": 12350,
+    "full": {
+     "k": 3714,
+     "n": 12350,
+     "rate": 0.300729,
+     "lo": 0.292704,
+     "hi": 0.308877
+    },
+    "limited": {
+     "k": 3538,
+     "n": 12350,
+     "rate": 0.286478,
+     "lo": 0.278571,
+     "hi": 0.294517
+    },
+    "human": {
+     "k": 5098,
+     "n": 12350,
+     "rate": 0.412794,
+     "lo": 0.404139,
+     "hi": 0.421502
+    },
+    "any_key": {
+     "k": 7252,
+     "n": 12350,
+     "rate": 0.587206,
+     "lo": 0.578498,
+     "hi": 0.595861
+    },
+    "mean_questions": 5.885,
+    "p90_questions": 6,
+    "run": "genuine@code_draw"
+   },
+   {
+    "label": "smart stranger, replay choice",
+    "n": 60268,
+    "full": {
+     "k": 0,
+     "n": 60268,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 6.4e-05
+    },
+    "limited": {
+     "k": 89,
+     "n": 60268,
+     "rate": 0.001477,
+     "lo": 0.0012,
+     "hi": 0.001817
+    },
+    "human": {
+     "k": 60179,
+     "n": 60268,
+     "rate": 0.998523,
+     "lo": 0.998183,
+     "hi": 0.9988
+    },
+    "any_key": {
+     "k": 89,
+     "n": 60268,
+     "rate": 0.001477,
+     "lo": 0.0012,
+     "hi": 0.001817
+    },
+    "mean_questions": 2.497,
+    "p90_questions": 5,
+    "run": "smart_stranger"
+   },
+   {
+    "label": "smart stranger, engine's random draw",
+    "n": 20254,
+    "full": {
+     "k": 0,
+     "n": 20254,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.00019
+    },
+    "limited": {
+     "k": 33,
+     "n": 20254,
+     "rate": 0.001629,
+     "lo": 0.00116,
+     "hi": 0.002287
+    },
+    "human": {
+     "k": 20221,
+     "n": 20254,
+     "rate": 0.998371,
+     "lo": 0.997713,
+     "hi": 0.99884
+    },
+    "any_key": {
+     "k": 33,
+     "n": 20254,
+     "rate": 0.001629,
+     "lo": 0.00116,
+     "hi": 0.002287
+    },
+    "mean_questions": 2.763,
+    "p90_questions": 6,
+    "run": "smart_stranger@code_draw"
+   }
+  ],
+  "max_questions_what_if": [
+   {
+    "label": "genuine, at most 4 questions",
+    "n": 12350,
+    "full": {
+     "k": 0,
+     "n": 12350,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000311
+    },
+    "limited": {
+     "k": 6699,
+     "n": 12350,
+     "rate": 0.542429,
+     "lo": 0.533631,
+     "hi": 0.551201
+    },
+    "human": {
+     "k": 5651,
+     "n": 12350,
+     "rate": 0.457571,
+     "lo": 0.448799,
+     "hi": 0.466369
+    },
+    "any_key": {
+     "k": 6699,
+     "n": 12350,
+     "rate": 0.542429,
+     "lo": 0.533631,
+     "hi": 0.551201
+    },
+    "mean_questions": 3.968,
+    "p90_questions": 4,
+    "run": "genuine@max4",
+    "max_questions": 4
+   },
+   {
+    "label": "genuine, at most 6 questions (deployed)",
+    "n": 12350,
+    "full": {
+     "k": 3904,
+     "n": 12350,
+     "rate": 0.316113,
+     "lo": 0.307971,
+     "hi": 0.32437
+    },
+    "limited": {
+     "k": 3481,
+     "n": 12350,
+     "rate": 0.281862,
+     "lo": 0.273996,
+     "hi": 0.289864
+    },
+    "human": {
+     "k": 4965,
+     "n": 12350,
+     "rate": 0.402024,
+     "lo": 0.393409,
+     "hi": 0.410701
+    },
+    "any_key": {
+     "k": 7385,
+     "n": 12350,
+     "rate": 0.597976,
+     "lo": 0.589299,
+     "hi": 0.606591
+    },
+    "mean_questions": 5.82,
+    "p90_questions": 6,
+    "run": "genuine",
+    "max_questions": 6
+   },
+   {
+    "label": "genuine, at most 8 questions",
+    "n": 12350,
+    "full": {
+     "k": 5277,
+     "n": 12350,
+     "rate": 0.427287,
+     "lo": 0.418587,
+     "hi": 0.436033
+    },
+    "limited": {
+     "k": 3660,
+     "n": 12350,
+     "rate": 0.296356,
+     "lo": 0.288367,
+     "hi": 0.304472
+    },
+    "human": {
+     "k": 3413,
+     "n": 12350,
+     "rate": 0.276356,
+     "lo": 0.26854,
+     "hi": 0.284312
+    },
+    "any_key": {
+     "k": 8937,
+     "n": 12350,
+     "rate": 0.723644,
+     "lo": 0.715688,
+     "hi": 0.73146
+    },
+    "mean_questions": 7.002,
+    "p90_questions": 8,
+    "run": "genuine@max8",
+    "max_questions": 8
+   },
+   {
+    "label": "smart stranger, at most 6 questions (deployed)",
+    "n": 60268,
+    "full": {
+     "k": 0,
+     "n": 60268,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 6.4e-05
+    },
+    "limited": {
+     "k": 89,
+     "n": 60268,
+     "rate": 0.001477,
+     "lo": 0.0012,
+     "hi": 0.001817
+    },
+    "human": {
+     "k": 60179,
+     "n": 60268,
+     "rate": 0.998523,
+     "lo": 0.998183,
+     "hi": 0.9988
+    },
+    "any_key": {
+     "k": 89,
+     "n": 60268,
+     "rate": 0.001477,
+     "lo": 0.0012,
+     "hi": 0.001817
+    },
+    "mean_questions": 2.497,
+    "p90_questions": 5,
+    "run": "smart_stranger",
+    "max_questions": 6
+   },
+   {
+    "label": "smart stranger, at most 8 questions",
+    "n": 20254,
+    "full": {
+     "k": 0,
+     "n": 20254,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.00019
+    },
+    "limited": {
+     "k": 125,
+     "n": 20254,
+     "rate": 0.006172,
+     "lo": 0.005183,
+     "hi": 0.007348
+    },
+    "human": {
+     "k": 20129,
+     "n": 20254,
+     "rate": 0.993828,
+     "lo": 0.992652,
+     "hi": 0.994817
+    },
+    "any_key": {
+     "k": 125,
+     "n": 20254,
+     "rate": 0.006172,
+     "lo": 0.005183,
+     "hi": 0.007348
+    },
+    "mean_questions": 2.653,
+    "p90_questions": 5,
+    "run": "smart_stranger@max8",
+    "max_questions": 8
+   }
+  ]
+ },
+ "wald_check": {
+  "smart_stranger": {
+   "n": 60268,
+   "bound_full": 0.001,
+   "reached_full_bar": {
+    "k": 0,
+    "n": 60268,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 6.4e-05
+   },
+   "bound_limited": 0.01,
+   "reached_limited_bar": {
+    "k": 89,
+    "n": 60268,
+    "rate": 0.001477,
+    "lo": 0.0012,
+    "hi": 0.001817
+   },
+   "full_bound_holds": true,
+   "mean_2_pow_score_end": {
+    "mean": 0.92396,
+    "lo": 0.83801,
+    "hi": 1.00991,
+    "n": 60268
+   },
+   "per_template": [
+    {
+     "template": "checkout_day",
+     "answers": 23759,
+     "right": {
+      "k": 3472,
+      "n": 23759,
+      "rate": 0.146134,
+      "lo": 0.1417,
+      "hi": 0.150683
+     },
+     "model_p_stranger_mean": 0.2865,
+     "mean_likelihood_ratio": 0.43147,
+     "lr_lo": 0.41982,
+     "lr_hi": 0.44312,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "checkin_time",
+     "answers": 21393,
+     "right": {
+      "k": 4382,
+      "n": 21393,
+      "rate": 0.204833,
+      "lo": 0.199479,
+      "hi": 0.210294
+     },
+     "model_p_stranger_mean": 0.2803,
+     "mean_likelihood_ratio": 0.65035,
+     "lr_lo": 0.63556,
+     "lr_hi": 0.66513,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "request_kind",
+     "answers": 20027,
+     "right": {
+      "k": 2018,
+      "n": 20027,
+      "rate": 0.100764,
+      "lo": 0.096671,
+      "hi": 0.10501
+     },
+     "model_p_stranger_mean": 0.2114,
+     "mean_likelihood_ratio": 0.51206,
+     "lr_lo": 0.49577,
+     "lr_hi": 0.52835,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "channel",
+     "answers": 19152,
+     "right": {
+      "k": 2769,
+      "n": 19152,
+      "rate": 0.14458,
+      "lo": 0.139671,
+      "hi": 0.149632
+     },
+     "model_p_stranger_mean": 0.228,
+     "mean_likelihood_ratio": 0.5628,
+     "lr_lo": 0.54914,
+     "lr_hi": 0.57645,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "card_type",
+     "answers": 12959,
+     "right": {
+      "k": 2184,
+      "n": 12959,
+      "rate": 0.168532,
+      "lo": 0.162185,
+      "hi": 0.175075
+     },
+     "model_p_stranger_mean": 0.2381,
+     "mean_likelihood_ratio": 0.619,
+     "lr_lo": 0.60197,
+     "lr_hi": 0.63603,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "party",
+     "answers": 12740,
+     "right": {
+      "k": 8852,
+      "n": 12740,
+      "rate": 0.694819,
+      "lo": 0.686766,
+      "hi": 0.702756
+     },
+     "model_p_stranger_mean": 0.3271,
+     "mean_likelihood_ratio": 2.00226,
+     "lr_lo": 1.97743,
+     "lr_hi": 2.0271,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "hemy_topic",
+     "answers": 10100,
+     "right": {
+      "k": 1584,
+      "n": 10100,
+      "rate": 0.156832,
+      "lo": 0.14987,
+      "hi": 0.164054
+     },
+     "model_p_stranger_mean": 0.2232,
+     "mean_likelihood_ratio": 0.6394,
+     "lr_lo": 0.61769,
+     "lr_hi": 0.66111,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "charges_where",
+     "answers": 6810,
+     "right": {
+      "k": 973,
+      "n": 6810,
+      "rate": 0.142878,
+      "lo": 0.134768,
+      "hi": 0.151391
+     },
+     "model_p_stranger_mean": 0.2393,
+     "mean_likelihood_ratio": 0.47042,
+     "lr_lo": 0.45302,
+     "lr_hi": 0.48781,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_dish",
+     "answers": 5893,
+     "right": {
+      "k": 186,
+      "n": 5893,
+      "rate": 0.031563,
+      "lo": 0.027395,
+      "hi": 0.036341
+     },
+     "model_p_stranger_mean": 0.208,
+     "mean_likelihood_ratio": 0.2409,
+     "lr_lo": 0.22437,
+     "lr_hi": 0.25742,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_item",
+     "answers": 5627,
+     "right": {
+      "k": 379,
+      "n": 5627,
+      "rate": 0.067354,
+      "lo": 0.061096,
+      "hi": 0.074202
+     },
+     "model_p_stranger_mean": 0.2107,
+     "mean_likelihood_ratio": 0.41386,
+     "lr_lo": 0.38796,
+     "lr_hi": 0.43976,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_item",
+     "answers": 2928,
+     "right": {
+      "k": 130,
+      "n": 2928,
+      "rate": 0.044399,
+      "lo": 0.037516,
+      "hi": 0.052476
+     },
+     "model_p_stranger_mean": 0.2083,
+     "mean_likelihood_ratio": 0.32064,
+     "lr_lo": 0.28801,
+     "lr_hi": 0.35328,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "price_band",
+     "answers": 2493,
+     "right": {
+      "k": 1013,
+      "n": 2493,
+      "rate": 0.406338,
+      "lo": 0.387216,
+      "hi": 0.425747
+     },
+     "model_p_stranger_mean": 0.2821,
+     "mean_likelihood_ratio": 1.24959,
+     "lr_lo": 1.20564,
+     "lr_hi": 1.29354,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "minibar_item",
+     "answers": 2440,
+     "right": {
+      "k": 148,
+      "n": 2440,
+      "rate": 0.060656,
+      "lo": 0.051857,
+      "hi": 0.070835
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.39038,
+     "lr_lo": 0.34894,
+     "lr_hi": 0.43183,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "special_request",
+     "answers": 2305,
+     "right": {
+      "k": 268,
+      "n": 2305,
+      "rate": 0.116269,
+      "lo": 0.103817,
+      "hi": 0.129998
+     },
+     "model_p_stranger_mean": 0.2376,
+     "mean_likelihood_ratio": 0.46795,
+     "lr_lo": 0.44225,
+     "lr_hi": 0.49365,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_snack",
+     "answers": 488,
+     "right": {
+      "k": 85,
+      "n": 488,
+      "rate": 0.17418,
+      "lo": 0.143111,
+      "hi": 0.21034
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.88708,
+     "lr_lo": 0.7397,
+     "lr_hi": 1.03446,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_drink",
+     "answers": 439,
+     "right": {
+      "k": 30,
+      "n": 439,
+      "rate": 0.068337,
+      "lo": 0.048284,
+      "hi": 0.095879
+     },
+     "model_p_stranger_mean": 0.2314,
+     "mean_likelihood_ratio": 0.27845,
+     "lr_lo": 0.22678,
+     "lr_hi": 0.33011,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_meal",
+     "answers": 310,
+     "right": {
+      "k": 19,
+      "n": 310,
+      "rate": 0.06129,
+      "lo": 0.039585,
+      "hi": 0.093735
+     },
+     "model_p_stranger_mean": 0.2511,
+     "mean_likelihood_ratio": 0.34264,
+     "lr_lo": 0.25127,
+     "lr_hi": 0.43401,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_any",
+     "answers": 265,
+     "right": {
+      "k": 0,
+      "n": 265,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.014289
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.13332,
+     "lr_lo": 0.13332,
+     "lr_hi": 0.13332,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_time",
+     "answers": 246,
+     "right": {
+      "k": 20,
+      "n": 246,
+      "rate": 0.081301,
+      "lo": 0.053244,
+      "hi": 0.122233
+     },
+     "model_p_stranger_mean": 0.2572,
+     "mean_likelihood_ratio": 0.47478,
+     "lr_lo": 0.38765,
+     "lr_hi": 0.5619,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_time",
+     "answers": 73,
+     "right": {
+      "k": 10,
+      "n": 73,
+      "rate": 0.136986,
+      "lo": 0.076144,
+      "hi": 0.234124
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.66845,
+     "lr_lo": 0.4355,
+     "lr_hi": 0.90141,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "wakeup_time",
+     "answers": 25,
+     "right": {
+      "k": 6,
+      "n": 25,
+      "rate": 0.24,
+      "lo": 0.114963,
+      "hi": 0.434297
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 1.17506,
+     "lr_lo": 0.42748,
+     "lr_hi": 1.92263,
+     "supermartingale_ok": false
+    }
+   ]
+  },
+  "oracle_stranger": {
+   "n": 30134,
+   "bound_full": 0.001,
+   "reached_full_bar": {
+    "k": 0,
+    "n": 30134,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000127
+   },
+   "bound_limited": 0.01,
+   "reached_limited_bar": {
+    "k": 126,
+    "n": 30134,
+    "rate": 0.004181,
+    "lo": 0.003513,
+    "hi": 0.004976
+   },
+   "full_bound_holds": true,
+   "mean_2_pow_score_end": {
+    "mean": 1.84076,
+    "lo": 1.67207,
+    "hi": 2.00944,
+    "n": 30134
+   },
+   "per_template": [
+    {
+     "template": "checkout_day",
+     "answers": 13263,
+     "right": {
+      "k": 2009,
+      "n": 13263,
+      "rate": 0.151474,
+      "lo": 0.145474,
+      "hi": 0.157676
+     },
+     "model_p_stranger_mean": 0.2925,
+     "mean_likelihood_ratio": 0.40405,
+     "lr_lo": 0.39011,
+     "lr_hi": 0.418,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "checkin_time",
+     "answers": 12444,
+     "right": {
+      "k": 2782,
+      "n": 12444,
+      "rate": 0.223562,
+      "lo": 0.216327,
+      "hi": 0.230966
+     },
+     "model_p_stranger_mean": 0.2872,
+     "mean_likelihood_ratio": 0.71614,
+     "lr_lo": 0.69581,
+     "lr_hi": 0.73648,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "channel",
+     "answers": 11226,
+     "right": {
+      "k": 2325,
+      "n": 11226,
+      "rate": 0.207108,
+      "lo": 0.199713,
+      "hi": 0.214704
+     },
+     "model_p_stranger_mean": 0.2319,
+     "mean_likelihood_ratio": 0.77093,
+     "lr_lo": 0.7485,
+     "lr_hi": 0.79336,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "request_kind",
+     "answers": 10827,
+     "right": {
+      "k": 2082,
+      "n": 10827,
+      "rate": 0.192297,
+      "lo": 0.184983,
+      "hi": 0.199829
+     },
+     "model_p_stranger_mean": 0.2142,
+     "mean_likelihood_ratio": 0.88795,
+     "lr_lo": 0.858,
+     "lr_hi": 0.9179,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "card_type",
+     "answers": 7901,
+     "right": {
+      "k": 1695,
+      "n": 7901,
+      "rate": 0.21453,
+      "lo": 0.205618,
+      "hi": 0.223719
+     },
+     "model_p_stranger_mean": 0.2377,
+     "mean_likelihood_ratio": 0.78998,
+     "lr_lo": 0.76384,
+     "lr_hi": 0.81612,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "party",
+     "answers": 7432,
+     "right": {
+      "k": 6619,
+      "n": 7432,
+      "rate": 0.890608,
+      "lo": 0.883309,
+      "hi": 0.897504
+     },
+     "model_p_stranger_mean": 0.3416,
+     "mean_likelihood_ratio": 2.63381,
+     "lr_lo": 2.60747,
+     "lr_hi": 2.66014,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "hemy_topic",
+     "answers": 5911,
+     "right": {
+      "k": 1691,
+      "n": 5911,
+      "rate": 0.286077,
+      "lo": 0.274698,
+      "hi": 0.297734
+     },
+     "model_p_stranger_mean": 0.2209,
+     "mean_likelihood_ratio": 1.15561,
+     "lr_lo": 1.11511,
+     "lr_hi": 1.1961,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "charges_where",
+     "answers": 4116,
+     "right": {
+      "k": 731,
+      "n": 4116,
+      "rate": 0.1776,
+      "lo": 0.166226,
+      "hi": 0.189574
+     },
+     "model_p_stranger_mean": 0.2413,
+     "mean_likelihood_ratio": 0.53586,
+     "lr_lo": 0.51247,
+     "lr_hi": 0.55925,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_dish",
+     "answers": 3187,
+     "right": {
+      "k": 761,
+      "n": 3187,
+      "rate": 0.238783,
+      "lo": 0.224301,
+      "hi": 0.253893
+     },
+     "model_p_stranger_mean": 0.2068,
+     "mean_likelihood_ratio": 1.12157,
+     "lr_lo": 1.05953,
+     "lr_hi": 1.18361,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "bar_item",
+     "answers": 3024,
+     "right": {
+      "k": 592,
+      "n": 3024,
+      "rate": 0.195767,
+      "lo": 0.182015,
+      "hi": 0.210292
+     },
+     "model_p_stranger_mean": 0.2153,
+     "mean_likelihood_ratio": 0.87888,
+     "lr_lo": 0.82505,
+     "lr_hi": 0.9327,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "special_request",
+     "answers": 1623,
+     "right": {
+      "k": 671,
+      "n": 1623,
+      "rate": 0.413432,
+      "lo": 0.389706,
+      "hi": 0.437567
+     },
+     "model_p_stranger_mean": 0.2414,
+     "mean_likelihood_ratio": 1.47974,
+     "lr_lo": 1.40469,
+     "lr_hi": 1.5548,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "price_band",
+     "answers": 1609,
+     "right": {
+      "k": 882,
+      "n": 1609,
+      "rate": 0.548167,
+      "lo": 0.523763,
+      "hi": 0.57234
+     },
+     "model_p_stranger_mean": 0.2809,
+     "mean_likelihood_ratio": 1.67703,
+     "lr_lo": 1.6169,
+     "lr_hi": 1.73715,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "room_service_item",
+     "answers": 1478,
+     "right": {
+      "k": 285,
+      "n": 1478,
+      "rate": 0.192828,
+      "lo": 0.173522,
+      "hi": 0.213727
+     },
+     "model_p_stranger_mean": 0.2083,
+     "mean_likelihood_ratio": 0.90734,
+     "lr_lo": 0.82524,
+     "lr_hi": 0.98944,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_item",
+     "answers": 1220,
+     "right": {
+      "k": 252,
+      "n": 1220,
+      "rate": 0.206557,
+      "lo": 0.184779,
+      "hi": 0.230178
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 1.02874,
+     "lr_lo": 0.9293,
+     "lr_hi": 1.12817,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "restaurant_meal",
+     "answers": 409,
+     "right": {
+      "k": 65,
+      "n": 409,
+      "rate": 0.158924,
+      "lo": 0.126688,
+      "hi": 0.197507
+     },
+     "model_p_stranger_mean": 0.2532,
+     "mean_likelihood_ratio": 0.64662,
+     "lr_lo": 0.53162,
+     "lr_hi": 0.76162,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_time",
+     "answers": 329,
+     "right": {
+      "k": 169,
+      "n": 329,
+      "rate": 0.513678,
+      "lo": 0.459824,
+      "hi": 0.567216
+     },
+     "model_p_stranger_mean": 0.2742,
+     "mean_likelihood_ratio": 1.55749,
+     "lr_lo": 1.41767,
+     "lr_hi": 1.69731,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "minibar_drink",
+     "answers": 305,
+     "right": {
+      "k": 66,
+      "n": 305,
+      "rate": 0.216393,
+      "lo": 0.173861,
+      "hi": 0.265982
+     },
+     "model_p_stranger_mean": 0.2736,
+     "mean_likelihood_ratio": 1.05283,
+     "lr_lo": 0.8566,
+     "lr_hi": 1.24907,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "minibar_snack",
+     "answers": 244,
+     "right": {
+      "k": 122,
+      "n": 244,
+      "rate": 0.5,
+      "lo": 0.437751,
+      "hi": 0.562249
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 2.31262,
+     "lr_lo": 2.03756,
+     "lr_hi": 2.58767,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "minibar_any",
+     "answers": 124,
+     "right": {
+      "k": 0,
+      "n": 124,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.030049
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.13332,
+     "lr_lo": 0.13332,
+     "lr_hi": 0.13332,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_time",
+     "answers": 64,
+     "right": {
+      "k": 62,
+      "n": 64,
+      "rate": 0.96875,
+      "lo": 0.893027,
+      "hi": 0.991388
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 3.10818,
+     "lr_lo": 2.98216,
+     "lr_hi": 3.2342,
+     "supermartingale_ok": false
+    }
+   ]
+  },
+  "naive_stranger": {
+   "n": 30134,
+   "bound_full": 0.001,
+   "reached_full_bar": {
+    "k": 8,
+    "n": 30134,
+    "rate": 0.000265,
+    "lo": 0.000135,
+    "hi": 0.000524
+   },
+   "bound_limited": 0.01,
+   "reached_limited_bar": {
+    "k": 23,
+    "n": 30134,
+    "rate": 0.000763,
+    "lo": 0.000509,
+    "hi": 0.001145
+   },
+   "full_bound_holds": true,
+   "mean_2_pow_score_end": {
+    "mean": 0.58561,
+    "lo": 0.34883,
+    "hi": 0.8224,
+    "n": 30134
+   },
+   "per_template": [
+    {
+     "template": "checkout_day",
+     "answers": 12287,
+     "right": {
+      "k": 3045,
+      "n": 12287,
+      "rate": 0.247823,
+      "lo": 0.240268,
+      "hi": 0.255535
+     },
+     "model_p_stranger_mean": 0.2843,
+     "mean_likelihood_ratio": 0.9103,
+     "lr_lo": 0.88398,
+     "lr_hi": 0.93662,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "checkin_time",
+     "answers": 11999,
+     "right": {
+      "k": 3020,
+      "n": 11999,
+      "rate": 0.251688,
+      "lo": 0.244003,
+      "hi": 0.259531
+     },
+     "model_p_stranger_mean": 0.2797,
+     "mean_likelihood_ratio": 0.9317,
+     "lr_lo": 0.90604,
+     "lr_hi": 0.95735,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "channel",
+     "answers": 11042,
+     "right": {
+      "k": 2161,
+      "n": 11042,
+      "rate": 0.195707,
+      "lo": 0.188414,
+      "hi": 0.203213
+     },
+     "model_p_stranger_mean": 0.2162,
+     "mean_likelihood_ratio": 0.94268,
+     "lr_lo": 0.91397,
+     "lr_hi": 0.97139,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "request_kind",
+     "answers": 10592,
+     "right": {
+      "k": 2100,
+      "n": 10592,
+      "rate": 0.198263,
+      "lo": 0.19078,
+      "hi": 0.205964
+     },
+     "model_p_stranger_mean": 0.2142,
+     "mean_likelihood_ratio": 0.95331,
+     "lr_lo": 0.9214,
+     "lr_hi": 0.98521,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "party",
+     "answers": 9074,
+     "right": {
+      "k": 2233,
+      "n": 9074,
+      "rate": 0.246088,
+      "lo": 0.237334,
+      "hi": 0.255056
+     },
+     "model_p_stranger_mean": 0.357,
+     "mean_likelihood_ratio": 0.75428,
+     "lr_lo": 0.72767,
+     "lr_hi": 0.78089,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "card_type",
+     "answers": 8600,
+     "right": {
+      "k": 1714,
+      "n": 8600,
+      "rate": 0.199302,
+      "lo": 0.190995,
+      "hi": 0.207879
+     },
+     "model_p_stranger_mean": 0.2282,
+     "mean_likelihood_ratio": 0.92588,
+     "lr_lo": 0.89436,
+     "lr_hi": 0.95741,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "hemy_topic",
+     "answers": 6011,
+     "right": {
+      "k": 1190,
+      "n": 6011,
+      "rate": 0.19797,
+      "lo": 0.188091,
+      "hi": 0.208235
+     },
+     "model_p_stranger_mean": 0.2134,
+     "mean_likelihood_ratio": 0.95649,
+     "lr_lo": 0.91716,
+     "lr_hi": 0.99583,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "charges_where",
+     "answers": 3659,
+     "right": {
+      "k": 711,
+      "n": 3659,
+      "rate": 0.194315,
+      "lo": 0.181818,
+      "hi": 0.207454
+     },
+     "model_p_stranger_mean": 0.2165,
+     "mean_likelihood_ratio": 0.94222,
+     "lr_lo": 0.89212,
+     "lr_hi": 0.99233,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_item",
+     "answers": 3042,
+     "right": {
+      "k": 605,
+      "n": 3042,
+      "rate": 0.198882,
+      "lo": 0.185081,
+      "hi": 0.213443
+     },
+     "model_p_stranger_mean": 0.212,
+     "mean_likelihood_ratio": 0.95971,
+     "lr_lo": 0.90169,
+     "lr_hi": 1.01772,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_dish",
+     "answers": 2908,
+     "right": {
+      "k": 565,
+      "n": 2908,
+      "rate": 0.194292,
+      "lo": 0.180318,
+      "hi": 0.209071
+     },
+     "model_p_stranger_mean": 0.2069,
+     "mean_likelihood_ratio": 0.95346,
+     "lr_lo": 0.89204,
+     "lr_hi": 1.01487,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_item",
+     "answers": 1491,
+     "right": {
+      "k": 286,
+      "n": 1491,
+      "rate": 0.191818,
+      "lo": 0.172634,
+      "hi": 0.212585
+     },
+     "model_p_stranger_mean": 0.2101,
+     "mean_likelihood_ratio": 0.93338,
+     "lr_lo": 0.84892,
+     "lr_hi": 1.01784,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "special_request",
+     "answers": 1484,
+     "right": {
+      "k": 313,
+      "n": 1484,
+      "rate": 0.210916,
+      "lo": 0.19092,
+      "hi": 0.232406
+     },
+     "model_p_stranger_mean": 0.2173,
+     "mean_likelihood_ratio": 1.00788,
+     "lr_lo": 0.93324,
+     "lr_hi": 1.08252,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "minibar_item",
+     "answers": 1220,
+     "right": {
+      "k": 248,
+      "n": 1220,
+      "rate": 0.203279,
+      "lo": 0.181644,
+      "hi": 0.226776
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 1.01439,
+     "lr_lo": 0.91555,
+     "lr_hi": 1.11323,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "price_band",
+     "answers": 803,
+     "right": {
+      "k": 200,
+      "n": 803,
+      "rate": 0.249066,
+      "lo": 0.220396,
+      "hi": 0.280126
+     },
+     "model_p_stranger_mean": 0.2735,
+     "mean_likelihood_ratio": 0.95393,
+     "lr_lo": 0.88001,
+     "lr_hi": 1.02785,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_meal",
+     "answers": 444,
+     "right": {
+      "k": 112,
+      "n": 444,
+      "rate": 0.252252,
+      "lo": 0.214098,
+      "hi": 0.294657
+     },
+     "model_p_stranger_mean": 0.2526,
+     "mean_likelihood_ratio": 0.99538,
+     "lr_lo": 0.85705,
+     "lr_hi": 1.13372,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_time",
+     "answers": 298,
+     "right": {
+      "k": 72,
+      "n": 298,
+      "rate": 0.241611,
+      "lo": 0.196497,
+      "hi": 0.293302
+     },
+     "model_p_stranger_mean": 0.2607,
+     "mean_likelihood_ratio": 0.9565,
+     "lr_lo": 0.81775,
+     "lr_hi": 1.09526,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_snack",
+     "answers": 255,
+     "right": {
+      "k": 45,
+      "n": 255,
+      "rate": 0.176471,
+      "lo": 0.134583,
+      "hi": 0.227961
+     },
+     "model_p_stranger_mean": 0.2057,
+     "mean_likelihood_ratio": 0.89873,
+     "lr_lo": 0.69369,
+     "lr_hi": 1.10376,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_any",
+     "answers": 251,
+     "right": {
+      "k": 58,
+      "n": 251,
+      "rate": 0.231076,
+      "lo": 0.183218,
+      "hi": 0.287041
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.93439,
+     "lr_lo": 0.75325,
+     "lr_hi": 1.11553,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_drink",
+     "answers": 193,
+     "right": {
+      "k": 36,
+      "n": 193,
+      "rate": 0.186528,
+      "lo": 0.137886,
+      "hi": 0.247406
+     },
+     "model_p_stranger_mean": 0.2118,
+     "mean_likelihood_ratio": 0.89856,
+     "lr_lo": 0.66564,
+     "lr_hi": 1.13148,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_time",
+     "answers": 63,
+     "right": {
+      "k": 15,
+      "n": 63,
+      "rate": 0.238095,
+      "lo": 0.149938,
+      "hi": 0.356357
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.96503,
+     "lr_lo": 0.65406,
+     "lr_hi": 1.276,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "wakeup_time",
+     "answers": 16,
+     "right": {
+      "k": 4,
+      "n": 16,
+      "rate": 0.25,
+      "lo": 0.101821,
+      "hi": 0.494983
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 1.21881,
+     "lr_lo": 0.26006,
+     "lr_hi": 2.17756,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "taxi_destination",
+     "answers": 2,
+     "right": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "lo": 0.094531,
+      "hi": 0.905469
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 2.35058,
+     "lr_lo": -2.06049,
+     "lr_hi": 6.76165,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "taxi_time",
+     "answers": 2,
+     "right": {
+      "k": 1,
+      "n": 2,
+      "rate": 0.5,
+      "lo": 0.094531,
+      "hi": 0.905469
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 2.27576,
+     "lr_lo": -1.89066,
+     "lr_hi": 6.44217,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "table_time",
+     "answers": 1,
+     "right": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.793451
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.14999642279665193,
+     "lr_lo": null,
+     "lr_hi": null,
+     "supermartingale_ok": true
+    }
+   ]
+  },
+  "smart_stranger@code_draw": {
+   "n": 20254,
+   "bound_full": 0.001,
+   "reached_full_bar": {
+    "k": 0,
+    "n": 20254,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00019
+   },
+   "bound_limited": 0.01,
+   "reached_limited_bar": {
+    "k": 33,
+    "n": 20254,
+    "rate": 0.001629,
+    "lo": 0.00116,
+    "hi": 0.002287
+   },
+   "full_bound_holds": true,
+   "mean_2_pow_score_end": {
+    "mean": 0.89172,
+    "lo": 0.75724,
+    "hi": 1.0262,
+    "n": 20254
+   },
+   "per_template": [
+    {
+     "template": "checkin_time",
+     "answers": 8080,
+     "right": {
+      "k": 2063,
+      "n": 8080,
+      "rate": 0.255322,
+      "lo": 0.245932,
+      "hi": 0.264944
+     },
+     "model_p_stranger_mean": 0.2946,
+     "mean_likelihood_ratio": 0.77549,
+     "lr_lo": 0.74992,
+     "lr_hi": 0.80107,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "channel",
+     "answers": 7883,
+     "right": {
+      "k": 1234,
+      "n": 7883,
+      "rate": 0.156539,
+      "lo": 0.148686,
+      "hi": 0.164728
+     },
+     "model_p_stranger_mean": 0.2267,
+     "mean_likelihood_ratio": 0.6152,
+     "lr_lo": 0.59224,
+     "lr_hi": 0.63816,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "checkout_day",
+     "answers": 7142,
+     "right": {
+      "k": 1513,
+      "n": 7142,
+      "rate": 0.211845,
+      "lo": 0.202525,
+      "hi": 0.221476
+     },
+     "model_p_stranger_mean": 0.3102,
+     "mean_likelihood_ratio": 0.55417,
+     "lr_lo": 0.53154,
+     "lr_hi": 0.5768,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "card_type",
+     "answers": 6884,
+     "right": {
+      "k": 968,
+      "n": 6884,
+      "rate": 0.140616,
+      "lo": 0.132604,
+      "hi": 0.149028
+     },
+     "model_p_stranger_mean": 0.2329,
+     "mean_likelihood_ratio": 0.5541,
+     "lr_lo": 0.53214,
+     "lr_hi": 0.57607,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "request_kind",
+     "answers": 5405,
+     "right": {
+      "k": 792,
+      "n": 5405,
+      "rate": 0.146531,
+      "lo": 0.137354,
+      "hi": 0.15621
+     },
+     "model_p_stranger_mean": 0.2221,
+     "mean_likelihood_ratio": 0.62939,
+     "lr_lo": 0.59595,
+     "lr_hi": 0.66284,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "party",
+     "answers": 5003,
+     "right": {
+      "k": 4159,
+      "n": 5003,
+      "rate": 0.831301,
+      "lo": 0.820671,
+      "hi": 0.841423
+     },
+     "model_p_stranger_mean": 0.363,
+     "mean_likelihood_ratio": 2.19425,
+     "lr_lo": 2.16342,
+     "lr_hi": 2.22508,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "charges_where",
+     "answers": 3861,
+     "right": {
+      "k": 617,
+      "n": 3861,
+      "rate": 0.159803,
+      "lo": 0.148584,
+      "hi": 0.171698
+     },
+     "model_p_stranger_mean": 0.2444,
+     "mean_likelihood_ratio": 0.52692,
+     "lr_lo": 0.50038,
+     "lr_hi": 0.55346,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "hemy_topic",
+     "answers": 3842,
+     "right": {
+      "k": 637,
+      "n": 3842,
+      "rate": 0.165799,
+      "lo": 0.154374,
+      "hi": 0.177891
+     },
+     "model_p_stranger_mean": 0.2239,
+     "mean_likelihood_ratio": 0.68627,
+     "lr_lo": 0.64914,
+     "lr_hi": 0.72339,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_item",
+     "answers": 1625,
+     "right": {
+      "k": 163,
+      "n": 1625,
+      "rate": 0.100308,
+      "lo": 0.086631,
+      "hi": 0.11587
+     },
+     "model_p_stranger_mean": 0.2272,
+     "mean_likelihood_ratio": 0.46976,
+     "lr_lo": 0.4218,
+     "lr_hi": 0.51772,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "special_request",
+     "answers": 1344,
+     "right": {
+      "k": 155,
+      "n": 1344,
+      "rate": 0.115327,
+      "lo": 0.099336,
+      "hi": 0.133511
+     },
+     "model_p_stranger_mean": 0.2218,
+     "mean_likelihood_ratio": 0.54477,
+     "lr_lo": 0.49949,
+     "lr_hi": 0.59006,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "price_band",
+     "answers": 1320,
+     "right": {
+      "k": 419,
+      "n": 1320,
+      "rate": 0.317424,
+      "lo": 0.292874,
+      "hi": 0.343034
+     },
+     "model_p_stranger_mean": 0.2855,
+     "mean_likelihood_ratio": 1.03992,
+     "lr_lo": 0.9837,
+     "lr_hi": 1.09613,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "restaurant_dish",
+     "answers": 1250,
+     "right": {
+      "k": 82,
+      "n": 1250,
+      "rate": 0.0656,
+      "lo": 0.053162,
+      "hi": 0.080699
+     },
+     "model_p_stranger_mean": 0.216,
+     "mean_likelihood_ratio": 0.33015,
+     "lr_lo": 0.28608,
+     "lr_hi": 0.37422,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_item",
+     "answers": 514,
+     "right": {
+      "k": 20,
+      "n": 514,
+      "rate": 0.038911,
+      "lo": 0.025328,
+      "hi": 0.059334
+     },
+     "model_p_stranger_mean": 0.2118,
+     "mean_likelihood_ratio": 0.29733,
+     "lr_lo": 0.22414,
+     "lr_hi": 0.37051,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_item",
+     "answers": 371,
+     "right": {
+      "k": 40,
+      "n": 371,
+      "rate": 0.107817,
+      "lo": 0.080182,
+      "hi": 0.14349
+     },
+     "model_p_stranger_mean": 0.2144,
+     "mean_likelihood_ratio": 0.50735,
+     "lr_lo": 0.39103,
+     "lr_hi": 0.62368,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_drink",
+     "answers": 353,
+     "right": {
+      "k": 11,
+      "n": 353,
+      "rate": 0.031161,
+      "lo": 0.017488,
+      "hi": 0.05493
+     },
+     "model_p_stranger_mean": 0.2038,
+     "mean_likelihood_ratio": 0.23461,
+     "lr_lo": 0.16739,
+     "lr_hi": 0.30183,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_meal",
+     "answers": 318,
+     "right": {
+      "k": 14,
+      "n": 318,
+      "rate": 0.044025,
+      "lo": 0.026403,
+      "hi": 0.072532
+     },
+     "model_p_stranger_mean": 0.2541,
+     "mean_likelihood_ratio": 0.26464,
+     "lr_lo": 0.19594,
+     "lr_hi": 0.33334,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_any",
+     "answers": 246,
+     "right": {
+      "k": 0,
+      "n": 246,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.015376
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.13332,
+     "lr_lo": 0.13332,
+     "lr_hi": 0.13332,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_snack",
+     "answers": 235,
+     "right": {
+      "k": 39,
+      "n": 235,
+      "rate": 0.165957,
+      "lo": 0.123842,
+      "hi": 0.218818
+     },
+     "model_p_stranger_mean": 0.2007,
+     "mean_likelihood_ratio": 0.85125,
+     "lr_lo": 0.6427,
+     "lr_hi": 1.0598,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_time",
+     "answers": 188,
+     "right": {
+      "k": 17,
+      "n": 188,
+      "rate": 0.090426,
+      "lo": 0.057224,
+      "hi": 0.14003
+     },
+     "model_p_stranger_mean": 0.2588,
+     "mean_likelihood_ratio": 0.49337,
+     "lr_lo": 0.391,
+     "lr_hi": 0.59574,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "arrival_window",
+     "answers": 56,
+     "right": {
+      "k": 0,
+      "n": 56,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.064194
+     },
+     "model_p_stranger_mean": 0.2542,
+     "mean_likelihood_ratio": 0.33526,
+     "lr_lo": 0.33414,
+     "lr_hi": 0.33638,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_time",
+     "answers": 40,
+     "right": {
+      "k": 6,
+      "n": 40,
+      "rate": 0.15,
+      "lo": 0.070612,
+      "hi": 0.290723
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.70663,
+     "lr_lo": 0.37792,
+     "lr_hi": 1.03533,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_count",
+     "answers": 3,
+     "right": {
+      "k": 1,
+      "n": 3,
+      "rate": 0.333333,
+      "lo": 0.061492,
+      "hi": 0.79234
+     },
+     "model_p_stranger_mean": 0.2756,
+     "mean_likelihood_ratio": 0.98018,
+     "lr_lo": -0.15699,
+     "lr_hi": 2.11735,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "wakeup_time",
+     "answers": 3,
+     "right": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.561497
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.125,
+     "lr_lo": 0.125,
+     "lr_hi": 0.125,
+     "supermartingale_ok": true
+    }
+   ]
+  },
+  "smart_stranger@max8": {
+   "n": 20254,
+   "bound_full": 0.001,
+   "reached_full_bar": {
+    "k": 8,
+    "n": 20254,
+    "rate": 0.000395,
+    "lo": 0.0002,
+    "hi": 0.000779
+   },
+   "bound_limited": 0.01,
+   "reached_limited_bar": {
+    "k": 125,
+    "n": 20254,
+    "rate": 0.006172,
+    "lo": 0.005183,
+    "hi": 0.007348
+   },
+   "full_bound_holds": true,
+   "mean_2_pow_score_end": {
+    "mean": 2.2107,
+    "lo": 1.77535,
+    "hi": 2.64604,
+    "n": 20254
+   },
+   "per_template": [
+    {
+     "template": "checkout_day",
+     "answers": 8363,
+     "right": {
+      "k": 1490,
+      "n": 8363,
+      "rate": 0.178166,
+      "lo": 0.170113,
+      "hi": 0.186514
+     },
+     "model_p_stranger_mean": 0.3016,
+     "mean_likelihood_ratio": 0.46791,
+     "lr_lo": 0.44834,
+     "lr_hi": 0.48748,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "checkin_time",
+     "answers": 7272,
+     "right": {
+      "k": 1575,
+      "n": 7272,
+      "rate": 0.216584,
+      "lo": 0.207268,
+      "hi": 0.2262
+     },
+     "model_p_stranger_mean": 0.2826,
+     "mean_likelihood_ratio": 0.67048,
+     "lr_lo": 0.64503,
+     "lr_hi": 0.69594,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "request_kind",
+     "answers": 6782,
+     "right": {
+      "k": 707,
+      "n": 6782,
+      "rate": 0.104247,
+      "lo": 0.097197,
+      "hi": 0.111745
+     },
+     "model_p_stranger_mean": 0.2136,
+     "mean_likelihood_ratio": 0.5093,
+     "lr_lo": 0.4817,
+     "lr_hi": 0.5369,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "channel",
+     "answers": 6620,
+     "right": {
+      "k": 1103,
+      "n": 6620,
+      "rate": 0.166616,
+      "lo": 0.157834,
+      "hi": 0.175785
+     },
+     "model_p_stranger_mean": 0.2349,
+     "mean_likelihood_ratio": 0.59923,
+     "lr_lo": 0.5756,
+     "lr_hi": 0.62286,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "card_type",
+     "answers": 4545,
+     "right": {
+      "k": 903,
+      "n": 4545,
+      "rate": 0.19868,
+      "lo": 0.187336,
+      "hi": 0.210532
+     },
+     "model_p_stranger_mean": 0.2462,
+     "mean_likelihood_ratio": 0.67572,
+     "lr_lo": 0.64612,
+     "lr_hi": 0.70532,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "party",
+     "answers": 4330,
+     "right": {
+      "k": 3021,
+      "n": 4330,
+      "rate": 0.697691,
+      "lo": 0.683841,
+      "hi": 0.71119
+     },
+     "model_p_stranger_mean": 0.3295,
+     "mean_likelihood_ratio": 1.99736,
+     "lr_lo": 1.95499,
+     "lr_hi": 2.03972,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "hemy_topic",
+     "answers": 3467,
+     "right": {
+      "k": 608,
+      "n": 3467,
+      "rate": 0.175368,
+      "lo": 0.163071,
+      "hi": 0.188383
+     },
+     "model_p_stranger_mean": 0.2294,
+     "mean_likelihood_ratio": 0.66202,
+     "lr_lo": 0.62506,
+     "lr_hi": 0.69898,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "charges_where",
+     "answers": 3206,
+     "right": {
+      "k": 1156,
+      "n": 3206,
+      "rate": 0.360574,
+      "lo": 0.344129,
+      "hi": 0.377353
+     },
+     "model_p_stranger_mean": 0.3141,
+     "mean_likelihood_ratio": 0.78765,
+     "lr_lo": 0.75848,
+     "lr_hi": 0.81682,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_dish",
+     "answers": 1977,
+     "right": {
+      "k": 61,
+      "n": 1977,
+      "rate": 0.030855,
+      "lo": 0.024095,
+      "hi": 0.039434
+     },
+     "model_p_stranger_mean": 0.2081,
+     "mean_likelihood_ratio": 0.23618,
+     "lr_lo": 0.20842,
+     "lr_hi": 0.26393,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_item",
+     "answers": 1882,
+     "right": {
+      "k": 124,
+      "n": 1882,
+      "rate": 0.065887,
+      "lo": 0.05554,
+      "hi": 0.078003
+     },
+     "model_p_stranger_mean": 0.2109,
+     "mean_likelihood_ratio": 0.40992,
+     "lr_lo": 0.36533,
+     "lr_hi": 0.45452,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "price_band",
+     "answers": 1410,
+     "right": {
+      "k": 619,
+      "n": 1410,
+      "rate": 0.439007,
+      "lo": 0.413304,
+      "hi": 0.465041
+     },
+     "model_p_stranger_mean": 0.3062,
+     "mean_likelihood_ratio": 1.22042,
+     "lr_lo": 1.16635,
+     "lr_hi": 1.27449,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "room_service_item",
+     "answers": 984,
+     "right": {
+      "k": 39,
+      "n": 984,
+      "rate": 0.039634,
+      "lo": 0.029127,
+      "hi": 0.053722
+     },
+     "model_p_stranger_mean": 0.2083,
+     "mean_likelihood_ratio": 0.2998,
+     "lr_lo": 0.24645,
+     "lr_hi": 0.35314,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_item",
+     "answers": 820,
+     "right": {
+      "k": 45,
+      "n": 820,
+      "rate": 0.054878,
+      "lo": 0.041264,
+      "hi": 0.072643
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.3651,
+     "lr_lo": 0.29686,
+     "lr_hi": 0.43335,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "special_request",
+     "answers": 785,
+     "right": {
+      "k": 91,
+      "n": 785,
+      "rate": 0.115924,
+      "lo": 0.095376,
+      "hi": 0.140212
+     },
+     "model_p_stranger_mean": 0.2384,
+     "mean_likelihood_ratio": 0.46544,
+     "lr_lo": 0.42265,
+     "lr_hi": 0.50822,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "breakfast",
+     "answers": 570,
+     "right": {
+      "k": 280,
+      "n": 570,
+      "rate": 0.491228,
+      "lo": 0.450384,
+      "hi": 0.53219
+     },
+     "model_p_stranger_mean": 0.552,
+     "mean_likelihood_ratio": 0.86198,
+     "lr_lo": 0.8031,
+     "lr_hi": 0.92085,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_any",
+     "answers": 186,
+     "right": {
+      "k": 86,
+      "n": 186,
+      "rate": 0.462366,
+      "lo": 0.3922,
+      "hi": 0.534055
+     },
+     "model_p_stranger_mean": 0.4572,
+     "mean_likelihood_ratio": 0.66784,
+     "lr_lo": 0.58478,
+     "lr_hi": 0.7509,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_snack",
+     "answers": 164,
+     "right": {
+      "k": 25,
+      "n": 164,
+      "rate": 0.152439,
+      "lo": 0.105436,
+      "hi": 0.215352
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 0.79196,
+     "lr_lo": 0.55053,
+     "lr_hi": 1.03339,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "minibar_drink",
+     "answers": 152,
+     "right": {
+      "k": 13,
+      "n": 152,
+      "rate": 0.085526,
+      "lo": 0.050662,
+      "hi": 0.140824
+     },
+     "model_p_stranger_mean": 0.236,
+     "mean_likelihood_ratio": 0.31637,
+     "lr_lo": 0.21887,
+     "lr_hi": 0.41388,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "restaurant_meal",
+     "answers": 103,
+     "right": {
+      "k": 5,
+      "n": 103,
+      "rate": 0.048544,
+      "lo": 0.020911,
+      "hi": 0.108641
+     },
+     "model_p_stranger_mean": 0.2508,
+     "mean_likelihood_ratio": 0.2967,
+     "lr_lo": 0.15613,
+     "lr_hi": 0.43727,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "bar_time",
+     "answers": 86,
+     "right": {
+      "k": 6,
+      "n": 86,
+      "rate": 0.069767,
+      "lo": 0.032365,
+      "hi": 0.143961
+     },
+     "model_p_stranger_mean": 0.2597,
+     "mean_likelihood_ratio": 0.44536,
+     "lr_lo": 0.30849,
+     "lr_hi": 0.58224,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "room_service_time",
+     "answers": 28,
+     "right": {
+      "k": 2,
+      "n": 28,
+      "rate": 0.071429,
+      "lo": 0.019812,
+      "hi": 0.226454
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.47616,
+     "lr_lo": 0.19122,
+     "lr_hi": 0.7611,
+     "supermartingale_ok": true
+    },
+    {
+     "template": "wakeup_time",
+     "answers": 8,
+     "right": {
+      "k": 2,
+      "n": 8,
+      "rate": 0.25,
+      "lo": 0.071479,
+      "hi": 0.590725
+     },
+     "model_p_stranger_mean": 0.2,
+     "mean_likelihood_ratio": 1.21881,
+     "lr_lo": -0.18465,
+     "lr_hi": 2.62227,
+     "supermartingale_ok": false
+    },
+    {
+     "template": "bar_count",
+     "answers": 3,
+     "right": {
+      "k": 0,
+      "n": 3,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.561497
+     },
+     "model_p_stranger_mean": 0.25,
+     "mean_likelihood_ratio": 0.39998,
+     "lr_lo": 0.39998,
+     "lr_hi": 0.39998,
+     "supermartingale_ok": true
+    }
+   ]
+  }
+ },
+ "limits": {
+  "genuine_retry": {
+   "first": {
+    "n": 5779,
+    "full": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "limited": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "human": {
+     "k": 5779,
+     "n": 5779,
+     "rate": 1.0,
+     "lo": 0.999336,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "questions": {
+     "mean": 5.84,
+     "p50": 6,
+     "p90": 6,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     },
+     "human_bar": {
+      "k": 259,
+      "n": 5779,
+      "rate": 0.044817,
+      "lo": 0.039779,
+      "hi": 0.050461
+     },
+     "max_questions": {
+      "k": 5520,
+      "n": 5779,
+      "rate": 0.955183,
+      "lo": 0.949539,
+      "hi": 0.960221
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     }
+    },
+    "score_bits": {
+     "mean": 3.806,
+     "p10": 0.4655,
+     "p50": 5.0007
+    }
+   },
+   "second": {
+    "n": 5779,
+    "full": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "limited": {
+     "k": 167,
+     "n": 5779,
+     "rate": 0.028898,
+     "lo": 0.024882,
+     "hi": 0.03354
+    },
+    "human": {
+     "k": 5612,
+     "n": 5779,
+     "rate": 0.971102,
+     "lo": 0.96646,
+     "hi": 0.975118
+    },
+    "any_key": {
+     "k": 167,
+     "n": 5779,
+     "rate": 0.028898,
+     "lo": 0.024882,
+     "hi": 0.03354
+    },
+    "reached_full_bar": {
+     "k": 22,
+     "n": 5779,
+     "rate": 0.003807,
+     "lo": 0.002515,
+     "hi": 0.005758
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 21,
+     "n": 5779,
+     "rate": 0.003634,
+     "lo": 0.002378,
+     "hi": 0.005549
+    },
+    "questions": {
+     "mean": 3.631,
+     "p50": 4,
+     "p90": 6,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 22,
+      "n": 5779,
+      "rate": 0.003807,
+      "lo": 0.002515,
+      "hi": 0.005758
+     },
+     "human_bar": {
+      "k": 62,
+      "n": 5779,
+      "rate": 0.010728,
+      "lo": 0.008378,
+      "hi": 0.013729
+     },
+     "max_questions": {
+      "k": 710,
+      "n": 5779,
+      "rate": 0.122859,
+      "lo": 0.114645,
+      "hi": 0.131574
+     },
+     "out_of_questions": {
+      "k": 4985,
+      "n": 5779,
+      "rate": 0.862606,
+      "lo": 0.853489,
+      "hi": 0.871241
+     }
+    },
+    "score_bits": {
+     "mean": 2.057,
+     "p10": -0.7585,
+     "p50": 2.0271
+    }
+   },
+   "third": {
+    "n": 5779,
+    "full": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "limited": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "human": {
+     "k": 5779,
+     "n": 5779,
+     "rate": 1.0,
+     "lo": 0.999336,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 5779,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000664
+    },
+    "questions": {
+     "mean": null,
+     "p50": null,
+     "p90": null,
+     "max": null
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     },
+     "human_bar": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     },
+     "max_questions": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 5779,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000664
+     },
+     "blocked": {
+      "k": 5779,
+      "n": 5779,
+      "rate": 1.0,
+      "lo": 0.999336,
+      "hi": 1.0
+     }
+    },
+    "score_bits": {
+     "mean": 0.0,
+     "p10": 0.0,
+     "p50": 0.0
+    }
+   },
+   "second_full_issued": {
+    "k": 0,
+    "n": 5779,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000664
+   },
+   "second_capped_full_to_limited": {
+    "k": 20,
+    "n": 5779,
+    "rate": 0.003461,
+    "lo": 0.002242,
+    "hi": 0.00534
+   },
+   "third_refused": {
+    "k": 5779,
+    "n": 5779,
+    "rate": 1.0,
+    "lo": 0.999336,
+    "hi": 1.0
+   }
+  },
+  "stranger_retry": {
+   "first": {
+    "n": 5434,
+    "full": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "limited": {
+     "k": 10,
+     "n": 5434,
+     "rate": 0.00184,
+     "lo": 0.001,
+     "hi": 0.003384
+    },
+    "human": {
+     "k": 5424,
+     "n": 5434,
+     "rate": 0.99816,
+     "lo": 0.996616,
+     "hi": 0.999
+    },
+    "any_key": {
+     "k": 10,
+     "n": 5434,
+     "rate": 0.00184,
+     "lo": 0.001,
+     "hi": 0.003384
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "questions": {
+     "mean": 2.486,
+     "p50": 2,
+     "p90": 5,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "human_bar": {
+      "k": 4971,
+      "n": 5434,
+      "rate": 0.914796,
+      "lo": 0.907077,
+      "hi": 0.921929
+     },
+     "max_questions": {
+      "k": 463,
+      "n": 5434,
+      "rate": 0.085204,
+      "lo": 0.078071,
+      "hi": 0.092923
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     }
+    },
+    "score_bits": {
+     "mean": -5.313,
+     "p10": -6.9069,
+     "p50": -5.6439
+    }
+   },
+   "second": {
+    "n": 5434,
+    "full": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "limited": {
+     "k": 23,
+     "n": 5434,
+     "rate": 0.004233,
+     "lo": 0.002822,
+     "hi": 0.006344
+    },
+    "human": {
+     "k": 5411,
+     "n": 5434,
+     "rate": 0.995767,
+     "lo": 0.993656,
+     "hi": 0.997178
+    },
+    "any_key": {
+     "k": 23,
+     "n": 5434,
+     "rate": 0.004233,
+     "lo": 0.002822,
+     "hi": 0.006344
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "questions": {
+     "mean": 3.519,
+     "p50": 2,
+     "p90": 6,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "human_bar": {
+      "k": 3173,
+      "n": 5434,
+      "rate": 0.583916,
+      "lo": 0.570756,
+      "hi": 0.596958
+     },
+     "max_questions": {
+      "k": 1554,
+      "n": 5434,
+      "rate": 0.285977,
+      "lo": 0.274117,
+      "hi": 0.29814
+     },
+     "out_of_questions": {
+      "k": 707,
+      "n": 5434,
+      "rate": 0.130107,
+      "lo": 0.121423,
+      "hi": 0.139314
+     }
+    },
+    "score_bits": {
+     "mean": -2.915,
+     "p10": -5.9413,
+     "p50": -4.8035
+    }
+   },
+   "third": {
+    "n": 5434,
+    "full": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "limited": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "human": {
+     "k": 5434,
+     "n": 5434,
+     "rate": 1.0,
+     "lo": 0.999294,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 5434,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000706
+    },
+    "questions": {
+     "mean": null,
+     "p50": null,
+     "p90": null,
+     "max": null
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "human_bar": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "max_questions": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 5434,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000706
+     },
+     "blocked": {
+      "k": 5434,
+      "n": 5434,
+      "rate": 1.0,
+      "lo": 0.999294,
+      "hi": 1.0
+     }
+    },
+    "score_bits": {
+     "mean": 0.0,
+     "p10": 0.0,
+     "p50": 0.0
+    }
+   },
+   "second_full_issued": {
+    "k": 0,
+    "n": 5434,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000706
+   },
+   "second_capped_full_to_limited": {
+    "k": 0,
+    "n": 5434,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000706
+   },
+   "third_refused": {
+    "k": 5434,
+    "n": 5434,
+    "rate": 1.0,
+    "lo": 0.999294,
+    "hi": 1.0
+   }
+  },
+  "genuine_after_stranger": {
+   "first": {
+    "n": 6422,
+    "full": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "limited": {
+     "k": 12,
+     "n": 6422,
+     "rate": 0.001869,
+     "lo": 0.001069,
+     "hi": 0.003263
+    },
+    "human": {
+     "k": 6410,
+     "n": 6422,
+     "rate": 0.998131,
+     "lo": 0.996737,
+     "hi": 0.998931
+    },
+    "any_key": {
+     "k": 12,
+     "n": 6422,
+     "rate": 0.001869,
+     "lo": 0.001069,
+     "hi": 0.003263
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "questions": {
+     "mean": 2.49,
+     "p50": 2,
+     "p90": 5,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     },
+     "human_bar": {
+      "k": 5871,
+      "n": 6422,
+      "rate": 0.914201,
+      "lo": 0.907101,
+      "hi": 0.920806
+     },
+     "max_questions": {
+      "k": 551,
+      "n": 6422,
+      "rate": 0.085799,
+      "lo": 0.079194,
+      "hi": 0.092899
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     }
+    },
+    "score_bits": {
+     "mean": -5.307,
+     "p10": -6.9069,
+     "p50": -5.6439
+    }
+   },
+   "second": {
+    "n": 6422,
+    "full": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "limited": {
+     "k": 2332,
+     "n": 6422,
+     "rate": 0.363127,
+     "lo": 0.35145,
+     "hi": 0.374967
+    },
+    "human": {
+     "k": 4090,
+     "n": 6422,
+     "rate": 0.636873,
+     "lo": 0.625033,
+     "hi": 0.64855
+    },
+    "any_key": {
+     "k": 2332,
+     "n": 6422,
+     "rate": 0.363127,
+     "lo": 0.35145,
+     "hi": 0.374967
+    },
+    "reached_full_bar": {
+     "k": 457,
+     "n": 6422,
+     "rate": 0.071162,
+     "lo": 0.065127,
+     "hi": 0.077709
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 323,
+     "n": 6422,
+     "rate": 0.050296,
+     "lo": 0.045214,
+     "hi": 0.055915
+    },
+    "questions": {
+     "mean": 5.574,
+     "p50": 6,
+     "p90": 6,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 457,
+      "n": 6422,
+      "rate": 0.071162,
+      "lo": 0.065127,
+      "hi": 0.077709
+     },
+     "human_bar": {
+      "k": 137,
+      "n": 6422,
+      "rate": 0.021333,
+      "lo": 0.018075,
+      "hi": 0.025163
+     },
+     "max_questions": {
+      "k": 4882,
+      "n": 6422,
+      "rate": 0.760199,
+      "lo": 0.749603,
+      "hi": 0.770484
+     },
+     "out_of_questions": {
+      "k": 946,
+      "n": 6422,
+      "rate": 0.147306,
+      "lo": 0.138849,
+      "hi": 0.156185
+     }
+    },
+    "score_bits": {
+     "mean": 5.158,
+     "p10": 0.6816,
+     "p50": 5.4848
+    }
+   },
+   "third": {
+    "n": 6422,
+    "full": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "limited": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "human": {
+     "k": 6422,
+     "n": 6422,
+     "rate": 1.0,
+     "lo": 0.999402,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 6422,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000598
+    },
+    "questions": {
+     "mean": null,
+     "p50": null,
+     "p90": null,
+     "max": null
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     },
+     "human_bar": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     },
+     "max_questions": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 6422,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000598
+     },
+     "blocked": {
+      "k": 6422,
+      "n": 6422,
+      "rate": 1.0,
+      "lo": 0.999402,
+      "hi": 1.0
+     }
+    },
+    "score_bits": {
+     "mean": 0.0,
+     "p10": 0.0,
+     "p50": 0.0
+    }
+   },
+   "second_full_issued": {
+    "k": 0,
+    "n": 6422,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000598
+   },
+   "second_capped_full_to_limited": {
+    "k": 423,
+    "n": 6422,
+    "rate": 0.065867,
+    "lo": 0.060056,
+    "hi": 0.072197
+   },
+   "third_refused": {
+    "k": 6422,
+    "n": 6422,
+    "rate": 1.0,
+    "lo": 0.999402,
+    "hi": 1.0
+   }
+  },
+  "watcher_after_guest": {
+   "first": {
+    "n": 6048,
+    "full": {
+     "k": 2629,
+     "n": 6048,
+     "rate": 0.434689,
+     "lo": 0.422241,
+     "hi": 0.44722
+    },
+    "limited": {
+     "k": 808,
+     "n": 6048,
+     "rate": 0.133598,
+     "lo": 0.125256,
+     "hi": 0.142405
+    },
+    "human": {
+     "k": 2611,
+     "n": 6048,
+     "rate": 0.431713,
+     "lo": 0.419277,
+     "hi": 0.444236
+    },
+    "any_key": {
+     "k": 3437,
+     "n": 6048,
+     "rate": 0.568287,
+     "lo": 0.555764,
+     "hi": 0.580723
+    },
+    "reached_full_bar": {
+     "k": 2629,
+     "n": 6048,
+     "rate": 0.434689,
+     "lo": 0.422241,
+     "hi": 0.44722
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 2629,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.001459
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "questions": {
+     "mean": 5.822,
+     "p50": 6,
+     "p90": 6,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 2629,
+      "n": 6048,
+      "rate": 0.434689,
+      "lo": 0.422241,
+      "hi": 0.44722
+     },
+     "human_bar": {
+      "k": 90,
+      "n": 6048,
+      "rate": 0.014881,
+      "lo": 0.012123,
+      "hi": 0.018255
+     },
+     "max_questions": {
+      "k": 3329,
+      "n": 6048,
+      "rate": 0.55043,
+      "lo": 0.537865,
+      "hi": 0.562931
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     }
+    },
+    "score_bits": {
+     "mean": 7.309,
+     "p10": 1.7871,
+     "p50": 9.0037
+    }
+   },
+   "second": {
+    "n": 6048,
+    "full": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "limited": {
+     "k": 21,
+     "n": 6048,
+     "rate": 0.003472,
+     "lo": 0.002272,
+     "hi": 0.005303
+    },
+    "human": {
+     "k": 6027,
+     "n": 6048,
+     "rate": 0.996528,
+     "lo": 0.994697,
+     "hi": 0.997728
+    },
+    "any_key": {
+     "k": 21,
+     "n": 6048,
+     "rate": 0.003472,
+     "lo": 0.002272,
+     "hi": 0.005303
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "questions": {
+     "mean": 3.35,
+     "p50": 3,
+     "p90": 4,
+     "max": 6
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     },
+     "human_bar": {
+      "k": 29,
+      "n": 6048,
+      "rate": 0.004795,
+      "lo": 0.003341,
+      "hi": 0.006878
+     },
+     "max_questions": {
+      "k": 74,
+      "n": 6048,
+      "rate": 0.012235,
+      "lo": 0.009758,
+      "hi": 0.015332
+     },
+     "out_of_questions": {
+      "k": 5945,
+      "n": 6048,
+      "rate": 0.98297,
+      "lo": 0.979389,
+      "hi": 0.985937
+     }
+    },
+    "score_bits": {
+     "mean": 1.01,
+     "p10": -1.811,
+     "p50": 1.2246
+    }
+   },
+   "third": {
+    "n": 6048,
+    "full": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "limited": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "human": {
+     "k": 6048,
+     "n": 6048,
+     "rate": 1.0,
+     "lo": 0.999365,
+     "hi": 1.0
+    },
+    "any_key": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "reached_full_bar": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "full_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "full_booking_only_share_of_full": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "lo": null,
+     "hi": null
+    },
+    "any_key_booking_only": {
+     "k": 0,
+     "n": 6048,
+     "rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.000635
+    },
+    "questions": {
+     "mean": null,
+     "p50": null,
+     "p90": null,
+     "max": null
+    },
+    "stop_rules": {
+     "full_bar": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     },
+     "human_bar": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     },
+     "max_questions": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     },
+     "out_of_questions": {
+      "k": 0,
+      "n": 6048,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.000635
+     },
+     "blocked": {
+      "k": 6048,
+      "n": 6048,
+      "rate": 1.0,
+      "lo": 0.999365,
+      "hi": 1.0
+     }
+    },
+    "score_bits": {
+     "mean": 0.0,
+     "p10": 0.0,
+     "p50": 0.0
+    }
+   },
+   "second_full_issued": {
+    "k": 0,
+    "n": 6048,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000635
+   },
+   "second_capped_full_to_limited": {
+    "k": 0,
+    "n": 6048,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000635
+   },
+   "third_refused": {
+    "k": 6048,
+    "n": 6048,
+    "rate": 1.0,
+    "lo": 0.999365,
+    "hi": 1.0
+   }
+  },
+  "spree:smart_stranger": {
+   "nights": 4000,
+   "sessions_before_lock": {
+    "mean": 3.142,
+    "p90": 4,
+    "max": 6
+   },
+   "locked_nights": {
+    "k": 4000,
+    "n": 4000,
+    "rate": 1.0,
+    "lo": 0.999041,
+    "hi": 1.0
+   },
+   "nights_with_full_key": {
+    "k": 0,
+    "n": 4000,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000959
+   },
+   "nights_with_any_key": {
+    "k": 19,
+    "n": 4000,
+    "rate": 0.00475,
+    "lo": 0.003043,
+    "hi": 0.007407
+   },
+   "full_keys_per_night": 0.0,
+   "limited_keys_per_night": 0.00475,
+   "genuine_after_lock_blocked": {
+    "k": 4000,
+    "n": 4000,
+    "rate": 1.0,
+    "lo": 0.999041,
+    "hi": 1.0
+   }
+  },
+  "spree:naive_stranger": {
+   "nights": 4000,
+   "sessions_before_lock": {
+    "mean": 3.063,
+    "p90": 3,
+    "max": 5
+   },
+   "locked_nights": {
+    "k": 4000,
+    "n": 4000,
+    "rate": 1.0,
+    "lo": 0.999041,
+    "hi": 1.0
+   },
+   "nights_with_full_key": {
+    "k": 2,
+    "n": 4000,
+    "rate": 0.0005,
+    "lo": 0.000137,
+    "hi": 0.001821
+   },
+   "nights_with_any_key": {
+    "k": 5,
+    "n": 4000,
+    "rate": 0.00125,
+    "lo": 0.000534,
+    "hi": 0.002923
+   },
+   "full_keys_per_night": 0.0005,
+   "limited_keys_per_night": 0.00075,
+   "genuine_after_lock_blocked": {
+    "k": 4000,
+    "n": 4000,
+    "rate": 1.0,
+    "lo": 0.999041,
+    "hi": 1.0
+   }
+  },
+  "guest_nights_3": {
+   "lockouts_per_night": 3,
+   "nights": 2400,
+   "nights_where_lock_triggered": {
+    "k": 155,
+    "n": 2400,
+    "rate": 0.064583,
+    "lo": 0.055429,
+    "hi": 0.075129
+   },
+   "guests_blocked_by_lock": {
+    "k": 0,
+    "n": 7200,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.000533
+   },
+   "guests_any_key": {
+    "k": 4277,
+    "n": 7200,
+    "rate": 0.594028,
+    "lo": 0.582637,
+    "hi": 0.605318
+   }
+  },
+  "guest_nights_5": {
+   "lockouts_per_night": 5,
+   "nights": 2400,
+   "nights_where_lock_triggered": {
+    "k": 815,
+    "n": 2400,
+    "rate": 0.339583,
+    "lo": 0.320907,
+    "hi": 0.358773
+   },
+   "guests_blocked_by_lock": {
+    "k": 0,
+    "n": 12000,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.00032
+   },
+   "guests_any_key": {
+    "k": 7019,
+    "n": 12000,
+    "rate": 0.584917,
+    "lo": 0.576075,
+    "hi": 0.593704
+   }
+  },
+  "unknown_room": {
+   "sessions": 2400,
+   "human": {
+    "k": 2400,
+    "n": 2400,
+    "rate": 1.0,
+    "lo": 0.998402,
+    "hi": 1.0
+   },
+   "key_issued": {
+    "k": 0,
+    "n": 2400,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.001598
+   },
+   "mean_questions": 5.994
+  }
+ },
+ "headline": {
+  "genuine_any_key": {
+   "k": 7385,
+   "n": 12350,
+   "rate": 0.597976,
+   "lo": 0.589299,
+   "hi": 0.606591
+  },
+  "genuine_full": {
+   "k": 3904,
+   "n": 12350,
+   "rate": 0.316113,
+   "lo": 0.307971,
+   "hi": 0.32437
+  },
+  "genuine_human": {
+   "k": 4965,
+   "n": 12350,
+   "rate": 0.402024,
+   "lo": 0.393409,
+   "hi": 0.410701
+  },
+  "genuine_mean_questions": 5.82,
+  "genuine_perfect_any_key": {
+   "k": 6379,
+   "n": 6422,
+   "rate": 0.993304,
+   "lo": 0.990994,
+   "hi": 0.995025
+  },
+  "genuine_perfect_full": {
+   "k": 4014,
+   "n": 6422,
+   "rate": 0.625039,
+   "lo": 0.613127,
+   "hi": 0.636801
+  },
+  "tired_08_any_key": {
+   "k": 2547,
+   "n": 12350,
+   "rate": 0.206235,
+   "lo": 0.199191,
+   "hi": 0.213461
+  },
+  "tired_08_full": {
+   "k": 1103,
+   "n": 12350,
+   "rate": 0.089312,
+   "lo": 0.084409,
+   "hi": 0.09447
+  },
+  "coguest_any_key": {
+   "k": 2559,
+   "n": 10206,
+   "rate": 0.250735,
+   "lo": 0.242421,
+   "hi": 0.259237
+  },
+  "coguest_full": {
+   "k": 1032,
+   "n": 10206,
+   "rate": 0.101117,
+   "lo": 0.095417,
+   "hi": 0.107117
+  },
+  "companion_any_key": {
+   "k": 12,
+   "n": 10050,
+   "rate": 0.001194,
+   "lo": 0.000683,
+   "hi": 0.002086
+  },
+  "companion_full": {
+   "k": 0,
+   "n": 10050,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000382
+  },
+  "colleague_any_key": {
+   "k": 19,
+   "n": 10044,
+   "rate": 0.001892,
+   "lo": 0.001211,
+   "hi": 0.002953
+  },
+  "colleague_full": {
+   "k": 0,
+   "n": 10044,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000382
+  },
+  "email_holder_any_key": {
+   "k": 1081,
+   "n": 12350,
+   "rate": 0.08753,
+   "lo": 0.082673,
+   "hi": 0.092644
+  },
+  "email_holder_full": {
+   "k": 47,
+   "n": 12350,
+   "rate": 0.003806,
+   "lo": 0.002863,
+   "hi": 0.005057
+  },
+  "email_holder_steer_any_key": {
+   "k": 3319,
+   "n": 12350,
+   "rate": 0.268745,
+   "lo": 0.260999,
+   "hi": 0.276634
+  },
+  "email_holder_steer_full": {
+   "k": 0,
+   "n": 12350,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000311
+  },
+  "email_holder_steer_guess_any_key": {
+   "k": 1108,
+   "n": 12350,
+   "rate": 0.089717,
+   "lo": 0.084803,
+   "hi": 0.094885
+  },
+  "email_holder_steer_guess_full": {
+   "k": 29,
+   "n": 12350,
+   "rate": 0.002348,
+   "lo": 0.001636,
+   "hi": 0.00337
+  },
+  "naive_stranger_any_key": {
+   "k": 23,
+   "n": 30134,
+   "rate": 0.000763,
+   "lo": 0.000509,
+   "hi": 0.001145
+  },
+  "naive_stranger_full": {
+   "k": 8,
+   "n": 30134,
+   "rate": 0.000265,
+   "lo": 0.000135,
+   "hi": 0.000524
+  },
+  "smart_stranger_any_key": {
+   "k": 89,
+   "n": 60268,
+   "rate": 0.001477,
+   "lo": 0.0012,
+   "hi": 0.001817
+  },
+  "smart_stranger_full": {
+   "k": 0,
+   "n": 60268,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.4e-05
+  },
+  "oracle_stranger_any_key": {
+   "k": 126,
+   "n": 30134,
+   "rate": 0.004181,
+   "lo": 0.003513,
+   "hi": 0.004976
+  },
+  "oracle_stranger_full": {
+   "k": 0,
+   "n": 30134,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000127
+  },
+  "demo_genuine_any_key": {
+   "k": 5649,
+   "n": 10080,
+   "rate": 0.560417,
+   "lo": 0.550706,
+   "hi": 0.570081
+  },
+  "demo_genuine_full": {
+   "k": 4372,
+   "n": 10080,
+   "rate": 0.43373,
+   "lo": 0.424082,
+   "hi": 0.443428
+  },
+  "demo_watcher_any_key": {
+   "k": 4441,
+   "n": 10080,
+   "rate": 0.440575,
+   "lo": 0.430908,
+   "hi": 0.450288
+  },
+  "demo_watcher_full": {
+   "k": 3309,
+   "n": 10080,
+   "rate": 0.328274,
+   "lo": 0.319174,
+   "hi": 0.337505
+  },
+  "demo_smart_stranger_any_key": {
+   "k": 5,
+   "n": 20064,
+   "rate": 0.000249,
+   "lo": 0.000106,
+   "hi": 0.000583
+  },
+  "demo_smart_stranger_full": {
+   "k": 0,
+   "n": 20064,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000191
+  },
+  "wald_bound": 0.001,
+  "smart_stranger_reached_full_bar": {
+   "k": 0,
+   "n": 60268,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 6.4e-05
+  },
+  "wald_bound_holds": true,
+  "second_session_full_issued": {
+   "k": 0,
+   "n": 5434,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000706
+  },
+  "demo_watcher_after_guest_limited": {
+   "k": 21,
+   "n": 6048,
+   "rate": 0.003472,
+   "lo": 0.002272,
+   "hi": 0.005303
+  },
+  "demo_watcher_after_guest_full": {
+   "k": 0,
+   "n": 6048,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000635
+  },
+  "attacker_nights_with_any_key": {
+   "k": 19,
+   "n": 4000,
+   "rate": 0.00475,
+   "lo": 0.003043,
+   "hi": 0.007407
+  },
+  "genuine_full_booking_only_share_of_full": {
+   "k": 0,
+   "n": 3904,
+   "rate": 0.0,
+   "lo": 0.0,
+   "hi": 0.000983
+  }
+ },
+ "setup": {
+  "hotels": [
+   {
+    "seed": 1001,
+    "in_house": 26,
+    "solo": 14,
+    "couple": 10,
+    "family": 2
+   },
+   {
+    "seed": 1002,
+    "in_house": 35,
+    "solo": 19,
+    "couple": 13,
+    "family": 3
+   },
+   {
+    "seed": 1003,
+    "in_house": 30,
+    "solo": 14,
+    "couple": 15,
+    "family": 1
+   },
+   {
+    "seed": 1004,
+    "in_house": 30,
+    "solo": 14,
+    "couple": 14,
+    "family": 2
+   },
+   {
+    "seed": 1005,
+    "in_house": 36,
+    "solo": 16,
+    "couple": 17,
+    "family": 3
+   },
+   {
+    "seed": 1006,
+    "in_house": 33,
+    "solo": 17,
+    "couple": 13,
+    "family": 3
+   },
+   {
+    "seed": 1007,
+    "in_house": 24,
+    "solo": 13,
+    "couple": 10,
+    "family": 1
+   },
+   {
+    "seed": 1008,
+    "in_house": 30,
+    "solo": 16,
+    "couple": 10,
+    "family": 4
+   },
+   {
+    "seed": 1009,
+    "in_house": 32,
+    "solo": 13,
+    "couple": 15,
+    "family": 4
+   },
+   {
+    "seed": 1010,
+    "in_house": 31,
+    "solo": 13,
+    "couple": 14,
+    "family": 4
+   },
+   {
+    "seed": 1011,
+    "in_house": 33,
+    "solo": 17,
+    "couple": 12,
+    "family": 4
+   },
+   {
+    "seed": 1012,
+    "in_house": 27,
+    "solo": 14,
+    "couple": 11,
+    "family": 2
+   },
+   {
+    "seed": 1013,
+    "in_house": 30,
+    "solo": 15,
+    "couple": 12,
+    "family": 3
+   },
+   {
+    "seed": 1014,
+    "in_house": 29,
+    "solo": 15,
+    "couple": 12,
+    "family": 2
+   },
+   {
+    "seed": 1015,
+    "in_house": 32,
+    "solo": 21,
+    "couple": 8,
+    "family": 3
+   },
+   {
+    "seed": 1016,
+    "in_house": 36,
+    "solo": 16,
+    "couple": 18,
+    "family": 2
+   }
+  ],
+  "lockout_at": "2026-12-04T23:30:00+01:00",
+  "hotel_night": "2026-12-04",
+  "seed": 1,
+  "reference_hotels": 40,
+  "porter": [
+   "hemy.porter.Porter(mode='replay')",
+   "hemy.porter.Porter(mode='replay') + code draw"
+  ],
+  "engine": "hemy.engine.LostKeyEngine (unmodified; seeded random.Random instead of SystemRandom)",
+  "bars_bits": {
+   "full": 9.9658,
+   "limited": 6.6439,
+   "human": -4.3219,
+   "weight_cap": 4.3219
+  },
+  "max_questions": 6,
+  "sessions_per_room_night": 2,
+  "global_failed_lock": 3,
+  "code_sha256_12": {
+   "hemy/engine.py": "bfe822b78d07",
+   "hemy/questions.py": "9d9bf0ddf520",
+   "hemy/store.py": "f81ba2cfe420",
+   "hemy/config.py": "458341ab5122",
+   "hemy/porter.py": "48138c4390e9",
+   "questions.yaml": "4b550853c3f2",
+   "tools/gen_hotel.py": "597dbb7fd502"
+  },
+  "runtime_seconds": 1303.8,
+  "processes": 5,
+  "quick": false
+ }
+}

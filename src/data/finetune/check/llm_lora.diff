@@ -1,0 +1,40 @@
+--- a/src/hemy/llm.py
++++ b/src/hemy/llm.py
+@@ -29,6 +29,10 @@
+ 
+ THINK_OFF = {"enable_thinking": False}
+ SEED = 7
++# Run-2 LoRA (docs/FINETUNE.md section 9): llama-server loads it at scale 0; the jobs named in HEMY_LORA_JOBS
++# (e.g. "label") ask for scale 1. Empty (the default) = every job runs the base model, as before.
++LORA_JOBS = {j.strip() for j in os.environ.get("HEMY_LORA_JOBS", "").split(",") if j.strip()}
++LORA_ON = [{"id": 0, "scale": 1.0}]
+ # Circuit breaker (integrator, Fri 4 Dec 19:50): when a guest-facing call times out or cannot connect, the model is
+ # skipped for BREAKER_S seconds, so a hung or busy server (one slot, other jobs queued) costs a guest one timeout and
+ # not one per question; every porter job has a code fallback. The background morning report never trips it.
+@@ -191,6 +195,8 @@
+             if logprobs:
+                 body["logprobs"] = True
+                 body["top_logprobs"] = top_logprobs
++            if job in LORA_JOBS:
++                body["lora"] = LORA_ON
+         r = await self._post(self.base_url + "/chat/completions", body)
+         if r.status_code in (400, 422) and self._send_kwargs:
+             # A gateway that rejects llama.cpp extras: retry once without them and remember.
+@@ -198,6 +204,7 @@
+             body.pop("chat_template_kwargs", None)
+             body.pop("logprobs", None)
+             body.pop("top_logprobs", None)
++            body.pop("lora", None)
+             body["reasoning_effort"] = "none"
+             r = await self._post(self.base_url + "/chat/completions", body)
+             if r.status_code in (400, 422):
+@@ -268,7 +275,8 @@
+                 prompt = r.json()["prompt"]
+                 c = await self._post(self.root + "/completion", {"prompt": prompt, "n_predict": max_tokens,
+                                                                  "temperature": 0.0, "seed": SEED,
+-                                                                 "json_schema": schema})
++                                                                 "json_schema": schema,
++                                                                 **({"lora": LORA_ON} if job in LORA_JOBS else {})})
+                 ms = int((time.perf_counter() - t0) * 1000)
+                 if c.status_code != 200:
+                     res = LLMResult(False, ms=ms, error=f"http {c.status_code}: {c.text[:200]}", via="completion")

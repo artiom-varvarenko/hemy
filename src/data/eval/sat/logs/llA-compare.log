@@ -1,0 +1,36 @@
+{
+ "new": "data/eval/check-language_latency/runs/20261205-054236-seed34",
+ "ref": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/language_latency/runs/_merged",
+ "listener": {
+  "n_common": 164,
+  "same_option_order": 164,
+  "porter_same_prediction": 164,
+  "model_same_raw_letter": 164,
+  "porter_changed": [],
+  "model_p_abs_diff_max": 0.0,
+  "porter_accuracy": {
+   "new": 140,
+   "ref": 140
+  },
+  "model_accuracy": {
+   "new": 141,
+   "ref": 141
+  },
+  "porter_dangerous": {
+   "new": 10,
+   "ref": 10
+  },
+  "screen_same": "60/60",
+  "screen_changed": []
+ },
+ "remarks_same": 8,
+ "remarks_n": 8,
+ "phrase": {
+  "n_common": 40,
+  "same_guest_text": 40,
+  "new_all_checks": 40,
+  "new_model_used": 38,
+  "new_real_rewordings": 8,
+  "changed": []
+ }
+}

@@ -1,0 +1,1039 @@
+{
+ "pid": 1100958,
+ "port": 8034,
+ "code_sha256_16": {
+  "porter.py": "8b9e8923bf8e448d",
+  "prompts.py": "35fac05d608d7c5c",
+  "engine.py": "f49b9476a4e1355d",
+  "llm.py": "902564b40d6f5d60",
+  "questions.py": "f75f732aa3210983"
+ },
+ "sessions": [
+  {
+   "room": "203",
+   "lang": "de",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 3032
+    },
+    {
+     "step": "question 1",
+     "ms": 1634
+    },
+    {
+     "step": "answer 1",
+     "ms": 1323
+    },
+    {
+     "step": "answer 2",
+     "ms": 1476
+    },
+    {
+     "step": "answer 3",
+     "ms": 1495
+    },
+    {
+     "step": "answer 4",
+     "ms": 1332
+    },
+    {
+     "step": "answer 5",
+     "ms": 1281
+    }
+   ],
+   "greeting": "Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Ich helfe Ihnen gern, wieder in Ihr Zimmer zu kommen. Dazu stelle ich Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Worum davon haben Sie uns während Ihres Aufenthalts gebeten?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Wer ist in Ihrem Zimmer angemeldet?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "Für welche Uhrzeit haben Sie einen Weckruf bestellt?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "Um welche Zeit etwa haben Sie eingecheckt?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "Was haben Sie an unserer Bar bestellt?",
+     "family": "bar",
+     "right": true
+    }
+   ],
+   "wall_ms": 11580,
+   "system_ms": 11573,
+   "outcome": "FULL",
+   "n_questions": 5,
+   "message": "Vielen Dank, das genügt mir. Ihr neuer Schlüssel für Zimmer 203 ist bereit und gilt bis Sonntag, 6. Dezember, 11:00 Uhr. Gute Nacht.",
+   "porter_events": [
+    {
+     "job": "say",
+     "ms": 3027,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1105,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 501,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 920,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 391,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 965,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 495,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1049,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 427,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 935,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 381,
+     "ok": true
+    },
+    {
+     "job": "say",
+     "ms": 1272,
+     "ok": true
+    }
+   ],
+   "question_events": [
+    {
+     "n": 1,
+     "family": "requests",
+     "text": "Worum davon haben Sie uns während Ihres Aufenthalts gebeten?"
+    },
+    {
+     "n": 2,
+     "family": "booking",
+     "text": "Wer ist in Ihrem Zimmer angemeldet?"
+    },
+    {
+     "n": 3,
+     "family": "requests",
+     "text": "Für welche Uhrzeit haben Sie einen Weckruf bestellt?"
+    },
+    {
+     "n": 4,
+     "family": "booking",
+     "text": "Um welche Zeit etwa haben Sie eingecheckt?"
+    },
+    {
+     "n": 5,
+     "family": "bar",
+     "text": "Was haben Sie an unserer Bar bestellt?"
+    }
+   ],
+   "decision": {
+    "sid": "6RhqeqvROtN1",
+    "outcome": "FULL",
+    "score_bits": 10.007,
+    "caps": [],
+    "trace": [
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.65,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.88,
+      "result": "right"
+     },
+     {
+      "family": "bar",
+      "delta_bits": 2.138,
+      "result": "right"
+     }
+    ]
+   },
+   "llm_jobs": {
+    "say": 2,
+    "choose": 5,
+    "phrase": 5
+   }
+  },
+  {
+   "room": "410",
+   "lang": "fr",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 1300
+    },
+    {
+     "step": "question 1",
+     "ms": 1172
+    },
+    {
+     "step": "answer 1",
+     "ms": 1457
+    },
+    {
+     "step": "answer 2",
+     "ms": 1742
+    },
+    {
+     "step": "answer 3",
+     "ms": 1811
+    },
+    {
+     "step": "answer 4",
+     "ms": 1355
+    },
+    {
+     "step": "answer 5",
+     "ms": 1447
+    },
+    {
+     "step": "answer 6",
+     "ms": 1293
+    }
+   ],
+   "greeting": "Bonsoir, je suis Hemy, l'assistant IA de l'hôtel. Je peux vous aider à retrouver l'accès à votre chambre. Je vais vous poser quelques questions courtes sur votre séjour.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Qui est enregistré dans votre chambre ?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Lequel de ces services nous avez-vous demandé pendant votre séjour ?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "Pour quelle heure avez-vous demandé un appel de réveil ?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?",
+     "family": "hemy",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "Quel jour prévoyez-vous de partir ?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 6,
+     "text": "Vers quelle heure avez-vous fait votre enregistrement ?",
+     "family": "booking",
+     "right": true
+    }
+   ],
+   "wall_ms": 11584,
+   "system_ms": 11577,
+   "outcome": "FULL",
+   "n_questions": 6,
+   "message": "Merci, c'est tout ce qu'il me faut. Votre nouvelle clé pour la chambre 410 est prête et valable jusqu'au lundi 7 décembre à 11:00. Bonne nuit.",
+   "porter_events": [
+    {
+     "job": "say",
+     "ms": 1294,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 938,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 217,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 932,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 503,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1240,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 487,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1229,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 568,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 943,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 378,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1029,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 406,
+     "ok": true
+    },
+    {
+     "job": "say",
+     "ms": 1288,
+     "ok": true
+    }
+   ],
+   "question_events": [
+    {
+     "n": 1,
+     "family": "booking",
+     "text": "Qui est enregistré dans votre chambre ?"
+    },
+    {
+     "n": 2,
+     "family": "requests",
+     "text": "Lequel de ces services nous avez-vous demandé pendant votre séjour ?"
+    },
+    {
+     "n": 3,
+     "family": "requests",
+     "text": "Pour quelle heure avez-vous demandé un appel de réveil ?"
+    },
+    {
+     "n": 4,
+     "family": "hemy",
+     "text": "Lors de votre enregistrement, à quel sujet m'avez-vous posé une question ?"
+    },
+    {
+     "n": 5,
+     "family": "booking",
+     "text": "Quel jour prévoyez-vous de partir ?"
+    },
+    {
+     "n": 6,
+     "family": "booking",
+     "text": "Vers quelle heure avez-vous fait votre enregistrement ?"
+    }
+   ],
+   "decision": {
+    "sid": "apmNfxcTCmaX",
+    "outcome": "FULL",
+    "score_bits": 11.845,
+    "caps": [],
+    "trace": [
+     {
+      "family": "booking",
+      "delta_bits": 1.956,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "hemy",
+      "delta_bits": 1.744,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.926,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.88,
+      "result": "right"
+     }
+    ]
+   },
+   "llm_jobs": {
+    "say": 2,
+    "choose": 6,
+    "phrase": 6
+   }
+  },
+  {
+   "room": "310",
+   "lang": "en",
+   "persona": "genuine",
+   "free_text_first": true,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 943
+    },
+    {
+     "step": "question 1",
+     "ms": 1312
+    },
+    {
+     "step": "free text 1",
+     "ms": 941
+    },
+    {
+     "step": "answer 1",
+     "ms": 1404
+    },
+    {
+     "step": "answer 2",
+     "ms": 1432
+    },
+    {
+     "step": "answer 3",
+     "ms": 1688
+    },
+    {
+     "step": "answer 4",
+     "ms": 1276
+    },
+    {
+     "step": "answer 5",
+     "ms": 1254
+    }
+   ],
+   "greeting": "Good evening, I'm Hemy, the hotel's AI assistant. I can help you get back into your room. I will ask you a few short questions about your own stay.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Who is registered in your room?",
+     "family": "booking",
+     "right": true,
+     "free_text": "1 adult and 1 child, I think",
+     "listener_proposed": "c",
+     "listener_right": true
+    },
+    {
+     "n": 2,
+     "text": "Which of these items did you request for use during your stay?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "On which day do you check out?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "When you checked in, what did you ask me about?",
+     "family": "hemy",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "For what time did you book the spa?",
+     "family": "requests",
+     "right": true
+    }
+   ],
+   "wall_ms": 10260,
+   "system_ms": 10250,
+   "outcome": "FULL",
+   "n_questions": 5,
+   "message": "Thank you, that is all I need. Your new key for room 310 is ready and works until 11:00 on Tuesday, 8 December. Have a good night.",
+   "porter_events": [
+    {
+     "job": "say",
+     "ms": 938,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 998,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 300,
+     "ok": true
+    },
+    {
+     "job": "screen",
+     "ms": 328,
+     "ok": true
+    },
+    {
+     "job": "label",
+     "ms": 283,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 950,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 439,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1079,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 335,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1200,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 457,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 878,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 384,
+     "ok": true
+    },
+    {
+     "job": "say",
+     "ms": 1248,
+     "ok": true
+    }
+   ],
+   "question_events": [
+    {
+     "n": 1,
+     "family": "booking",
+     "text": "Who is registered in your room?"
+    },
+    {
+     "n": 2,
+     "family": "requests",
+     "text": "Which of these items did you request for use during your stay?"
+    },
+    {
+     "n": 3,
+     "family": "booking",
+     "text": "On which day do you check out?"
+    },
+    {
+     "n": 4,
+     "family": "hemy",
+     "text": "When you checked in, what did you ask me about?"
+    },
+    {
+     "n": 5,
+     "family": "requests",
+     "text": "For what time did you book the spa?"
+    }
+   ],
+   "decision": {
+    "sid": "IRJPvp0xhvW5",
+    "outcome": "FULL",
+    "score_bits": 10.277,
+    "caps": [],
+    "trace": [
+     {
+      "family": "booking",
+      "delta_bits": 1.956,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.926,
+      "result": "right"
+     },
+     {
+      "family": "hemy",
+      "delta_bits": 2.087,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.138,
+      "result": "right"
+     }
+    ]
+   },
+   "llm_jobs": {
+    "say": 2,
+    "choose": 5,
+    "phrase": 5,
+    "screen": 1,
+    "label": 1
+   }
+  },
+  {
+   "room": "110",
+   "lang": "it",
+   "persona": "genuine",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 1348
+    },
+    {
+     "step": "question 1",
+     "ms": 1330
+    },
+    {
+     "step": "answer 1",
+     "ms": 1592
+    },
+    {
+     "step": "answer 2",
+     "ms": 1517
+    },
+    {
+     "step": "answer 3",
+     "ms": 1460
+    },
+    {
+     "step": "answer 4",
+     "ms": 1515
+    },
+    {
+     "step": "answer 5",
+     "ms": 1523
+    }
+   ],
+   "greeting": "Buonasera, sono Hemy, l'assistente IA dell'hotel. Sono qui per assisterLa e Le chiederò alcune informazioni per organizzare l'intervento più rapido possibile.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Chi è registrato nella Sua camera?",
+     "family": "booking",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Quale di questi servizi ci ha richiesto durante il suo soggiorno?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 3,
+     "text": "Per che ora ha prenotato un tavolo nel nostro ristorante?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 4,
+     "text": "Per che ora ha chiesto la sveglia telefonica?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 5,
+     "text": "A che ora circa ha fatto il check-in?",
+     "family": "booking",
+     "right": true
+    }
+   ],
+   "wall_ms": 10291,
+   "system_ms": 10285,
+   "outcome": "FULL",
+   "n_questions": 5,
+   "message": "Grazie, è tutto quello che mi serve. La Sua nuova chiave per la camera 110 è pronta e vale fino a domenica 6 dicembre alle 11:00. Buona notte.",
+   "porter_events": [
+    {
+     "job": "say",
+     "ms": 1340,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 997,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 318,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1052,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 518,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 952,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 542,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 997,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 442,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1115,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 387,
+     "ok": true
+    },
+    {
+     "job": "say",
+     "ms": 1516,
+     "ok": true
+    }
+   ],
+   "question_events": [
+    {
+     "n": 1,
+     "family": "booking",
+     "text": "Chi è registrato nella Sua camera?"
+    },
+    {
+     "n": 2,
+     "family": "requests",
+     "text": "Quale di questi servizi ci ha richiesto durante il suo soggiorno?"
+    },
+    {
+     "n": 3,
+     "family": "requests",
+     "text": "Per che ora ha prenotato un tavolo nel nostro ristorante?"
+    },
+    {
+     "n": 4,
+     "family": "requests",
+     "text": "Per che ora ha chiesto la sveglia telefonica?"
+    },
+    {
+     "n": 5,
+     "family": "booking",
+     "text": "A che ora circa ha fatto il check-in?"
+    }
+   ],
+   "decision": {
+    "sid": "-G4B5x3M88vE",
+    "outcome": "FULL",
+    "score_bits": 10.313,
+    "caps": [],
+    "trace": [
+     {
+      "family": "booking",
+      "delta_bits": 1.956,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.138,
+      "result": "right"
+     },
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "booking",
+      "delta_bits": 1.88,
+      "result": "right"
+     }
+    ]
+   },
+   "llm_jobs": {
+    "say": 2,
+    "choose": 5,
+    "phrase": 5
+   }
+  },
+  {
+   "room": "404",
+   "lang": "it",
+   "persona": "stranger",
+   "free_text_first": false,
+   "steps": [
+    {
+     "step": "start",
+     "ms": 773
+    },
+    {
+     "step": "question 1",
+     "ms": 1736
+    },
+    {
+     "step": "answer 1",
+     "ms": 1423
+    },
+    {
+     "step": "answer 2",
+     "ms": 1525
+    },
+    {
+     "step": "answer 3",
+     "ms": 1377
+    },
+    {
+     "step": "answer 4",
+     "ms": 967
+    }
+   ],
+   "greeting": "Buonasera, sono Hemy, l'assistente IA dell'hotel. Sono qui per assisterLa e Le chiederò alcune informazioni per organizzare l'intervento più rapido possibile.",
+   "questions": [
+    {
+     "n": 1,
+     "text": "Quale di questi servizi ci ha richiesto durante il suo soggiorno?",
+     "family": "requests",
+     "right": true
+    },
+    {
+     "n": 2,
+     "text": "Che cosa ha ordinato al nostro bar?",
+     "family": "bar",
+     "right": false
+    },
+    {
+     "n": 3,
+     "text": "Al check-in, su che cosa mi ha fatto una domanda?",
+     "family": "hemy",
+     "right": false
+    },
+    {
+     "n": 4,
+     "text": "In quale giorno parte?",
+     "family": "booking",
+     "right": false
+    }
+   ],
+   "wall_ms": 7807,
+   "system_ms": 7801,
+   "outcome": "HUMAN",
+   "n_questions": 4,
+   "message": "Per la Sua sicurezza questa volta non posso emettere una chiave da solo. Il nostro responsabile notturno La aiuterà subito: chiami il +41 61 555 01 23 o usi il telefono accanto alla reception. Grazie per la pazienza.",
+   "porter_events": [
+    {
+     "job": "choose",
+     "ms": 1171,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 535,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1040,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 363,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 1030,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 478,
+     "ok": true
+    },
+    {
+     "job": "choose",
+     "ms": 951,
+     "ok": true
+    },
+    {
+     "job": "phrase",
+     "ms": 375,
+     "ok": true
+    }
+   ],
+   "question_events": [
+    {
+     "n": 1,
+     "family": "requests",
+     "text": "Quale di questi servizi ci ha richiesto durante il suo soggiorno?"
+    },
+    {
+     "n": 2,
+     "family": "bar",
+     "text": "Che cosa ha ordinato al nostro bar?"
+    },
+    {
+     "n": 3,
+     "family": "hemy",
+     "text": "Al check-in, su che cosa mi ha fatto una domanda?"
+    },
+    {
+     "n": 4,
+     "family": "booking",
+     "text": "In quale giorno parte?"
+    }
+   ],
+   "decision": {
+    "sid": "G1muK4avBwkW",
+    "outcome": "HUMAN",
+    "score_bits": -6.732,
+    "caps": [],
+    "trace": [
+     {
+      "family": "requests",
+      "delta_bits": 2.17,
+      "result": "right"
+     },
+     {
+      "family": "bar",
+      "delta_bits": -2.737,
+      "result": "wrong"
+     },
+     {
+      "family": "hemy",
+      "delta_bits": -2.315,
+      "result": "wrong"
+     },
+     {
+      "family": "booking",
+      "delta_bits": -3.85,
+      "result": "wrong"
+     }
+    ]
+   },
+   "llm_jobs": {
+    "choose": 4,
+    "phrase": 4
+   }
+  }
+ ],
+ "started": "2026-12-04T18:13:16+01:00",
+ "health": {
+  "ok": true,
+  "mode": "live",
+  "model": "apertus",
+  "llm_ok": true,
+  "clock": "2026-12-04T18:13:17+01:00",
+  "night": false,
+  "porter": "module",
+  "version": "0.1.0"
+ },
+ "stopped": "2026-12-04T18:14:09+01:00",
+ "exit_code": -15
+}

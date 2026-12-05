@@ -1,0 +1,11 @@
+{
+ "tag": "base",
+ "server": "http://127.0.0.1:18091",
+ "n": 150,
+ "exact": 101,
+ "human_expected": 59,
+ "handover_missed_raw": 4,
+ "harmless": 91,
+ "false_alarm_raw": 7,
+ "false_alarm_gate_035": 7
+}

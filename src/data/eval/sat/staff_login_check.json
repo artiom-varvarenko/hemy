@@ -1,0 +1,42 @@
+{
+ "what": "the desk and staff routes the red team's planting used, with a staff token configured: refused without it or with a wrong one?",
+ "checked_at": "2026-12-05T05:40:23+01:00",
+ "how": "in-process TestClient, replay mode, a copy of src/data/eval/tmp-redteam/hotel-base, a throwaway token made by the check (no real token read); with the login, 400 and 404 are the route's own checks of a dummy item and session (the request got past the login)",
+ "rows": [
+  {
+   "route": "/api/desk/event",
+   "body_type": "minibar",
+   "no_login": 401,
+   "wrong_login": 401,
+   "with_login": 400
+  },
+  {
+   "route": "/api/desk/event",
+   "body_type": "pos",
+   "no_login": 401,
+   "wrong_login": 401,
+   "with_login": 400
+  },
+  {
+   "route": "/api/desk/attempt",
+   "body_type": "genuine",
+   "no_login": 401,
+   "wrong_login": 401,
+   "with_login": 404
+  },
+  {
+   "route": "/api/staff/reset",
+   "body_type": "reset",
+   "no_login": 401,
+   "wrong_login": 401,
+   "with_login": 200
+  },
+  {
+   "route": "/api/assistant/request (guest route, no check-in proof)",
+   "no_login": 200,
+   "note": "accepted by design (a guest route); stored as unverified and never asked about, which the red team's assistant_request_2 planting arm measures"
+  }
+ ],
+ "all_refused_without_login": true,
+ "author_tool": "claude"
+}

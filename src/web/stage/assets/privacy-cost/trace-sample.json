@@ -1,0 +1,35 @@
+{
+ "source": "assets/open-close/session-replay.json, its decision event: a recorded demo session with Apertus v1.5 8B on the laptop GPU, recorded 2026-12-04T19:19:09+01:00, synthetic stay S0030. Copied here for slide 7 (privacy-cost builder).",
+ "label": "Recorded demo session (replay). Not a measurement. Her answers are not in the report.",
+ "room": "•••",
+ "outcome": "FULL",
+ "n_questions": 5,
+ "caps": [],
+ "trace": [
+  {
+   "family": "minibar",
+   "delta_bits": 2.17,
+   "result": "right"
+  },
+  {
+   "family": "requests",
+   "delta_bits": 2.17,
+   "result": "right"
+  },
+  {
+   "family": "requests",
+   "delta_bits": 2.17,
+   "result": "right"
+  },
+  {
+   "family": "bar",
+   "delta_bits": 2.138,
+   "result": "right"
+  },
+  {
+   "family": "booking",
+   "delta_bits": 1.363,
+   "result": "right"
+  }
+ ]
+}

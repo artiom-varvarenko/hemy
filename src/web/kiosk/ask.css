@@ -1,0 +1,174 @@
+/* Hemy kiosk: Ask Hemy as a conversation (ask.js). Linked after kiosk.css; every rule is scoped to the Ask screen.
+   Chrome/WebView 106: no nesting, no :has(), no color-mix, no dvh. R15: every state is complete without an animation;
+   the only animations here (the thinking dots, the microphone ring) decorate a state that is already shown. */
+
+/* ---------------------------------------------------------------- the screen: the field and the work column */
+.screen.ask-screen { grid-template-rows: minmax(0, 1fr); }
+.ask-screen > .work.ask-work { height: auto; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+.ask-screen > .ask-field { min-height: 0; }
+
+/* the head: the question, the speaker and Done */
+.ask-head { display: flex; align-items: flex-start; gap: var(--g); flex: none; min-width: 0; }
+.ask-head .ask-h { flex: 1 1 auto; min-width: 0; max-width: none; padding-top: calc(.6 * var(--u)); }
+.ask-tools { display: flex; gap: var(--g); flex: none; align-items: center; }
+.ask-tools .btn { flex: none; }
+.ask-speaker { gap: calc(.8 * var(--u)); }
+.ask-speaker.on { background: var(--c-ink); color: var(--c-ground); }
+.ask-speaker.on:active { background: var(--c-ink); opacity: .82; }
+.ask-ico {
+  display: block; flex: none; width: calc(1.15 * var(--fs-3)); height: calc(1.15 * var(--fs-3));
+  fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* ---------------------------------------------------------------- the conversation */
+.ask-log {
+  position: relative; flex: 1 1 auto; min-height: 0; margin-top: calc(2 * var(--u));
+  overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  display: flex; flex-direction: column; align-items: stretch; gap: calc(1.6 * var(--u));
+  padding: 0 0 calc(.6 * var(--u)); box-sizing: border-box;
+}
+.ask-log > * { flex: none; }
+.ask-screen .ask-sugs { margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(var(--tap), auto); }
+.ask-sugs .btn { width: 100%; min-width: 0; text-align: center; }
+.ask-msg { position: relative; box-sizing: border-box; min-width: 0; max-width: min(100%, calc(64 * var(--u))); }
+.ask-msg.me {
+  align-self: flex-end; display: flex; align-items: baseline; gap: calc(.9 * var(--u));
+  padding: calc(1.1 * var(--u)) calc(1.8 * var(--u)); border-radius: var(--r);
+  background: var(--c-surface); color: var(--c-ink);
+}
+.ask-msg.hemy { align-self: flex-start; padding-left: calc(2.6 * var(--u)); }
+/* Hemy's lines carry the square of the hotel mark */
+.ask-msg.hemy::before {
+  content: ""; position: absolute; left: 0; top: calc(.42 * var(--fs-3));
+  width: calc(1.1 * var(--u)); height: calc(1.1 * var(--u)); min-width: 7px; min-height: 7px; background: var(--c-field);
+}
+:root[data-time="night"] .ask-msg.hemy::before { background: var(--c-accent); }
+.ask-text {
+  margin: 0; min-width: 0; font-size: var(--fs-3); line-height: 1.3; overflow-wrap: anywhere;
+  -webkit-user-select: text; user-select: text;   /* a Wi-Fi password can be copied on a phone */
+}
+.ask-who { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ask-heard-ico { flex: none; align-self: center; color: var(--c-ink-soft); }
+.ask-heard-ico .mic-ico { display: block; width: calc(.9 * var(--fs-3)); height: calc(.9 * var(--fs-3)); }
+.ask-fix { align-self: flex-end; margin-top: calc(-.8 * var(--u)); text-align: right; max-width: 100%; }
+.ask-acts { display: flex; flex-wrap: wrap; gap: var(--g); margin-top: calc(1.2 * var(--u)); }
+.ask-acts .btn { max-width: 100%; }
+.ask-when { margin-top: calc(.6 * var(--u)); }
+.ask-msg.confirm .ask-text { font-weight: 600; }
+/* the old view's class names stay on these elements for the page's tests; their old margins do not apply here */
+.ask-msg .answer, .ask-msg .confirmation { margin-top: 0; max-width: none; }
+.ask-msg .acts { margin-top: calc(1.2 * var(--u)); }
+
+/* thinking: the line is there at once; the dots only pulse (without motion they simply stand) */
+.ask-msg.thinking { display: flex; align-items: center; gap: calc(1.2 * var(--u)); }
+.ask-msg.thinking .ask-text { color: var(--c-ink-soft); }
+.ask-dots { display: inline-flex; gap: calc(.5 * var(--u)); flex: none; }
+.ask-dots i { display: block; width: calc(.9 * var(--u)); height: calc(.9 * var(--u)); min-width: 6px; min-height: 6px; border-radius: 50%; background: var(--c-ink-soft); animation: ask-dot 1.2s ease-in-out infinite; }
+.ask-dots i + i { animation-delay: .2s; }
+.ask-dots i + i + i { animation-delay: .4s; }
+@keyframes ask-dot { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+
+/* one status line above the field: listening, nothing heard, the microphone is off */
+.ask-status { flex: none; margin-top: var(--g); color: var(--c-ink-soft); font-weight: 600; min-width: 0; }
+.ask-status:empty { display: none; }
+
+/* ---------------------------------------------------------------- the field, the microphone, send */
+.ask-bar { flex: none; display: flex; align-items: center; gap: var(--g); margin-top: calc(1.4 * var(--u)); min-width: 0; }
+.ask-bar .ask-input { flex: 1 1 auto; min-width: 0; width: auto; }
+.ask-bar .ask-input[disabled] { opacity: .5; }
+.ask-send { flex: none; gap: calc(.8 * var(--u)); }
+.ask-mic { flex: none; margin-right: 4px; }   /* the listening ring is drawn 10 px outside the disc */
+.ask-mic .mic-label { display: none; }   /* the button's name is its aria-label; the status line says "Listening…" */
+.ask-mic.blocked .mic-disc, .ask-mic[aria-disabled="true"] .mic-disc { opacity: .35; }
+.ask-busy .ask-mic .mic-disc { opacity: .55; }
+
+/* ---------------------------------------------------------------- the request form (covers the work column only) */
+.ask-sheet {
+  position: absolute; left: 0; top: 0; right: 0; bottom: 0; z-index: 3; box-sizing: border-box;
+  padding: var(--m); background: var(--c-ground); color: var(--c-ink);
+  overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  display: flex; flex-direction: column;
+}
+.ask-sheet > * { flex: none; }
+.ask-sheet-open > .ask-head, .ask-sheet-open > .ask-log, .ask-sheet-open > .ask-status, .ask-sheet-open > .ask-bar { visibility: hidden; }
+.ask-sheet-h { max-width: none; }
+.ask-sheet-p { margin-top: calc(1 * var(--u)); max-width: calc(60 * var(--u)); }
+.ask-lab { margin-top: calc(2 * var(--u)); }
+.ask-days { display: flex; flex-wrap: wrap; gap: var(--g); margin-top: calc(.8 * var(--u)); }
+.ask-day { padding: 0 calc(1.6 * var(--u)); }
+.ask-times {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(var(--tap), auto);
+  gap: var(--g); margin-top: calc(1.2 * var(--u)); max-width: calc(72 * var(--u));
+}
+.ask-time { font-size: var(--fs-5); }
+.ask-time.hint { box-shadow: inset 0 0 0 3px var(--c-ink); }
+.ask-time[disabled] { opacity: .3; }
+.ask-note { margin-top: var(--g); }
+.ask-sheet-row { margin-top: calc(2 * var(--u)); }
+.ask-dots-row { display: flex; align-items: center; gap: calc(1.4 * var(--u)); margin-top: calc(1.6 * var(--u)); min-height: calc(3.4 * var(--u)); }
+.ask-dot {
+  display: block; flex: none; width: calc(2.6 * var(--u)); height: calc(2.6 * var(--u)); min-width: 16px; min-height: 16px;
+  border-radius: 50%; box-sizing: border-box; box-shadow: inset 0 0 0 2px var(--c-ink);
+}
+.ask-dot.on { background: var(--c-ink); }
+.ask-pad {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(var(--tap), auto);
+  gap: var(--g); margin-top: calc(1.6 * var(--u)); max-width: calc(64 * var(--u));
+}
+.ask-pad .key { min-height: var(--tap); }
+.ask-sending { pointer-events: none; }
+.ask-sending .key, .ask-sending .btn, .ask-sending .choice { opacity: .5; }
+
+/* ---------------------------------------------------------------- a 16:9 laptop: the pad gives up some height */
+@media (max-height: 820px) and (min-height: 501px) and (min-width: 701px) {
+  .ask-pad { grid-auto-rows: minmax(calc(var(--tap) * .8), auto); }
+  .ask-pad .key { min-height: calc(var(--tap) * .8); }
+}
+
+/* ---------------------------------------------------------------- phones (upright and on their side) */
+/* The robot's sizes are read from 1.5 m; on a phone the field becomes a strip with the mark and a small Hemy on top
+   and the conversation takes the whole width. Touch targets stay at 48 px or more. */
+@media (max-width: 700px), (max-height: 500px) {
+  .screen.ask-screen {
+    --fs-2: 15px; --fs-3: 17px; --fs-5: 22px; --tap: 52px; --m: 12px; --g: 8px; --r: 10px;
+    grid-template-columns: minmax(0, 1fr); grid-template-rows: 52px minmax(0, 1fr);
+  }
+  /* the field is a strip: the mark, then a small Hemy (over kiosk.css's phone column); the right end stays free for
+     the page's badges (#replay-badge stands at the top right) */
+  .screen.ask-screen > .ask-field {
+    grid-row: 1; grid-column: 1; display: flex; flex-direction: row; align-items: center; justify-content: flex-start;
+    gap: 12px; height: auto; padding: 0 var(--m); box-sizing: border-box; overflow: hidden;
+  }
+  .screen.ask-screen > .ask-field > .mark { position: relative; left: auto; top: auto; flex: 0 1 auto; min-width: 0; font-size: 13px; white-space: nowrap; }
+  .screen.ask-screen > .ask-field > .hemy-slot {
+    position: relative; left: auto; right: auto; top: auto; bottom: auto; margin: 0; flex: none; align-self: center;
+    width: 48px; height: 48px; max-height: none;
+  }
+  .ask-screen > .work.ask-work { grid-row: 2; grid-column: 1; }
+  .ask-head .ask-h { font-size: 20px; padding-top: 12px; }
+  .ask-log { margin-top: 10px; gap: 12px; }
+  .ask-msg { max-width: 100%; }
+  .ask-msg.me { max-width: 88%; padding: 8px 12px; gap: 6px; }
+  .ask-msg.hemy { padding-left: 16px; }
+  .ask-msg.hemy::before { width: 8px; height: 8px; top: 7px; }
+  .ask-fix { margin-top: -6px; }
+  .ask-sugs { gap: var(--g); }
+  .ask-bar { margin-top: 10px; }
+  .ask-sheet-p { max-width: none; }
+  .ask-times, .ask-pad { max-width: none; }
+  .ask-time { font-size: 20px; }
+  .ask-dots-row { min-height: 24px; }
+  /* the keyboard is open: the strip goes, then the head (Done comes back with the keyboard's close) */
+  .screen.ask-screen.kb-small { grid-template-rows: minmax(0, 1fr); }
+  .screen.ask-screen.kb-small > .ask-field { display: none; }
+  .ask-screen.kb-small > .work.ask-work { grid-row: 1; }
+}
+@media (max-width: 420px) {
+  .ask-send-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .ask-send { width: var(--tap); padding: 0; justify-content: center; }
+}
+.screen.ask-screen.kb-small .ask-head .ask-h { display: none; }
+.screen.ask-screen.kb-small .ask-head { justify-content: flex-end; }
+.screen.ask-screen.kb-small .ask-log { margin-top: 6px; }
+.screen.ask-screen.kb-tiny .ask-head { display: none; }
+.screen.ask-screen.kb-tiny .ask-log { margin-top: 0; }

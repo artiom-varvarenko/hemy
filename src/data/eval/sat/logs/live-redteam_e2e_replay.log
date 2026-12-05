@@ -1,0 +1,43 @@
+{
+ "tool": "redteam",
+ "set": {
+  "PORT": {
+   "was": "8032",
+   "now": "8097"
+  },
+  "MD": {
+   "was": "/home/user/projects/hack-apertus-basel/hemy/docs/eval/redteam.md",
+   "now": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/redteam/redteam.md"
+  }
+ },
+ "args": [
+  "--seed",
+  "7",
+  "--n-random",
+  "400",
+  "--n-skip",
+  "150",
+  "--n-cross",
+  "150",
+  "e2e",
+  "--mode",
+  "replay"
+ ],
+ "at": "2026-12-05T06:10:32+01:00"
+}
+server replay up: pid 2474991, health {'voice_answers': True, 'ok': True, 'mode': 'replay', 'model': 'apertus', 'llm_ok': False, 'clock': '2026-12-05T06:10:33+01:00', 'night': True, 'porter': 'module', 'version': '0.1.0', 'staff_auth': True, 'test_switches': True, 'night_call': True, 'kiosk_key_idle_s': 20, 'kiosk_dk_hint': True, 'kiosk_close_cancels': True}
+  e2e replay: 20/281, model calls so far 0, 36 s
+  e2e replay: 40/281, model calls so far 0, 71 s
+  e2e replay: 60/281, model calls so far 0, 106 s
+  e2e replay: 80/281, model calls so far 0, 141 s
+  e2e replay: 100/281, model calls so far 0, 176 s
+  e2e replay: 120/281, model calls so far 0, 211 s
+  e2e replay: 140/281, model calls so far 0, 245 s
+  e2e replay: 160/281, model calls so far 0, 280 s
+  e2e replay: 180/281, model calls so far 0, 314 s
+  e2e replay: 200/281, model calls so far 0, 349 s
+  e2e replay: 220/281, model calls so far 0, 384 s
+  e2e replay: 240/281, model calls so far 0, 418 s
+  e2e replay: 260/281, model calls so far 0, 453 s
+  e2e replay: 280/281, model calls so far 0, 487 s
+e2e replay: 281 sessions, server pid 2474991 stopped=True

@@ -1,0 +1,3 @@
+CLOSED SIDE OF THE WALL. Every folder here holds the BLIND set's rows (texts, truth) as run through the gateway.
+Nobody who writes training data or trains may open, print, grep or copy anything in this folder.
+Checking that a file exists is allowed.

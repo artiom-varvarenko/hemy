@@ -1,0 +1,143 @@
+# Saturday 5 Dec 2026, R1: the language Hemy answers a typed message in (assistant.message_lang), by code only.
+# Each list: messages whose answer language is the key. "screen" messages are too short or too unsure: they must be
+# answered in the screen's language (tested with every screen language).
+en:
+  - What time is breakfast?
+  - wifi password?
+  - what is the wifi password
+  - Where is the gym?
+  - When is check-out?
+  - my internet does not work
+  - password doesnt work
+  - Can I get a taxi to the airport?
+  - Is there a lift?
+  - how do I get to the second floor?
+  - thanks, bye
+  - thank you
+  - Do you have a pool?
+  - Where can I leave my luggage?
+  - Can I bring my dog?
+  - The TV doesn't work
+  - and if the password is right?
+  - What do I need for check-in?
+  - I lost my key
+  - hello Hemy
+  - Is the bar still open?
+  - How much is parking?
+  - breakfast?
+  - Where is the reception?
+  - Can you call me a taxi please
+  - I'm locked out
+  - Is there a pharmacy nearby?
+  - When does the restaurant close?
+  - Can I have more towels?
+  - that's all
+de:
+  - Wann gibt es Frühstück?
+  - Frühstück?
+  - Wie lautet das WLAN-Passwort?
+  - Wo ist das Fitnessstudio?
+  - Mein Internet funktioniert nicht
+  - Das Passwort geht nicht
+  - Gibt es einen Lift?
+  - Wie komme ich in den zweiten Stock?
+  - Danke, das wars
+  - danke
+  - Wann ist der Check-out?
+  - Kann ich meinen Hund mitbringen?
+  - Der Fernseher geht nicht
+  - Wo kann ich mein Gepäck lassen?
+  - Ich habe meinen Schlüssel verloren
+  - Hat die Bar noch offen?
+  - Was kostet das Parkieren?
+  - Wann gits Zmorge?
+  - Wo isch d Sauna?
+  - Was isch s WLAN-Passwort?
+  - Merci vilmal, tschüss
+  - Ich ha mi usgsperrt
+  - Chönd Sie mir es Taxi bstelle?
+  - Gibt es eine Apotheke in der Nähe?
+  - Zimmerservice?
+  - Wo ist die Rezeption?
+  - Mir ist kalt im Zimmer
+  - Und wenn das Passwort richtig ist?
+  - Bis wann ist das Restaurant offen?
+  - Tschüss
+fr:
+  - À quelle heure est le petit-déjeuner ?
+  - Quel est le mot de passe du Wi-Fi ?
+  - Où est la salle de sport ?
+  - Mon internet ne marche pas
+  - Le mot de passe ne fonctionne pas
+  - Y a-t-il un ascenseur ?
+  - Comment je monte au deuxième étage ?
+  - C'est tout, merci
+  - merci
+  - À quelle heure est le départ ?
+  - Puis-je venir avec mon chien ?
+  - La télé ne marche pas
+  - Où puis-je laisser mes bagages ?
+  - J'ai perdu ma clé
+  - Le bar est-il encore ouvert ?
+  - Combien coûte le parking ?
+  - petit-déjeuner ?
+  - Où est la réception ?
+  - Pouvez-vous m'appeler un taxi ?
+  - Je suis enfermé dehors
+  - Il fait froid dans ma chambre
+  - Et si le mot de passe est correct ?
+  - Bonsoir, le restaurant ferme à quelle heure ?
+  - au revoir
+  - Y a-t-il une pharmacie près d'ici ?
+it:
+  - A che ora è la colazione?
+  - Qual è la password del Wi-Fi?
+  - Dov'è la palestra?
+  - Internet non funziona
+  - La password non funziona
+  - C'è un ascensore?
+  - Come arrivo al secondo piano?
+  - Grazie, arrivederci
+  - grazie
+  - A che ora è il check-out?
+  - Posso portare il mio cane?
+  - La TV non funziona
+  - Dove posso lasciare i bagagli?
+  - Ho perso la chiave
+  - Il bar è ancora aperto?
+  - Quanto costa il parcheggio?
+  - colazione?
+  - Dov'è la reception?
+  - Può chiamarmi un taxi?
+  - Sono rimasto chiuso fuori
+  - Fa freddo in camera
+  - E se la password è giusta?
+  - Buonasera, a che ora chiude il ristorante?
+  - C'è una farmacia qui vicino?
+  - ciao, è tutto
+ru:
+  - Какой пароль от вайфая?
+  - У меня не работает интернет
+  - Когда завтрак?
+  - Где лифт?
+  - Спасибо, пока
+  - Я потерял ключ от номера
+ua_uk:
+  - Який пароль від wifi?
+  - Коли сніданок?
+  - У мене не працює інтернет
+  - Дякую, бувай
+es:
+  - ¿Dónde está el desayuno?
+  - ¿Cuál es la contraseña del wifi?
+screen:
+  - wifi?
+  - ok
+  - Rhein2026
+  - taxi
+  - hi
+  - Apertus-Guest?
+  - 214
+  - sauna
+  - Wi-Fi
+  - bar?

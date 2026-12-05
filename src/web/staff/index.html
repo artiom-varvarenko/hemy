@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night report · Hotel Apertus Basel</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/shared/ops.css">
+<link rel="stylesheet" href="/static/staff/staff.css">
+<script type="module" src="/static/staff/staff.js"></script>
+<script type="module" src="/static/staff/stage.js"></script>
+</head>
+<body>
+<div class="staff">
+  <header class="s-band">
+    <div class="s-top">
+      <span class="s-hotel">Hotel Apertus Basel</span>
+      <span class="s-night" id="night">Night report</span>
+      <span class="s-clock o-num" id="clock"></span>
+    </div>
+    <div class="s-timeline-wrap"><svg class="s-timeline" id="timeline" role="img" aria-label="Lost-key tries over the hotel night"></svg></div>
+    <div class="s-stats" id="stats"></div>
+  </header>
+
+  <div class="s-stage-wrap">
+    <section class="s-card s-stage" id="stage" aria-labelledby="stage-h">
+      <div class="s-h-row"><h2 class="s-h" id="stage-h">Stage settings</h2><span class="s-note" id="stage-note">Loading…</span></div>
+      <div class="s-stage-rows">
+        <div class="s-stage-row">
+          <h3 class="s-stage-lab" id="stage-llm-lab">Answers come from</h3>
+          <div class="s-stage-btns" id="stage-llm" role="group" aria-labelledby="stage-llm-lab"></div>
+          <p class="s-stage-status" id="stage-llm-status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="s-stage-row">
+          <h3 class="s-stage-lab" id="stage-voice-lab">Hemy’s voice</h3>
+          <div class="s-stage-btns" id="stage-voice" role="group" aria-labelledby="stage-voice-lab"></div>
+          <p class="s-stage-status" id="stage-voice-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main class="s-body">
+    <section class="s-main">
+      <div class="s-h-row"><h2 class="s-h">Morning report</h2><span class="s-note" id="report-note"></span></div>
+      <div class="s-report" id="report"><p class="s-empty">Loading…</p></div>
+
+      <div class="s-h-row"><h2 class="s-h">Tries tonight</h2><span class="s-note" id="n-sessions"></span></div>
+      <div class="s-table-wrap">
+        <table class="s-table">
+          <thead><tr><th>Time</th><th>Room</th><th>Outcome</th><th class="num">Questions</th><th class="num">Evidence</th><th>Answers by topic</th><th>Desk label</th></tr></thead>
+          <tbody id="sessions"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <aside class="s-side">
+      <section class="s-card">
+        <div class="s-h-row"><h2 class="s-h">“Was this you?” mails</h2><span class="s-note">Mock outbox</span></div>
+        <div id="outbox"></div>
+      </section>
+      <section class="s-card">
+        <div class="s-h-row"><h2 class="s-h">Self-service</h2><span class="s-note" id="lockstate"></span></div>
+        <div id="counters"></div>
+        <button class="o-btn s-resetall" id="resetall" type="button">Reset all rooms</button>
+      </section>
+      <section class="s-card">
+        <div class="s-h-row"><h2 class="s-h">Alerts tonight</h2><span class="s-note" id="n-alerts"></span></div>
+        <div id="alerts"></div>
+      </section>
+      <section class="s-card">
+        <div class="s-h-row"><h2 class="s-h">Demo clock</h2><span class="s-note" id="offset"></span></div>
+        <div class="s-presets" id="presets"></div>
+        <div class="s-custom">
+          <label class="s-lab" for="mins">Offset in minutes</label>
+          <input class="o-input o-num" id="mins" type="number" step="15" inputmode="numeric">
+          <button class="o-btn o-btn-field" id="setclock" type="button">Set</button>
+        </div>
+      </section>
+      <section class="s-card">
+        <div class="s-h-row"><h2 class="s-h">Settings of this server</h2><span class="s-note" id="settings-note"></span></div>
+        <div id="settings"></div>
+      </section>
+    </aside>
+  </main>
+</div>
+</body>
+</html>

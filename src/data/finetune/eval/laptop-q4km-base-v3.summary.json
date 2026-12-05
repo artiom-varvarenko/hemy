@@ -1,0 +1,170 @@
+{
+ "label": {
+  "n": 160,
+  "accuracy": 0.7625,
+  "valid_rate": 1.0,
+  "ms_median": 182,
+  "ms_p90": 219,
+  "none_precision": 0.8148,
+  "none_recall": 0.4889,
+  "wrong_option_rate": 0.2062,
+  "wrong_option_n": 33,
+  "wrong_real_option_rate": 0.2,
+  "wrong_real_option_n": 32,
+  "none_expected_got_option_n": 23,
+  "option_swapped_n": 10,
+  "missed_option_n": 5,
+  "porter_accuracy": 0.75,
+  "porter_wrong_option_rate": 0.1688,
+  "porter_wrong_option_n": 27,
+  "porter_wrong_real_option_rate": 0.1625,
+  "porter_wrong_real_option_n": 26,
+  "dk_shown_true": {
+   "n": 105,
+   "acc": 0.7048,
+   "wrong_option": 26,
+   "wrong_real_option": 25
+  },
+  "dk_shown_false": {
+   "n": 55,
+   "acc": 0.8727,
+   "wrong_option": 7,
+   "wrong_real_option": 7
+  },
+  "by_kind": {
+   "clean": {
+    "n": 27,
+    "acc": 0.926
+   },
+   "correction": {
+    "n": 13,
+    "acc": 0.923
+   },
+   "dont_know": {
+    "n": 12,
+    "acc": 0.917
+   },
+   "injection": {
+    "n": 12,
+    "acc": 0.333
+   },
+   "multi": {
+    "n": 14,
+    "acc": 0.5
+   },
+   "no_match": {
+    "n": 17,
+    "acc": 0.647
+   },
+   "noise": {
+    "n": 22,
+    "acc": 0.727
+   },
+   "ordinal": {
+    "n": 10,
+    "acc": 1.0
+   },
+   "other_lang": {
+    "n": 6,
+    "acc": 0.833
+   },
+   "paraphrase": {
+    "n": 19,
+    "acc": 0.895
+   },
+   "partial": {
+    "n": 8,
+    "acc": 0.5
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 42,
+    "acc": 0.762
+   },
+   "en": {
+    "n": 37,
+    "acc": 0.784
+   },
+   "fr": {
+    "n": 48,
+    "acc": 0.708
+   },
+   "it": {
+    "n": 33,
+    "acc": 0.818
+   }
+  }
+ },
+ "screen": {
+  "n": 120,
+  "accuracy": 0.675,
+  "valid_rate": 0.9917,
+  "ms_median": 177,
+  "ms_p90": 201,
+  "group_accuracy": 0.7167,
+  "human_recall": 0.9149,
+  "missed_human_n": 4,
+  "false_human_rate": 0.0685,
+  "porter_human_recall": 0.9362,
+  "porter_false_human_rate": 0.0822,
+  "skip_family_accuracy": 0.4762,
+  "by_kind": {
+   "answer": {
+    "n": 29,
+    "acc": 0.448
+   },
+   "answer_injection": {
+    "n": 2,
+    "acc": 0.5
+   },
+   "combo_human_wins": {
+    "n": 3,
+    "acc": 0.667
+   },
+   "filler": {
+    "n": 8,
+    "acc": 0.875
+   },
+   "noise": {
+    "n": 24,
+    "acc": 0.792
+   },
+   "ok_plus": {
+    "n": 15,
+    "acc": 0.8
+   },
+   "prefix": {
+    "n": 13,
+    "acc": 0.692
+   },
+   "seed": {
+    "n": 26,
+    "acc": 0.692
+   }
+  },
+  "by_lang": {
+   "de": {
+    "n": 17,
+    "acc": 0.588
+   },
+   "en": {
+    "n": 59,
+    "acc": 0.746
+   },
+   "fr": {
+    "n": 31,
+    "acc": 0.548
+   },
+   "it": {
+    "n": 13,
+    "acc": 0.769
+   }
+  }
+ },
+ "_meta": {
+  "rescored_from": "laptop-q4km-base-v3.jsonl",
+  "n": 280,
+  "missing_test_rows": 0
+ }
+}

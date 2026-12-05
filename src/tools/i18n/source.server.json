@@ -1,0 +1,708 @@
+{
+ "text": {
+  "dont_know": {
+   "en": "I don't know",
+   "de": "Ich weiss es nicht"
+  },
+  "confirm": {
+   "en": "Did you mean “{label}”?",
+   "de": "Meinten Sie „{label}“?"
+  },
+  "retry": {
+   "en": "Sorry, I did not quite understand. Please tap one of the answers.",
+   "de": "Entschuldigung, das habe ich nicht ganz verstanden. Bitte tippen Sie auf eine der Antworten."
+  },
+  "heard": {
+   "en": "I understood: “{label}”.",
+   "de": "Ich habe verstanden: „{label}“."
+  },
+  "heard_none": {
+   "en": "Sorry, I didn't catch that. Please say it again or tap your answer.",
+   "de": "Entschuldigung, das habe ich nicht verstanden. Bitte sagen Sie es nochmals oder tippen Sie auf Ihre Antwort."
+  },
+  "heard_taps": {
+   "en": "Sorry, I still didn't understand. Please tap your answer.",
+   "de": "Entschuldigung, ich habe es wieder nicht verstanden. Bitte tippen Sie auf Ihre Antwort."
+  },
+  "lostkey_tap": {
+   "en": "I can let you back into your room: tap “Lost key” on the start screen and answer a few questions about your stay.",
+   "de": "Ich kann Sie wieder ins Zimmer lassen: Tippen Sie auf dem Startbildschirm auf «Schlüssel verloren» und beantworten Sie ein paar Fragen zu Ihrem Aufenthalt."
+  },
+  "greet": {
+   "en": "Good evening, I am Hemy, the hotel's AI assistant. I am sorry about your key. I will ask you a few short questions about your stay, then I can help you.",
+   "de": "Guten Abend, ich bin Hemy, der KI-Assistent des Hotels. Das mit Ihrem Schlüssel tut mir leid. Ich stelle Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt, dann kann ich Ihnen helfen."
+  },
+  "explain": {
+   "en": "I only ask about your own stay with us. I take no photo and make no recording; I keep one line per try, without your answers. If you are not sure, tap “I don't know”.",
+   "de": "Ich frage nur nach Ihrem eigenen Aufenthalt bei uns. Ich mache kein Foto und keine Aufnahme; ich speichere eine Zeile pro Versuch, ohne Ihre Antworten. Wenn Sie unsicher sind, tippen Sie auf «Ich weiss es nicht»."
+  },
+  "calm": {
+   "en": "No problem, take your time. There is no rush.",
+   "de": "Kein Problem, lassen Sie sich Zeit. Es eilt nicht."
+  },
+  "granted_full": {
+   "en": "Thank you. Your new key card for room {room} is ready. It works until {until}. Good night!",
+   "de": "Vielen Dank. Ihre neue Schlüsselkarte für Zimmer {room} ist bereit. Sie gilt bis {until}. Gute Nacht!"
+  },
+  "granted_limited": {
+   "en": "Thank you. Your key card for room {room} is ready and works until {until}. For your security we have sent a short message to the e-mail address of your booking, and the reception will confirm your stay with you at breakfast.",
+   "de": "Vielen Dank. Ihre Schlüsselkarte für Zimmer {room} ist bereit und gilt bis {until}. Zu Ihrer Sicherheit haben wir eine kurze Nachricht an die E-Mail-Adresse Ihrer Buchung geschickt, und die Rezeption bestätigt Ihren Aufenthalt beim Frühstück kurz mit Ihnen."
+  },
+  "handover": {
+   "en": "For your security I cannot issue a key on my own this time. Our manager is on call and will help you: please call {night_number} or use the phone next to the reception. Thank you for your patience.",
+   "de": "Zu Ihrer Sicherheit kann ich diesmal nicht selbst einen Schlüssel ausgeben. Unsere Hotelleitung ist auf Abruf erreichbar und hilft Ihnen weiter: Bitte rufen Sie {night_number} an oder benutzen Sie das Telefon neben der Rezeption. Vielen Dank für Ihre Geduld."
+  },
+  "handover_call": {
+   "en": "For your security I cannot issue a key on my own this time. I have alerted our manager. Please stay here with me.",
+   "de": "Zu Ihrer Sicherheit kann ich diesmal nicht selbst einen Schlüssel ausgeben. Ich habe unsere Hotelleitung benachrichtigt. Bitte bleiben Sie hier bei mir."
+  },
+  "checkin_welcome": {
+   "en": "Welcome to Hotel Apertus Basel! I am Hemy. I will check you in in a few steps.",
+   "de": "Willkommen im Hotel Apertus Basel! Ich bin Hemy. Ich checke Sie in wenigen Schritten ein."
+  },
+  "checkin_done": {
+   "en": "You are checked in. Your room is {room} on floor {floor}. Breakfast is served {hours}. Enjoy your stay!",
+   "de": "Sie sind eingecheckt. Ihr Zimmer ist {room} im {floor}. Stock. Frühstück gibt es {hours}. Einen schönen Aufenthalt!"
+  },
+  "title_full": {
+   "en": "Your key is ready",
+   "de": "Ihr Schlüssel ist bereit"
+  },
+  "title_limited": {
+   "en": "Your key is ready for tonight",
+   "de": "Ihr Schlüssel ist für heute Nacht bereit"
+  },
+  "title_human": {
+   "en": "Our manager will help you",
+   "de": "Unsere Hotelleitung hilft Ihnen"
+  },
+  "was_this_you": {
+   "en": "Was this you? A key card for room {room} was issued at {time} tonight at Hemy. If this was not you, tap here to block it.",
+   "de": "Waren Sie das? Heute Nacht um {time} wurde bei Hemy eine Schlüsselkarte für Zimmer {room} ausgegeben. Wenn Sie das nicht waren, tippen Sie hier, um sie zu sperren."
+  },
+  "was_this_you_released": {
+   "en": "Our manager released this key after Hemy had alerted them.",
+   "de": "Unsere Hotelleitung hat diesen Schlüssel freigegeben, nachdem Hemy sie benachrichtigt hatte."
+  },
+  "req_unverified": {
+   "en": "The reception will confirm it with you.",
+   "de": "Die Rezeption bestätigt es Ihnen noch."
+  },
+  "req_wake_up": {
+   "en": "Your wake-up call is booked for {detail}.",
+   "de": "Ihr Weckruf ist für {detail} gebucht."
+  },
+  "req_taxi": {
+   "en": "Your taxi is booked ({detail}).",
+   "de": "Ihr Taxi ist bestellt ({detail})."
+  },
+  "req_extra_towels": {
+   "en": "Extra towels are on their way to your room.",
+   "de": "Zusätzliche Handtücher sind unterwegs zu Ihrem Zimmer."
+  },
+  "req_extra_pillow": {
+   "en": "An extra pillow is on its way to your room.",
+   "de": "Ein zusätzliches Kissen ist unterwegs zu Ihrem Zimmer."
+  },
+  "req_luggage_storage": {
+   "en": "We will gladly keep your luggage at the reception.",
+   "de": "Wir bewahren Ihr Gepäck gerne an der Rezeption auf."
+  },
+  "req_parking": {
+   "en": "A parking space is reserved for you.",
+   "de": "Ein Parkplatz ist für Sie reserviert."
+  },
+  "req_iron": {
+   "en": "An iron is on its way to your room.",
+   "de": "Ein Bügeleisen ist unterwegs zu Ihrem Zimmer."
+  },
+  "req_late_checkout": {
+   "en": "Late check-out is noted until {detail}.",
+   "de": "Später Check-out ist bis {detail} vermerkt."
+  },
+  "req_table_booking": {
+   "en": "Your table is reserved for {detail}.",
+   "de": "Ihr Tisch ist für {detail} reserviert."
+  },
+  "req_spa_booking": {
+   "en": "Your spa time is booked for {detail}.",
+   "de": "Ihr Spa-Termin ist für {detail} gebucht."
+  }
+ },
+ "text_evening": {
+  "greet": {
+   "en": "Good evening, I am Hemy, the hotel's AI assistant. I am sorry about your key. I will ask you a few short questions about your stay, then I can help you.",
+   "de": "Guten Abend, ich bin Hemy, die KI-Assistenz des Hotels. Das mit Ihrem Schlüssel tut mir leid. Ich stelle Ihnen ein paar kurze Fragen zu Ihrem Aufenthalt, dann kann ich Ihnen helfen."
+  },
+  "explain": {
+   "en": "I only ask about your own stay with us. I take no photo and make no recording; I keep one line per try, without your answers. If you are not sure, tap “I don't know”.",
+   "de": "Ich frage nur nach Ihrem eigenen Aufenthalt bei uns. Ich mache kein Foto und keine Aufnahme; ich speichere eine Zeile pro Versuch, ohne Ihre Antworten. Wenn Sie unsicher sind, tippen Sie auf „Ich weiss es nicht“."
+  },
+  "granted_limited": {
+   "en": "Thank you. Your key card for room {room} is ready and works until {until}. For your security we have sent a short message to the e-mail address of your booking, and we will kindly ask for your ID at breakfast.",
+   "de": "Vielen Dank. Ihre Schlüsselkarte für Zimmer {room} ist bereit und gilt bis {until}. Zu Ihrer Sicherheit haben wir eine kurze Nachricht an die E-Mail-Adresse Ihrer Buchung geschickt, und wir bitten Sie beim Frühstück freundlich um Ihren Ausweis."
+  },
+  "handover": {
+   "en": "For your security I cannot issue a key on my own this time. Our manager will help you right away: please call {night_number} or use the phone next to the reception. Thank you for your patience.",
+   "de": "Zu Ihrer Sicherheit kann ich diesmal nicht selbst einen Schlüssel ausgeben. Unsere Hotelleitung hilft Ihnen sofort: Bitte rufen Sie {night_number} an oder benutzen Sie das Telefon neben der Rezeption. Vielen Dank für Ihre Geduld."
+  }
+ },
+ "id_labels": {
+  "wake_up": {
+   "en": "Wake-up call",
+   "de": "Weckruf"
+  },
+  "taxi": {
+   "en": "Taxi",
+   "de": "Taxi"
+  },
+  "extra_towels": {
+   "en": "Extra towels",
+   "de": "Zusätzliche Handtücher"
+  },
+  "extra_pillow": {
+   "en": "Extra pillow",
+   "de": "Zusätzliches Kissen"
+  },
+  "luggage_storage": {
+   "en": "Luggage storage",
+   "de": "Gepäckaufbewahrung"
+  },
+  "parking": {
+   "en": "Parking",
+   "de": "Parkplatz"
+  },
+  "iron": {
+   "en": "Iron",
+   "de": "Bügeleisen"
+  },
+  "late_checkout": {
+   "en": "Late check-out",
+   "de": "Später Check-out"
+  },
+  "table_booking": {
+   "en": "Table reservation",
+   "de": "Tischreservierung"
+  },
+  "spa_booking": {
+   "en": "Spa booking",
+   "de": "Spa-Reservierung"
+  },
+  "breakfast": {
+   "en": "Breakfast",
+   "de": "Frühstück"
+  },
+  "wifi": {
+   "en": "Wi-Fi",
+   "de": "WLAN"
+  },
+  "gym_spa": {
+   "en": "Gym and spa",
+   "de": "Fitness und Spa"
+  },
+  "restaurant": {
+   "en": "Restaurant",
+   "de": "Restaurant"
+  },
+  "bar": {
+   "en": "Bar",
+   "de": "Bar"
+  },
+  "checkout": {
+   "en": "Check-out",
+   "de": "Check-out"
+  },
+  "taxi_transport": {
+   "en": "Taxi and transport",
+   "de": "Taxi und Verkehr"
+  },
+  "sightseeing": {
+   "en": "Sightseeing",
+   "de": "Sehenswürdigkeiten"
+  },
+  "laundry": {
+   "en": "Laundry",
+   "de": "Wäscheservice"
+  },
+  "luggage": {
+   "en": "Luggage",
+   "de": "Gepäck"
+  },
+  "other": {
+   "en": "Something else",
+   "de": "Etwas anderes"
+  },
+  "mb:nothing": {
+   "en": "Nothing",
+   "de": "Nichts"
+  },
+  "mb:drinks": {
+   "en": "Only drinks",
+   "de": "Nur Getränke"
+  },
+  "mb:snacks": {
+   "en": "Only snacks",
+   "de": "Nur Snacks"
+  },
+  "mb:both": {
+   "en": "Drinks and snacks",
+   "de": "Getränke und Snacks"
+  },
+  "ch:none": {
+   "en": "Nothing charged to my room",
+   "de": "Nichts aufs Zimmer gebucht"
+  },
+  "ch:bar": {
+   "en": "The bar",
+   "de": "Die Bar"
+  },
+  "ch:restaurant": {
+   "en": "The restaurant",
+   "de": "Das Restaurant"
+  },
+  "ch:room_service": {
+   "en": "Room service",
+   "de": "Zimmerservice"
+  },
+  "dest:airport": {
+   "en": "The airport (EuroAirport)",
+   "de": "Zum Flughafen (EuroAirport)"
+  },
+  "dest:station": {
+   "en": "Basel SBB railway station",
+   "de": "Zum Bahnhof Basel SBB"
+  },
+  "dest:badischer": {
+   "en": "Basel Badischer Bahnhof",
+   "de": "Zum Badischen Bahnhof"
+  },
+  "dest:city_centre": {
+   "en": "The city centre",
+   "de": "In die Innenstadt"
+  },
+  "dest:messe": {
+   "en": "Messe Basel (exhibition centre)",
+   "de": "Zur Messe Basel"
+  },
+  "view:courtyard": {
+   "en": "The courtyard",
+   "de": "Auf den Innenhof"
+  },
+  "view:street": {
+   "en": "The street",
+   "de": "Auf die Strasse"
+  },
+  "view:rhine": {
+   "en": "The Rhine",
+   "de": "Auf den Rhein"
+  },
+  "view:garden": {
+   "en": "The garden",
+   "de": "Auf den Garten"
+  },
+  "beds:one_single": {
+   "en": "One single bed",
+   "de": "Ein Einzelbett"
+  },
+  "beds:one_double": {
+   "en": "One double bed",
+   "de": "Ein Doppelbett"
+  },
+  "beds:two_single": {
+   "en": "Two single beds",
+   "de": "Zwei Einzelbetten"
+  },
+  "beds:double_sofa": {
+   "en": "A double bed and a sofa bed",
+   "de": "Ein Doppelbett und ein Schlafsofa"
+  },
+  "yes": {
+   "en": "Yes",
+   "de": "Ja"
+  },
+  "no": {
+   "en": "No",
+   "de": "Nein"
+  },
+  "bf:yes": {
+   "en": "Yes, breakfast is included",
+   "de": "Ja, Frühstück ist inbegriffen"
+  },
+  "bf:no": {
+   "en": "No, breakfast is not included",
+   "de": "Nein, ohne Frühstück"
+  },
+  "n:1": {
+   "en": "1",
+   "de": "1"
+  },
+  "n:2": {
+   "en": "2",
+   "de": "2"
+  },
+  "n:3": {
+   "en": "3",
+   "de": "3"
+  },
+  "n:4+": {
+   "en": "4 or more",
+   "de": "4 oder mehr"
+  }
+ },
+ "value_labels": {
+  "Mineral water": {
+   "en": "Mineral water",
+   "de": "Mineralwasser"
+  },
+  "Orange juice": {
+   "en": "Orange juice",
+   "de": "Orangensaft"
+  },
+  "Beer (Feldschlösschen)": {
+   "en": "Beer (Feldschlösschen)",
+   "de": "Bier (Feldschlösschen)"
+  },
+  "White wine (Chasselas)": {
+   "en": "White wine (Chasselas)",
+   "de": "Weisswein (Chasselas)"
+  },
+  "Lindt chocolate": {
+   "en": "Lindt chocolate",
+   "de": "Lindt-Schokolade"
+  },
+  "Salted peanuts": {
+   "en": "Salted peanuts",
+   "de": "Gesalzene Erdnüsse"
+  },
+  "Paprika chips": {
+   "en": "Paprika chips",
+   "de": "Paprika-Chips"
+  },
+  "Gummy bears": {
+   "en": "Gummy bears",
+   "de": "Gummibärchen"
+  },
+  "Ricola drops": {
+   "en": "Ricola drops",
+   "de": "Ricola-Bonbons"
+  },
+  "Basler Läckerli": {
+   "en": "Basler Läckerli",
+   "de": "Basler Läckerli"
+  },
+  "Hot chocolate": {
+   "en": "Hot chocolate",
+   "de": "Heisse Schokolade"
+  },
+  "Beer": {
+   "en": "Beer",
+   "de": "Bier"
+  },
+  "Glass of red wine": {
+   "en": "Glass of red wine",
+   "de": "Glas Rotwein"
+  },
+  "Glass of white wine": {
+   "en": "Glass of white wine",
+   "de": "Glas Weisswein"
+  },
+  "Gin tonic": {
+   "en": "Gin tonic",
+   "de": "Gin Tonic"
+  },
+  "Apple juice": {
+   "en": "Apple juice",
+   "de": "Apfelsaft"
+  },
+  "Ice tea": {
+   "en": "Ice tea",
+   "de": "Eistee"
+  },
+  "Zürcher Geschnetzeltes": {
+   "en": "Zürcher Geschnetzeltes",
+   "de": "Zürcher Geschnetzeltes"
+  },
+  "Cheese fondue": {
+   "en": "Cheese fondue",
+   "de": "Käsefondue"
+  },
+  "Caesar salad": {
+   "en": "Caesar salad",
+   "de": "Caesar Salad"
+  },
+  "Fish of the day": {
+   "en": "Fish of the day",
+   "de": "Fisch des Tages"
+  },
+  "Vegetable curry": {
+   "en": "Vegetable curry",
+   "de": "Gemüsecurry"
+  },
+  "Club sandwich": {
+   "en": "Club sandwich",
+   "de": "Club-Sandwich"
+  },
+  "Soup of the day": {
+   "en": "Soup of the day",
+   "de": "Tagessuppe"
+  },
+  "Fruit plate": {
+   "en": "Fruit plate",
+   "de": "Früchteteller"
+  },
+  "Cheese plate": {
+   "en": "Cheese plate",
+   "de": "Käseteller"
+  },
+  "under CHF 150": {
+   "en": "under CHF 150",
+   "de": "unter CHF 150"
+  },
+  "over CHF 260": {
+   "en": "over CHF 260",
+   "de": "über CHF 260"
+  },
+  "direct (hotel website)": {
+   "en": "direct (hotel website)",
+   "de": "Direkt (Hotel-Website)"
+  },
+  "phone": {
+   "en": "phone",
+   "de": "Telefonisch"
+  },
+  "travel agent": {
+   "en": "travel agent",
+   "de": "Reisebüro"
+  },
+  "company booking": {
+   "en": "company booking",
+   "de": "Über meine Firma"
+  },
+  "Maestro/debit": {
+   "en": "Maestro/debit",
+   "de": "Maestro/Debitkarte"
+  },
+  "cash deposit": {
+   "en": "cash deposit",
+   "de": "Bardepot"
+  },
+  "quiet room": {
+   "en": "quiet room",
+   "de": "Ruhiges Zimmer"
+  },
+  "high floor": {
+   "en": "high floor",
+   "de": "Hohe Etage"
+  },
+  "baby cot": {
+   "en": "baby cot",
+   "de": "Babybett"
+  },
+  "extra bed": {
+   "en": "extra bed",
+   "de": "Zusatzbett"
+  },
+  "early check-in": {
+   "en": "early check-in",
+   "de": "Früher Check-in"
+  },
+  "late arrival": {
+   "en": "late arrival",
+   "de": "Späte Ankunft"
+  },
+  "feather-free pillows": {
+   "en": "feather-free pillows",
+   "de": "Federfreie Kissen"
+  },
+  "parking space": {
+   "en": "parking space",
+   "de": "Parkplatz"
+  }
+ },
+ "en_labels": {
+  "direct (hotel website)": "Directly (hotel website)",
+  "phone": "By phone",
+  "travel agent": "Travel agent",
+  "company booking": "Through my company",
+  "cash deposit": "Cash deposit",
+  "quiet room": "Quiet room",
+  "high floor": "High floor",
+  "baby cot": "Baby cot",
+  "extra bed": "Extra bed",
+  "early check-in": "Early check-in",
+  "late arrival": "Late arrival",
+  "feather-free pillows": "Feather-free pillows",
+  "parking space": "Parking space",
+  "under CHF 150": "Under CHF 150",
+  "over CHF 260": "Over CHF 260"
+ },
+ "months": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "weekdays": [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday"
+ ],
+ "dayrel": {
+  "0": "Today",
+  "1": "Yesterday",
+  "2": "Two days ago",
+  "3": "Three days ago"
+ },
+ "meal": {
+  "lunch": "lunch",
+  "dinner": "dinner"
+ },
+ "outlet_lower": {
+  "bar": "the bar",
+  "restaurant": "the restaurant",
+  "room_service": "room service"
+ },
+ "and": " and ",
+ "questions": {
+  "minibar_item": {
+   "en": "Which of these did you take from the minibar in your room?",
+   "de": "Welchen dieser Artikel haben Sie aus der Minibar in Ihrem Zimmer genommen?"
+  },
+  "minibar_drink": {
+   "en": "Which drink did you take from the minibar?",
+   "de": "Welches Getränk haben Sie aus der Minibar genommen?"
+  },
+  "minibar_snack": {
+   "en": "Which snack did you take from the minibar?",
+   "de": "Welchen Snack haben Sie aus der Minibar genommen?"
+  },
+  "minibar_any": {
+   "en": "Did you take anything from the minibar in your room?",
+   "de": "Haben Sie etwas aus der Minibar in Ihrem Zimmer genommen?"
+  },
+  "bar_item": {
+   "en": "What did you order at our bar?",
+   "de": "Was haben Sie an unserer Bar bestellt?"
+  },
+  "bar_time": {
+   "en": "At about what time was your last order at our bar?",
+   "de": "Um wie viel Uhr etwa haben Sie zuletzt an unserer Bar bestellt?"
+  },
+  "bar_count": {
+   "en": "How many items were on your last bill at our bar?",
+   "de": "Wie viele Artikel standen auf Ihrer letzten Rechnung an unserer Bar?"
+  },
+  "restaurant_dish": {
+   "en": "Which of these did you have in our restaurant?",
+   "de": "Welche dieser Speisen haben Sie in unserem Restaurant gegessen?"
+  },
+  "restaurant_meal": {
+   "en": "When did you last eat in our restaurant?",
+   "de": "Wann haben Sie zuletzt in unserem Restaurant gegessen?"
+  },
+  "room_service_item": {
+   "en": "What did you order from room service?",
+   "de": "Was haben Sie beim Zimmerservice bestellt?"
+  },
+  "room_service_time": {
+   "en": "At about what time did you order room service?",
+   "de": "Um wie viel Uhr etwa haben Sie beim Zimmerservice bestellt?"
+  },
+  "charges_where": {
+   "en": "Where in the hotel did you charge something to your room during your stay?",
+   "de": "Wo im Hotel haben Sie während Ihres Aufenthalts etwas auf Ihr Zimmer buchen lassen?"
+  },
+  "request_kind": {
+   "en": "Which of these did you ask us for during your stay?",
+   "de": "Um welche dieser Leistungen haben Sie uns während Ihres Aufenthalts gebeten?"
+  },
+  "wakeup_time": {
+   "en": "For what time did you ask for a wake-up call?",
+   "de": "Für welche Uhrzeit haben Sie einen Weckruf bestellt?"
+  },
+  "taxi_time": {
+   "en": "For what time did you order a taxi?",
+   "de": "Für welche Uhrzeit haben Sie ein Taxi bestellt?"
+  },
+  "taxi_destination": {
+   "en": "Where is the taxi you ordered taking you?",
+   "de": "Wohin fährt Sie das bestellte Taxi?"
+  },
+  "late_checkout_time": {
+   "en": "Until what time did you ask for a late check-out?",
+   "de": "Bis wann haben Sie einen späten Check-out angefragt?"
+  },
+  "table_time": {
+   "en": "For what time did you reserve a table in our restaurant?",
+   "de": "Für welche Uhrzeit haben Sie einen Tisch in unserem Restaurant reserviert?"
+  },
+  "spa_time": {
+   "en": "For what time did you book the spa?",
+   "de": "Für welche Uhrzeit haben Sie das Spa reserviert?"
+  },
+  "hemy_topic": {
+   "en": "When you checked in, what did you ask me about?",
+   "de": "Wonach haben Sie mich beim Check-in gefragt?"
+  },
+  "price_band": {
+   "en": "In which price range per night was your booking?",
+   "de": "In welcher Preisklasse pro Nacht lag Ihre Buchung?"
+  },
+  "breakfast": {
+   "en": "Is breakfast included in your booking?",
+   "de": "Ist das Frühstück in Ihrer Buchung inbegriffen?"
+  },
+  "channel": {
+   "en": "How did you book your stay with us?",
+   "de": "Wie haben Sie Ihren Aufenthalt bei uns gebucht?"
+  },
+  "special_request": {
+   "en": "Which special request is noted on your booking?",
+   "de": "Welcher besondere Wunsch ist in Ihrer Buchung vermerkt?"
+  },
+  "card_type": {
+   "en": "Which payment method did you leave with us as a deposit?",
+   "de": "Welches Zahlungsmittel haben Sie bei uns als Depot hinterlegt?"
+  },
+  "arrival_window": {
+   "en": "When you booked, at what time did you say you would arrive?",
+   "de": "Zu welcher Uhrzeit wollten Sie laut Ihrer Buchung ankommen?"
+  },
+  "checkin_time": {
+   "en": "At about what time did you check in?",
+   "de": "Um wie viel Uhr etwa haben Sie eingecheckt?"
+  },
+  "checkout_day": {
+   "en": "On which day do you check out?",
+   "de": "An welchem Tag reisen Sie ab?"
+  },
+  "party": {
+   "en": "Who is registered in your room?",
+   "de": "Wer ist in Ihrem Zimmer angemeldet?"
+  },
+  "room_view": {
+   "en": "What does your room look out on?",
+   "de": "Wohin geht der Blick aus Ihrem Zimmer?"
+  },
+  "room_beds": {
+   "en": "Which beds are in your room?",
+   "de": "Welche Betten stehen in Ihrem Zimmer?"
+  },
+  "room_tv": {
+   "en": "Is there a TV in your room?",
+   "de": "Gibt es in Ihrem Zimmer einen Fernseher?"
+  }
+ }
+}

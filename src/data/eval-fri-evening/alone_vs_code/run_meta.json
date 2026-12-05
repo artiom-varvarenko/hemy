@@ -1,0 +1,19 @@
+{
+ "seed": 41,
+ "hotel_seed": 11,
+ "mode": "live",
+ "model": "apertus",
+ "base_url": "http://127.0.0.1:18080/v1",
+ "generations": 329,
+ "http_calls": 415,
+ "sessions": 86,
+ "wall_s": 221.0,
+ "finished": "2026-12-04T18:08:27+01:00",
+ "model_file": "apertus-v1.5-8b-text-q4_k_m.gguf (llama.cpp build b12977, 1 slot)",
+ "smoke_test_before_run": {
+  "sessions": 4,
+  "generations": 15,
+  "finished": "2026-12-04T18:03:04+01:00",
+  "note": "checked the pipeline; overwritten by the full run, not part of the results"
+ }
+}

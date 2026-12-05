@@ -1,0 +1,9 @@
+[run] 20 new cases (20/170), 17s
+[run] 40 new cases (40/170), 32s
+[run] 60 new cases (60/170), 45s
+[run] 80 new cases (80/170), 66s
+[run] 100 new cases (100/170), 85s
+[run] 120 new cases (120/170), 100s
+[run] 140 new cases (140/170), 113s
+[run] 160 new cases (160/170), 132s
+[run] done: 170 new cases in 139s -> /home/user/projects/hack-apertus-basel/hemy/docs/core-task/bench/runs/redteam

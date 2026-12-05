@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desk · Hotel Apertus Basel</title>
+<link rel="stylesheet" href="/static/shared/tokens.css">
+<link rel="stylesheet" href="/static/shared/ops.css">
+<link rel="stylesheet" href="/static/desk/desk.css">
+<script type="module" src="/static/desk/desk.js"></script>
+</head>
+<body>
+<div class="desk">
+  <section class="d-left" aria-label="Check in">
+    <div class="d-brand">
+      <span class="d-hotel">Hotel Apertus Basel</span>
+      <span class="d-clock o-num" id="clock"></span>
+    </div>
+
+    <form id="ci" class="d-form" autocomplete="off" novalidate>
+      <label class="d-field">
+        <span class="d-lab">Nickname (not the real name)</span>
+        <input class="o-input" name="first" maxlength="40" autocomplete="off" spellcheck="false" autocapitalize="words">
+      </label>
+      <div class="d-row d-row-code">
+        <label class="d-field">
+          <span class="d-lab">Code</span>
+          <input class="o-input o-num" name="participant" maxlength="4" autocomplete="off" spellcheck="false" autocapitalize="characters">
+        </label>
+        <div class="d-field">
+          <span class="d-lab">Language</span>
+          <div class="o-seg" data-name="lang" data-value="en">
+            <button type="button" data-v="en">EN</button><button type="button" data-v="de">DE</button><button type="button" data-v="fr">FR</button><button type="button" data-v="it">IT</button>
+          </div>
+        </div>
+      </div>
+      <div class="d-row">
+        <div class="d-field">
+          <span class="d-lab">Adults</span>
+          <div class="o-seg" data-name="adults" data-value="1"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button></div>
+        </div>
+        <div class="d-field">
+          <span class="d-lab">Children</span>
+          <div class="o-seg" data-name="children" data-value="0"><button type="button" data-v="0">0</button><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button></div>
+        </div>
+      </div>
+      <div class="d-row">
+        <div class="d-field">
+          <span class="d-lab">Nights</span>
+          <div class="o-seg" data-name="nights" data-value="1"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button></div>
+        </div>
+        <div class="d-field">
+          <span class="d-lab">Breakfast</span>
+          <div class="o-seg" data-name="breakfast" data-value="yes"><button type="button" data-v="yes">Yes</button><button type="button" data-v="no">No</button></div>
+        </div>
+      </div>
+      <div class="d-row">
+        <label class="d-field">
+          <span class="d-lab">Shares room with</span>
+          <input class="o-input o-num" name="together" maxlength="4" placeholder="Code" autocomplete="off" spellcheck="false" autocapitalize="characters">
+        </label>
+        <label class="d-field">
+          <span class="d-lab">Room</span>
+          <input class="o-input o-num" name="room" maxlength="4" inputmode="numeric" placeholder="Auto" autocomplete="off">
+        </label>
+      </div>
+      <button class="o-btn d-go" type="submit" id="go">Check in</button>
+      <p class="d-err" id="ci-err" role="alert"></p>
+    </form>
+
+    <div class="d-cardview" id="cardview" hidden>
+      <div class="d-cardstage" id="cardstage"></div>
+      <p class="d-facts" id="facts"></p>
+      <ul class="d-steps" id="steps" aria-label="Logged for this guest"></ul>
+      <button class="o-btn d-new" type="button" id="newguest">New guest</button>
+    </div>
+  </section>
+
+  <section class="d-right">
+    <div class="d-log">
+      <header class="d-target" id="target">
+        <span class="d-target-room o-display o-num" id="t-room">No room</span>
+        <span class="d-target-who" id="t-who">Check a guest in, or pick a room below</span>
+      </header>
+      <div class="d-tabs o-seg" role="tablist" id="tabs">
+        <button type="button" role="tab" data-tab="minibar">Minibar</button>
+        <button type="button" role="tab" data-tab="bar">Bar</button>
+        <button type="button" role="tab" data-tab="request">Request</button>
+        <button type="button" role="tab" data-tab="topic">Asked Hemy</button>
+      </div>
+      <div class="d-panels">
+        <div class="d-panel" data-panel="minibar"><div class="d-grid" id="g-minibar"></div></div>
+        <div class="d-panel" data-panel="bar"><div class="d-grid" id="g-bar"></div></div>
+        <div class="d-panel" data-panel="request">
+          <div class="d-grid d-grid-req" id="g-request"></div>
+          <div class="d-detail" id="req-detail" hidden></div>
+        </div>
+        <div class="d-panel" data-panel="topic"><div class="d-grid" id="g-topic"></div></div>
+      </div>
+      <div class="d-actionbar" id="actionbar">
+        <div class="d-toast" id="toast" aria-live="polite"></div>
+        <div class="d-tray" id="tray" hidden></div>
+      </div>
+    </div>
+
+    <div class="d-house">
+      <div class="d-rackbox">
+        <div class="d-head">
+          <h2 class="d-h2">In house <span class="o-soft o-num" id="n-in"></span></h2>
+          <input class="o-input o-num d-jump" id="jump" maxlength="4" inputmode="numeric" placeholder="Room" aria-label="Go to room">
+          <button class="o-btn d-all" type="button" id="all" aria-pressed="false">All rooms</button>
+        </div>
+        <p class="d-paused" id="paused" hidden>Self-service is paused hotel-wide after 3 failed tries. Staff can reset it in /staff.</p>
+        <div class="d-rack" id="rack"></div>
+      </div>
+      <div class="d-sessbox">
+        <div class="d-head"><h2 class="d-h2">Lost-key tries</h2><span class="o-soft o-small" id="n-open"></span></div>
+        <div class="d-sessions" id="sessions"></div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

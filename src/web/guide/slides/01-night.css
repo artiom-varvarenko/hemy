@@ -1,0 +1,26 @@
+/* Guided slide 1: the dark lobby. Scoped to this slide. */
+[data-slide="01-night"] .n1-scene { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+[data-slide="01-night"] .n1-counter { position: absolute; left: 0; right: 0; top: 744px; bottom: 0; background: #260807; }
+[data-slide="01-night"] .n1-counter-top { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: #3A110D; display: block; }
+[data-slide="01-night"] .n1-bellbox { position: absolute; left: 96px; top: 654px; width: 128px; height: 90px; transform-origin: 50% 92%; }
+[data-slide="01-night"] .n1-ding { opacity: 0; }
+[data-slide="01-night"] .n1-bell { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--c-field-ink); stroke-width: 5; stroke-linecap: square; opacity: .82; }
+[data-slide="01-night"] .n1-sign { position: absolute; left: 104px; top: 800px; display: flex; flex-direction: column; gap: 4px; padding: 14px 22px 16px; border-radius: 4px; background: #B7A79D; color: #171211; transform: rotate(-2.5deg); }
+[data-slide="01-night"] .n1-sign-k { font-size: var(--fs-s); font-weight: 600; line-height: 1.15; color: #3F3531; }
+[data-slide="01-night"] .n1-sign-t { font-family: var(--f-display); font-weight: 640; font-size: var(--fs-m); line-height: 1.1; white-space: nowrap; }
+[data-slide="01-night"] .n1-hand { position: absolute; left: 628px; top: 412px; transform: rotate(-8deg); transform-origin: 50% 100%; opacity: 0; transition: opacity 420ms var(--e-out); }
+[data-slide="01-night"] .n1-hand.is-shown { opacity: 1; }
+[data-slide="01-night"] .n1-card { box-shadow: inset 0 0 0 2px rgba(243, 231, 222, .24); }
+[data-slide="01-night"] .n1-hands { position: absolute; left: 404px; top: 808px; display: flex; align-items: center; gap: 26px; color: var(--c-field-ink); opacity: 0; transform: translateY(12px); transition: opacity 420ms var(--e-out), transform 420ms var(--e-out); }
+[data-slide="01-night"] .n1-hands.is-shown { opacity: 1; transform: none; }
+[data-slide="01-night"] .n1-gone { position: relative; display: block; opacity: .75; }
+[data-slide="01-night"] .n1-gone i { position: absolute; left: -6px; right: -6px; top: 50%; height: 5px; margin-top: -2px; background: var(--c-field-ink); transform: rotate(-35deg); display: block; }
+[data-slide="01-night"] .n1-hands-t { font-size: var(--fs-s); color: var(--c-field-ink-soft); }
+[data-slide="01-night"] .n1-clock { margin: 0 0 36px -0.045em; }
+[data-slide="01-night"] .n1-rule { margin-top: 44px; max-width: 860px; opacity: 0; transform: translateY(12px); transition: opacity 420ms var(--e-out), transform 420ms var(--e-out); }
+[data-slide="01-night"] .n1-rule.is-shown { opacity: 1; transform: none; }
+[data-slide="01-night"] .n1-fact { font-size: var(--fs-m); line-height: 1.25; }
+[data-slide="01-night"] .n1-src { margin-top: 4px; font-size: var(--fs-s); color: var(--c-ink-soft); }
+html[data-mode="print"] [data-slide="01-night"] .n1-hand { opacity: 1; }   /* keeps its tilt, as on stage */
+html[data-mode="print"] [data-slide="01-night"] .n1-hands,
+html[data-mode="print"] [data-slide="01-night"] .n1-rule { opacity: 1; transform: none; }

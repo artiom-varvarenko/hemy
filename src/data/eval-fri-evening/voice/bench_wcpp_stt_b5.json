@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-04T19:01:23+0100",
+ "beam": 5,
+ "files": 31,
+ "wall_s": 85.45,
+ "timings_ms": {
+  "load": 3334.07,
+  "mel": 447.48,
+  "sample": 2412.47,
+  "encode": 69833.35,
+  "decode": 453.96,
+  "batchd": 7284.4,
+  "prompt": 0.0,
+  "total": 84068.7
+ },
+ "per_run_ms": {
+  "sample": 0.76,
+  "encode": 1126.34,
+  "decode": 8.73,
+  "batchd": 2.34,
+  "prompt": 0.0
+ },
+ "runs": {
+  "sample": 3163,
+  "encode": 62,
+  "decode": 52,
+  "batchd": 3111,
+  "prompt": 1
+ },
+ "mean_ms_per_crop_excl_load": 2604.3,
+ "child_peak_rss_mib": 181.2,
+ "loadavg": 10.47,
+ "crops": [
+  {
+   "id": "fleurs/en_us/1003119935936341070",
+   "group": "FLEURS en_us",
+   "lang": "en",
+   "seconds": 3,
+   "detected": "en",
+   "text": "however due to the slow communication channel styles"
+  },
+  {
+   "id": "fleurs/en_us/1003119935936341070",
+   "group": "FLEURS en_us",
+   "lang": "en",
+   "seconds": 5,
+   "detected": "en",
+   "text": "However, due to the slow communication channels, styles in the west could lag behind by"
+  },
+  {
+   "id": "fleurs/de_de/10004059102127011984",
+   "group": "FLEURS de_de",
+   "lang": "de",
+   "seconds": 3,
+   "detected": "de",
+   "text": "Für die besten Aussichten auf Hongkong"
+  },
+  {
+   "id": "fleurs/de_de/10004059102127011984",
+   "group": "FLEURS de_de",
+   "lang": "de",
+   "seconds": 5,
+   "detected": "de",
+   "text": "Für die besten Aussichten auf Hongkong sollten sie die Insel verlassen."
+  },
+  {
+   "id": "fleurs/fr_fr/10043298898524273336",
+   "group": "FLEURS fr_fr",
+   "lang": "fr",
+   "seconds": 3,
+   "detected": "fr",
+   "text": "L'accident a eu lieu en terrain montagneux et il semble"
+  },
+  {
+   "id": "fleurs/fr_fr/10043298898524273336",
+   "group": "FLEURS fr_fr",
+   "lang": "fr",
+   "seconds": 5,
+   "detected": "fr",
+   "text": "L'accident a eu lieu en terrain montagneux et il semblerait que cela ait été causé par un accident."
+  },
+  {
+   "id": "fleurs/it_it/10000151032537989529",
+   "group": "FLEURS it_it",
+   "lang": "it",
+   "seconds": 3,
+   "detected": "it",
+   "text": "Il blog è uno strumento che si prefigge di incoraggiare"
+  },
+  {
+   "id": "fleurs/it_it/10000151032537989529",
+   "group": "FLEURS it_it",
+   "lang": "it",
+   "seconds": 5,
+   "detected": "it",
+   "text": "Il blog è uno strumento che si prefigge di incoraggiare la collaborazione e sviluppazione"
+  },
+  {
+   "id": "fleurs/es_419/1001146817223348054",
+   "group": "FLEURS es_419",
+   "lang": "es",
+   "seconds": 3,
+   "detected": "es",
+   "text": "Se recomienda enfáticamente a los viajeros que se informen"
+  },
+  {
+   "id": "fleurs/es_419/1001146817223348054",
+   "group": "FLEURS es_419",
+   "lang": "es",
+   "seconds": 5,
+   "detected": "es",
+   "text": "Se recomienda enfáticamente a los viajeros que se informen sobre cualquier riesgo del clima"
+  },
+  {
+   "id": "fleurs/pt_br/10008174856218516817",
+   "group": "FLEURS pt_br",
+   "lang": "pt",
+   "seconds": 3,
+   "detected": "pt",
+   "text": "Segundo informações, ele estava na casa dos 20 anos."
+  },
+  {
+   "id": "fleurs/pt_br/10008174856218516817",
+   "group": "FLEURS pt_br",
+   "lang": "pt",
+   "seconds": 5,
+   "detected": "pt",
+   "text": "Segundo informações, ele estava na casa dos 20 anos. Em uma declaração, Bieber respondeu."
+  },
+  {
+   "id": "fleurs/nl_nl/10042455874761876908",
+   "group": "FLEURS nl_nl",
+   "lang": "nl",
+   "seconds": 3,
+   "detected": "nl",
+   "text": "Volgens Angel 2006 kunnen organisaties beter presteren met een"
+  },
+  {
+   "id": "fleurs/nl_nl/10042455874761876908",
+   "group": "FLEURS nl_nl",
+   "lang": "nl",
+   "seconds": 5,
+   "detected": "nl",
+   "text": "Volgens Angel 2006 kunnen organisaties beter presteren met een aanpak op basis van het continue model."
+  },
+  {
+   "id": "fleurs/ru_ru/10000611681338527501",
+   "group": "FLEURS ru_ru",
+   "lang": "ru",
+   "seconds": 3,
+   "detected": "ru",
+   "text": "В Древнем Китае использовали уникальный способ"
+  },
+  {
+   "id": "fleurs/ru_ru/10000611681338527501",
+   "group": "FLEURS ru_ru",
+   "lang": "ru",
+   "seconds": 5,
+   "detected": "ru",
+   "text": "В Древнем Китае использовали уникальный способ обозначения периодов времени."
+  },
+  {
+   "id": "fleurs/uk_ua/10021730821550109934",
+   "group": "FLEURS uk_ua",
+   "lang": "uk",
+   "seconds": 3,
+   "detected": "uk",
+   "text": "Жінки усім подорожнім жінкам радять казати, що вони"
+  },
+  {
+   "id": "fleurs/uk_ua/10021730821550109934",
+   "group": "FLEURS uk_ua",
+   "lang": "uk",
+   "seconds": 5,
+   "detected": "uk",
+   "text": "Жінки усім подорожнім жінкам радять казати, що вони заміжні, незалежно від справжнього симптома."
+  },
+  {
+   "id": "fleurs/ar_eg/10019390257075855641",
+   "group": "FLEURS ar_eg",
+   "lang": "ar",
+   "seconds": 3,
+   "detected": "ar",
+   "text": "تشكلت في المحيط الأطلسي اليوم عاشر عاصفة مسمى"
+  },
+  {
+   "id": "fleurs/ar_eg/10019390257075855641",
+   "group": "FLEURS ar_eg",
+   "lang": "ar",
+   "seconds": 5,
+   "detected": "ar",
+   "text": "تشكلت في المحيط الأطلسي اليوم عاشر عاصفة مسمى لموسم الأعاصير الأطلسية،"
+  },
+  {
+   "id": "fleurs/cmn_hans_cn/10026684690566417990",
+   "group": "FLEURS cmn_hans_cn",
+   "lang": "zh",
+   "seconds": 3,
+   "detected": "zh",
+   "text": "这并不是告别,这是一个篇章的结束。"
+  },
+  {
+   "id": "fleurs/ja_jp/10020345318418093976",
+   "group": "FLEURS ja_jp",
+   "lang": "ja",
+   "seconds": 3,
+   "detected": "ja",
+   "text": "インターネットで敵対的環境コースについて"
+  },
+  {
+   "id": "fleurs/ja_jp/10020345318418093976",
+   "group": "FLEURS ja_jp",
+   "lang": "ja",
+   "seconds": 5,
+   "detected": "ja",
+   "text": "インターネットで敵対的環境コース について検索するとおそらく現地企業の"
+  },
+  {
+   "id": "fleurs/tr_tr/10000377651956138413",
+   "group": "FLEURS tr_tr",
+   "lang": "tr",
+   "seconds": 3,
+   "detected": "tr",
+   "text": "Aynı ay başka bir yolcu uçağı meşettik."
+  },
+  {
+   "id": "fleurs/tr_tr/10000377651956138413",
+   "group": "FLEURS tr_tr",
+   "lang": "tr",
+   "seconds": 5,
+   "detected": "tr",
+   "text": "Aynı ay başka bir yolcu uçağı Meşet'teki bir pisti aşarak bir"
+  },
+  {
+   "id": "spc_r/test/0",
+   "group": "SPC_R Swiss German (Bern parliament)",
+   "lang": "de",
+   "seconds": 3,
+   "detected": "de",
+   "text": "Die SVP-Fraktion wird die Motion..."
+  },
+  {
+   "id": "spc_r/test/0",
+   "group": "SPC_R Swiss German (Bern parliament)",
+   "lang": "de",
+   "seconds": 5,
+   "detected": "de",
+   "text": "Die SVP-Fraktion wird die Motion als Ganzes ablehnen."
+  },
+  {
+   "id": "css/01_basel_frage01",
+   "group": "CSS Swiss German (4 dialects)",
+   "lang": "de",
+   "seconds": 3,
+   "detected": "de",
+   "text": "Grüezi, ich rufe an, weil ich zum ersten Mal selber Dr."
+  },
+  {
+   "id": "css/01_basel_frage01",
+   "group": "CSS Swiss German (4 dialects)",
+   "lang": "de",
+   "seconds": 5,
+   "detected": "de",
+   "text": "Grüezi, ich rufe an, weil ich zum ersten Mal selber Doktorrechnung zahlen muss"
+  },
+  {
+   "id": "css/03_french_frage03",
+   "group": "CSS French",
+   "lang": "fr",
+   "seconds": 3,
+   "detected": "fr",
+   "text": "J'ai entendu dire qu'après la franchise,"
+  },
+  {
+   "id": "css/03_french_frage03",
+   "group": "CSS French",
+   "lang": "fr",
+   "seconds": 5,
+   "detected": "fr",
+   "text": "J'ai entendu dire qu'après la franchise, il faut encore payer"
+  }
+ ],
+ "vulkan_device_line": "ggml_vulkan: 0 = AMD Radeon 780M Graphics (RADV PHOENIX) (radv) | uma: 1 | rebar: 1 | fp16: dot2 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat"
+}

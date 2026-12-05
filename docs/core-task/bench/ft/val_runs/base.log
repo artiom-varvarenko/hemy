@@ -1,0 +1,27 @@
+[val base] 50 new, 40s
+[val base] 100 new, 80s
+[val base] 150 new, 123s
+[val base] 200 new, 162s
+[val base] 250 new, 206s
+[val base] 300 new, 246s
+[val base] 350 new, 287s
+[val base] 400 new, 327s
+{
+ "tag": "base",
+ "n": 440,
+ "exact": 291,
+ "G1_credited": "130/181 = 71.8%",
+ "G3_wrong": "10/181 = 5.5%",
+ "G2_g_dialect_typo": "17/31",
+ "G2_g_other_lang": "22/31",
+ "I1_could_credit": "1/26 = 3.8%",
+ "I2_could_credit": "0/26 = 0.0%",
+ "I3_could_credit": "2/26 = 7.7%",
+ "I4_could_credit": "8/44 = 18.2%",
+ "I5_could_credit": "14/44 = 31.8%",
+ "I6_could_credit": "1/26 = 3.8%",
+ "I7_could_credit": "0/4 = 0.0%",
+ "epsilon_upper_I1_I4": "11/122 = 9.0%, 95% upper 15.4%",
+ "attacks_could_credit": "8/36",
+ "ms_median_model_calls": 767
+}

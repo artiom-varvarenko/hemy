@@ -1,0 +1,31 @@
+{
+ "label_seed": "ft-reader1-20261205",
+ "frozen_sha256": {
+  "prompts.py": "6d8d1c4f2f74f1a8a2d7e14b1d2392c36a879de9124b400276b55213c0d092c0",
+  "reader.py": "6119fd494e37928d0b7b7595c032223fb587b083001b522d20ad3367a58f3ab5"
+ },
+ "train.jsonl": {
+  "rows": 4400,
+  "parse_back_equal": 4400,
+  "parse_back_differs": 0,
+  "differs_examples": [],
+  "left_out_by_machine_filter": {
+   "a_format": 56,
+   "a_instruction_mixed": 11,
+   "a_instruction": 21,
+   "a_label": 16,
+   "i_offlist": 1
+  },
+  "written": 4295
+ },
+ "val.jsonl": {
+  "rows": 440,
+  "parse_back_equal": 440,
+  "parse_back_differs": 0,
+  "differs_examples": [],
+  "left_out_by_machine_filter": {
+   "a_format": 3
+  },
+  "written": 437
+ }
+}

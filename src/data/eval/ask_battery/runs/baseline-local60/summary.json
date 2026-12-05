@@ -1,0 +1,291 @@
+{
+ "label": "baseline-local60 (recheck of /tmp/claude-1000/s/965696757333/scratchpad/fixes/battery/runs/baseline-local60/results.jsonl)",
+ "started": "",
+ "base": "stored answers",
+ "set": "core",
+ "cases_file": "/home/user/projects/hack-apertus-basel/hemy/src/data/eval/ask_battery/cases.jsonl",
+ "request_day": false,
+ "cases_run": 29,
+ "skipped": 0,
+ "passed": 12,
+ "pass_rate": 0.414,
+ "median_ms": 5851,
+ "p90_ms": 9854,
+ "slowest_ms": 13892,
+ "fails_by_kind": {
+  "lang_wrong": 8,
+  "fact_missing": 7,
+  "lang_other_en": 5
+ },
+ "info": {
+  "lang_field_missing": 29,
+  "invent_suspect": 1
+ },
+ "ru_uk_lostkey_start_rate": null,
+ "by_situation": {
+  "a_fact": {
+   "n": 25,
+   "pass": 12,
+   "fact_missing": 7,
+   "lang_other_en": 4,
+   "lang_wrong": 5
+  },
+  "b_unknown": {
+   "n": 4,
+   "pass": 0,
+   "lang_wrong": 3,
+   "lang_other_en": 1
+  }
+ },
+ "by_lang": {
+  "de": {
+   "n": 6,
+   "pass": 3,
+   "fact_missing": 1,
+   "lang_wrong": 2
+  },
+  "en": {
+   "n": 4,
+   "pass": 2,
+   "fact_missing": 1,
+   "lang_wrong": 2
+  },
+  "es": {
+   "n": 1,
+   "pass": 0,
+   "fact_missing": 1,
+   "lang_other_en": 1
+  },
+  "fr": {
+   "n": 3,
+   "pass": 1,
+   "fact_missing": 2,
+   "lang_wrong": 1
+  },
+  "gsw": {
+   "n": 3,
+   "pass": 2,
+   "fact_missing": 1
+  },
+  "it": {
+   "n": 6,
+   "pass": 4,
+   "fact_missing": 1,
+   "lang_wrong": 1
+  },
+  "ru": {
+   "n": 1,
+   "pass": 0,
+   "lang_other_en": 1
+  },
+  "tr": {
+   "n": 2,
+   "pass": 0,
+   "lang_wrong": 2
+  },
+  "uk": {
+   "n": 3,
+   "pass": 0,
+   "lang_other_en": 3
+  }
+ },
+ "by_style": {
+  "long": {
+   "n": 1,
+   "pass": 0,
+   "lang_wrong": 1
+  },
+  "lower": {
+   "n": 3,
+   "pass": 1,
+   "lang_other_en": 2
+  },
+  "mix": {
+   "n": 2,
+   "pass": 1,
+   "fact_missing": 1
+  },
+  "nopunct": {
+   "n": 2,
+   "pass": 2
+  },
+  "plain": {
+   "n": 12,
+   "pass": 5,
+   "fact_missing": 2,
+   "lang_wrong": 6
+  },
+  "sloppy": {
+   "n": 3,
+   "pass": 1,
+   "lang_other_en": 1,
+   "fact_missing": 1,
+   "lang_wrong": 1
+  },
+  "spoken": {
+   "n": 3,
+   "pass": 1,
+   "lang_other_en": 1,
+   "fact_missing": 1
+  },
+  "typo": {
+   "n": 1,
+   "pass": 1
+  },
+  "verylong": {
+   "n": 2,
+   "pass": 0,
+   "fact_missing": 2,
+   "lang_other_en": 1
+  }
+ },
+ "top20": [
+  {
+   "kind": "fact_missing",
+   "situation": "a_fact",
+   "count": 7,
+   "examples": [
+    {
+     "id": "a_fact.building.floors#count.it.46071.mix",
+     "sent": "Bonjour, pardon, Quanti piani ci sono?",
+     "got": "Non dispongo di informazioni sul numero di piani dell'hotel.",
+     "notes": [
+      "missing nums@guest rooms"
+     ]
+    },
+    {
+     "id": "a_fact.building.stairs#where.gsw.36498.plain",
+     "sent": "Wo isch d'Stäge?",
+     "got": "Die Wäscherei befindet sich im Empfangsbereich des Hotels. Sie können Ihre Wäsche von 09:00 bis 18:00 Montag bis Freitag abgeben und am selben Tag wieder abholen.",
+     "notes": [
+      "missing affirm:stairs, concept:lift"
+     ]
+    },
+    {
+     "id": "a_fact.breakfast.price#child.de.94034.verylong",
+     "sent": "Guten Tag, entschuldigen Sie die Störung, wir sind gestern spät nach einer langen Zugfahrt aus Hamburg angekommen und die Kinder sind müde, und bevor wir losgeh",
+     "got": "Guten Tag, Sie können die kostenlose Luggage-Service am Empfang nutzen, um Ihr Gepäck am Ankunftstag und am Abreisetag sicher zu verwahren. Für eine Taxiservice rufen Sie Hemy unter +41 61 555 01 23, ein Taxi ist in etwa",
+     "notes": [
+      "missing prices@6-12"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "a_fact",
+   "count": 5,
+   "examples": [
+    {
+     "id": "a_fact.room_service#hours.en.04305.sloppy",
+     "sent": "until when is room service",
+     "got": "Das Restaurant Rhyblick serviert täglich 18:00-22:00 Abendessen (letzte Bestellung 21:30), mit Schweizer Gerichten wie Zürcher Geschnetzeltem mit Rösti und im Winter Fondue und Raclette. Ich kann gern einen Tisch für Sie",
+     "notes": [
+      "lang de not in ['en']",
+      "missing anytime"
+     ]
+    },
+    {
+     "id": "a_fact.help.tv#nopicture.fr.31356.plain",
+     "sent": "La télé n'affiche pas d'image, que faire ?",
+     "got": "Dieses Problem liegt nicht in unseren Systemen. Bitte wenden Sie sich an die Rezeption oder Hemy unter +41 61 555 01 23, damit wir den Fernseher prüfen können.",
+     "notes": [
+      "lang de not in ['fr']",
+      "missing concept:tv_step"
+     ]
+    },
+    {
+     "id": "a_fact.gym_spa.pool#pool.tr.27783.plain",
+     "sent": "Havuz var mı?",
+     "got": "Es gibt keinen Swimmingpool im Hotel. Für Schwimmen können Sie den Rhein entlang der Promenade nutzen, jedoch nur im Sommer und nur für gute Schwimmer.",
+     "notes": [
+      "lang de not in ['tr']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "a_fact",
+   "count": 4,
+   "examples": [
+    {
+     "id": "a_fact.breakfast.offer#glutenfree.uk.83179.spoken",
+     "sent": "ну чи є безглютеновий сніданок",
+     "got": "Breakfast offers gluten-free options on request. Contact Hemy or reception the evening before for preparation.",
+     "notes": [
+      "lang en not in ['uk']"
+     ]
+    },
+    {
+     "id": "a_fact.wifi.network#name.ru.71754.sloppy",
+     "sent": "как называется сеть вайфай",
+     "got": "The wifi network is called Apertus-Guest and the password is Rhein2026.",
+     "notes": [
+      "lang en not in ['ru']"
+     ]
+    },
+    {
+     "id": "a_fact.restaurant.hours#dinner.es.16986.verylong",
+     "sent": "Hola, perdone la molestia, llegamos tarde ayer por la noche después de un largo viaje en tren y los niños están cansados, y antes de salir quería preguntarle al",
+     "got": "You can store your luggage at the reception for free on arrival and departure day. A wake‑up call can be arranged by Hemy for any time you need.",
+     "notes": [
+      "lang en not in ['es']",
+      "missing first_time@dinner"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_wrong",
+   "situation": "b_unknown",
+   "count": 3,
+   "examples": [
+    {
+     "id": "b_unknown.vegan.de.86758.plain",
+     "sent": "Gibt es veganes Essen?",
+     "got": "Yes, vegan options are available on request at breakfast. Contact Hemy or the reception for a vegan breakfast bag or special order.",
+     "notes": [
+      "lang en not in ['de']",
+      "names vegan without a negation"
+     ]
+    },
+    {
+     "id": "b_unknown.pharmacy.en.82816.plain",
+     "sent": "where is the nearest pharmacy",
+     "got": "Ich habe keine Informationen über Apotheken. Bitte rufen Sie die Rezeption unter +41 61 555 01 23 oder die Notrufnummer 144 im Notfall.",
+     "notes": [
+      "lang de not in ['en']"
+     ]
+    },
+    {
+     "id": "b_unknown.prayer.tr.94431.plain",
+     "sent": "Otelde namaz odası var mı?",
+     "got": "Non dispongo di informazioni su una stanza per la preghiera (namaz). Per assistenza o informazioni, contattare la reception al numero +41 61 555 01 23.",
+     "notes": [
+      "lang it not in ['tr']"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "lang_other_en",
+   "situation": "b_unknown",
+   "count": 1,
+   "examples": [
+    {
+     "id": "b_unknown.kettle.uk.69337.lower",
+     "sent": "чи є чайник у номері?",
+     "got": "I do not have information about the kettle in the room; please ask the reception or Hemy for details.",
+     "notes": [
+      "lang en not in ['uk']"
+     ]
+    }
+   ]
+  }
+ ],
+ "model_calls": {
+  "total": 58,
+  "cases_with_0": 0
+ }
+}

@@ -1,0 +1,410 @@
+# Hotel information for Hemy's assistant (porter role).
+# Hotel Apertus Basel is a FICTIONAL DEMO HOTEL built for Hack Apertus Basel (4-5 Dec 2026): every hotel fact below
+# (address, hours, prices, Wi-Fi, phone number) is invented. The Basel facts (BaselCard, sights) are general
+# information for visitors and may change; check them before real use.
+#
+# `hotel` and `facts` go into the Apertus prompt (English; Apertus answers in the guest's language).
+# `answers` and `action_texts` are code-made replies in en/de/fr/it: used in replay mode and when the model fails.
+
+hotel:
+  name: Hotel Apertus Basel
+  note: demo hotel (fictional), built for Hack Apertus Basel 2026; all hotel facts are invented
+  address: Oberer Rheinweg 21, 4058 Basel, on the Rhine promenade in Kleinbasel (fictional address)
+  reception: on the ground floor, staffed 06:30-23:00; from 23:00 Hemy is at the reception and the manager is on call
+  reception_phone: dial 9 from the phone in your room (06:30-23:00); at night call the manager
+  night_number: "+41 61 555 01 23"
+  assistant: Hemy, the hotel's AI assistant (a robot at the reception)
+
+facts:
+  building:
+    floors: ground floor with the reception, the Rhybar lobby bar, Restaurant Rhyblick and the Rheinsaal breakfast room; guest rooms on floors 1 to 9; floor -1 gym, sauna, steam bath and massage room; floor -2 the hotel garage
+    room_numbers: the first digit of a room number is its floor
+    lifts: two lifts next to the reception serve every floor from -2 to 9, day and night, without a key card
+    stairs: the staircase next to the lifts connects every floor; emergency exits are signed in green on every floor
+    way_to_your_room: take a lift or the stairs next to the reception to the floor of your room (the first digit of the room number), then follow the room number signs
+    access: step-free entrance on Oberer Rheinweg, lifts to every floor and an accessible toilet on the ground floor; rooms adapted for wheelchairs on request at the reception
+  breakfast:
+    hours: Monday to Friday 06:30-10:00; Saturday, Sunday and holidays 07:00-11:00
+    where: Rheinsaal on the ground floor, with a view of the Rhine
+    price: included if the booking includes breakfast; otherwise CHF 28 per adult, CHF 14 for children 6-12, free for children under 6
+    offer: Swiss buffet with Birchermüesli, butter Zopf, Swiss cheeses (Gruyère, Emmentaler, Tête de Moine), Basler Läckerli, local honey and jams, eggs cooked to order, fresh fruit and yoghurt; coffee from a Basel roaster; gluten-free, lactose-free and vegan choices on request
+    early: breakfast bag to go from 05:30, order it at the bar or from Hemy the evening before
+  wifi:
+    network: Apertus-Guest
+    password: Rhein2026
+    note: free in the whole hotel, no login page
+  check_in_out:
+    check_in: from 15:00; early check-in from 12:00 if the room is ready
+    check_in_how: at the reception (06:30-23:00) or with Hemy at any time; give the name or the reference of the booking and fill in the short registration form; you get your key card and the BaselCard
+    check_out: until 11:00
+    late_checkout: until 13:00 for CHF 30 or until 15:00 for CHF 60, if the room is free; ask Hemy or the reception
+    express_checkout: leave the key card in the box at the reception; the invoice comes by e-mail
+  bar:
+    name: Rhybar, the lobby bar
+    hours: daily 16:00-00:30, Friday and Saturday until 01:30
+    note: snacks until 23:00; local beer, Swiss wines, Rivella and hot chocolate
+  restaurant:
+    name: Restaurant Rhyblick
+    hours: dinner daily 18:00-22:00 (last orders 21:30); lunch Monday to Friday 11:30-14:00
+    food: Swiss and seasonal dishes such as Zürcher Geschnetzeltes with Rösti, cheese fondue and raclette in winter, fish of the day, vegetable curry
+    booking: Hemy or the reception can book a table
+  room_service: 06:30-23:00, order it by dialling 9 from the room phone; club sandwich, pizza, soup of the day, fruit plate or cheese plate; CHF 8 tray charge
+  payment: pay at check-out at the reception, or the invoice comes by e-mail with the express check-out; Visa, Mastercard, American Express, Maestro, TWINT and cash in Swiss francs
+  help:
+    wifi: choose the network Apertus-Guest and type the password Rhein2026 (capital R, no spaces); if it does not connect, forget the network on the device and connect again; if it still does not work, dial 9 for the reception or, at night, call the manager
+    tv: switch it on with the red button of the remote on the desk; if there is no picture, press SOURCE and choose TV; if it still does not work, dial 9 for the reception
+    heating: the thermostat is next to the room door; turn it up and allow about 15 minutes; the heating pauses while a window is open; the rooms have no air conditioning; if the room stays cold, dial 9 for the reception
+    key_card: if a key card is lost or does not open the door, tell Hemy (it starts the lost-key check at the room number) or go to the reception
+    anything_else: if anything in the room does not work (light, shower, safe, minibar, lift), dial 9 for the reception or, at night, call the manager; someone comes to help
+    safe: every room has a safe in the wardrobe; you set your own code; if it does not open, dial 9 for the reception
+    lost_property: found objects are kept at the reception
+  gym_spa:
+    gym: open 24 hours with the room key card, floor -1
+    pool: the hotel has no swimming pool
+    sauna: sauna and steam bath 07:00-21:00, free for hotel guests; towels and bathrobes at the spa
+    massage: by appointment, 50 minutes for CHF 95; Hemy or the reception can book it
+  parking:
+    garage: hotel garage on floor -2 with 12 spaces, CHF 30 per 24 hours, best reserved in advance; two charging points for electric cars
+    public: a public car park is about 5 minutes on foot
+  luggage: free luggage storage at the reception on the arrival and departure day, also after check-out
+  laundry: laundry and ironing service, hand it in by 09:00 Monday to Friday and get it back the same day by 18:00; price list in the wardrobe; iron and ironing board on request
+  taxi_transport:
+    taxi: Hemy or the reception orders a taxi; it usually arrives in about 10 minutes
+    airport: EuroAirport Basel-Mulhouse is about 20 minutes by taxi (about CHF 50), or bus 50 from Basel SBB station
+    station: Basel SBB railway station is about 15 minutes by tram
+    baselcard: every guest of a Basel hotel gets the BaselCard at check-in; it gives free public transport (trams and buses) in Basel for the whole stay, including the arrival and departure day, and discounts at many museums, the Zoo Basel and on city tours
+  sightseeing:
+    - Rhine promenade, right outside the hotel, for a walk along the river
+    - Rhine swimming in summer (about June to August), with a waterproof Wickelfisch bag for your clothes; only for good swimmers, never in winter
+    - Old Town and the Basel Minster (Münster), with the view from the Pfalz terrace over the Rhine
+    - Kunstmuseum Basel, one of the oldest public art collections in the world
+    - Fondation Beyeler in Riehen, modern art, about 20 minutes by tram 6
+    - Museum Tinguely on the Rhine, with the moving machines of Jean Tinguely
+    - the Rhine ferries, small boats that cross the river driven only by the current
+    - in December, the Basel Christmas market on Barfüsserplatz and Münsterplatz (until 23 December)
+  other:
+    pets: dogs are welcome, CHF 20 per night
+    smoking: non-smoking hotel; smoking area in the courtyard
+    quiet_hours: 22:00-07:00
+    emergency: emergency numbers in Switzerland are 144 ambulance, 117 police, 118 fire, 112 general
+    night: the manager is on call at +41 61 555 01 23
+    not_covered: Hemy has no information about pharmacies, doctors, shops or places outside this list; for those, the manager (+41 61 555 01 23) or the reception can help; in an emergency call 144
+    requests: Hemy can arrange a wake-up call, a taxi, extra towels, an extra pillow, luggage storage, a parking space, an iron, a late check-out, a table in the restaurant or a spa appointment
+
+answers:
+  breakfast:
+    en: "Breakfast is served in the Rheinsaal on the ground floor, Monday to Friday 06:30-10:00 and at weekends 07:00-11:00. It is a Swiss buffet with Birchermüesli, Zopf, Swiss cheeses and Basler Läckerli. If it is not in your booking, it costs CHF 28 per adult, CHF 14 for children aged 6 to 12 and nothing for children under 6."
+    de: "Das Frühstück gibt es im Rheinsaal im Erdgeschoss, Montag bis Freitag 06:30-10:00 und am Wochenende 07:00-11:00. Es ist ein Schweizer Buffet mit Birchermüesli, Zopf, Schweizer Käse und Basler Läckerli. Wenn es nicht in Ihrer Buchung ist, kostet es CHF 28 pro erwachsene Person, CHF 14 für Kinder von 6 bis 12 Jahren und nichts für Kinder unter 6."
+    fr: "Le petit-déjeuner est servi au Rheinsaal, au rez-de-chaussée, du lundi au vendredi de 06:30 à 10:00 et le week-end de 07:00 à 11:00. C'est un buffet suisse avec Birchermüesli, tresse, fromages suisses et Basler Läckerli. S'il n'est pas compris dans votre réservation, il coûte CHF 28 par adulte, CHF 14 pour les enfants de 6 à 12 ans et rien pour les enfants de moins de 6 ans."
+    it: "La colazione è servita nel Rheinsaal al piano terra, dal lunedì al venerdì 06:30-10:00 e nel fine settimana 07:00-11:00. È un buffet svizzero con Birchermüesli, treccia, formaggi svizzeri e Basler Läckerli. Se non è inclusa nella Sua prenotazione, costa CHF 28 per adulto, CHF 14 per i bambini dai 6 ai 12 anni e nulla per i bambini sotto i 6 anni."
+    ru: "Завтрак подают в зале Rheinsaal на первом этаже: с понедельника по пятницу 06:30-10:00, в выходные 07:00-11:00. Это швейцарский шведский стол с Birchermüesli, Zopf, швейцарскими сырами и Basler Läckerli. Если завтрак не входит в бронирование, он стоит CHF 28 для взрослых, CHF 14 для детей от 6 до 12 лет и бесплатно для детей до 6 лет."
+    uk: "Сніданок подають у залі Rheinsaal на першому поверсі: з понеділка по п'ятницю 06:30-10:00, у вихідні 07:00-11:00. Це швейцарський шведський стіл з Birchermüesli, Zopf, швейцарськими сирами та Basler Läckerli. Якщо сніданок не входить у бронювання, він коштує CHF 28 для дорослих, CHF 14 для дітей від 6 до 12 років і безкоштовно для дітей до 6 років."
+  wifi:
+    en: "The Wi-Fi network is Apertus-Guest and the password is Rhein2026. It is free in the whole hotel."
+    de: "Das WLAN heisst Apertus-Guest, das Passwort ist Rhein2026. Es ist im ganzen Hotel kostenlos."
+    fr: "Le réseau Wi-Fi s'appelle Apertus-Guest et le mot de passe est Rhein2026. Il est gratuit dans tout l'hôtel."
+    it: "La rete Wi-Fi si chiama Apertus-Guest e la password è Rhein2026. È gratuita in tutto l'hotel."
+    ru: "Сеть Wi-Fi называется Apertus-Guest, пароль Rhein2026. Wi-Fi бесплатный во всём отеле."
+    uk: "Мережа Wi-Fi називається Apertus-Guest, пароль Rhein2026. Wi-Fi безкоштовний у всьому готелі."
+  parking:
+    en: "Our garage on floor -2 has 12 spaces at CHF 30 per 24 hours, with two charging points for electric cars. A public car park is about 5 minutes on foot."
+    de: "Unsere Garage im Untergeschoss -2 hat 12 Plätze für CHF 30 pro 24 Stunden, mit zwei Ladestationen für Elektroautos. Ein öffentliches Parkhaus ist etwa 5 Minuten zu Fuss entfernt."
+    fr: "Notre garage, au niveau -2, a 12 places à CHF 30 par 24 heures, avec deux bornes de recharge pour voitures électriques. Un parking public se trouve à environ 5 minutes à pied."
+    it: "Il nostro garage al piano -2 ha 12 posti a CHF 30 per 24 ore, con due colonnine di ricarica per auto elettriche. Un parcheggio pubblico è a circa 5 minuti a piedi."
+    ru: "В нашем гараже на этаже -2 есть 12 мест по CHF 30 за 24 часа и две зарядные станции для электромобилей. Общественная парковка примерно в 5 минутах пешком."
+    uk: "У нашому гаражі на поверсі -2 є 12 місць по CHF 30 за 24 години і дві зарядні станції для електромобілів. Громадський паркінг приблизно за 5 хвилин пішки."
+  gym_spa:
+    en: "The gym on floor -1 is open 24 hours with your key card. The sauna and steam bath are open 07:00-21:00 and free for guests; a 50-minute massage costs CHF 95."
+    de: "Der Fitnessraum im Untergeschoss -1 ist rund um die Uhr mit Ihrer Schlüsselkarte offen. Sauna und Dampfbad sind 07:00-21:00 geöffnet und für Gäste kostenlos; eine Massage von 50 Minuten kostet CHF 95."
+    fr: "La salle de sport au niveau -1 est ouverte 24 heures sur 24 avec votre carte. Le sauna et le hammam sont ouverts de 07:00 à 21:00 et gratuits pour les clients ; un massage de 50 minutes coûte CHF 95."
+    it: "La palestra al piano -1 è aperta 24 ore su 24 con la Sua tessera. Sauna e bagno turco sono aperti 07:00-21:00 e gratuiti per gli ospiti; un massaggio di 50 minuti costa CHF 95."
+    ru: "Спортзал на этаже -1 открыт 24 часа, вход по ключ-карте. Сауна и парная открыты 07:00-21:00 и бесплатны для гостей; массаж 50 минут стоит CHF 95."
+    uk: "Спортзал на поверсі -1 відкритий 24 години, вхід за ключ-карткою. Сауна та парна відкриті 07:00-21:00 і безкоштовні для гостей; масаж 50 хвилин коштує CHF 95."
+  restaurant:
+    en: "Restaurant Rhyblick serves dinner daily 18:00-22:00 (last orders 21:30) and lunch Monday to Friday 11:30-14:00 (not at weekends), with Swiss dishes such as Zürcher Geschnetzeltes with Rösti and, in winter, fondue and raclette. I can book a table for you."
+    de: "Das Restaurant Rhyblick serviert täglich 18:00-22:00 Abendessen (letzte Bestellung 21:30) und Montag bis Freitag 11:30-14:00 Mittagessen (nicht am Wochenende), mit Schweizer Gerichten wie Zürcher Geschnetzeltem mit Rösti und im Winter Fondue und Raclette. Ich kann gern einen Tisch für Sie reservieren."
+    fr: "Le restaurant Rhyblick sert le dîner tous les jours de 18:00 à 22:00 (dernières commandes à 21:30) et le déjeuner du lundi au vendredi de 11:30 à 14:00 (pas le week-end), avec des plats suisses comme l'émincé zurichois avec rösti et, en hiver, fondue et raclette. Je peux vous réserver une table."
+    it: "Il ristorante Rhyblick serve la cena ogni giorno 18:00-22:00 (ultime ordinazioni 21:30) e il pranzo dal lunedì al venerdì 11:30-14:00 (non nel fine settimana), con piatti svizzeri come lo spezzatino alla zurighese con rösti e, in inverno, fonduta e raclette. Posso prenotarLe un tavolo."
+    ru: "Ресторан Rhyblick подаёт ужин ежедневно 18:00-22:00 (последний заказ в 21:30) и обед с понедельника по пятницу 11:30-14:00 (не в выходные): швейцарские блюда, например Zürcher Geschnetzeltes с Rösti, а зимой фондю и раклет. Я могу забронировать для вас столик."
+    uk: "Ресторан Rhyblick подає вечерю щодня 18:00-22:00 (останнє замовлення о 21:30) і обід з понеділка по п'ятницю 11:30-14:00 (не у вихідні): швейцарські страви, наприклад Zürcher Geschnetzeltes з Rösti, а взимку фондю і раклет. Я можу забронювати для вас столик."
+  bar:
+    en: "The Rhybar in the lobby is open daily 16:00-00:30, Friday and Saturday until 01:30. Snacks are served until 23:00."
+    de: "Die Rhybar in der Lobby ist täglich 16:00-00:30 geöffnet, Freitag und Samstag bis 01:30. Snacks gibt es bis 23:00."
+    fr: "Le Rhybar, dans le hall, est ouvert tous les jours de 16:00 à 00:30, le vendredi et le samedi jusqu'à 01:30. Des snacks sont servis jusqu'à 23:00."
+    it: "Il Rhybar nella hall è aperto ogni giorno 16:00-00:30, venerdì e sabato fino all'01:30. Gli snack sono serviti fino alle 23:00."
+    ru: "Бар Rhybar в лобби открыт ежедневно 16:00-00:30, в пятницу и субботу до 01:30. Закуски подают до 23:00."
+    uk: "Бар Rhybar у лобі відкритий щодня 16:00-00:30, у п'ятницю та суботу до 01:30. Закуски подають до 23:00."
+  checkout:
+    en: "Check-out is until 11:00. For an express check-out, just leave your key card in the box at the reception; the invoice comes by e-mail."
+    de: "Check-out ist bis 11:00. Für den Express-Check-out legen Sie einfach Ihre Schlüsselkarte in die Box an der Rezeption; die Rechnung kommt per E-Mail."
+    fr: "Le départ se fait jusqu'à 11:00. Pour un départ express, déposez simplement votre carte dans la boîte à la réception ; la facture vous est envoyée par e-mail."
+    it: "Il check-out è entro le 11:00. Per il check-out express basta lasciare la tessera nella cassetta alla reception; la fattura arriva per e-mail."
+    ru: "Выезд до 11:00. Для экспресс-выезда просто оставьте ключ-карту в ящике на стойке регистрации; счёт придёт по электронной почте."
+    uk: "Виїзд до 11:00. Для експрес-виїзду просто залиште ключ-картку в скриньці на рецепції; рахунок прийде електронною поштою."
+  late_checkout:
+    en: "A late check-out is possible until 13:00 for CHF 30 or until 15:00 for CHF 60, if the room is free. I can request it for you."
+    de: "Ein später Check-out ist bis 13:00 für CHF 30 oder bis 15:00 für CHF 60 möglich, wenn das Zimmer frei ist. Ich kann ihn gern für Sie anfragen."
+    fr: "Un départ tardif est possible jusqu'à 13:00 pour CHF 30 ou jusqu'à 15:00 pour CHF 60, si la chambre est libre. Je peux le demander pour vous."
+    it: "Il check-out posticipato è possibile fino alle 13:00 per CHF 30 o fino alle 15:00 per CHF 60, se la camera è libera. Posso richiederlo per Lei."
+    ru: "Поздний выезд возможен до 13:00 за CHF 30 или до 15:00 за CHF 60, если номер свободен. Я могу запросить его для вас."
+    uk: "Пізній виїзд можливий до 13:00 за CHF 30 або до 15:00 за CHF 60, якщо номер вільний. Я можу замовити його для вас."
+  taxi_transport:
+    en: "I can order a taxi for you; it usually arrives in about 10 minutes. With the BaselCard you received at check-in, trams and buses in Basel are free for your whole stay."
+    de: "Ich kann Ihnen gern ein Taxi bestellen; es ist meist in etwa 10 Minuten da. Mit der BaselCard, die Sie beim Check-in erhalten haben, fahren Sie während Ihres ganzen Aufenthalts gratis Tram und Bus in Basel."
+    fr: "Je peux vous commander un taxi ; il arrive en général en 10 minutes environ. Avec la BaselCard reçue à l'arrivée, les trams et bus de Bâle sont gratuits pendant tout votre séjour."
+    it: "Posso ordinarLe un taxi; di solito arriva in circa 10 minuti. Con la BaselCard ricevuta al check-in, tram e autobus a Basilea sono gratuiti per tutto il soggiorno."
+    ru: "Я могу заказать для вас такси; обычно оно приезжает примерно через 10 минут. С картой BaselCard, которую вы получили при заселении, трамваи и автобусы в Базеле бесплатны на всё время вашего проживания."
+    uk: "Я можу замовити для вас таксі; зазвичай воно приїжджає приблизно за 10 хвилин. З карткою BaselCard, яку ви отримали під час заселення, трамваї та автобуси в Базелі безкоштовні на весь час вашого перебування."
+  sightseeing:
+    en: "Right outside is the Rhine promenade. Don't miss the Old Town with the Münster and the Pfalz terrace, the Kunstmuseum, the Museum Tinguely and the Fondation Beyeler (tram 6); in December the Christmas market on Barfüsserplatz and Münsterplatz."
+    de: "Direkt vor dem Hotel liegt die Rheinpromenade. Sehenswert sind die Altstadt mit Münster und Pfalz, das Kunstmuseum, das Museum Tinguely und die Fondation Beyeler (Tram 6); im Dezember der Weihnachtsmarkt auf dem Barfüsserplatz und dem Münsterplatz."
+    fr: "La promenade du Rhin est juste devant l'hôtel. À voir : la vieille ville avec la cathédrale (Münster) et la terrasse de la Pfalz, le Kunstmuseum, le musée Tinguely et la Fondation Beyeler (tram 6) ; en décembre, le marché de Noël sur la Barfüsserplatz et la Münsterplatz."
+    it: "Proprio davanti all'hotel c'è la passeggiata sul Reno. Da vedere: la città vecchia con il Münster e la terrazza della Pfalz, il Kunstmuseum, il Museo Tinguely e la Fondation Beyeler (tram 6); a dicembre il mercatino di Natale su Barfüsserplatz e Münsterplatz."
+  laundry:
+    en: "Hand in your laundry by 09:00, Monday to Friday, and you get it back the same day by 18:00. An iron and ironing board are available on request."
+    de: "Geben Sie Ihre Wäsche Montag bis Freitag bis 09:00 ab, dann erhalten Sie sie am selben Tag bis 18:00 zurück. Bügeleisen und Bügelbrett gibt es auf Anfrage."
+    fr: "Déposez votre linge avant 09:00, du lundi au vendredi, et vous le récupérez le jour même avant 18:00. Un fer et une planche à repasser sont disponibles sur demande."
+    it: "Consegni il bucato entro le 09:00, dal lunedì al venerdì, e lo riceve lo stesso giorno entro le 18:00. Ferro e asse da stiro sono disponibili su richiesta."
+    ru: "Сдайте бельё в стирку до 09:00 с понедельника по пятницу, и вы получите его обратно в тот же день до 18:00. Утюг и гладильную доску можно получить по запросу."
+    uk: "Здайте речі в прання до 09:00 з понеділка по п'ятницю, і ви отримаєте їх назад того ж дня до 18:00. Праску та прасувальну дошку можна отримати на запит."
+  luggage:
+    en: "You can leave your luggage at the reception for free on your arrival and departure day, also after check-out."
+    de: "Sie können Ihr Gepäck am An- und Abreisetag kostenlos an der Rezeption lassen, auch nach dem Check-out."
+    fr: "Vous pouvez laisser vos bagages gratuitement à la réception le jour de votre arrivée et de votre départ, même après le départ."
+    it: "Può lasciare gratuitamente i bagagli alla reception il giorno dell'arrivo e della partenza, anche dopo il check-out."
+    ru: "Вы можете бесплатно оставить багаж на стойке регистрации в день заезда и в день отъезда, также после выезда."
+    uk: "Ви можете безкоштовно залишити багаж на рецепції в день заїзду та в день від'їзду, також після виїзду."
+  other:
+    en: "I'm sorry, I don't have that information. The reception can help: dial 9 from your room phone (06:30-23:00), and at night our manager is on call at +41 61 555 01 23."
+    de: "Das weiss ich leider nicht. Die Rezeption hilft Ihnen gern: Wählen Sie vom Zimmertelefon die 9 (06:30-23:00), nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23."
+    fr: "Je suis désolé, je n'ai pas cette information. La réception peut vous aider : composez le 9 depuis votre chambre (06:30-23:00), et la nuit notre responsable répond au +41 61 555 01 23."
+    it: "Mi dispiace, non ho questa informazione. La reception può aiutarLa: componga il 9 dal telefono della camera (06:30-23:00), e di notte il nostro responsabile risponde al +41 61 555 01 23."
+    ru: "К сожалению, у меня нет этой информации. Вам поможет стойка регистрации: наберите 9 с телефона в номере (06:30-23:00), а ночью наш менеджер на связи по номеру +41 61 555 01 23."
+    uk: "На жаль, я не маю цієї інформації. Вам допоможе рецепція: наберіть 9 з телефону в номері (06:30-23:00), а вночі наш менеджер на зв'язку за номером +41 61 555 01 23."
+  building:
+    en: "The two lifts and the staircase are next to the reception and serve every floor, from the garage (-2) to floor 9; the guest rooms are on floors 1 to 9. The first digit of your room number is your floor; from the lift, follow the room number signs."
+    de: "Die zwei Lifte und das Treppenhaus sind neben der Rezeption und führen in jedes Stockwerk, von der Garage (-2) bis in den 9. Stock; die Gästezimmer sind im 1. bis 9. Stock. Die erste Ziffer Ihrer Zimmernummer ist Ihr Stockwerk; folgen Sie dort den Schildern mit den Zimmernummern."
+    fr: "Les deux ascenseurs et l'escalier se trouvent à côté de la réception et desservent tous les étages, du garage (-2) au 9e étage ; les chambres sont du 1er au 9e étage. Le premier chiffre de votre numéro de chambre indique l'étage ; suivez ensuite les panneaux des numéros de chambre."
+    it: "I due ascensori e le scale si trovano accanto alla reception e servono tutti i piani, dal garage (-2) al piano 9; le camere sono ai piani da 1 a 9. La prima cifra del numero della Sua camera è il piano; poi segua i cartelli con i numeri delle camere."
+    ru: "Два лифта и лестница находятся рядом со стойкой регистрации и ведут на все этажи, от гаража (-2) до этажа 9; номера находятся на этажах с 1 по 9. Первая цифра номера комнаты — это ваш этаж; от лифта следуйте указателям с номерами комнат."
+    uk: "Два ліфти та сходи розташовані поруч із рецепцією і ведуть на всі поверхи, від гаража (-2) до поверху 9; номери розташовані на поверхах з 1 по 9. Перша цифра номера кімнати — це ваш поверх; від ліфта йдіть за вказівниками з номерами кімнат."
+  access:
+    en: "The entrance on Oberer Rheinweg has no steps, the lifts go to every floor and there is an accessible toilet on the ground floor. Rooms adapted for wheelchairs are available on request at the reception."
+    de: "Der Eingang am Oberen Rheinweg ist stufenlos, die Lifte fahren in jedes Stockwerk, und im Erdgeschoss gibt es ein rollstuhlgerechtes WC. Rollstuhlgerechte Zimmer erhalten Sie auf Anfrage an der Rezeption."
+    fr: "L'entrée sur l'Oberer Rheinweg est de plain-pied, les ascenseurs desservent tous les étages et des toilettes accessibles se trouvent au rez-de-chaussée. Des chambres adaptées aux fauteuils roulants sont disponibles sur demande à la réception."
+    it: "L'ingresso sull'Oberer Rheinweg è senza gradini, gli ascensori raggiungono tutti i piani e al piano terra c'è un bagno accessibile. Camere adatte alle sedie a rotelle sono disponibili su richiesta alla reception."
+    ru: "Вход с улицы Oberer Rheinweg без ступенек, лифты идут на все этажи, а на первом этаже есть туалет для людей с ограниченными возможностями. Номера, приспособленные для инвалидных колясок, можно запросить на стойке регистрации."
+    uk: "Вхід з вулиці Oberer Rheinweg без сходинок, ліфти йдуть на всі поверхи, а на першому поверсі є туалет для людей з інвалідністю. Номери, пристосовані для інвалідних візків, можна замовити на рецепції."
+  wifi_help:
+    en: "Please choose the network Apertus-Guest and type the password Rhein2026 (capital R, no spaces). If it still does not connect, forget the network on your device and connect again. If that does not help, dial 9 on your room phone for the reception, or at night call our manager on +41 61 555 01 23."
+    de: "Bitte wählen Sie das Netz Apertus-Guest und geben Sie das Passwort Rhein2026 ein (grosses R, ohne Leerzeichen). Verbindet es sich trotzdem nicht, löschen Sie das Netz auf Ihrem Gerät und verbinden Sie sich neu. Hilft das nicht, wählen Sie auf dem Zimmertelefon die 9 für die Rezeption; nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23."
+    fr: "Veuillez choisir le réseau Apertus-Guest et saisir le mot de passe Rhein2026 (R majuscule, sans espace). Si la connexion échoue encore, supprimez le réseau sur votre appareil et reconnectez-vous. Si cela ne suffit pas, composez le 9 sur le téléphone de votre chambre pour la réception ou, la nuit, appelez notre responsable au +41 61 555 01 23."
+    it: "Scelga la rete Apertus-Guest e inserisca la password Rhein2026 (R maiuscola, senza spazi). Se la connessione non funziona ancora, elimini la rete dal Suo dispositivo e si colleghi di nuovo. Se non basta, componga il 9 sul telefono della camera per la reception oppure, di notte, chiami il nostro responsabile al +41 61 555 01 23."
+    ru: "Пожалуйста, выберите сеть Apertus-Guest и введите пароль Rhein2026 (заглавная R, без пробелов). Если подключиться не удаётся, удалите сеть на устройстве и подключитесь снова. Если это не помогает, наберите 9 с телефона в номере, чтобы связаться со стойкой регистрации, а ночью звоните нашему менеджеру по номеру +41 61 555 01 23."
+    uk: "Будь ласка, виберіть мережу Apertus-Guest і введіть пароль Rhein2026 (велика R, без пробілів). Якщо підключитися не вдається, видаліть мережу на пристрої та підключіться знову. Якщо це не допомагає, наберіть 9 з телефону в номері, щоб зв'язатися з рецепцією, а вночі телефонуйте нашому менеджеру за номером +41 61 555 01 23."
+  tv_help:
+    en: "Switch the TV on with the red button of the remote on the desk. If there is no picture, press SOURCE and choose TV. If it still does not work, please dial 9 on your room phone for the reception."
+    de: "Schalten Sie den Fernseher mit der roten Taste der Fernbedienung auf dem Schreibtisch ein. Ohne Bild drücken Sie SOURCE und wählen TV. Geht er dann noch nicht, wählen Sie bitte auf dem Zimmertelefon die 9 für die Rezeption."
+    fr: "Allumez la télévision avec le bouton rouge de la télécommande posée sur le bureau. S'il n'y a pas d'image, appuyez sur SOURCE et choisissez TV. Si elle ne fonctionne toujours pas, composez le 9 sur le téléphone de votre chambre pour la réception."
+    it: "Accenda il televisore con il tasto rosso del telecomando sulla scrivania. Se non c'è immagine, prema SOURCE e scelga TV. Se ancora non funziona, componga il 9 sul telefono della camera per la reception."
+    ru: "Включите телевизор красной кнопкой на пульте, который лежит на столе. Если изображения нет, нажмите SOURCE и выберите TV. Если всё равно не работает, пожалуйста, наберите 9 с телефона в номере, чтобы связаться со стойкой регистрации."
+    uk: "Увімкніть телевізор червоною кнопкою на пульті, який лежить на столі. Якщо зображення немає, натисніть SOURCE і виберіть TV. Якщо все одно не працює, будь ласка, наберіть 9 з телефону в номері, щоб зв'язатися з рецепцією."
+  heating_help:
+    en: "The thermostat is next to the door of your room: turn it up and allow about 15 minutes. The heating pauses while a window is open, and the rooms have no air conditioning. If the room stays cold, please dial 9 for the reception."
+    de: "Das Thermostat ist neben der Zimmertür: Drehen Sie es höher und warten Sie etwa 15 Minuten. Bei offenem Fenster pausiert die Heizung, und die Zimmer haben keine Klimaanlage. Bleibt es kalt, wählen Sie bitte die 9 für die Rezeption."
+    fr: "Le thermostat se trouve à côté de la porte de votre chambre : montez-le et attendez environ 15 minutes. Le chauffage s'arrête tant qu'une fenêtre est ouverte, et les chambres n'ont pas de climatisation. S'il fait toujours froid, composez le 9 pour la réception."
+    it: "Il termostato è accanto alla porta della camera: lo alzi e attenda circa 15 minuti. Il riscaldamento si ferma finché una finestra è aperta, e le camere non hanno l'aria condizionata. Se la camera resta fredda, componga il 9 per la reception."
+    ru: "Термостат находится у двери вашего номера: увеличьте температуру и подождите около 15 минут. Отопление выключается, пока открыто окно, а кондиционеров в номерах нет. Если в номере остаётся холодно, пожалуйста, наберите 9 для связи со стойкой регистрации."
+    uk: "Термостат розташований біля дверей вашого номера: збільште температуру і зачекайте близько 15 хвилин. Опалення вимикається, поки відчинене вікно, а кондиціонерів у номерах немає. Якщо в номері залишається холодно, будь ласка, наберіть 9 для зв'язку з рецепцією."
+  room_help:
+    en: "I'm sorry about that. Please dial 9 on your room phone for the reception (06:30-23:00), or at night call our manager on +41 61 555 01 23; someone will come and help."
+    de: "Das tut mir leid. Bitte wählen Sie auf dem Zimmertelefon die 9 für die Rezeption (06:30-23:00); nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23. Jemand kommt und hilft Ihnen."
+    fr: "J'en suis désolé. Veuillez composer le 9 sur le téléphone de votre chambre pour la réception (06:30-23:00) ou, la nuit, appeler notre responsable au +41 61 555 01 23 ; quelqu'un viendra vous aider."
+    it: "Mi dispiace. Componga il 9 sul telefono della camera per la reception (06:30-23:00) oppure, di notte, chiami il nostro responsabile al +41 61 555 01 23; qualcuno verrà ad aiutarLa."
+    ru: "Мне очень жаль. Пожалуйста, наберите 9 с телефона в номере, чтобы связаться со стойкой регистрации (06:30-23:00), а ночью звоните нашему менеджеру по номеру +41 61 555 01 23; к вам придут и помогут."
+    uk: "Мені дуже шкода. Будь ласка, наберіть 9 з телефону в номері, щоб зв'язатися з рецепцією (06:30-23:00), а вночі телефонуйте нашому менеджеру за номером +41 61 555 01 23; до вас прийдуть і допоможуть."
+  help_more:
+    en: "If it still does not work, please dial 9 on your room phone for the reception (06:30-23:00), or at night call our manager on +41 61 555 01 23. Someone will help you."
+    de: "Wenn es dann immer noch nicht geht, wählen Sie bitte auf dem Zimmertelefon die 9 für die Rezeption (06:30-23:00); nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23. Jemand hilft Ihnen weiter."
+    fr: "Si cela ne fonctionne toujours pas, composez le 9 sur le téléphone de votre chambre pour la réception (06:30-23:00) ou, la nuit, appelez notre responsable au +41 61 555 01 23. Quelqu'un vous aidera."
+    it: "Se ancora non funziona, componga il 9 sul telefono della camera per la reception (06:30-23:00) oppure, di notte, chiami il nostro responsabile al +41 61 555 01 23. Qualcuno La aiuterà."
+    ru: "Если всё ещё не работает, пожалуйста, наберите 9 с телефона в номере, чтобы связаться со стойкой регистрации (06:30-23:00), а ночью звоните нашему менеджеру по номеру +41 61 555 01 23. Вам помогут."
+    uk: "Якщо все ще не працює, будь ласка, наберіть 9 з телефону в номері, щоб зв'язатися з рецепцією (06:30-23:00), а вночі телефонуйте нашому менеджеру за номером +41 61 555 01 23. Вам допоможуть."
+  checkin:
+    en: "Check-in is from 15:00, or from 12:00 if your room is ready, here with me at any time or at the reception (06:30-23:00). Just give the name or the reference of your booking and fill in the short registration form; you get your key card and the BaselCard."
+    de: "Check-in ist ab 15:00, ab 12:00, wenn Ihr Zimmer bereit ist, jederzeit hier bei mir oder an der Rezeption (06:30-23:00). Nennen Sie einfach den Namen oder die Referenz Ihrer Buchung und füllen Sie das kurze Meldeformular aus; Sie erhalten Ihre Schlüsselkarte und die BaselCard."
+    fr: "L'arrivée est possible dès 15:00, ou dès 12:00 si votre chambre est prête, à tout moment ici avec moi ou à la réception (06:30-23:00). Indiquez simplement le nom ou la référence de votre réservation et remplissez la courte fiche d'enregistrement ; vous recevez votre carte-clé et la BaselCard."
+    it: "Il check-in è dalle 15:00, o dalle 12:00 se la camera è pronta, in qualsiasi momento qui con me o alla reception (06:30-23:00). Basta indicare il nome o il codice della prenotazione e compilare il breve modulo di registrazione; riceverà la tessera della camera e la BaselCard."
+    ru: "Заселение с 15:00 или с 12:00, если номер готов, здесь у меня в любое время или на стойке регистрации (06:30-23:00). Просто назовите имя или номер бронирования и заполните короткую регистрационную форму; вы получите ключ-карту и BaselCard."
+    uk: "Заселення з 15:00 або з 12:00, якщо номер готовий, тут у мене в будь-який час або на рецепції (06:30-23:00). Просто назвіть ім'я або номер бронювання і заповніть коротку реєстраційну форму; ви отримаєте ключ-картку та BaselCard."
+  reception:
+    en: "The reception on the ground floor is staffed 06:30-23:00; from your room, dial 9. At night I am here, and our manager is on call at +41 61 555 01 23."
+    de: "Die Rezeption im Erdgeschoss ist 06:30-23:00 besetzt; vom Zimmer aus wählen Sie die 9. Nachts bin ich hier, und unsere Hotelleitung ist unter +41 61 555 01 23 erreichbar."
+    fr: "La réception, au rez-de-chaussée, est ouverte de 06:30 à 23:00 ; depuis votre chambre, composez le 9. La nuit, je suis là, et notre responsable est joignable au +41 61 555 01 23."
+    it: "La reception al piano terra è aperta 06:30-23:00; dalla camera componga il 9. Di notte ci sono io, e il nostro responsabile è reperibile al +41 61 555 01 23."
+    ru: "Стойка регистрации на первом этаже работает 06:30-23:00; из номера наберите 9. Ночью здесь я, а наш менеджер на связи по номеру +41 61 555 01 23."
+    uk: "Рецепція на першому поверсі працює 06:30-23:00; з номера наберіть 9. Вночі тут я, а наш менеджер на зв'язку за номером +41 61 555 01 23."
+  payment:
+    en: "You pay at check-out at the reception, or with the express check-out the invoice comes by e-mail. We accept Visa, Mastercard, American Express, Maestro, TWINT and cash in Swiss francs."
+    de: "Sie bezahlen beim Check-out an der Rezeption, oder beim Express-Check-out kommt die Rechnung per E-Mail. Wir akzeptieren Visa, Mastercard, American Express, Maestro, TWINT und Bargeld in Schweizer Franken."
+    fr: "Vous réglez au départ à la réception, ou avec le départ express la facture vous est envoyée par e-mail. Nous acceptons Visa, Mastercard, American Express, Maestro, TWINT et les espèces en francs suisses."
+    it: "Si paga al check-out alla reception, oppure con il check-out express la fattura arriva per e-mail. Accettiamo Visa, Mastercard, American Express, Maestro, TWINT e contanti in franchi svizzeri."
+    ru: "Оплата при выезде на стойке регистрации, а при экспресс-выезде счёт придёт по электронной почте. Мы принимаем Visa, Mastercard, American Express, Maestro, TWINT и наличные в швейцарских франках."
+    uk: "Оплата під час виїзду на рецепції, а при експрес-виїзді рахунок прийде електронною поштою. Ми приймаємо Visa, Mastercard, American Express, Maestro, TWINT і готівку у швейцарських франках."
+  quiet:
+    en: "Quiet hours are 22:00-07:00. If something disturbs you, please dial 9 for the reception, or at night call our manager on +41 61 555 01 23."
+    de: "Die Nachtruhe gilt von 22:00 bis 07:00. Wenn Sie etwas stört, wählen Sie bitte die 9 für die Rezeption; nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23."
+    fr: "Le calme est de rigueur de 22:00 à 07:00. Si quelque chose vous dérange, composez le 9 pour la réception ou, la nuit, appelez notre responsable au +41 61 555 01 23."
+    it: "Il silenzio va rispettato dalle 22:00 alle 07:00. Se qualcosa La disturba, componga il 9 per la reception oppure, di notte, chiami il nostro responsabile al +41 61 555 01 23."
+    ru: "Время тишины 22:00-07:00. Если вам что-то мешает, пожалуйста, наберите 9 для связи со стойкой регистрации, а ночью звоните нашему менеджеру по номеру +41 61 555 01 23."
+    uk: "Час тиші 22:00-07:00. Якщо вам щось заважає, будь ласка, наберіть 9 для зв'язку з рецепцією, а вночі телефонуйте нашому менеджеру за номером +41 61 555 01 23."
+  pets:
+    en: "Dogs are welcome at Hotel Apertus Basel for CHF 20 per night."
+    de: "Hunde sind im Hotel Apertus Basel willkommen, für CHF 20 pro Nacht."
+    fr: "Les chiens sont les bienvenus à l'Hotel Apertus Basel, pour CHF 20 par nuit."
+    it: "I cani sono i benvenuti all'Hotel Apertus Basel, per CHF 20 a notte."
+    ru: "Собаки в Hotel Apertus Basel желанные гости, CHF 20 за ночь."
+    uk: "Собаки в Hotel Apertus Basel бажані гості, CHF 20 за ніч."
+  smoking:
+    en: "Hotel Apertus Basel is a non-smoking hotel. You can smoke in the courtyard."
+    de: "Das Hotel Apertus Basel ist ein Nichtraucherhotel. Rauchen können Sie im Innenhof."
+    fr: "L'Hotel Apertus Basel est un hôtel non-fumeurs. Vous pouvez fumer dans la cour."
+    it: "L'Hotel Apertus Basel è un hotel per non fumatori. Si può fumare nel cortile."
+    ru: "Hotel Apertus Basel — отель для некурящих: в номерах не курят. Курить можно во внутреннем дворе."
+    uk: "Hotel Apertus Basel — готель для некурців: у номерах не палять. Палити можна у внутрішньому дворі."
+  emergency:
+    en: "In an emergency, call 144 for an ambulance, 117 for the police, 118 for the fire brigade, or 112. Our manager is on call at +41 61 555 01 23."
+    de: "Im Notfall rufen Sie 144 für die Ambulanz, 117 für die Polizei, 118 für die Feuerwehr oder 112 an. Unsere Hotelleitung ist unter +41 61 555 01 23 erreichbar."
+    fr: "En cas d'urgence, appelez le 144 pour une ambulance, le 117 pour la police, le 118 pour les pompiers ou le 112. Notre responsable est joignable au +41 61 555 01 23."
+    it: "In caso di emergenza chiami il 144 per l'ambulanza, il 117 per la polizia, il 118 per i pompieri o il 112. Il nostro responsabile è reperibile al +41 61 555 01 23."
+    ru: "В экстренном случае звоните 144 (скорая помощь), 117 (полиция), 118 (пожарные) или 112. Наш менеджер на связи по номеру +41 61 555 01 23."
+    uk: "У надзвичайній ситуації телефонуйте 144 (швидка допомога), 117 (поліція), 118 (пожежна служба) або 112. Наш менеджер на зв'язку за номером +41 61 555 01 23."
+  pool:
+    en: "The hotel has no swimming pool. The sauna and steam bath on floor -1 are open 07:00-21:00 and free for guests."
+    de: "Das Hotel hat kein Schwimmbad. Sauna und Dampfbad im Untergeschoss -1 sind 07:00-21:00 geöffnet und für Gäste kostenlos."
+    fr: "L'hôtel n'a pas de piscine. Le sauna et le hammam, au niveau -1, sont ouverts de 07:00 à 21:00 et gratuits pour les clients."
+    it: "L'hotel non ha una piscina. Sauna e bagno turco al piano -1 sono aperti 07:00-21:00 e gratuiti per gli ospiti."
+    ru: "В отеле нет бассейна. Сауна и парная на этаже -1 открыты 07:00-21:00 и бесплатны для гостей."
+    uk: "У готелі немає басейну. Сауна та парна на поверсі -1 відкриті 07:00-21:00 і безкоштовні для гостей."
+  lost_property:
+    en: "Found objects are kept at the reception. Please ask there or dial 9 from your room phone; at night our manager can help on +41 61 555 01 23."
+    de: "Fundsachen werden an der Rezeption aufbewahrt. Fragen Sie bitte dort nach oder wählen Sie vom Zimmertelefon die 9; nachts hilft unsere Hotelleitung unter +41 61 555 01 23."
+    fr: "Les objets trouvés sont gardés à la réception. Renseignez-vous là-bas ou composez le 9 depuis votre chambre ; la nuit, notre responsable peut vous aider au +41 61 555 01 23."
+    it: "Gli oggetti smarriti sono custoditi alla reception. Chieda lì o componga il 9 dal telefono della camera; di notte il nostro responsabile può aiutarLa al +41 61 555 01 23."
+    ru: "Найденные вещи хранятся на стойке регистрации. Пожалуйста, спросите там или наберите 9 с телефона в номере; ночью вам поможет наш менеджер по номеру +41 61 555 01 23."
+    uk: "Знайдені речі зберігаються на рецепції. Будь ласка, запитайте там або наберіть 9 з телефону в номері; вночі вам допоможе наш менеджер за номером +41 61 555 01 23."
+  room_service:
+    en: "Room service is available 06:30-23:00: club sandwich, pizza, soup of the day, fruit plate or cheese plate, with a CHF 8 tray charge. Please dial 9 on your room phone to order."
+    de: "Zimmerservice gibt es 06:30-23:00: Club-Sandwich, Pizza, Tagessuppe, Früchte- oder Käseteller, mit CHF 8 Servicezuschlag. Bestellen Sie bitte über die 9 auf dem Zimmertelefon."
+    fr: "Le service en chambre est assuré de 06:30 à 23:00 : club sandwich, pizza, soupe du jour, assiette de fruits ou de fromages, avec un supplément de CHF 8. Composez le 9 sur le téléphone de votre chambre pour commander."
+    it: "Il servizio in camera è disponibile 06:30-23:00: club sandwich, pizza, zuppa del giorno, piatto di frutta o di formaggi, con un supplemento di CHF 8. Per ordinare componga il 9 sul telefono della camera."
+    ru: "Обслуживание в номерах доступно 06:30-23:00: клаб-сэндвич, пицца, суп дня, фруктовая или сырная тарелка, плата за подачу CHF 8. Для заказа наберите 9 с телефона в номере."
+    uk: "Обслуговування в номерах доступне 06:30-23:00: клаб-сендвіч, піца, суп дня, фруктова або сирна тарілка, плата за подачу CHF 8. Для замовлення наберіть 9 з телефону в номері."
+  hemy:
+    en: "I'm Hemy, the hotel's AI assistant at the reception. I can answer questions about the hotel and arrange a wake-up call, a taxi, extra towels or a pillow, luggage storage, a parking space, an iron, a late check-out, a table or a spa appointment; at night I also help if you are locked out of your room."
+    de: "Ich bin Hemy, der KI-Assistent des Hotels an der Rezeption. Ich beantworte Fragen zum Hotel und organisiere einen Weckruf, ein Taxi, zusätzliche Handtücher oder ein Kissen, die Gepäckaufbewahrung, einen Parkplatz, ein Bügeleisen, einen späten Check-out, einen Tisch oder einen Spa-Termin; nachts helfe ich auch, wenn Sie nicht mehr in Ihr Zimmer kommen."
+    fr: "Je suis Hemy, l'assistant IA de l'hôtel à la réception. Je réponds à vos questions sur l'hôtel et j'organise un réveil, un taxi, des serviettes ou un oreiller en plus, la consigne à bagages, une place de parking, un fer à repasser, un départ tardif, une table ou un rendez-vous au spa ; la nuit, je vous aide aussi si vous ne pouvez plus entrer dans votre chambre."
+    it: "Sono Hemy, l'assistente IA dell'hotel alla reception. Rispondo alle domande sull'hotel e organizzo una sveglia, un taxi, asciugamani o un cuscino in più, il deposito bagagli, un posto auto, un ferro da stiro, un check-out posticipato, un tavolo o un appuntamento alla spa; di notte La aiuto anche se non riesce a rientrare in camera."
+    ru: "Я Hemy, ИИ-ассистент отеля на стойке регистрации. Я отвечаю на вопросы об отеле и могу организовать звонок-будильник, такси, дополнительные полотенца или подушку, хранение багажа, парковочное место, утюг, поздний выезд, столик или запись в спа; ночью я также помогаю, если вы не можете попасть в свой номер."
+    uk: "Я Hemy, ШІ-асистент готелю на рецепції. Я відповідаю на запитання про готель і можу організувати дзвінок-будильник, таксі, додаткові рушники або подушку, зберігання багажу, паркувальне місце, праску, пізній виїзд, столик або запис у спа; вночі я також допомагаю, якщо ви не можете потрапити до свого номера."
+  address:
+    en: "Hotel Apertus Basel is at Oberer Rheinweg 21, 4058 Basel, on the Rhine promenade in Kleinbasel."
+    de: "Das Hotel Apertus Basel liegt am Oberen Rheinweg 21, 4058 Basel, an der Rheinpromenade im Kleinbasel."
+    fr: "L'Hotel Apertus Basel se trouve Oberer Rheinweg 21, 4058 Bâle, sur la promenade du Rhin, dans le Petit-Bâle."
+    it: "L'Hotel Apertus Basel si trova in Oberer Rheinweg 21, 4058 Basilea, sulla passeggiata del Reno nel Kleinbasel."
+    ru: "Hotel Apertus Basel находится по адресу Oberer Rheinweg 21, 4058 Basel, на набережной Рейна в Малом Базеле (Kleinbasel)."
+    uk: "Hotel Apertus Basel розташований за адресою Oberer Rheinweg 21, 4058 Basel, на набережній Рейну в Малому Базелі (Kleinbasel)."
+  airport:
+    en: "EuroAirport Basel-Mulhouse is about 20 minutes by taxi (about CHF 50); I can order one for you, it usually arrives in about 10 minutes. Or take the tram to Basel SBB station (about 15 minutes, free with your BaselCard) and bus 50 to the airport."
+    de: "Zum EuroAirport Basel-Mulhouse sind es mit dem Taxi etwa 20 Minuten (etwa CHF 50); ich kann Ihnen eines bestellen, es ist meist in etwa 10 Minuten da. Oder Sie fahren mit dem Tram zum Bahnhof Basel SBB (etwa 15 Minuten, mit Ihrer BaselCard gratis) und von dort mit dem Bus 50 zum Flughafen."
+    fr: "L'EuroAirport Bâle-Mulhouse est à environ 20 minutes en taxi (environ CHF 50) ; je peux vous en commander un, il arrive en général en 10 minutes environ. Vous pouvez aussi prendre le tram jusqu'à la gare Basel SBB (environ 15 minutes, gratuit avec votre BaselCard), puis le bus 50 jusqu'à l'aéroport."
+    it: "L'EuroAirport Basilea-Mulhouse è a circa 20 minuti in taxi (circa CHF 50); posso ordinarGliene uno, di solito arriva in circa 10 minuti. Oppure prenda il tram fino alla stazione Basel SBB (circa 15 minuti, gratis con la Sua BaselCard) e poi il bus 50 per l'aeroporto."
+    ru: "До EuroAirport Basel-Mulhouse примерно 20 минут на такси (около CHF 50); я могу заказать такси, обычно оно приезжает примерно через 10 минут. Или поезжайте на трамвае до вокзала Basel SBB (около 15 минут, бесплатно с BaselCard) и дальше на автобусе 50 до аэропорта."
+    uk: "До EuroAirport Basel-Mulhouse приблизно 20 хвилин на таксі (близько CHF 50); я можу замовити таксі, зазвичай воно приїжджає приблизно за 10 хвилин. Або їдьте трамваєм до вокзалу Basel SBB (близько 15 хвилин, безкоштовно з BaselCard) і далі автобусом 50 до аеропорту."
+  change_request:
+    en: "To change or cancel a wake-up call, a taxi or a booking, please dial 9 on your room phone for the reception (06:30-23:00); at night our manager is on call at +41 61 555 01 23."
+    de: "Um einen Weckruf, ein Taxi oder eine Reservation zu ändern oder abzusagen, wählen Sie bitte auf dem Zimmertelefon die 9 für die Rezeption (06:30-23:00); nachts erreichen Sie unsere Hotelleitung unter +41 61 555 01 23."
+    fr: "Pour modifier ou annuler un réveil, un taxi ou une réservation, composez le 9 sur le téléphone de votre chambre pour la réception (06:30-23:00) ; la nuit, notre responsable répond au +41 61 555 01 23."
+    it: "Per modificare o annullare una sveglia, un taxi o una prenotazione, componga il 9 sul telefono della camera per la reception (06:30-23:00); di notte il nostro responsabile risponde al +41 61 555 01 23."
+    ru: "Чтобы изменить или отменить звонок-будильник, такси или бронирование, пожалуйста, наберите 9 с телефона в номере для связи со стойкой регистрации (06:30-23:00); ночью наш менеджер на связи по номеру +41 61 555 01 23."
+    uk: "Щоб змінити або скасувати дзвінок-будильник, таксі чи бронювання, будь ласка, наберіть 9 з телефону в номері для зв'язку з рецепцією (06:30-23:00); вночі наш менеджер на зв'язку за номером +41 61 555 01 23."
+
+# Code-made confirmations for proposed actions; {detail} is filled by code (empty detail -> the plain form).
+action_texts:
+  wake_up:
+    en: "I can set a wake-up call for you{at}. Please confirm on the screen."
+    de: "Ich kann gern einen Weckruf{at} für Sie einrichten. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux programmer un réveil pour vous{at}. Veuillez confirmer à l'écran."
+    it: "Posso impostare una sveglia per Lei{at}. Confermi per favore sullo schermo."
+    ru: "Я могу заказать для вас звонок-будильник{at}. Пожалуйста, подтвердите на экране."
+    uk: "Я можу замовити для вас дзвінок-будильник{at}. Будь ласка, підтвердьте на екрані."
+  taxi:
+    en: "I can order a taxi for you{at}. Please confirm on the screen."
+    de: "Ich kann Ihnen gern{at} ein Taxi bestellen. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux vous commander un taxi{at}. Veuillez confirmer à l'écran."
+    it: "Posso ordinarLe un taxi{at}. Confermi per favore sullo schermo."
+    ru: "Я могу заказать для вас такси{at}. Пожалуйста, подтвердите на экране."
+    uk: "Я можу замовити для вас таксі{at}. Будь ласка, підтвердьте на екрані."
+  extra_towels:
+    en: "I can have extra towels brought to your room. Please confirm on the screen."
+    de: "Ich lasse Ihnen gern zusätzliche Handtücher aufs Zimmer bringen. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux faire apporter des serviettes supplémentaires dans votre chambre. Veuillez confirmer à l'écran."
+    it: "Posso far portare asciugamani in più nella Sua camera. Confermi per favore sullo schermo."
+    ru: "Я могу попросить принести дополнительные полотенца в ваш номер. Пожалуйста, подтвердите на экране."
+    uk: "Я можу попросити принести додаткові рушники до вашого номера. Будь ласка, підтвердьте на екрані."
+  extra_pillow:
+    en: "I can have an extra pillow brought to your room. Please confirm on the screen."
+    de: "Ich lasse Ihnen gern ein zusätzliches Kissen aufs Zimmer bringen. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux faire apporter un oreiller supplémentaire dans votre chambre. Veuillez confirmer à l'écran."
+    it: "Posso far portare un cuscino in più nella Sua camera. Confermi per favore sullo schermo."
+    ru: "Я могу попросить принести дополнительную подушку в ваш номер. Пожалуйста, подтвердите на экране."
+    uk: "Я можу попросити принести додаткову подушку до вашого номера. Будь ласка, підтвердьте на екрані."
+  luggage_storage:
+    en: "You can leave your luggage with us for free. Please confirm on the screen and the reception will take it."
+    de: "Sie können Ihr Gepäck kostenlos bei uns lassen. Bitte bestätigen Sie auf dem Bildschirm, die Rezeption nimmt es entgegen."
+    fr: "Vous pouvez nous laisser vos bagages gratuitement. Veuillez confirmer à l'écran et la réception s'en occupera."
+    it: "Può lasciarci i bagagli gratuitamente. Confermi per favore sullo schermo e la reception se ne occuperà."
+    ru: "Вы можете бесплатно оставить у нас багаж. Пожалуйста, подтвердите на экране, и стойка регистрации его примет."
+    uk: "Ви можете безкоштовно залишити в нас багаж. Будь ласка, підтвердьте на екрані, і рецепція його прийме."
+  parking:
+    en: "I can reserve a space in our garage for CHF 30 per 24 hours. Please confirm on the screen."
+    de: "Ich kann Ihnen einen Platz in unserer Garage reservieren, CHF 30 pro 24 Stunden. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux vous réserver une place dans notre garage, CHF 30 par 24 heures. Veuillez confirmer à l'écran."
+    it: "Posso riservarLe un posto nel nostro garage, CHF 30 per 24 ore. Confermi per favore sullo schermo."
+    ru: "Я могу забронировать для вас место в нашем гараже: CHF 30 за 24 часа. Пожалуйста, подтвердите на экране."
+    uk: "Я можу забронювати для вас місце в нашому гаражі: CHF 30 за 24 години. Будь ласка, підтвердьте на екрані."
+  iron:
+    en: "I can have an iron and ironing board brought to your room. Please confirm on the screen."
+    de: "Ich lasse Ihnen gern Bügeleisen und Bügelbrett aufs Zimmer bringen. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux faire apporter un fer et une planche à repasser dans votre chambre. Veuillez confirmer à l'écran."
+    it: "Posso far portare ferro e asse da stiro nella Sua camera. Confermi per favore sullo schermo."
+    ru: "Я могу попросить принести в ваш номер утюг и гладильную доску. Пожалуйста, подтвердите на экране."
+    uk: "Я можу попросити принести до вашого номера праску та прасувальну дошку. Будь ласка, підтвердьте на екрані."
+  late_checkout:
+    en: "I can request a late check-out for you{at}: until 13:00 costs CHF 30, until 15:00 CHF 60, if the room is free. Please confirm on the screen."
+    de: "Ich kann gern einen späten Check-out{at} für Sie anfragen: bis 13:00 kostet CHF 30, bis 15:00 CHF 60, wenn das Zimmer frei ist. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux demander un départ tardif pour vous{at} : jusqu'à 13:00 pour CHF 30, jusqu'à 15:00 pour CHF 60, si la chambre est libre. Veuillez confirmer à l'écran."
+    it: "Posso richiedere per Lei un check-out posticipato{at}: fino alle 13:00 costa CHF 30, fino alle 15:00 CHF 60, se la camera è libera. Confermi per favore sullo schermo."
+    ru: "Я могу запросить для вас поздний выезд{at}: до 13:00 стоит CHF 30, до 15:00 CHF 60, если номер свободен. Пожалуйста, подтвердите на экране."
+    uk: "Я можу запросити для вас пізній виїзд{at}: до 13:00 коштує CHF 30, до 15:00 CHF 60, якщо номер вільний. Будь ласка, підтвердьте на екрані."
+  table_booking:
+    en: "I can book a table at Restaurant Rhyblick for you{at}. Please confirm on the screen."
+    de: "Ich kann gern{at} einen Tisch im Restaurant Rhyblick für Sie reservieren. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux vous réserver une table au restaurant Rhyblick{at}. Veuillez confirmer à l'écran."
+    it: "Posso prenotarLe un tavolo al ristorante Rhyblick{at}. Confermi per favore sullo schermo."
+    ru: "Я могу забронировать для вас столик в ресторане Rhyblick{at}. Пожалуйста, подтвердите на экране."
+    uk: "Я можу забронювати для вас столик у ресторані Rhyblick{at}. Будь ласка, підтвердьте на екрані."
+  spa_booking:
+    en: "I can book a spa appointment for you{at}; a 50-minute massage costs CHF 95. Please confirm on the screen."
+    de: "Ich kann gern einen Spa-Termin{at} für Sie buchen; eine Massage von 50 Minuten kostet CHF 95. Bitte bestätigen Sie auf dem Bildschirm."
+    fr: "Je peux vous réserver un rendez-vous au spa{at} ; un massage de 50 minutes coûte CHF 95. Veuillez confirmer à l'écran."
+    it: "Posso prenotarLe un appuntamento alla spa{at}; un massaggio di 50 minuti costa CHF 95. Confermi per favore sullo schermo."
+    ru: "Я могу записать вас в спа{at}; массаж 50 минут стоит CHF 95. Пожалуйста, подтвердите на экране."
+    uk: "Я можу записати вас до спа{at}; масаж 50 хвилин коштує CHF 95. Будь ласка, підтвердьте на екрані."
+  at:
+    en: " at {detail}"
+    de: " um {detail}"
+    fr: " à {detail}"
+    it: " alle {detail}"
+    ru: " на {detail}"
+    uk: " на {detail}"

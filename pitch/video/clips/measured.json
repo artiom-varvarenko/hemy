@@ -1,0 +1,99 @@
+{
+ "ok": true,
+ "clip": "measured",
+ "marks": {
+  "s7-measured": 0.529
+ },
+ "end": 17.432,
+ "notes": [],
+ "errors": [],
+ "shot_at": "2026-12-05T11:09:29.944Z",
+ "anim": [
+  {
+   "t": 0.03,
+   "on": [
+    "hm-state-idle"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 0.93,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 1.73,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking",
+    "hm-play-point-right"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 3.53,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 7.95,
+   "on": [
+    "hm-state-idle"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 8.13,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 12.95,
+   "on": [
+    "hm-state-idle"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 13.13,
+   "on": [
+    "hm-state-idle",
+    "hm-speaking"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 13.33,
+   "on": [
+    "hm-speaking",
+    "hm-state-reassure"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 16.33,
+   "on": [
+    "hm-speaking",
+    "hm-state-listen"
+   ],
+   "where": "card"
+  },
+  {
+   "t": 16.85,
+   "on": [
+    "hm-state-listen"
+   ],
+   "where": "card"
+  }
+ ],
+ "apertus": []
+}

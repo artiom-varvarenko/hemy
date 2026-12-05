@@ -1,0 +1,8 @@
+{
+ "base_url": "http://127.0.0.1:18091/v1",
+ "model": "apertus",
+ "generations": 104,
+ "started": "2026-12-05T07:42:23+01:00",
+ "ended": "2026-12-05T07:44:23+01:00",
+ "source": "written by hand at Sat 08:06 (second recount, finding 3) for the 07:42 run, which stored no URL: bin/avc_A.sh passed --base-url http://127.0.0.1:18091/v1; logs/avc-A.log line 3 and src/data/eval/sat/live_timeline.jsonl (alone_vs_code_one_message at column A) show the same. Later runs of alone_vs_code.py --a-single write this file themselves."
+}

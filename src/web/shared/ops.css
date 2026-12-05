@@ -1,0 +1,134 @@
+/* Hemy ops pages (desk, staff, audience, door, privacy): shared base.
+   Colours, type, space and motion come ONLY from tokens.css variables (values change when the design lands).
+   Chrome 106-safe: no nesting, no color-mix(), no dvh. Motion: transform and opacity only. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: var(--f-text);
+  font-size: var(--fs-2);
+  line-height: 1.35;
+  color: var(--c-ink);
+  background: var(--c-ground);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--c-focus); outline-offset: 2px; }
+
+/* type: four sizes on ops pages (fs-1 small print, fs-2 body, fs-4 headings and numbers, fs-6 the hero number) */
+.o-display { font-family: var(--f-display); letter-spacing: -0.02em; line-height: 1.05; font-weight: 700; }
+.o-small { font-size: var(--fs-1); }
+.o-soft { color: var(--c-ink-soft); }
+.o-num { font-variant-numeric: tabular-nums; }
+
+/* buttons */
+.o-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: 56px; padding: 0 var(--s-5);
+  border: 2px solid var(--c-line); border-radius: var(--r-2);
+  background: var(--c-ground); color: var(--c-ink);
+  font-weight: 600; line-height: 1.1; text-align: center;
+  transition: transform var(--d-fast) var(--e-out), opacity var(--d-fast) linear;
+  touch-action: manipulation; user-select: none; -webkit-user-select: none;
+}
+.o-btn:active { transform: scale(.97); }
+.o-btn[disabled] { opacity: .4; cursor: default; transform: none; }
+.o-btn-field { background: var(--c-field); border-color: var(--c-field); color: var(--c-field-ink); }
+.o-btn-accent { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-field-ink); }
+.o-btn-quiet { background: transparent; border-color: transparent; }
+.o-btn[aria-pressed="true"] { background: var(--c-field); border-color: var(--c-field); color: var(--c-field-ink); }
+
+/* inputs */
+.o-input {
+  width: 100%; min-height: 56px; padding: 0 var(--s-4);
+  border: 2px solid var(--c-line); border-radius: var(--r-1);
+  background: var(--c-ground); color: var(--c-ink);
+}
+.o-input::placeholder { color: var(--c-ink-soft); opacity: 1; }
+
+/* segmented choice: one row of equal buttons */
+.o-seg { display: flex; gap: var(--s-2); }
+.o-seg > button { flex: 1 1 0; min-width: 0; }
+
+/* the connection strip: shown only when the server cannot be reached */
+.o-offline {
+  position: fixed; left: 0; right: 0; top: 0; z-index: 50;
+  padding: var(--s-2) var(--s-5);
+  background: var(--c-stop); color: var(--c-field-ink);
+  font-size: var(--fs-1); font-weight: 600;
+  transform: translateY(-100%); visibility: hidden;
+  transition: transform var(--d-mid) var(--e-out), visibility 0s linear var(--d-mid);
+}
+.o-offline.is-on { transform: none; visibility: visible; transition: transform var(--d-mid) var(--e-out); }
+
+/* "a guest is waiting at Hemy" (desk and staff): stays until someone taps it */
+/* In the page's flow, the first element of <body>: it pushes the header down instead of covering it (regression
+   finding 1 of docs/night/INPUTS.md). On /desk it stays at the top while the page scrolls; on /staff the night calls
+   panel scrolls with the page (it can be taller than a phone's screen). */
+.o-handover { position: -webkit-sticky; position: sticky; top: 0; z-index: 60; display: none; }
+.o-handover.is-on { display: block; }
+.o-handover-full { position: relative; }
+.o-handover-row {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-4);
+  padding: var(--s-3) var(--s-5);
+  background: var(--c-stop); color: var(--c-field-ink);
+  font-size: var(--fs-2); font-weight: 700;
+  border-bottom: 1px solid rgba(255, 255, 255, .35);
+}
+.o-handover-text { min-width: 0; }
+.o-handover-btns { display: flex; flex-wrap: wrap; gap: var(--s-2); flex: none; }
+.o-handover-link { color: inherit; text-decoration: underline; }
+
+/* the night calls panel on /staff (HEMY_NIGHT_CALL=on): one card per open call; usable at 390 px */
+.o-calls { background: var(--c-ink); color: var(--c-ground); padding: var(--s-4) var(--s-5) var(--s-5); }
+.o-calls-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-3); }
+.o-calls-h { margin: 0; font-size: var(--fs-4); font-family: var(--f-display); }
+.o-call {
+  background: var(--c-ground); color: var(--c-ink);
+  border-radius: var(--r-2); padding: var(--s-4); margin-top: var(--s-3);
+  max-width: 1100px;
+}
+.o-call-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-2) var(--s-4); }
+.o-call-room { font-size: var(--fs-4); font-weight: 700; }
+.o-call-who { font-weight: 600; }
+.o-call-state { margin-left: auto; padding: 2px 10px; border-radius: 999px; border: 2px solid var(--c-line); font-size: var(--fs-1); font-weight: 700; white-space: nowrap; }
+.o-call-st-calling { background: var(--c-stop); border-color: var(--c-stop); color: var(--c-field-ink); }
+.o-call-facts { margin: var(--s-2) 0 0; color: var(--c-ink-soft); }
+.o-call-here { color: var(--c-ok); font-weight: 700; }
+.o-call-gone { color: var(--c-stop); font-weight: 700; }
+.o-call-trace { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: var(--s-2); }
+.o-call-trace span { white-space: nowrap; }
+.o-call-warn {
+  margin: var(--s-3) 0 0; padding: var(--s-2) var(--s-3);
+  border-left: 6px solid var(--c-warn); background: var(--c-surface); font-weight: 700;
+}
+.o-call-btns { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+.o-call-btns > .o-btn { flex: 1 1 160px; }
+.o-call-key.is-arm { background: var(--c-warn); border-color: var(--c-warn); color: var(--c-ink); }
+.o-call-why { margin: var(--s-2) 0 0; color: var(--c-ink-soft); }
+.o-call-note { margin: var(--s-2) 0 0; font-weight: 600; }
+.o-call-note.is-bad { color: var(--c-stop); }
+.o-call-past { margin: var(--s-2) 0 0; opacity: .9; }
+@media (max-width: 600px) {
+  .o-handover-row { flex-wrap: wrap; padding: var(--s-3); }
+  .o-calls { padding: var(--s-3); }
+  .o-call { padding: var(--s-3); }
+  .o-call-btns > .o-btn { flex: 1 1 100%; }
+}
+
+/* mock badge (only with ?mock=1) */
+.o-mock {
+  position: fixed; left: 12px; bottom: 12px; z-index: 9999;
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--c-ink); color: var(--c-ground);
+  font: 600 13px/1.4 var(--f-text); opacity: .75; pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}

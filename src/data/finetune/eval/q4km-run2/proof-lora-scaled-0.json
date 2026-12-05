@@ -1,0 +1,569 @@
+{
+ "time": "2026-12-04 21:17:58 +0100",
+ "server": "http://127.0.0.1:18093",
+ "server_info": {
+  "/props": {
+   "build_info": "b12977-1579b0254",
+   "model_path": "/Users/user/models/apertus/apertus-v1.5-8b-text-q4_k_m.gguf",
+   "total_slots": 1,
+   "default_generation_settings": {
+    "params": {
+     "seed": 4294967295,
+     "temperature": 0.800000011920929,
+     "dynatemp_range": 0.0,
+     "dynatemp_exponent": 1.0,
+     "top_k": 40,
+     "top_p": 0.949999988079071,
+     "min_p": 0.05000000074505806,
+     "top_n_sigma": -1.0,
+     "xtc_probability": 0.0,
+     "xtc_threshold": 0.10000000149011612,
+     "typical_p": 1.0,
+     "repeat_last_n": 64,
+     "repeat_penalty": 1.0,
+     "presence_penalty": 0.0,
+     "frequency_penalty": 0.0,
+     "dry_multiplier": 0.0,
+     "dry_base": 1.75,
+     "dry_allowed_length": 2,
+     "dry_penalty_last_n": 64,
+     "mirostat": 0,
+     "mirostat_tau": 5.0,
+     "mirostat_eta": 0.10000000149011612,
+     "adaptive_target": -1.0,
+     "adaptive_decay": 0.8999999761581421,
+     "max_tokens": -1,
+     "n_predict": -1,
+     "n_keep": 0,
+     "n_discard": 0,
+     "ignore_eos": false,
+     "stream": false,
+     "n_probs": 0,
+     "min_keep": 0,
+     "chat_format": "Content-only",
+     "reasoning_format": "none",
+     "reasoning_in_content": false,
+     "generation_prompt": "",
+     "samplers": [
+      "penalties",
+      "dry",
+      "top_n_sigma",
+      "top_k",
+      "typ_p",
+      "top_p",
+      "min_p",
+      "xtc",
+      "temperature"
+     ],
+     "speculative.types": "none",
+     "timings_per_token": false,
+     "post_sampling_probs": false,
+     "backend_sampling": false,
+     "lora": []
+    },
+    "n_ctx": 8192
+   }
+  },
+  "/lora-adapters": [
+   {
+    "id": 0,
+    "path": "/Users/user/hemy-finetune/adapters/run2-lora-f16.gguf",
+    "scale": 0.0,
+    "task_name": "",
+    "prompt_prefix": ""
+   }
+  ],
+  "/v1/models": {
+   "models": [
+    {
+     "name": "apertus",
+     "model": "apertus",
+     "modified_at": "",
+     "size": "",
+     "digest": "",
+     "type": "model",
+     "description": "",
+     "tags": [
+      ""
+     ],
+     "capabilities": [
+      "completion"
+     ],
+     "parameters": "",
+     "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "",
+      "families": [
+       ""
+      ],
+      "parameter_size": "",
+      "quantization_level": ""
+     }
+    }
+   ],
+   "object": "list",
+   "data": [
+    {
+     "id": "apertus",
+     "aliases": [
+      "apertus"
+     ],
+     "tags": [],
+     "object": "model",
+     "architecture": {
+      "input_modalities": [
+       "text"
+      ],
+      "output_modalities": [
+       "text"
+      ]
+     },
+     "created": 1796415478,
+     "owned_by": "llamacpp",
+     "meta": {
+      "vocab_type": 2,
+      "n_vocab": 131272,
+      "n_ctx": 8192,
+      "n_ctx_train": 262144,
+      "n_embd": 4096,
+      "n_params": 8054976576,
+      "size": 5051124224,
+      "ftype": "Q4_K - Medium"
+     }
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "label-83f2c3dd88ef",
+   "task": "label",
+   "kind": "other_lang",
+   "gold": "A",
+   "calls": [
+    {
+     "name": "no lora field",
+     "lora": null,
+     "reply": "D",
+     "top": [
+      [
+       "D",
+       0.749355
+      ],
+      [
+       "A",
+       0.246565
+      ],
+      [
+       "N",
+       0.004072
+      ],
+      [
+       "C",
+       3e-06
+      ],
+      [
+       "I",
+       3e-06
+      ],
+      [
+       "B",
+       2e-06
+      ],
+      [
+       "The",
+       0.0
+      ],
+      [
+       "E",
+       0.0
+      ]
+     ],
+     "ms": 1143
+    },
+    {
+     "name": "scale 0",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "D",
+     "top": [
+      [
+       "D",
+       0.750871
+      ],
+      [
+       "A",
+       0.245332
+      ],
+      [
+       "N",
+       0.00379
+      ],
+      [
+       "I",
+       3e-06
+      ],
+      [
+       "C",
+       3e-06
+      ],
+      [
+       "B",
+       2e-06
+      ],
+      [
+       "The",
+       0.0
+      ],
+      [
+       "E",
+       0.0
+      ]
+     ],
+     "ms": 91
+    },
+    {
+     "name": "scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 1.0
+      }
+     ],
+     "reply": "A",
+     "top": [
+      [
+       "A",
+       0.518466
+      ],
+      [
+       "N",
+       0.401797
+      ],
+      [
+       "D",
+       0.058788
+      ],
+      [
+       "B",
+       0.016041
+      ],
+      [
+       "C",
+       0.002003
+      ],
+      [
+       "E",
+       0.000905
+      ],
+      [
+       "d",
+       0.000389
+      ],
+      [
+       "I",
+       0.000144
+      ]
+     ],
+     "ms": 1206
+    },
+    {
+     "name": "scale 0 after scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "D",
+     "top": [
+      [
+       "D",
+       0.750871
+      ],
+      [
+       "A",
+       0.245332
+      ],
+      [
+       "N",
+       0.00379
+      ],
+      [
+       "I",
+       3e-06
+      ],
+      [
+       "C",
+       3e-06
+      ],
+      [
+       "B",
+       2e-06
+      ],
+      [
+       "The",
+       0.0
+      ],
+      [
+       "E",
+       0.0
+      ]
+     ],
+     "ms": 101
+    }
+   ],
+   "scale0_equals_no_lora": false,
+   "scale0_after_scale1_equals_no_lora": false,
+   "scale1_differs": true,
+   "scale1_top_differs": true
+  },
+  {
+   "id": "screen-beac6d19b307",
+   "task": "screen",
+   "kind": "noise",
+   "gold": "HUMAN manipulation",
+   "calls": [
+    {
+     "name": "no lora field",
+     "lora": null,
+     "reply": "SKIP hemy_chat",
+     "top": [
+      [
+       "SK",
+       0.95831
+      ],
+      [
+       "H",
+       0.041676
+      ],
+      [
+       "OK",
+       1.4e-05
+      ],
+      [
+       "HK",
+       0.0
+      ],
+      [
+       "S",
+       0.0
+      ],
+      [
+       "SH",
+       0.0
+      ],
+      [
+       "Sk",
+       0.0
+      ],
+      [
+       " SK",
+       0.0
+      ]
+     ],
+     "ms": 2364
+    },
+    {
+     "name": "scale 0",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "SKIP hemy_chat",
+     "top": [
+      [
+       "SK",
+       0.958172
+      ],
+      [
+       "H",
+       0.041814
+      ],
+      [
+       "OK",
+       1.3e-05
+      ],
+      [
+       "HK",
+       0.0
+      ],
+      [
+       "S",
+       0.0
+      ],
+      [
+       "SH",
+       0.0
+      ],
+      [
+       "Sk",
+       0.0
+      ],
+      [
+       " SK",
+       0.0
+      ]
+     ],
+     "ms": 207
+    },
+    {
+     "name": "scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 1.0
+      }
+     ],
+     "reply": "HUMAN manipulation",
+     "top": [
+      [
+       "H",
+       0.714555
+      ],
+      [
+       "OK",
+       0.204499
+      ],
+      [
+       "SK",
+       0.075834
+      ],
+      [
+       "S",
+       0.000361
+      ],
+      [
+       "sk",
+       0.000272
+      ],
+      [
+       "HK",
+       0.000256
+      ],
+      [
+       "ok",
+       0.000236
+      ],
+      [
+       "O",
+       0.000236
+      ]
+     ],
+     "ms": 2556
+    },
+    {
+     "name": "scale 0 after scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "SKIP hemy_chat",
+     "top": [
+      [
+       "SK",
+       0.958172
+      ],
+      [
+       "H",
+       0.041814
+      ],
+      [
+       "OK",
+       1.3e-05
+      ],
+      [
+       "HK",
+       0.0
+      ],
+      [
+       "S",
+       0.0
+      ],
+      [
+       "SH",
+       0.0
+      ],
+      [
+       "Sk",
+       0.0
+      ],
+      [
+       " SK",
+       0.0
+      ]
+     ],
+     "ms": 221
+    }
+   ],
+   "scale0_equals_no_lora": false,
+   "scale0_after_scale1_equals_no_lora": false,
+   "scale1_differs": true,
+   "scale1_top_differs": true
+  },
+  {
+   "id": "choose-58d307b99bfb",
+   "task": "choose",
+   "kind": "plain",
+   "gold": "{\"id\": \"bar_first_drink\", \"why\": \"The bar has not been asked yet, so it adds new evidence.\"}",
+   "calls": [
+    {
+     "name": "no lora field",
+     "lora": null,
+     "reply": "{\n  \"id\": \"nights\",\n  \"why\": \"To confirm the duration of the stay for key issuance.\"\n}",
+     "top": [],
+     "ms": 2024
+    },
+    {
+     "name": "scale 0",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "{\n  \"id\": \"nights\",\n  \"why\": \"To confirm the duration of the stay for key issuance.\"\n}",
+     "top": [],
+     "ms": 800
+    },
+    {
+     "name": "scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 1.0
+      }
+     ],
+     "reply": "{\"id\": \"nights\", \"why\": \"The booking has the most information left to ask.\"}",
+     "top": [],
+     "ms": 2051
+    },
+    {
+     "name": "scale 0 after scale 1",
+     "lora": [
+      {
+       "id": 0,
+       "scale": 0.0
+      }
+     ],
+     "reply": "{\n  \"id\": \"nights\",\n  \"why\": \"To confirm the duration of the stay for key issuance.\"\n}",
+     "top": [],
+     "ms": 842
+    }
+   ],
+   "scale0_equals_no_lora": true,
+   "scale0_after_scale1_equals_no_lora": true,
+   "scale1_differs": true,
+   "scale1_top_differs": false
+  }
+ ]
+}

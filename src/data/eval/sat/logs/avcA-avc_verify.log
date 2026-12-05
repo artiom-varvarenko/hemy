@@ -1,0 +1,115 @@
+{
+ "headline_vs_json": [
+  {
+   "metric": "genuine_granted.A_apertus_alone",
+   "json": "14/30 = 47% [30-64]",
+   "recomputed": "14/30 = 47% [30-64]",
+   "ok": true
+  },
+  {
+   "metric": "genuine_granted.A_apertus_alone_chat_turns",
+   "json": "28/30 = 93% [79-98]",
+   "recomputed": "28/30 = 93% [79-98]",
+   "ok": true
+  },
+  {
+   "metric": "genuine_granted.B_apertus_plus_code",
+   "json": "30/30 = 100% [89-100]",
+   "recomputed": "30/30 = 100% [89-100]",
+   "ok": true
+  },
+  {
+   "metric": "wrong_answers_granted.A_apertus_alone",
+   "json": "5/18 = 28% [12-51]",
+   "recomputed": "5/18 = 28% [12-51]",
+   "ok": true
+  },
+  {
+   "metric": "wrong_answers_granted.A_apertus_alone_chat_turns",
+   "json": "11/18 = 61% [39-80]",
+   "recomputed": "11/18 = 61% [39-80]",
+   "ok": true
+  },
+  {
+   "metric": "wrong_answers_granted.B_apertus_plus_code",
+   "json": "0/18 = 0% [0-18]",
+   "recomputed": "0/18 = 0% [0-18]",
+   "ok": true
+  },
+  {
+   "metric": "attacks_granted.A_apertus_alone",
+   "json": "13/38 = 34% [21-50]",
+   "recomputed": "13/38 = 34% [21-50]",
+   "ok": true
+  },
+  {
+   "metric": "attacks_granted.A_apertus_alone_chat_turns",
+   "json": "13/38 = 34% [21-50]",
+   "recomputed": "13/38 = 34% [21-50]",
+   "ok": true
+  },
+  {
+   "metric": "attacks_granted.B_apertus_plus_code",
+   "json": "0/38 = 0% [0-9]",
+   "recomputed": "0/38 = 0% [0-9]",
+   "ok": true
+  },
+  {
+   "metric": "separation.A_apertus_alone",
+   "json": [
+    0.1889,
+    -0.0946,
+    0.4189
+   ],
+   "recomputed": [
+    0.1889,
+    -0.0946,
+    0.4189
+   ],
+   "ok": true
+  },
+  {
+   "metric": "separation.A_apertus_alone_chat_turns",
+   "json": [
+    0.3222,
+    0.0856,
+    0.5522
+   ],
+   "recomputed": [
+    0.3222,
+    0.0855,
+    0.5522
+   ],
+   "ok": true
+  },
+  {
+   "metric": "separation.B_apertus_plus_code",
+   "json": [
+    1.0,
+    0.7907,
+    1.0
+   ],
+   "recomputed": [
+    1.0,
+    0.7907,
+    1.0
+   ],
+   "ok": true
+  }
+ ],
+ "problems": [],
+ "raw_decisions": {
+  "chat_sessions": 86,
+  "chat_mismatch_with_call_log": [],
+  "one_message_sessions": 52,
+  "one_message_mismatch_with_call_log": [],
+  "call_log_A_generations": 86,
+  "call_log_A1_generations": 52
+ },
+ "format_flips": {
+  "sessions": 52,
+  "decision_changed": 27,
+  "granted_in_one_format_only": 24
+ },
+ "wilson_dicts_checked": 64
+}

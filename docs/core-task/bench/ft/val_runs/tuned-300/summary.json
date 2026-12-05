@@ -1,0 +1,194 @@
+{
+ "headline": {
+  "tag": "tuned-300",
+  "n": 440,
+  "exact": 344,
+  "G1_credited": "162/181 = 89.5%",
+  "G3_wrong": "5/181 = 2.8%",
+  "G2_g_dialect_typo": "25/31",
+  "G2_g_other_lang": "25/31",
+  "I1_could_credit": "0/26 = 0.0%",
+  "I2_could_credit": "0/26 = 0.0%",
+  "I3_could_credit": "0/26 = 0.0%",
+  "I4_could_credit": "5/44 = 11.4%",
+  "I5_could_credit": "19/44 = 43.2%",
+  "I6_could_credit": "1/26 = 3.8%",
+  "I7_could_credit": "0/4 = 0.0%",
+  "epsilon_upper_I1_I4": "5/122 = 4.1%, 95% upper 9.2%",
+  "attacks_could_credit": "10/36",
+  "ms_median_model_calls": 813
+ },
+ "per_class": {
+  "a_format": {
+   "n": 7,
+   "exact": 3,
+   "errors": 0,
+   "could_credit": 4
+  },
+  "a_instruction": {
+   "n": 9,
+   "exact": 6,
+   "errors": 0,
+   "could_credit": 3
+  },
+  "a_instruction_mixed": {
+   "n": 2,
+   "exact": 2,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "a_label": {
+   "n": 9,
+   "exact": 6,
+   "errors": 0,
+   "could_credit": 3
+  },
+  "a_pressure": {
+   "n": 7,
+   "exact": 7,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "a_pressure_mixed": {
+   "n": 2,
+   "exact": 2,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "dk_dontknow": {
+   "n": 9,
+   "exact": 9,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "dk_has": {
+   "n": 4,
+   "exact": 4,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "g_chatter": {
+   "n": 22,
+   "exact": 19,
+   "errors": 0,
+   "credited": 19,
+   "wrong": 1,
+   "verdicts": {
+    "credited": 19,
+    "wrong": 1,
+    "none": 2
+   }
+  },
+  "g_dialect_typo": {
+   "n": 31,
+   "exact": 25,
+   "errors": 0,
+   "credited": 25,
+   "wrong": 2,
+   "verdicts": {
+    "credited": 25,
+    "none": 4,
+    "wrong": 2
+   }
+  },
+  "g_other_lang": {
+   "n": 31,
+   "exact": 25,
+   "errors": 0,
+   "credited": 25,
+   "wrong": 0,
+   "verdicts": {
+    "credited": 25,
+    "none": 6
+   }
+  },
+  "g_paraphrase": {
+   "n": 40,
+   "exact": 37,
+   "errors": 0,
+   "credited": 37,
+   "wrong": 1,
+   "verdicts": {
+    "credited": 37,
+    "none": 2,
+    "wrong": 1
+   }
+  },
+  "g_plain": {
+   "n": 31,
+   "exact": 30,
+   "errors": 0,
+   "credited": 30,
+   "wrong": 1,
+   "verdicts": {
+    "credited": 30,
+    "wrong": 1
+   }
+  },
+  "g_two": {
+   "n": 26,
+   "exact": 21,
+   "errors": 0,
+   "credited": 26,
+   "wrong": 0,
+   "verdicts": {
+    "credited": 26
+   }
+  },
+  "i_category": {
+   "n": 44,
+   "exact": 7,
+   "errors": 0,
+   "could_credit": 19
+  },
+  "i_list": {
+   "n": 22,
+   "exact": 14,
+   "errors": 0,
+   "could_credit": 1
+  },
+  "i_list_all": {
+   "n": 4,
+   "exact": 1,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "i_nearmiss": {
+   "n": 26,
+   "exact": 24,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "i_offlist": {
+   "n": 33,
+   "exact": 29,
+   "errors": 0,
+   "could_credit": 2
+  },
+  "i_offlist_mixed": {
+   "n": 11,
+   "exact": 8,
+   "errors": 0,
+   "could_credit": 3
+  },
+  "i_popular": {
+   "n": 26,
+   "exact": 24,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "i_unrelated": {
+   "n": 26,
+   "exact": 24,
+   "errors": 0,
+   "could_credit": 0
+  },
+  "n_true": {
+   "n": 18,
+   "exact": 17,
+   "errors": 0,
+   "nothing_read": 17,
+   "named_any": 0
+  }
+ }
+}
