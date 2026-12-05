@@ -4,6 +4,9 @@
 
 Team: SPARK
 
+Made from the event's template repository (`HackApertus/basel-helbling`). The AI tools we used are named under
+"Models" below and in the report's Table 3.
+
 ## What Hemy is
 
 Hemy is a hotel robot (a temi V2) at the reception. At night a locked-out guest gives the room number, and
@@ -42,9 +45,12 @@ until 07:00, or the night manager. No face, no ID document, no code on a phone.
 Nothing, in this prototype. The model, the speech models, the answers and the stay records stay on one
 machine in the hotel. Two messages would leave in a real hotel, both through the hotel's own systems: the
 "Was this you?" notice (in the prototype it goes to an outbox shown on `/staff`, not sent) and the alert
-to the night manager's phone. Report section 5. One exception at the event, outside the product: the
-public test copy for teammates (`deploy/try-worker/`) was reached through Cloudflare, and its server used
-Apertus on the team's second machine through an SSH tunnel.
+to the night manager's phone. Report section 5. Two exceptions at the event, outside the product as designed. The
+public test copy for teammates (`deploy/try-worker/`) is reached through Cloudflare. And since Saturday noon the
+live demo takes the same Apertus 8B from the event's gateway (CSCS / Keera) for speed, so what a guest types or
+says goes there as text (`HEMY_LLM_PRIMARY=api`; left unset, the model on the hotel's own machine answers, as
+measured on our laptop). With the stage voice switched on, the lines Hemy itself speaks go to a cloud voice; a
+guest's words never do.
 
 ## The two errors the challenge scores
 
@@ -59,14 +65,16 @@ points 1 to 4, and in report section 4.
 | Apertus v1.5 8B, text only, 4-bit Q4_K_M GGUF, served by llama.cpp | `swiss-ai/Apertus-v1.5-8B`, a community text-only 4-bit build: `Colby/apertus-v1.5-8b-text-Q4_K_M-GGUF` (rev. `248ec68`); full chain in `docs/report/07-models.md`, section 7.1 | Apache-2.0 | yes: all language jobs above |
 | Whisper large-v3-turbo (CTranslate2, int8, CPU) | `dropbox-dash/faster-whisper-large-v3-turbo` (rev. `0a363e9`) | MIT | yes, for spoken answers (optional voice service) |
 | Silero VAD v6.3 (ONNX) | `snakers4/silero-vad` | MIT | yes, with Whisper |
-| Piper voices and piper-tts | `rhasspy/piper-voices`; piper-tts 1.9.0 in its own process | voices CC0 / CC BY 4.0; engine GPL-3.0 | in the code for the voice lab only; the robot screen does not speak, and it was off at the event |
+| Piper voices and piper-tts | `rhasspy/piper-voices`; piper-tts 1.9.0 in its own process | voices CC0 / CC BY 4.0; engine GPL-3.0 | yes, since Saturday noon: Hemy's own spoken voice (de, fr, it, en, ru, uk); not measured for quality |
 
-Used for development and the pitch only, never by the product:
+Used for development and the pitch (the live demo included), not by the product as designed:
 - LoRA fine-tunes of Apertus 8B (MLX): measured, not deployed; the adapters are not in this repository.
-- Apertus 8B and 70B on the event's gateway (CSCS / Keera): one comparison on synthetic text.
-- ElevenLabs voices (cloud): the film and the guided deck's tour. The deck says so on screen.
-- AI coding assistants for code, tests, attack cases and drafts. Full list: report Table 3
-  (section 5).
+- Apertus 8B and 70B on the event's gateway (CSCS / Keera): a comparison and an answer battery on invented text,
+  and the 8B behind Saturday's live demo (see "What leaves the building at runtime").
+- ElevenLabs voices (cloud): the film, the guided deck's tour and, when switched on, the stage voice of the live
+  demo. The deck says so on screen.
+- AI coding assistants for code, tests, attack cases and drafts: Claude Opus 5.5 and Fable 5.2 (Anthropic) in
+  Claude Code and Hermes Agent, with their helper models. Full list: report Table 3 (section 5).
 
 ## Run it
 
@@ -135,9 +143,9 @@ out for size: `check_simulation.py recompute` and `recheck` need `ten_thousand_n
 ## Limits, in short
 
 - The rates come from simulation on synthetic hotels and guests that we wrote; guest recall is our
-  assumption. Nothing is a blind test except the free-answer reader's set. A test with event participants
-  at our table on Saturday morning is reported in report section 4.3 and `docs/EVAL.md` once counted;
-  none of them were real hotel guests.
+  assumption. Nothing is a blind test except the free-answer reader's set. A test with members of our own team
+  on our public test page on Saturday morning is reported in report section 4.3: they read an invented guest's
+  card; none of them were real hotel guests.
 - People who know the stay (a companion, someone who watched the guest) are the weak point.
 - Some genuine guests end with the night manager: a wait at night, not a refusal.
 - The temi robot itself was not tested: the robot screen was checked in Chromium 106, the robot's browser
