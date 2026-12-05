@@ -47,7 +47,7 @@ say "pending: counted at 12:00"; the PDF leaves them out. Run `pitch/tools/guide
 **PDF** (10 pages, end state of every slide, Hemy visible): `pitch/tools/guide_export_pdf.sh [out.pdf]`
 (default `src/web/guide/print/hemy-guided-deck.pdf`).
 
-**Sound (tour only).** All 56 tour lines are rendered in the film's Hemy voice (ElevenLabs, made for this
+**Sound (tour only).** All 56 tour lines are rendered in the film's Hemy voice (the cloud voice service, made for this
 presentation). After the first click they play, Hemy's mouth follows the sound, and the bar says the voice is
 synthetic; Sound turns it off. The stage version never plays sound. The product itself uses no cloud service.
 

@@ -71,8 +71,7 @@ Used for development and the pitch (the live demo included), not by the product 
 - LoRA fine-tunes of Apertus 8B (MLX): measured, not deployed; the adapters are not in this repository.
 - Apertus 8B and 70B on the event's gateway (CSCS / Keera): a comparison and an answer battery on invented text,
   and the 8B behind Saturday's live demo (see "What leaves the building at runtime").
-- ElevenLabs voices (cloud): the film, the guided deck's tour and, when switched on, the stage voice of the live
-  demo. The deck says so on screen.
+- A cloud text-to-speech voice: the film and the guided deck's tour. The deck says so on screen.
 - AI coding assistants for code, tests, attack cases and drafts: Claude Opus 5.5 and Fable 5.2 (Anthropic) in
   Claude Code and Hermes Agent, with their helper models. Full list: report Table 3 (section 5).
 

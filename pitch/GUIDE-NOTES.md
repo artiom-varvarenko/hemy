@@ -14,7 +14,7 @@ Written by the "guided deck" agent, Sat 5 Dec 2026, from 05:43. The captain's on
 - 10 slides, all with Hemy and a bubble, in present and tour mode. No console errors at 1920x1080 (present), 1280x800 (tour) and 390x844 upright (tour).
 - PDF: `pitch/tools/guide_export_pdf.sh [out.pdf]` (default `src/web/guide/print/hemy-guided-deck.pdf`), 10 pages, 1920x1080, Hemy and his bubble on every page, end state of every slide. About 3 s.
 - Numbers: every value is read from `src/web/guide/data/results.json`, which `pitch/tools/guide_sync.sh` builds from the evaluation's merge plus the newer section files of this morning. Hemy's lines on slides 8 and 9 are built from the same values when the slide mounts; nothing is typed.
-- Sound: done for the tour. `pitch/tools/guide_voice.py` rendered all tour lines (56 since 07:13) with ElevenLabs in the film's Hemy voice (CHOSEN.json role hemy: Alice, eleven_v4), 9,983 characters, files in `src/web/guide/assets/voice/` (12 MB). The tour shows the note that the voice is synthetic and made with ElevenLabs for this presentation, beside the Sound button. Present mode never plays sound.
+- Sound: done for the tour. `pitch/tools/guide_voice.py` rendered all tour lines (56 since 07:13) with the cloud voice service in the film's Hemy voice (CHOSEN.json role hemy: Alice, eleven_v4), 9,983 characters, files in `src/web/guide/assets/voice/` (12 MB). The tour shows the note that the voice is synthetic and made with the cloud voice service for this presentation, beside the Sound button. Present mode never plays sound.
 
 ## Log
 

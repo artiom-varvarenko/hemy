@@ -18,10 +18,14 @@ rsync -a --delete "$H/src/web/shared/character/" "$OUT/static/shared/character/"
 # The results files quote the commands that produced them, with this machine's folder: the public copy names the
 # project folder only.
 find "$OUT/deck" -name '*.json' -print0 | xargs -0 sed -i -E "s#/home/[A-Za-z0-9._-]+/projects/hack-apertus-basel/hemy/#hemy/#g; s#/home/[A-Za-z0-9._-]+/#~/#g"
+# The two-minute film (the hand-in's video link): https://hemy.vexeralabs.com/film plays it without a login.
+if [ -r "$H/pitch/video/hemy-film.mp4" ]; then mkdir -p "$OUT/film"; cp -p "$H/pitch/video/hemy-film.mp4" "$OUT/film/hemy-film.mp4"; fi
 cat > "$OUT/_headers" <<'HDR'
 /deck/*
   X-Robots-Tag: noindex, nofollow
 /static/shared/character/*
+  X-Robots-Tag: noindex, nofollow
+/film/*
   X-Robots-Tag: noindex, nofollow
 HDR
 echo "deck-site: $(find "$OUT" -type f | wc -l) files, $(du -sh "$OUT" | cut -f1); largest: $(find "$OUT" -type f -printf '%s %P\n' | sort -n | tail -1 | awk '{printf "%.1f MB %s", $1/1048576, $2}')"

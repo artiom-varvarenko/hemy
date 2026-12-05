@@ -192,7 +192,7 @@ because I would have to find the hard case myself.
 
 Honesty checks that passed: "Apertus is never told which option is right" (never "never sees the answers"); the
 fine-tuned 8B is "not deployed"; the 70B is "off premises, ran once"; every rate has k of n; "not blind" is on the
-graphs; the ElevenLabs note is in the tour bar and the stage version plays no sound; real people are "pending" on
+graphs; the cloud voice service note is in the tour bar and the stage version plays no sound; real people are "pending" on
 stage and absent from the PDF.
 
 ## The three changes that would most raise the score

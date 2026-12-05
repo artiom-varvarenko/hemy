@@ -84,7 +84,7 @@
 38. S. G. Abbas, D. Xu (2026). *Trust Me, I'm Your Developer: Self-Issued Authentication in Large Language Models.* arXiv:2609.03247. https://arxiv.org/abs/2609.03247. Checked in findings/prior-art.verify.md; link OK.
 39. Kyndryl, Inc. (inventors C. A. Rodriguez Bravo et al.). *Generative Artificial Intelligence (AI) Driven Conversational Authentication.* US 2026/0105132 A1, filed 16 Oct 2024, published 16 Apr 2026. https://patents.google.com/patent/US20260105132A1/en. Link OK.
 40. Dasha. *Knowledge-based authentication: voice agent architecture* (blog). https://dasha.ai/blog/knowledge-based-authentication-voice-ai. Link OK.
-41. ElevenLabs. *Caller Authentication For Voice Agents: 5 Secure Methods* (blog). https://elevenlabs.io/blog/designing-secure-caller-identity-authentication-flows-for-voice-agents. Link OK.
+41. The cloud voice service. *Caller Authentication For Voice Agents: 5 Secure Methods* (blog). https://elevenlabs.io/blog/designing-secure-caller-identity-authentication-flows-for-voice-agents. Link OK.
 42. UKHospitality (Aug 2026). *Guest Security: Principles and Good Practice*, pp. 12–13 and p. 18 (the report quotes p. 18: people not on the booking "may possess booking information"). https://www.ukhospitality.org.uk/wp-content/uploads/2026/08/FINAL-UKHospitality-Guest-Security-Principles-and-Good-Practice.pdf. Checked in findings/prior-art.verify.md and attack-model.verify.md; link OK.
 
 ### Statistics

@@ -45,7 +45,7 @@ MANIFEST = os.path.join(VOICE_DIR, "manifest.json")
 CHOSEN = os.path.join(PITCH, "video", "voices", "CHOSEN.json")
 KEYFILE = os.path.join(HEMY, "state", "elevenlabs.env")
 FORMAT = "mp3_44100_128"
-NOTE = ("Hemy's voice in this tour is synthetic, made with ElevenLabs for this presentation. "
+NOTE = ("Hemy's voice in this tour is synthetic, made with a cloud voice service for this presentation. "
         "In the hotel, Hemy runs without any cloud service.")
 
 
@@ -240,7 +240,7 @@ def main() -> int:
     man = {
         "note": NOTE,
         "about": "Written by pitch/tools/guide_voice.py. Each step id maps to an mp3 and the exact text the tour shows; "
-                 "the deck plays a file only when the text still matches. The voice is synthetic (ElevenLabs), made for "
+                 "the deck plays a file only when the text still matches. The voice is synthetic (a cloud voice service), made for "
                  "this presentation only; the product uses no cloud service.",
         "voice": {"role": "hemy", "name": v["name"], "voice_id": v["voice_id"], "model": v["model"], "format": FORMAT},
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),

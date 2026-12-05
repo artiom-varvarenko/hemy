@@ -183,5 +183,5 @@ See "The four commands" at the top of this file: Use this template on GitHub (pu
   test copy's address, and take the public copy down after the event (its `/try/feedback` takes
   unauthenticated writes).
 - Whether his first name may stay (his GitHub account will show his name anyway).
-- The two real names judged acceptable above; the ElevenLabs plan's terms for the 70 published voice files.
+- The two real names judged acceptable above; the cloud voice service plan's terms for the 70 published voice files.
 - The Demo URL, once the film is uploaded, in `technical_report.md`.

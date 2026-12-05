@@ -417,6 +417,8 @@ export default {
       return new Response(null, { status: 302, headers: { location: '/deck/guide/index.html?' + q.toString(), 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } });
     }
     if (p.startsWith('/deck/')) return html('<p>Not found.</p>', 404);
+    // the two-minute film (a static file, built by tools/deck_site.sh): one short address for the hand-in form
+    if (p === '/film' || p === '/film/') return new Response(null, { status: 302, headers: { location: '/film/hemy-film.mp4', 'cache-control': 'no-store', 'x-robots-tag': 'noindex, nofollow' } });
     if (p === '/try/enter') {
       return new Response(null, { status: 303, headers: { location: '/', 'set-cookie': `${COOKIE}=1; Path=/; Max-Age=172800; Secure; SameSite=Lax`, 'cache-control': 'no-store' } });
     }

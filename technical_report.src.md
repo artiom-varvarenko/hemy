@@ -1,5 +1,5 @@
 <!-- report-var P = A -->
-<!-- report-var DEMO = link added with the submission -->
+<!-- report-var DEMO = https://hemy.vexeralabs.com/film -->
 <!-- report-var TESTERS = members of our own team -->
 <!-- report-var CARDS_FROM = 10:36 -->
 <!-- The two lines above are for the test with people (section 4.3). Until they are filled, each must read exactly "unknown" (lower case, never empty): that keeps a neutral wording. TESTERS (the captain): who tested on the public test page, as words that fit "people (...) tried Hemy", at most about 80 characters, for example "teammates and members of other teams". CARDS_FROM (the lead): the time from which the start page records the card of each session, for example "10:20" (src/tools/eval/try_count.sh prints the oldest record's time); "never" if the record never went live (then leave the sheet's @CARDS_FROM at "unknown"). The captain's sheet has the same two lines (@TESTERS, @CARDS_FROM in pitch/captain-sheet.src.md). Rebuild both after a change. -->
@@ -135,7 +135,7 @@ From 08:42 until 12:00, people{{if not TESTERS=unknown}} (${TESTERS}){{endif}} t
 | Apertus v1.5 8B and 70B on the event's gateway (CSCS / Keera) | blind-test comparison, synthetic text only | off our premises; precision not stated |
 | GlotLID v4 (`cis-lmu/glotlid`, Apache-2.0) | optional transcript language check | off in the product |
 | AI assistants: Claude Opus 5.5 and Fable 5.2 (Anthropic, closed) in Claude Code and Hermes Agent, with their helper models; for event transcripts Whisper, GPT-6.2 (OpenAI, closed) and Qwen 3.5 4B | code, research, test and attack cases, fine-tuning data, drafts and reviews; transcripts | never at runtime; their cases are not blind |
-| *Film and the deck's tour only:* ElevenLabs text-to-speech voices (cloud) | Hemy's voice in the demo film and in the guided deck's tour | a cloud service; never in the product, whose own voice is Piper (above) |
+| *Film and the deck's tour only:* a cloud text-to-speech voice (synthetic) | Hemy's voice in the demo film and in the guided deck's tour | a cloud service; never in the product, whose own voice is Piper (above) |
 
 ## 6. Limits and what comes next
 

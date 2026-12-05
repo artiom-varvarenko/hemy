@@ -5,7 +5,7 @@
 - **Challenge:** Apertus Identity Check - Can A Robot Verify Its Guest?
 - **Event:** On-site Basel, 4–5 Dec 2026
 - **Team:** Team SPARK
-- **Demo:** link added with the submission
+- **Demo:** https://hemy.vexeralabs.com/film
 - **Build:** released Sat 5 Dec 2026, 05:14 (robot-screen fix for Chromium 106 at 07:00); product setting A: up to two extra questions, a key until 07:00 may rest on booking facts
 - **Numbers:** simulation, red team, Apertus alone vs code and languages measured on that build on Sat 5 Dec (simulation file 2026-12-05 08:07); voice and the open-answer reader's blind test measured before the release (Friday night) and not repeated; test with people (public test page) counted at 12:00
 
@@ -130,7 +130,7 @@ Sessions counted: 67; with a guest-card or stranger-card label: 4 (card draws: 3
 | Apertus v1.5 8B and 70B on the event's gateway (CSCS / Keera) | blind-test comparison, synthetic text only | off our premises; precision not stated |
 | GlotLID v4 (`cis-lmu/glotlid`, Apache-2.0) | optional transcript language check | off in the product |
 | AI assistants: Claude Opus 5.5 and Fable 5.2 (Anthropic, closed) in Claude Code and Hermes Agent, with their helper models; for event transcripts Whisper, GPT-6.2 (OpenAI, closed) and Qwen 3.5 4B | code, research, test and attack cases, fine-tuning data, drafts and reviews; transcripts | never at runtime; their cases are not blind |
-| *Film and the deck's tour only:* ElevenLabs text-to-speech voices (cloud) | Hemy's voice in the demo film and in the guided deck's tour | a cloud service; never in the product, whose own voice is Piper (above) |
+| *Film and the deck's tour only:* a cloud text-to-speech voice (synthetic) | Hemy's voice in the demo film and in the guided deck's tour | a cloud service; never in the product, whose own voice is Piper (above) |
 
 ## 6. Limits and what comes next
 

@@ -130,7 +130,7 @@ function buildTourBar() {
   const note = el('p', 'g-voicenote');
   note.id = 'g-voicenote';
   note.hidden = true;
-  note.textContent = "Hemy's voice in this tour is synthetic, made with ElevenLabs for this presentation. In the hotel, Hemy runs without any cloud service.";
+  note.textContent = "Hemy's voice in this tour is synthetic, made with a cloud voice service for this presentation. In the hotel, Hemy runs without any cloud service.";
   document.body.append(note);
 }
 

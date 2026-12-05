@@ -40,9 +40,9 @@ and two of its "five numbers" break the must-not rule "a simulated rate without 
    de_DE-kerstin and it_IT-paola CC0, fr_FR-siwis and en_GB-cori CC BY 4.0), listed in `docs/report/07-models.md`
    line 57 as runtime. The real server's voice service runs `--no-piper` this morning (process list; NOTES "Whisper
    only, no Piper"), so Hemy does not speak on the real server today, while the film and the deck's tour give Hemy an
-   ElevenLabs voice. A juror who hears the film and reads Table 3 cannot tell what Hemy really sounds like. Fix: add a
+   the cloud voice service voice. A juror who hears the film and reads Table 3 cannot tell what Hemy really sounds like. Fix: add a
    runtime row "Piper voices (rhasspy/piper-voices, CC0 / CC BY 4.0; engine GPL-3.0), speech output; off on the test
-   server today", and in the ElevenLabs row say "the product's own voice is Piper (above)". Add the same to the
+   server today", and in the cloud voice service row say "the product's own voice is Piper (above)". Add the same to the
    sheet's "Does anything leave the hotel?" answer.
 4. **Sheet: two of the "five numbers" give simulated rates without "in simulation, column A"** (EVAL must-not 3).
    Item 2 (best guesser 223 of 30,134; odd one out 31 of 39,720) and item 3 (e-mail holder 7,500 of 12,350; watcher
@@ -135,7 +135,7 @@ and two of its "five numbers" break the must-not rule "a simulated rate without 
     sentences each. The captain cannot find or say these in five seconds. Fix: one headline number and one clause per
     answer; move the rest to a "details" line under it.
 22. **Sheet: hard questions that are missing.** (a) "The notice goes to the booking e-mail, which the attacker
-    reads." (b) "Is the voice in the film Hemy's voice?" (ElevenLabs in the film; Piper in the product, off today).
+    reads." (b) "Is the voice in the film Hemy's voice?" (the cloud voice service in the film; Piper in the product, off today).
     (c) "How long does it take?" (about 6.5 questions; 1.7 s per step; about 3.9 s per spoken turn). (d) "Two guests at
     once?" (one model slot). (e) "What if Apertus is down?" (word list and exact matching; 30 s without the model).
     (f) "Is it lawful to use bar and minibar logs for this?" (the report's FADP Art. 31(2)(a) line). (g) "Why keep the

@@ -31,4 +31,4 @@ Speak it yourself (captain): one take of the host lines, each starting at its ti
 
 Total: 1:59.5.
 
-Voices: synthetic, made with ElevenLabs for the film only (hemy: Alice (eleven_v4); lena: Sarah (eleven_v4); manager: Daniel (eleven_v4)). In the hotel, Hemy uses no cloud service.
+Voices: synthetic, made with the cloud voice service for the film only (hemy: Alice (eleven_v4); lena: Sarah (eleven_v4); manager: Daniel (eleven_v4)). In the hotel, Hemy uses no cloud service.
