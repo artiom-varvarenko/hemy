@@ -100,8 +100,8 @@ must not be pushed yet:
   service id. These are identifiers, not credentials; the account id stays out (`.wrangler/` is ignored).
 - **L6.** The home user handle appears in absolute paths in about 210 files (logs, RUN.json, results). It is a
   handle, not a name.
-- **L7.** The 70 guide voice mp3s are the cloud voice service output, published under the repository's Apache-2.0. Check that
-  the cloud voice service plan used allows this (a free plan needs attribution).
+- **L7.** The 70 guide voice mp3s are output, published under the repository's Apache-2.0. Check that
+  plan used allows this (a free plan needs attribution).
 
 ## What was checked, and how
 
@@ -113,7 +113,7 @@ must not be pushed yet:
      (both API keys, the board token, both staff tokens, the tunnel token and its three decoded fields, the staff
      links). The script searched all 1,697 files byte for byte, including binaries. There were **0 hits** for
      any key, token or tunnel field. The only hits were the event gateway's host name (public, named by the
-     organisers), the public test domain, the cloud voice service API host, and a link-file fragment that is the
+     organisers), the public test domain, API host, and a link-file fragment that is the
      project's folder name.
    - Key shapes: no matches, apart from test tokens made of words and `process.env` references. This covered
      sk_/sk-, hf_, ghp_, AKIA, AIza, xox, private-key blocks, JWTs, Bearer, `?key=`/`?t=`/`token=` in URLs, and

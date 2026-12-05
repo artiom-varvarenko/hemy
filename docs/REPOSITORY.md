@@ -44,6 +44,6 @@ repository and the command that makes it again. The rules themselves, each with 
 ### The guided deck's voice files
 
 `src/web/guide/assets/voice/*.mp3` are in the repository, as an exception to `*.mp3`. They are synthetic
-voices made with the cloud voice service (a cloud service) for the presentation only; the deck says so on screen
+voices made (a cloud service) for the presentation only; the deck says so on screen
 (`manifest.json`, "note"). Without them the tour runs silent. The product uses no cloud voice: the robot
 screen does not speak, and the voice service's own speech output (Piper, local) was switched off at the event.

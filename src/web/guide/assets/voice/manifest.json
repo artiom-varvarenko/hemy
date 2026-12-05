@@ -1,6 +1,6 @@
 {
- "note": "Hemy's voice in this tour is synthetic, made with a cloud voice service for this presentation. In the hotel, Hemy runs without any cloud service.",
- "about": "Written by pitch/tools/guide_voice.py. Each step id maps to an mp3 and the exact text the tour shows; the deck plays a file only when the text still matches. The voice is synthetic (a cloud voice service), made for this presentation only; the product uses no cloud service.",
+ "note": "Hemy's voice in this tour is synthetic, made for this presentation. In the hotel, Hemy runs without any cloud service.",
+ "about": "Written by pitch/tools/guide_voice.py. Each step id maps to an mp3 and the exact text the tour shows; the deck plays a file only when the text still matches. The voice is synthetic, made for this presentation only; the product uses no cloud service.",
  "voice": {
   "role": "hemy",
   "name": "Alice",

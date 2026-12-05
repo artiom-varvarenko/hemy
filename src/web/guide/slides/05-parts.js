@@ -18,7 +18,7 @@ export const notes = `- "Nothing leaves the hotel" is true for the answers, the 
 - In this prototype neither is really sent: the notice is written to an outbox and the alert is a card, both on /staff. If asked, say so (the report's section 5 says the same).
 - Never "Apertus never sees the true answers" (EVAL must-not 3). Say: Apertus is never told which option is right, and only the question choice sees anything from the stay record.
 - If asked "what do you store?": one entry per try. For this test only, the words given to one extra question, which changes nothing, are kept for staff and deleted after the event.
-- The film's and this tour's voices are made with a cloud voice service for the presentation; nothing in the product uses a cloud service.`;
+- The film's and this tour's voices are synthetic, made for the presentation; nothing in the product uses a cloud service.`;
 
 export const hemy = { x: 1680, y: 846, size: 200 };
 export const bubble = { x: 960, b: 1040, w: 690, tail: 'right', ty: 40 };

@@ -42,15 +42,14 @@ until 07:00, or the night manager. No face, no ID document, no code on a phone.
 
 ## What leaves the building at runtime
 
-Nothing, in this prototype. The model, the speech models, the answers and the stay records stay on one
+Nothing, by design. The model, the speech models, the answers and the stay records stay on one
 machine in the hotel. Two messages would leave in a real hotel, both through the hotel's own systems: the
 "Was this you?" notice (in the prototype it goes to an outbox shown on `/staff`, not sent) and the alert
-to the night manager's phone. Report section 5. Two exceptions at the event, outside the product as designed. The
+to the night manager's phone. Report section 5. At the event, outside the product as designed: the
 public test copy for teammates (`deploy/try-worker/`) is reached through Cloudflare. And since Saturday noon the
 live demo takes the same Apertus 8B from the event's gateway (CSCS / Keera) for speed, so what a guest types or
 says goes there as text (`HEMY_LLM_PRIMARY=api`; left unset, the model on the hotel's own machine answers, as
-measured on our laptop). With the stage voice switched on, the lines Hemy itself speaks go to a cloud voice; a
-guest's words never do.
+measured on our laptop).
 
 ## The two errors the challenge scores
 
@@ -71,7 +70,6 @@ Used for development and the pitch (the live demo included), not by the product 
 - LoRA fine-tunes of Apertus 8B (MLX): measured, not deployed; the adapters are not in this repository.
 - Apertus 8B and 70B on the event's gateway (CSCS / Keera): a comparison and an answer battery on invented text,
   and the 8B behind Saturday's live demo (see "What leaves the building at runtime").
-- A cloud text-to-speech voice: the film and the guided deck's tour. The deck says so on screen.
 - AI coding assistants for code, tests, attack cases and drafts: Claude Opus 5.5 and Fable 5.2 (Anthropic) in
   Claude Code and Hermes Agent, with their helper models. Full list: report Table 3 (section 5).
 

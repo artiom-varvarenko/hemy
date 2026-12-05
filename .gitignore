@@ -60,7 +60,7 @@ src/data/eval/voice/audio/
 *.ogg
 *.flac
 *.mp3
-# Exception: the guided deck's tour plays these synthetic voice lines (the cloud voice service, made for the
+# Exception: the guided deck's tour plays these synthetic voice lines (, made for the
 # presentation; the deck says so on screen). Without them the tour runs silent. The product itself
 # uses no cloud voice. Listed in src/web/guide/assets/voice/manifest.json.
 !src/web/guide/assets/voice/*.mp3

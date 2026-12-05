@@ -54,7 +54,7 @@ Direction words typed by hand, true on the 07:54 numbers at A and B, to read aga
 - Author names: the Team line says "Team SPARK" as told; add names there if the submission wants them.
 - The A/B ruling: one line (above).
 - Demo video link and repository link: not in the PDF; add a line under the header if the form wants them there.
-- AI tools for the film and the deck: Table 3 lists the cloud voice service only (film and the deck's tour, never in the product). Add any other tool used for them (image, video, music).
+- AI tools for the film and the deck: Table 3 lists only (film and the deck's tour, never in the product). Add any other tool used for them (image, video, music).
 - Which PDF goes into the ZIP: `docs/report/technical_report.pdf` (the official build). `docs/report/setting-B/` is a test build.
 - After 12:00: run the build command once desk_count.py has written its files; read page 4 and 6.
 - The desk test's setting is not recorded in desk.json; the report does not name A or B for it. If the real server was switched to B before or during the test, say so and I add a sentence.
@@ -109,7 +109,7 @@ items, and the weak points point to 4.1 and 3.2 instead of repeating them. Sheet
 1, 2 (sheet stale; "column unknown"): fixed. `timeline_col()` reads stage names with spaces as underscores; the sheet
 was rebound at 08:19 and every number matches the files (13 of 38, 14 of 30 and 28 of 30, 27 of 52, 3 of 1,800, 0 of 81
 at A). 3 (Piper): runtime row in Table 3 ("switched off on the real server today"; checked: both voice services run
-`--no-piper`), the cloud voice service row says the product's own voice is Piper; same in the sheet. 4: items 2 and 3 start with "In
+`--no-piper`), row says the product's own voice is Piper; same in the sheet. 4: items 2 and 3 start with "In
 simulation, column {{P}}". 5: sheet says "writes" / "would send"; "Does anything leave the hotel?" now matches the
 report. 6: the notice is no longer offered against the e-mail holder (report 4.1, 6, Figure 1 kept; sheet item 3 and a
 new question); "tap here to block it" is said to have no function behind it. 7: "The real server ran setting A during
@@ -147,7 +147,7 @@ Section `simraw` (above), format `|sum`, and `PATH==PATH2` in conditions. Sheet 
 - The "What is new" paragraph names banks' knowledge-based questions as prior art and says Hemy shares their weakness
   against insiders. Keep it; it answers the innovation criterion honestly.
 - The public test copy (Cloudflare tunnel) is named in section 5; cut the sentence if no juror gets that link.
-- The film's and the tour's the cloud voice service voice is not Hemy's voice; Hemy is silent on today's server (Piper off). Say so
+- The film's and the tour's voice is not Hemy's voice; Hemy is silent on today's server (Piper off). Say so
   if asked.
 - The red team's end-to-end figures at A (0 of 81 live, 0 of 261 without a model, `redteam.json` 07:53/08:06, staff
   login off, 0 errors, 0 skipped) coincide with the invalid 06:10 figures. Both texts print them only from the valid

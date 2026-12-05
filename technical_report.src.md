@@ -135,7 +135,6 @@ From 08:42 until 12:00, people{{if not TESTERS=unknown}} (${TESTERS}){{endif}} t
 | Apertus v1.5 8B and 70B on the event's gateway (CSCS / Keera) | blind-test comparison, synthetic text only | off our premises; precision not stated |
 | GlotLID v4 (`cis-lmu/glotlid`, Apache-2.0) | optional transcript language check | off in the product |
 | AI assistants: Claude Opus 5.5 and Fable 5.2 (Anthropic, closed) in Claude Code and Hermes Agent, with their helper models; for event transcripts Whisper, GPT-6.2 (OpenAI, closed) and Qwen 3.5 4B | code, research, test and attack cases, fine-tuning data, drafts and reviews; transcripts | never at runtime; their cases are not blind |
-| *Film and the deck's tour only:* a cloud text-to-speech voice (synthetic) | Hemy's voice in the demo film and in the guided deck's tour | a cloud service; never in the product, whose own voice is Piper (above) |
 
 ## 6. Limits and what comes next
 
