@@ -32,7 +32,7 @@ Options (all of them in `make.sh --help`):
 | `--recut` | after the freeze: numbers, their lines and the cards again (about 5 minutes with the transcript check, no server); the robot-screen clips are not shot again (so a new Lena voice needs a full run). Also the quick way to switch `--host` or Hemy's voice |
 | `--host narrator` | the narrator film: the same pictures, third-person lines (voice: George); Hemy still says the last line |
 | `--hemy-voice NAME` | another voice for Hemy: a name of `voices/CHOSEN.json` candidates (river, alice, eric, lily, matilda) or any voice id; likewise `--lena-voice`, `--narrator-voice`, `--manager-voice` |
-| `--piper` | no : every voice made on this laptop with Piper (also automatic when `state/elevenlabs.env` is missing) |
+| `--piper` | no : every voice made on this laptop with Piper (also automatic when the key file is missing) |
 | `--voice take.wav` | the captain's own take replaces the host lines (`NARRATION.md` has the times); Lena and the night manager stay |
 | `--mode replay` | the trial server calls no model (the screen then says "Filmed in replay mode") |
 | `--llm URL` | another Apertus server for the live trial (default the Mac Studio, `http://127.0.0.1:18091/v1`; the laptop's 18080 only when it is free) |
@@ -60,7 +60,7 @@ Fallbacks, untouched: `hemy-demo-draft.mp4` (first version, replay mode, Piper n
 | `voices/cache/` | every rendered line (mp3 + what was sent + word timings), by hash; `voices/ledger.tsv` counts the characters sent |
 | `NARRATION.md` | generated on every run: every line with its time, for a human narrator |
 | `make.sh` | the one command |
-| `tools/eleven.py` | text to speech with the cache (key from `state/elevenlabs.env`, never printed) |
+| `tools/eleven.py` | text to speech with the cache (the key is never printed) |
 | `tools/narrate.py` | fills the lines with the numbers, renders them, places them on the cut, makes the captions from the spoken words |
 | `tools/cut.py` | which part of which clip each scene uses (shared by narrate, assemble, check) |
 | `tools/shoot.mjs` | Playwright recorder: the cards (served from disk, with the real character and its timeline), the robot screen, door mock and staff phone; logs every class change of the character; Apertus marks in live mode |
@@ -159,7 +159,7 @@ Risks: the zoom and the guest-voice timing rely on the waits in `tools/shoot.mjs
 The captain asked at 05:36 for the film remade voice and Hemy's character featured with all its animations. Notes as I go; the "how to make it" section at the top is the current way (rewritten at 06:00 and kept up to date). The old cuts `hemy-demo-draft.mp4` and `hemy-demo-live.mp4` stay untouched as fallbacks.
 
 - 05:45 documentation read before the first call (text to speech, with-timestamps, voices, models, pronunciation). Facts used: `POST /v1/text-to-speech/{voice_id}` (and `/with-timestamps` for character timings), `xi-api-key` header, `model_id`, `voice_settings` {stability, similarity_boost, style, use_speaker_boost, speed 0.7-1.2}, `output_format` mp3_44100_192 (Creator tier); `eleven_v4` takes IPA in slashes for names (`"/ˈhɛmi/"`), break tags are not supported on v3/v4. The key's plan: creator, 131,000 characters, 0 used at 05:44.
-- `tools/eleven.py`: renders a line once and caches it in `voices/cache/<hash of voice, model, settings, format, text>.mp3` (+ .json of what was sent, never the key). `voices/ledger.tsv` counts every character sent. Key read from `state/elevenlabs.env` inside the program; never printed.
+- `tools/eleven.py`: renders a line once and caches it in `voices/cache/<hash of voice, model, settings, format, text>.mp3` (+ .json of what was sent, never the key). `voices/ledger.tsv` counts every character sent. The key is read inside the program; never printed.
 - `tools/hear.py`: transcribes with the hotel's own Whisper (large-v3-turbo, CPU) to check what a voice really says. faster-whisper's own decoder clashes with the installed PyAV, so audio is decoded with ffmpeg.
 - 05:47 samples rendered: `voices/samples/` (5 candidates for Hemy, 2 narrators, 3 for Lena; the same two lines each).
 - 05:56 **Voices chosen** (`voices/CHOSEN.json`; the deck's builder reads the same file): **Hemy = Alice** (eleven_v4, stability 0.5, similarity 0.75, style 0, speed 1.0): clear, warm, British, the same family as the product's own English voice (Piper en_GB-cori), and the only American-free choice that said "Apertus" right even without help. **Narrator variant = George** (warm British storyteller). **Lena = Sarah** (young, warm; clearly another person). **Night manager = Daniel** ("I'm coming"). Checked with the local Whisper: every sample says its line; "Hemy" comes back as "Hemi" with every voice (the same sound, HEM-ee: fine); "Apertus" came back as "Apertis" from the American voices (River, Eric, Matilda) and right from the British ones. Fix: the text sent says `/əˈpɛrtəs/` (eleven_v4 reads IPA in slashes; with it River was heard as "Apertus" too); captions keep "Apertus". Samples to compare: `voices/samples/hemy-{alice,river,eric,lily,matilda}-{1,2}.mp3`, `narrator-{george,daniel}-*`, `lena-{sarah,jessica,laura}-*`. Switch with `make.sh --hemy-voice river` (or any name or voice id; likewise `--lena-voice`, `--narrator-voice`).

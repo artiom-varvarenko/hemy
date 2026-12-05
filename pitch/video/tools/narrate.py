@@ -370,7 +370,7 @@ def main() -> int:
         md.append("")
     if opts["engine"] == "eleven":
         vs = sorted({(r["role"], r.get("voice", "")) for r in lines if r.get("voice")})
-        md.append("Voices: synthetic, made with ElevenLabs for the film only (" + "; ".join(f"{a}: {b}" for a, b in vs) + "). In the hotel, Hemy uses no cloud service.")
+        md.append("Voices: synthetic, made for the film only (" + "; ".join(f"{a}: {b}" for a, b in vs) + "). In the hotel, Hemy uses no cloud service.")
     else:
         md.append("Voices: synthetic, made on this laptop with Piper (open source), voice en_GB-cori-medium (CC BY 4.0).")
     md.append("")

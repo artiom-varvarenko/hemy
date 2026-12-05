@@ -5,10 +5,10 @@
   "height": 1080,
   "max_total": 120,
   "voice_note_early": {
-    "hemy": "Voices in this film: synthetic, made with ElevenLabs for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.",
-    "narrator": "Voices in this film: synthetic, made with ElevenLabs for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service."
+    "hemy": "Voices in this film: synthetic, made for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service.",
+    "narrator": "Voices in this film: synthetic, made for the film. Lena and the stranger are invented. At the desk, Hemy answers on its screen; in the hotel it runs without any cloud service."
   },
-  "voice_note_close": "Voices in this film: synthetic, made with ElevenLabs for the film only. In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.",
+  "voice_note_close": "Voices in this film: synthetic, made for the film only. In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.",
   "voice_note_close_piper": "Voices in this cut: synthetic, made on this laptop with Piper (en_GB-cori-medium, CC BY 4.0). In the hotel, Hemy uses no cloud service: answers, voice and Apertus calls stay inside; only the alert to the night manager's phone and the guest's e-mail notice go out.",
   "scenes": [
     {

@@ -42,7 +42,7 @@ Written by the "guided deck" agent, Sat 5 Dec 2026, from 05:43. The captain's on
 
 - The release that puts `/static/guide/` on the real server is yours. The guide reads `../stage/deck.css`, `../stage/fonts/`, `../stage/assets/` (engine-rules.json, demo-how screens, demo-run video) and `/static/shared/character/`, so it needs the stage folder beside it.
 - After the evaluation's last merge (and after the desk count at 12:00), run `pitch/tools/guide_sync.sh` so the guide's copy of the results is current; it writes only into `src/web/guide/data/`.
-- After that sync, `python3 -I pitch/tools/guide_voice.py` re-renders only the tour lines whose numbers changed (it reads the key from state/elevenlabs.env and sends only the lines). A line whose text changed and was not re-rendered stays silent in the tour, never wrong.
+- After that sync, `python3 -I pitch/tools/guide_voice.py` re-renders only the tour lines whose numbers changed (it sends only the lines). A line whose text changed and was not re-rendered stays silent in the tour, never wrong.
 - Then `pitch/tools/guide_export_pdf.sh` for the PDF.
 
 ## Fix pass after the critic (from 06:54)
